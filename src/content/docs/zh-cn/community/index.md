@@ -1,9 +1,9 @@
 ---
 title: "社群攻略"
-description: "《蓝色星原：旅谣》玩家发表的强度榜、配队、伤害计算、家园配置与角色养成：5 位 Bilibili 创作者的公测 1.0 攻略。"
-appliesTo: "公测 1.0；7 部 Bilibili 视频（2026-11-26 至 2026-11-27 发布，2026-11-27、2026-11-28 读取）"
+description: "《蓝色星原：旅谣》公测 1.0 攻略：强度榜、配队、伤害计算、家园配置与角色养成，出自 5 位 Bilibili、YouTube 创作者。"
+appliesTo: "公测 1.0；7 部 Bilibili 视频、1 部 YouTube 视频（2026-11-26 至 2026-11-29 发布，2026-11-27、2026-11-28、2026-11-30 读取）"
 caveat: "每项评价都是具名创作者的看法，各有自己的梯度与评估条件，不是游戏资料。"
-lastVerified: 2026-11-28
+lastVerified: 2026-11-30
 aliases:
   - "攻略"
   - "Azur Promilia guides"
@@ -22,6 +22,8 @@ sources:
     url: https://www.bilibili.com/video/BV1VQ1WzRER9/
   - title: "【蓝色星原：旅谣】公测入坑指南（Bilibili，打游戏的老二，2026-11-27）"
     url: https://www.bilibili.com/video/BV1Wey6z7E8p/
+  - title: "【蓝色星原】家园系统详细攻略（YouTube，打游戏的老二，2026-11-29）"
+    url: https://youtu.be/DEt7rLYrUHc
 ---
 
 ## 主题
@@ -31,7 +33,7 @@ sources:
 | [强度榜](/zh-cn/community/tier-list/) | 叫我棉被、春风满马、丸子的 3 份公测 1.0 强度榜，22 名角色在各榜的梯度 |
 | [配队](/zh-cn/community/teams/) | 叫我棉被、春风满马、泷泷泷ii、打游戏的老二为 7 名主力排的三人队伍 |
 | [伤害计算](/zh-cn/community/damage/) | 泷泷泷ii、叫我棉被为 3 名主力的队伍算出的总伤害、DPS 与灵子差距 |
-| [家园配置](/zh-cn/community/housing/) | 春风满马排的家园设施建设先后与各工作推荐的奇波 |
+| [家园配置](/zh-cn/community/housing/) | 春风满马、打游戏的老二的家园设施建设先后、各工作推荐的奇波与经营建议 |
 | [角色养成](/zh-cn/community/builds/) | 叫我棉被为主力角色选的套装、武器、培养顺序与定弦 |
 
 ## 来源
@@ -45,3 +47,4 @@ sources:
 | 春风满马 | Bilibili | [【蓝色星原】一键毕业家园！最细最全萌新家园系统全解！送奇波一个有编制的人生  家园机制 奇波岗位作业 设施优先级 全产物流程  一图流](https://www.bilibili.com/video/BV1yky2zKEAu/) | 2026-11-26 | 公测 1.0 |
 | 叫我棉被 | Bilibili | [【蓝色星原】涂山小玉攻略！开荒T0大C 兼顾对单&对群 细节养成作业+进阶技巧](https://www.bilibili.com/video/BV1VQ1WzRER9/) | 2026-11-27 | 公测 1.0 |
 | 打游戏的老二 | Bilibili | [【蓝色星原：旅谣】公测入坑指南](https://www.bilibili.com/video/BV1Wey6z7E8p/) | 2026-11-27 | 公测 1.0 |
+| 打游戏的老二 | YouTube | [【蓝色星原】家园系统详细攻略](https://youtu.be/DEt7rLYrUHc) | 2026-11-29 | 公测 1.0 |

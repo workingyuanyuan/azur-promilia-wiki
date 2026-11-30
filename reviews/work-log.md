@@ -12,6 +12,10 @@ Fable, Astra and Neon were asked about the plan (`~/.local/state/delegation-log/
 
 - Timing: write the pages now from the test builds (星至測試, 恆序測試 and earlier) and correct them against the launch build after 2026-11-26. The advisors had all three proposed waiting for launch data; the owner chose to write now. `appliesTo` of every page names the build its facts come from, so that the pass after launch can find every page still resting on a test build.
 
+## Community section
+
+2026-11-30, `community/housing`: 20 advice records from 打遊戲的老二's YouTube guide (`DEt7rLYrUHc`), written by Claude Opus from local speech recognition and a Gemini 3.8 Flash list of the advice, each checked against the frames and burned-in subtitles at its second; how in `SOURCES.md`. The prose reader (Gemini via agy) passed the 26 new units.
+
 ## Agent test
 
 2026-11-22, site only (12 questions, one Claude Sonnet reader, one run, local): 11 pass, 1 partial, 0 fail with 20 fetches; `tests/agent-eval/results/2026-11-22/scores.md`. The baseline on BWIKI and Bahamut was not run (BWIKI's firewall blocked the address; Bahamut refuses non-browser fetchers); run both after launch.

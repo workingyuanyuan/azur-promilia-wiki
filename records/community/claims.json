@@ -1882,6 +1882,146 @@
     2,
     6
    ]
+  },
+  {
+   "source": "laoer-2026-11-29-home",
+   "at": 130,
+   "kind": "advice",
+   "topic": "心得",
+   "text": "心得點在工業、農牧、冒險三個板塊平均升級"
+  },
+  {
+   "source": "laoer-2026-11-29-home",
+   "at": 170,
+   "kind": "advice",
+   "topic": "加工設施",
+   "text": "解鎖工作室、熔煉鋪、製革鋪、紡織鋪後，把工作台、熔爐、製革台、紡車收進倉庫，免得佔地方，因為高級版本做得出初級版本的東西"
+  },
+  {
+   "source": "laoer-2026-11-29-home",
+   "at": 234,
+   "kind": "advice",
+   "topic": "設施擺放",
+   "text": "每天要用的訂單看板、耕作小屋、做料理的設施與奇波餐桌放在傳送進家園的位置附近，少跑路；派了奇波、不必互動的礦場與林果園放遠處"
+  },
+  {
+   "source": "laoer-2026-11-29-home",
+   "at": 482,
+   "kind": "advice",
+   "topic": "採集設施",
+   "text": "家園引導用工作台建造的設施每種至少建一座"
+  },
+  {
+   "source": "laoer-2026-11-29-home",
+   "at": 587,
+   "kind": "advice",
+   "facility": "yuansushilu",
+   "text": "用元素石爐把用不到的元素微粒轉成不夠的那種"
+  },
+  {
+   "source": "laoer-2026-11-29-home",
+   "at": 705,
+   "kind": "advice",
+   "topic": "大地圖的設施",
+   "text": "跑圖時在地圖上看到上鎖的增效設施就去建造；各區域的探索度可查還有哪些沒解鎖"
+  },
+  {
+   "source": "laoer-2026-11-29-home",
+   "at": 887,
+   "kind": "advice",
+   "facility": "nongchang",
+   "text": "因子果樹、源脈果樹、星語果樹的種子都買，果實之後養成奇波要用"
+  },
+  {
+   "source": "laoer-2026-11-29-home",
+   "at": 1010,
+   "kind": "advice",
+   "facility": "nongchang",
+   "text": "每天在栗栗花小鋪買金麥、月麻、雲棉三種種子：金麥做波波餅放上奇波餐桌給奇波吃，月麻做月麻布再做藍色星結卡，雲棉做紫色星結卡與金色裝備"
+  },
+  {
+   "source": "laoer-2026-11-29-home",
+   "at": 1037,
+   "kind": "advice",
+   "facility": "nongchang",
+   "text": "優先買栗栗花小鋪裡標了大拇指的種子，那些作物當天會漲價"
+  },
+  {
+   "source": "laoer-2026-11-29-home",
+   "at": 1060,
+   "kind": "advice",
+   "facility": "nongchang",
+   "text": "把急用的種子拖到種子倉庫的最前面，影片中先排月麻，再排雲棉"
+  },
+  {
+   "source": "laoer-2026-11-29-home",
+   "at": 1359,
+   "kind": "advice",
+   "facility": "nongchang",
+   "text": "耕作小屋的收穫崗位最好派天賦是收穫先鋒的奇波，沒有就先用耕作評分高的"
+  },
+  {
+   "source": "laoer-2026-11-29-home",
+   "at": 1959,
+   "kind": "advice",
+   "facility": "nongchang",
+   "text": "手動清空田地種果樹前，先把耕作小屋播種的奇波撤下，否則它會馬上種回別的作物；種好後再派駐回去"
+  },
+  {
+   "source": "laoer-2026-11-29-home",
+   "at": 970,
+   "kind": "advice",
+   "facility": "duanzaopu",
+   "text": "不要用月麻布做紫色裝備，三十多級用紫色裝備過渡就好，40 級後用雲棉布做金色裝備"
+  },
+  {
+   "source": "laoer-2026-11-29-home",
+   "at": 1557,
+   "kind": "advice",
+   "facility": "muchang",
+   "text": "集中培養一名角色時，放產出該角色裝備強化材料的奇波；還沒決定培養誰，就讓每種產物各有一兩隻"
+  },
+  {
+   "source": "laoer-2026-11-29-home",
+   "at": 1202,
+   "kind": "advice",
+   "topic": "奇波派駐",
+   "text": "不要一次把奇波全招進家園，不工作的奇波也吃波波餅；改從每個崗位的派駐條件篩出該工作的奇波，選評分高、天賦合用的，再精準派駐"
+  },
+  {
+   "source": "laoer-2026-11-29-home",
+   "at": 1757,
+   "kind": "advice",
+   "topic": "訂單看板",
+   "text": "訂單要的數量太多或材料太貴時，點材料右上角的箭頭換一個"
+  },
+  {
+   "source": "laoer-2026-11-29-home",
+   "at": 1785,
+   "kind": "advice",
+   "topic": "訂單看板",
+   "text": "訂單缺蛋時到牧場前的呱呱小鋪買"
+  },
+  {
+   "source": "laoer-2026-11-29-home",
+   "at": 1870,
+   "kind": "advice",
+   "topic": "貨品出售",
+   "text": "開啟按漲幅進行排序，賣掉當天漲價的物品；有用的材料不賣"
+  },
+  {
+   "source": "laoer-2026-11-29-home",
+   "at": 1888,
+   "kind": "advice",
+   "topic": "貨品出售",
+   "text": "看行商手記的明日行情，提前備好材料"
+  },
+  {
+   "source": "laoer-2026-11-29-home",
+   "at": 2038,
+   "kind": "advice",
+   "topic": "閃亮奇珍",
+   "text": "錢多了再慢慢升級圖騰，因為往後升級較貴"
   }
  ]
 }

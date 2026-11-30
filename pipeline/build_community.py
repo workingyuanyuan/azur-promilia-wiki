@@ -53,11 +53,15 @@ def table(head, rows):
 
 
 def at(s, claim):
-    """Where a claim is shown: the video at the second (Bilibili takes `?t=` in seconds), or the
-    creator's comment under the video (Bilibili opens `#reply<id>` at that comment)."""
+    """Where a claim is shown: the video at the second (Bilibili and youtu.be take `?t=` in seconds),
+    or the creator's comment under the video (Bilibili opens `#reply<id>` at that comment, youtu.be
+    `?lc=<id>`)."""
     if 'reply' in claim:
-        return f"{s['url']}#reply{claim['reply']}"
+        return f"{s['url']}?lc={claim['reply']}" if s['platform'] == 'YouTube' else f"{s['url']}#reply{claim['reply']}"
     return f"{s['url']}?t={claim['at']}"
+
+
+COMMENT = ('#reply', '?lc=')
 
 
 def cite(s, claim, text=None):
@@ -69,6 +73,8 @@ ELEMENTS = ['火', '水', '風', '雷', '冰', '木', '地', '光', '暗', '無'
 HOME = ('facility', 'job', 'advice')
 # Claims about how a character is built: gear, the order of raising its slots, 定弦 to pull for.
 BUILD = ('gear', 'gear_order', 'dingxian')
+# Topics of advice about running the home rather than one facility, in the order of play.
+RUNNING = ['心得', '設施擺放', '奇波派駐', '訂單看板', '貨品出售', '閃亮奇珍']
 GEAR_SLOTS = ['上裝', '下裝', '耳環', '戒指', '武器']
 JOBS = ['伐木', '採礦', '元素', '照料', '燃火', '手工', '澆水', '耕作', '鍛造']
 
@@ -155,7 +161,7 @@ def once_per_section(text):
                 return m.group(1)
             done.add(b)
             us = targets[b]
-            u = us.pop() if len(us) == 1 and '#reply' in next(iter(us)) else b
+            u = us.pop() if len(us) == 1 and any(k in next(iter(us)) for k in COMMENT) else b
             return f'[{m.group(1)}]({u})'
         out.append(link.sub(one, part))
     return head + sep + ''.join(out)
@@ -172,10 +178,15 @@ def creators(srcs):
     return '、'.join(dict.fromkeys(s['creator'] for s in srcs))
 
 
+def platforms(srcs):
+    return list(dict.fromkeys(s['platform'] for s in srcs))
+
+
 def applies(srcs):
     versions = sorted({s['version'] for s in srcs})
     dates = sorted({s['published'] for s in srcs})
-    return f"{'、'.join(versions)}；{len(srcs)} 部 Bilibili 影片（{dates[0]}{' 至 ' + dates[-1] if len(dates) > 1 else ''} 發布，{'、'.join(sorted({s['read'] for s in srcs}))} 讀取）"
+    videos = '、'.join(f"{sum(s['platform'] == p for s in srcs)} 部 {p} 影片" for p in platforms(srcs))
+    return f"{'、'.join(versions)}；{videos}（{dates[0]}{' 至 ' + dates[-1] if len(dates) > 1 else ''} 發布，{'、'.join(sorted({s['read'] for s in srcs}))} 讀取）"
 
 
 # ---------------------------------------------------------------- tier lists
@@ -346,13 +357,18 @@ def housing_page(srcs, claims, facilities, kibo_name):
                            [[f"[{c['job']}](/kibo/work/#{c['job']})", kibos(c, 'early'), kibos(c, 'late')]
                             for c in sorted(jobs, key=lambda c: JOBS.index(c['job']))])]
     advice = [c for c in ours if c['kind'] == 'advice']
-    advice.sort(key=lambda c: (order.index(c.get('facility') or c['topic']), c.get('at', 0)))
-    if advice:
-        body += ['## 各設施的建議', '']
-        body += [f"- {fac(c['facility']) if c.get('facility') else c['topic']}：{cite(by_id[c['source']], c)}建議{c['text']}。" for c in advice]
-        body.append('')
+    for heading, keys in (('各設施的建議', order), ('經營的建議', RUNNING)):
+        mine = sorted((c for c in advice if (c.get('facility') or c['topic']) in keys),
+                      key=lambda c: (keys.index(c.get('facility') or c['topic']), c.get('at', 0)))
+        if mine:
+            body += [f'## {heading}', '']
+            body += [f"- {fac(c['facility']) if c.get('facility') else c['topic']}：{cite(by_id[c['source']], c)}建議{c['text']}。" for c in mine]
+            body.append('')
+    stray = [c for c in advice if (c.get('facility') or c['topic']) not in [*order, *RUNNING]]
+    if stray:
+        raise SystemExit(f'records/community/claims.json: advice on an unknown topic: {stray[0]}')
     body += ['## 來源的條件', '', table(['創作者', '條件'], [[f"[{s['creator']}]({s['url']})", s['conditions']] for s in srcs])]
-    head = front('家園配置', f"《藍色星原：旅謠》公測 1.0 的玩家家園攻略：{creators(srcs)}排的設施建設先後與各工作推薦的奇波。",
+    head = front('家園配置', f"《藍色星原：旅謠》公測 1.0 的玩家家園攻略：設施建設先後、各工作推薦的奇波與經營建議。",
                  applies(srcs),
                  '設施的 T0 到 T2 是建設先後，不是重要程度；奇波推薦比的是效率，不是工種評分。',
                  srcs, ['家园配置', '家園攻略', '家园攻略', '家園 優先級', '家园设施优先级', '家園 奇波推薦', '家园奇波推荐'])
@@ -398,11 +414,11 @@ def index_page(sources, tier_sources, team_sources, damage_sources, home_sources
         ['[強度榜](/community/tier-list/)', f"{creators(tier_sources)}的 {len(tier_sources)} 份公測 1.0 強度榜，{n_tier} 名角色在各榜的梯度"],
         ['[配隊](/community/teams/)', f"{creators(team_sources)}為 {n_team} 名主力排的三人隊伍"],
         ['[傷害計算](/community/damage/)', f"{creators(damage_sources)}為 {n_damage} 名主力的隊伍算出的總傷害、DPS 與靈子差距"],
-        ['[家園配置](/community/housing/)', f"{creators(home_sources)}排的家園設施建設先後與各工作推薦的奇波"],
+        ['[家園配置](/community/housing/)', f"{creators(home_sources)}的家園設施建設先後、各工作推薦的奇波與經營建議"],
         ['[角色養成](/community/builds/)', f"{creators(build_sources)}為主力角色選的套裝、武器、培養順序與定弦"],
     ])
     rows = [[s['creator'], s['platform'], f"[{s['title']}]({s['url']})", s['published'], s['version']] for s in srcs]
-    head = front('社群攻略', f"《藍色星原：旅謠》玩家發表的強度榜、配隊、傷害計算、家園配置與角色養成：{len({s['creator'] for s in srcs})} 位 Bilibili 創作者的公測 1.0 攻略。",
+    head = front('社群攻略', f"《藍色星原：旅謠》公測 1.0 攻略：強度榜、配隊、傷害計算、家園配置與角色養成，出自 {len({s['creator'] for s in srcs})} 位 {'、'.join(platforms(srcs))} 創作者。",
                  applies(srcs),
                  '每項評價都是具名創作者的看法，各有自己的梯度與評估條件，不是遊戲資料。',
                  srcs, ['攻略', 'Azur Promilia guides'])
