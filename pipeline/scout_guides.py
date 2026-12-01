@@ -280,10 +280,13 @@ def watch(days=None):
     # A guide's pinned chart, its creator's corrections and its YouTube upload come a day or two
     # after the video: a candidate younger than `min_age_days` waits, unrecorded.
     until = (datetime.now(CST) - timedelta(days=int(w.get('min_age_days', 0)))).strftime('%Y-%m-%d')
+    # A board is read newest first, up to ten pages, back to `since` (a thread passes the reply floor
+    # late); ten pages that do not reach a few days before `until` leave candidates unread: an error.
+    recent = max(since, (datetime.now(CST) - timedelta(days=int(w.get('min_age_days', 0)) + 3)).strftime('%Y-%m-%d'))
     sources = load('sources.json', 'sources')
     seen = load('seen.json', 'seen')
     known = set().union(*(ids_in(s.get('url')) | ids_in((s.get('mirror') or {}).get('url')) for s in sources))
-    decided = {}
+    decided, held_ids = {}, {s['id'] for s in seen if s.get('held')}
     for s in seen:
         decided[s['id']] = max(decided.get(s['id'], ''), s.get('decided', ''))
     creators = {int(c['mid']) for c in w.get('bilibili', {}).get('creators', [])}
@@ -316,10 +319,18 @@ def watch(days=None):
             f"https://www.bilibili.com/video/{v['bvid']}/", v.get('mid'), f'({length}, {views} views)  ')
 
     def search_words(words, mid=None):
+        views = (w.get('search_floor') or {}).get('views', 0)
+        by_views = mid is None and views > 0
+        q = {'search_type': 'video', 'order': 'pubdate'}
+        if by_views:
+            # Most played first within the window, down to the view floor: a video passes the floor late.
+            start = datetime.strptime(since, '%Y-%m-%d').replace(tzinfo=CST)
+            end = datetime.strptime(until, '%Y-%m-%d').replace(tzinfo=CST) + timedelta(days=1)
+            q.update(order='click', pubtime_begin_s=int(start.timestamp()), pubtime_end_s=int(end.timestamp()) - 1)
         for word in words:
-            for page in (1, 2):
+            for page in range(1, 16):
                 data = fetch('https://api.bilibili.com/x/web-interface/wbi/search/type?' + signed(
-                    {'search_type': 'video', 'keyword': word, 'order': 'pubdate', 'page': page}))
+                    {**q, 'keyword': word, 'page': page}))
                 rows = data.get('result') or []
                 for v in rows:
                     title = html.unescape(re.sub(r'<[^>]+>', '', v['title']))
@@ -327,8 +338,11 @@ def watch(days=None):
                         bili(v, title, searched=True)
                     elif int(v['mid']) == mid and fits(title):
                         bili(v, title)
-                if not rows or day(rows[-1]['pubdate']) < since:
+                last = rows[-1] if rows else {}
+                if not rows or (int(last.get('play') or 0) < views if by_views else day(last['pubdate']) < since):
                     break
+            else:
+                errors.append(f'error: bilibili search {word}: fifteen pages do not reach the end')
 
     def uploads(c):
         mid = int(c['mid'])
@@ -365,7 +379,7 @@ def watch(days=None):
                     f'https://www.youtube.com/watch?v={vid}')
 
     def board(b):
-        for page in (1, 2, 3, 4, 5):
+        for page in range(1, 11):
             rows = list((nga(f"thread.php?fid={b['fid']}&order_by=postdatedesc&page={page}").get('__T') or {}).values())
             for t in rows:
                 if any(word in t['subject'] for word in b.get('words') or ['']) and int(t.get('replies') or 0) >= b.get('min_replies', 0):
@@ -373,9 +387,14 @@ def watch(days=None):
                         f"https://bbs.nga.cn/read.php?tid={t['tid']}")
             if not rows or day(int(rows[-1]['postdate'])) < since:  # newest first, below any pinned thread
                 break
+        else:
+            if day(int(rows[-1]['postdate'])) >= recent:
+                errors.append(f"error: nga board {b['fid']}: ten pages reach no further back than {recent}")
 
     def thread(tid):
         vid = f'nga:{tid}'
+        if vid in held_ids:
+            return
         # Times to the minute (UTC+8): a source's `read` is a day, so an edit on that day is listed once more.
         last = max([s.get('read', '') for s in sources if vid in ids_in(s.get('url'))] + [decided.get(vid, '')])
         d = nga(f'read.php?tid={tid}')
@@ -392,7 +411,7 @@ def watch(days=None):
             stamps += by_author(posts)
             if not posts or posts[0].get('postdate', '')[:10] < since:
                 break
-        newest = max(stamps, default='')
+        newest = max((s for s in stamps if s[:10] <= until), default='')  # a post too young to list waits
         if newest > last and since <= newest[:10] <= until:
             found[vid] = (newest[:10], f"new: NGA: {vid}: {newest[:10]}  {t['author']}  {t['subject']} (edited or a new post by its author at {newest}, after {last or 'never read'})  https://bbs.nga.cn/read.php?tid={tid}")
 
@@ -427,7 +446,10 @@ def one_id(arg, command):
 
 def write_seen(data, rows):
     data = {'_about': SEEN_ABOUT, 'seen': sorted(rows, key=lambda s: (s['published'], s['id']))}
-    (COMMUNITY / 'seen.json').write_text(json.dumps(data, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    f = COMMUNITY / 'seen.json'
+    tmp = f.with_name(f'.seen.{os.getpid()}.json')  # replaced whole, so a stopped write leaves the old file
+    tmp.write_text(json.dumps(data, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    os.replace(tmp, f)
 
 
 def mark_seen(arg, opts, held=False):
@@ -443,7 +465,7 @@ def mark_seen(arg, opts, held=False):
              'creator': opts.get('creator', ''), 'title': opts.get('title', ''), 'reason': opts['reason']}
     if held:
         entry['held'] = True
-    write_seen(data, [s for s in data.get('seen', []) if s['published'] >= keep and s['id'] != vid] + [entry])
+    write_seen(data, [s for s in data.get('seen', []) if (s['published'] >= keep or s.get('held')) and s['id'] != vid] + [entry])
     print(f"{command}: {vid}: {entry['reason']}")
 
 
@@ -456,13 +478,17 @@ def release(arg):
         raise SystemExit(f'scout release: {vid} is not in seen.json')
     write_seen(data, [s for s in rows if s['id'] != vid])
     print(f'released: {vid}')
+    days = json.loads((COMMUNITY / 'watch.json').read_text(encoding='utf-8')).get('days', 45)
+    published = next(s['published'] for s in rows if s['id'] == vid)
+    if published[:10] < (datetime.now(CST) - timedelta(days=days)).strftime('%Y-%m-%d'):
+        print(f'scout release: {vid} ({published}) is older than the watch window of {days} days and will not be listed again: take or decline it in this session')
 
 
 SEEN_ABOUT = ('Candidates that `pnpm scout watch` listed and the agent decided not to take, or holds ("held": true) until '
               'a decision or a change to the scripts, so the watch stops listing them as new: id (BV id, yt:<video id>, '
               'nga:<thread id>), publication date (for a thread, the edit or post that was read), the date of the decision, '
               'creator, title and the reason. Written by `pnpm scout seen` and `pnpm scout hold`, which drop entries published '
-              'more than twice the watch window ago; `pnpm scout release` deletes one.')
+              'more than twice the watch window ago unless held; `pnpm scout release` deletes one.')
 
 
 def main(argv):
