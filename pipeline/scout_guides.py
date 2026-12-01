@@ -12,7 +12,8 @@
                             once it reaches `search_floor` (views and seconds), so shorts and
                             little-watched videos wait without being recorded
         youtube.channels    the channel's RSS feed (its 15 newest uploads)
-        nga.boards          threads started in a board whose subject holds one of the board's words
+        nga.boards          threads started in a board whose subject holds one of the board's words, once
+                            they have `min_replies` replies (until then they wait, unrecorded)
         nga.threads         a named thread whose opening post was edited, or that has a new post by
                             its author, after the newest `read` of a source from it and the newest
                             decision on it in seen.json (an author who updates one post card by card)
@@ -360,7 +361,7 @@ def watch(days=None):
         for page in (1, 2, 3, 4, 5):
             rows = list((nga(f"thread.php?fid={b['fid']}&order_by=postdatedesc&page={page}").get('__T') or {}).values())
             for t in rows:
-                if any(word in t['subject'] for word in b.get('words') or ['']):
+                if any(word in t['subject'] for word in b.get('words') or ['']) and int(t.get('replies') or 0) >= b.get('min_replies', 0):
                     add('NGA', f"nga:{t['tid']}", day(int(t['postdate'])), t['author'], t['subject'],
                         f"https://bbs.nga.cn/read.php?tid={t['tid']}")
             if not rows or day(int(rows[-1]['postdate'])) < since:  # newest first, below any pinned thread

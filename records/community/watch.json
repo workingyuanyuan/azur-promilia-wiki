@@ -1,5 +1,5 @@
 {
- "_about": "The places `pnpm scout watch` reads for new guides of the community section (../COMMUNITY.md): `match`, words of which a creator's upload, a feed entry or a thread must hold one in its title (creators post other games too); `days`, how far back it looks, and `min_age_days`, how old a candidate must be before it is listed; Bilibili creators (mid), search keywords in the players' own words, and `search_floor`, the views and length a searched video by a creator not watched needs before it is listed; YouTube channels (id); NGA boards (fid, with the words a guide's subject holds) and named threads that their author updates. A creator whose guide becomes a source is added here.",
+ "_about": "The places `pnpm scout watch` reads for new guides of the community section (../COMMUNITY.md): `match`, words of which a creator's upload, a feed entry or a thread must hold one in its title (creators post other games too); `days`, how far back it looks, and `min_age_days`, how old a candidate must be before it is listed; Bilibili creators (mid), search keywords in the players' own words, and `search_floor`, the views and length a searched video by a creator not watched needs before it is listed; YouTube channels (id); NGA boards (fid, the words a guide's subject holds, and the replies a thread needs before it is listed) and named threads that their author updates. A creator whose guide becomes a source is added here.",
  "days": 45,
  "min_age_days": 2,
  "match": [
@@ -61,7 +61,8 @@
      "一图流",
      "测算",
      "毕业"
-    ]
+    ],
+    "min_replies": 10
    }
   ],
   "threads": []
