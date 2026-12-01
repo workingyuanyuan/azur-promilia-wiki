@@ -1,5 +1,5 @@
 {
- "_about": "One record per claim of the community section: a source (records/community/sources.json), where in it the claim is shown (`at`: the second in the video; `reply`: the id of the creator's comment under the video, whose pictures or text carry the claim), the character it is about and the value in the source's own terms. `tier`: the tier on the source's list. `team`: one row of the source's team chart for a main damage dealer (`subject`): the second teammate and the third, any one of those listed; `label` is the source's own mark of the row (主推, 備選); `member_kibo`: the Kibo the source gives each member, main first, any one of those listed. `damage`: a whole team (`team`, main first), the Kibo each member carries (`kibo`, same order; empty where the source names none), the rotation in seconds, the total damage and the damage per second, as the source writes them. `lingzi`: the main's 靈子 compared: the 靈子, its 階 (滿 where the source writes 滿階), the damage against the source's base (`ratio`, 100% for the base), and where the source gives them the team (`team`) and its DPS. `kibo`: a Kibo the source names for the main beyond the one in its team row (`note`: when). Read from the charts on screen and the creator's comments. `facility`: a home facility (records/housing.json) on the source's build-order chart: its group on the chart, the tier, and the chart's own advice beside it (`note`). `job`: the Kibo the source recommends for one work, early and late; `evolutions`: those the source marks 及其进化体 (and its evolved forms). `advice`: one piece of the source's advice about a facility (`facility`) or another part of the home (`topic`), restated. `gear`: the gear the source puts on a main (`subject`): the set, the pieces by slot and the weapon (`pieces`, names as records/gear.json writes them), `stage` 首選 or 過渡 as the source says it. `gear_order`: the order in which the source raises the slots (`order`: groups of slots that rank equal), with the source's own slot words (`words`). `dingxian`: the 定弦 the source recommends pulling for (`picks`).",
+ "_about": "One record per claim of the community section: a source (records/community/sources.json), where in it the claim is shown (`at`: the second in the video; `reply`: the id of the creator's comment under the video, whose pictures or text carry the claim), the character it is about and the value in the source's own terms. `tier`: the tier on the source's list. `team`: one row of the source's team chart for a main damage dealer (`subject`): the second teammate and the third, any one of those listed; `label` is the source's own mark of the row (主推, 備選); `member_kibo`: the Kibo the source gives each member, main first, any one of those listed. `damage`: a whole team (`team`, main first), the Kibo each member carries (`kibo`, same order; empty where the source names none), the rotation in seconds, the total damage and the damage per second, as the source writes them. `lingzi`: the main's 靈子 compared: the 靈子, its 階 (滿 where the source writes 滿階), the damage against the source's base (`ratio`, 100% for the base), and where the source gives them the team (`team`) and its DPS. `kibo`: a Kibo the source names for the main beyond the one in its team row (`note`: when). Read from the charts on screen and the creator's comments. `facility`: a home facility (records/housing.json) on the source's build-order chart: its group on the chart, the tier, and the chart's own advice beside it (`note`). `job`: the Kibo the source recommends for one work, early and late; `evolutions`: those the source marks 及其进化体 (and its evolved forms). `advice`: one piece of the source's advice about a facility (`facility`) or another part of the home (`topic`), restated. `gear`: the gear the source puts on a main (`subject`): the set, the pieces by slot and the weapon (`pieces`, names as records/gear.json writes them), `stage` as the source says it (首選, 後期, 過渡), `quality` the gear quality where the source names it. `gear_order`: the order in which the source raises the slots (`order`: groups of slots that rank equal), with the source's own slot words (`words`). `dingxian`: the 定弦 the source recommends pulling for (`picks`). `play`: one piece of the source's advice on how to play or build a character (`subject`), under a `topic` (操作, 循環, 抽取, 靈子, 奇波, 裝備, 隊伍), restated; `team_of`: the main damage dealer whose team the advice is for, where it is for a teammate.",
  "claims": [
   {
    "source": "mianbei-2026-11-26",
@@ -2022,6 +2022,276 @@
    "kind": "advice",
    "topic": "閃亮奇珍",
    "text": "錢多了再慢慢升級圖騰，因為往後升級較貴"
+  },
+  {
+   "source": "laolin-2026-11-30-xiaoyu",
+   "at": 459,
+   "kind": "team",
+   "subject": "tushan-xiaoyu",
+   "second": [
+    "lily"
+   ],
+   "third": [
+    "maple"
+   ],
+   "member_kibo": [
+    [
+     "sencailingdie"
+    ],
+    [
+     "yinbawa"
+    ],
+    [
+     "yinbawa"
+    ]
+   ]
+  },
+  {
+   "source": "laolin-2026-11-30-xiaoyu",
+   "at": 426,
+   "kind": "gear",
+   "subject": "tushan-xiaoyu",
+   "stage": "後期",
+   "set": "長空協奏",
+   "quality": "金色品質",
+   "pieces": {
+    "武器": "雲嘯風吟"
+   }
+  },
+  {
+   "source": "laolin-2026-11-30-xiaoyu",
+   "at": 426,
+   "kind": "gear",
+   "subject": "tushan-xiaoyu",
+   "stage": "後期",
+   "set": "星月齊音",
+   "quality": "金色品質",
+   "pieces": {
+    "武器": "雲嘯風吟"
+   }
+  },
+  {
+   "source": "laolin-2026-11-30-xiaoyu",
+   "at": 434,
+   "kind": "gear",
+   "subject": "tushan-xiaoyu",
+   "stage": "過渡",
+   "set": "長空協奏",
+   "quality": "紫色品質",
+   "pieces": {
+    "武器": "逐風驚嵐"
+   }
+  },
+  {
+   "source": "laolin-2026-11-30-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "操作",
+   "text": "每次都打出特殊派生重擊，因為不打會損失大量傷害",
+   "at": 137
+  },
+  {
+   "source": "laolin-2026-11-30-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "操作",
+   "text": "在強化狀態下連點左鍵，讓塗山小玉自動打出三段強化普攻和特殊派生重擊",
+   "at": 146
+  },
+  {
+   "source": "laolin-2026-11-30-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "操作",
+   "text": "放星決技和星鳴技時提前長按重擊，動作結束後會自動打出特殊派生重擊",
+   "at": 154
+  },
+  {
+   "source": "laolin-2026-11-30-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "操作",
+   "text": "強化狀態下用點按或長按打出派生重擊，依個人習慣即可",
+   "reply": 325604293488
+  },
+  {
+   "source": "laolin-2026-11-30-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "循環",
+   "text": "在深淵依序上莉莉（音霸蛙特技、星決技、星鳴技）、楓糖（音霸蛙特技、星決技、兩段星鳴技，第二段合軸切人），再上塗山小玉：奇波特技、星決技、派生重擊、星鳴技、派生重擊、三段強化普攻、派生重擊",
+   "at": 732
+  },
+  {
+   "source": "laolin-2026-11-30-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "循環",
+   "text": "強化狀態快結束時長按三次重擊，緣結值快滿時切莉莉開始下一輪，留著的緣結值讓下一輪更快進入強化狀態",
+   "at": 283
+  },
+  {
+   "source": "laolin-2026-11-30-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "抽取",
+   "text": "只抽 0+1 或 0+0 的塗山小玉，用她打之後幾個版本的深淵、存下抽卡資源，這樣性價比最高",
+   "at": 386
+  },
+  {
+   "source": "laolin-2026-11-30-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "靈子",
+   "text": "追求傷害上限就抽專武花之舞",
+   "at": 353
+  },
+  {
+   "source": "laolin-2026-11-30-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "靈子",
+   "text": "四星的摺紙寄情已到 3 到 5 階時停抽專武，把保底留給之後的角色",
+   "at": 364
+  },
+  {
+   "source": "laolin-2026-11-30-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "靈子",
+   "text": "不想抽武器池時用大月卡的猛攻對決",
+   "at": 382
+  },
+  {
+   "source": "laolin-2026-11-30-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "奇波",
+   "text": "只帶森彩靈蝶，因為其他合適的奇波在公測都大幅削弱",
+   "at": 403
+  },
+  {
+   "source": "laolin-2026-11-30-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "奇波",
+   "text": "森彩靈蝶的因子選超限強度詞條，因為森彩靈蝶特技的加成要疊它自身的超限強度",
+   "at": 416
+  },
+  {
+   "source": "laolin-2026-11-30-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "隊伍",
+   "text": "隊友選莉莉和楓糖，因為造價低、增益多",
+   "at": 459
+  },
+  {
+   "source": "laolin-2026-11-30-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "隊伍",
+   "text": "也可換上星臨者或米砂，只要隊伍滿足印記的需求",
+   "reply": 325591663856
+  },
+  {
+   "source": "laolin-2026-11-30-xiaoyu",
+   "kind": "play",
+   "subject": "lily",
+   "topic": "操作",
+   "text": "上場先放音霸蛙特技，再放星決技和星鳴技，然後離場切楓糖",
+   "team_of": "tushan-xiaoyu",
+   "at": 518
+  },
+  {
+   "source": "laolin-2026-11-30-xiaoyu",
+   "kind": "play",
+   "subject": "lily",
+   "topic": "操作",
+   "text": "在楓糖上場時去觸發自動彈反，因為自動彈反有時會打斷塗山小玉的連段，少打一次特殊派生重擊",
+   "team_of": "tushan-xiaoyu",
+   "at": 550
+  },
+  {
+   "source": "laolin-2026-11-30-xiaoyu",
+   "kind": "play",
+   "subject": "lily",
+   "topic": "靈子",
+   "text": "帶甜點時光，沒有時帶今日風平浪靜",
+   "team_of": "tushan-xiaoyu",
+   "at": 560
+  },
+  {
+   "source": "laolin-2026-11-30-xiaoyu",
+   "kind": "play",
+   "subject": "lily",
+   "topic": "奇波",
+   "text": "帶音霸蛙，先天因子刷金色品質的協調·卓越",
+   "team_of": "tushan-xiaoyu",
+   "at": 570
+  },
+  {
+   "source": "laolin-2026-11-30-xiaoyu",
+   "kind": "play",
+   "subject": "lily",
+   "topic": "裝備",
+   "text": "武器隨意，套裝帶行旅磨鋒 4 件",
+   "team_of": "tushan-xiaoyu",
+   "at": 566
+  },
+  {
+   "source": "laolin-2026-11-30-xiaoyu",
+   "kind": "play",
+   "subject": "maple",
+   "topic": "操作",
+   "text": "上場放星決技，再放星鳴技一段和二段，都在喵喵連擊效果下放，第二段合軸切人",
+   "team_of": "tushan-xiaoyu",
+   "at": 654
+  },
+  {
+   "source": "laolin-2026-11-30-xiaoyu",
+   "kind": "play",
+   "subject": "maple",
+   "topic": "操作",
+   "text": "沒有星決技時先長按普攻取得喵喵連擊，再放兩段星鳴技後切人",
+   "team_of": "tushan-xiaoyu",
+   "at": 685
+  },
+  {
+   "source": "laolin-2026-11-30-xiaoyu",
+   "kind": "play",
+   "subject": "maple",
+   "topic": "靈子",
+   "text": "帶未來之星，因為適合楓糖的兩段星鳴技",
+   "team_of": "tushan-xiaoyu",
+   "at": 721
+  },
+  {
+   "source": "laolin-2026-11-30-xiaoyu",
+   "kind": "play",
+   "subject": "maple",
+   "topic": "奇波",
+   "text": "帶音霸蛙，因為隊伍不缺光印記；先天因子刷金色品質的啦啦隊·卓越",
+   "team_of": "tushan-xiaoyu",
+   "at": 695
+  },
+  {
+   "source": "laolin-2026-11-30-xiaoyu",
+   "kind": "play",
+   "subject": "maple",
+   "topic": "奇波",
+   "text": "不放心音霸蛙的先天因子是否生效時改帶摩空球",
+   "team_of": "tushan-xiaoyu",
+   "at": 708
+  },
+  {
+   "source": "laolin-2026-11-30-xiaoyu",
+   "kind": "play",
+   "subject": "maple",
+   "topic": "裝備",
+   "text": "武器隨意，套裝帶陷陣勇志 4 件",
+   "team_of": "tushan-xiaoyu",
+   "at": 726
   }
  ]
 }

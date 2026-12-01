@@ -16,6 +16,8 @@ Fable, Astra and Neon were asked about the plan (`~/.local/state/delegation-log/
 
 2026-11-30, `community/housing`: 20 advice records from 打遊戲的老二's YouTube guide (`DEt7rLYrUHc`), written by Claude Opus from local speech recognition and a Gemini 3.8 Flash list of the advice, each checked against the frames and burned-in subtitles at its second; how in `SOURCES.md`. The prose reader (Gemini via agy) passed the 26 new units.
 
+2026-12-01, `community/builds` and `community/teams`: 牢林丶's 塗山小玉 guide (`BV1oY1Qz6Emz`), written by Claude Opus from local speech recognition, each record checked against the burned-in subtitles and frames at its second (gear, Kibo, 靈子 and team from the screens); the records gained the kind `play` (advice on how to play or build one character, by topic). The prose reader passed all 33 new units.
+
 ## Agent test
 
 2026-11-22, site only (12 questions, one Claude Sonnet reader, one run, local): 11 pass, 1 partial, 0 fail with 20 fetches; `tests/agent-eval/results/2026-11-22/scores.md`. The baseline on BWIKI and Bahamut was not run (BWIKI's firewall blocked the address; Bahamut refuses non-browser fetchers); run both after launch.

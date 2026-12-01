@@ -1,9 +1,9 @@
 ---
 title: "配隊"
-description: "《藍色星原：旅謠》公測 1.0 的玩家配隊：叫我棉被、春風滿馬、瀧瀧瀧ii、打遊戲的老二為 7 名主力排的三人隊伍。"
-appliesTo: "公測 1.0；5 部 Bilibili 影片（2026-11-26 至 2026-11-27 發布，2026-11-27、2026-11-28 讀取）"
-caveat: "一列的 3 號隊友是擇一，不是同時上場；各來源的條件不同：叫我棉被看開荒期，春風滿馬看高難深淵，瀧瀧瀧ii看畢業練度的熱啟動傷害，叫我棉被看開荒期的塗山小玉，打遊戲的老二看新手開荒。"
-lastVerified: 2026-11-28
+description: "《藍色星原：旅謠》公測 1.0 的玩家配隊：叫我棉被、春風滿馬、瀧瀧瀧ii、打遊戲的老二、牢林丶為 7 名主力排的三人隊伍。"
+appliesTo: "公測 1.0；6 部 Bilibili 影片（2026-11-26 至 2026-11-30 發布，2026-11-27、2026-11-28、2026-12-01 讀取）"
+caveat: "一列的 3 號隊友是擇一，不是同時上場；各來源的條件不同：叫我棉被看開荒期，春風滿馬看高難深淵，瀧瀧瀧ii看畢業練度的熱啟動傷害，叫我棉被看開荒期的塗山小玉，打遊戲的老二看新手開荒，牢林丶看公測深淵的塗山小玉。"
+lastVerified: 2026-12-01
 aliases:
   - "配队"
   - "隊伍搭配"
@@ -21,6 +21,8 @@ sources:
     url: https://www.bilibili.com/video/BV1VQ1WzRER9/
   - title: "【蓝色星原：旅谣】公测入坑指南（Bilibili，打遊戲的老二，2026-11-27）"
     url: https://www.bilibili.com/video/BV1Wey6z7E8p/
+  - title: "【蓝色星原】涂山小玉公测版攻略：强度简评/技能解析/手法讲解/灵子对比/奇波+装备/配队推荐/队伍循环（Bilibili，牢林丶，2026-11-30）"
+    url: https://www.bilibili.com/video/BV1oY1Qz6Emz/
 ---
 
 ## 兩份以上都列出的隊伍
@@ -31,7 +33,7 @@ sources:
 | [塗山小玉](/characters/tushan-xiaoyu/) | [楓糖](/characters/maple/)、[星臨者](/characters/starborn/) | 叫我棉被、春風滿馬、[瀧瀧瀧ii](https://www.bilibili.com/video/BV1KH1HzqECe/) |
 | [塗山小玉](/characters/tushan-xiaoyu/) | [星臨者](/characters/starborn/)、[米砂](/characters/metsa/) | [叫我棉被](https://www.bilibili.com/video/BV1VQ1WzRER9/)、[打遊戲的老二](https://www.bilibili.com/video/BV1Wey6z7E8p/) |
 | [塗山小玉](/characters/tushan-xiaoyu/) | [楓糖](/characters/maple/)、[米砂](/characters/metsa/) | 叫我棉被、瀧瀧瀧ii、打遊戲的老二 |
-| [塗山小玉](/characters/tushan-xiaoyu/) | [楓糖](/characters/maple/)、[莉莉](/characters/lily/) | 叫我棉被、春風滿馬、瀧瀧瀧ii |
+| [塗山小玉](/characters/tushan-xiaoyu/) | [楓糖](/characters/maple/)、[莉莉](/characters/lily/) | 叫我棉被、春風滿馬、瀧瀧瀧ii、[牢林丶](https://www.bilibili.com/video/BV1oY1Qz6Emz/) |
 | [夏兒](/characters/shalle/) | [阿比](/characters/abyy/)、[璐璐卡](/characters/luruka/) | 叫我棉被、春風滿馬 |
 | [末音](/characters/morwyn-halkon/) | [米蒂](/characters/mitty/)、[星臨者](/characters/starborn/) | 叫我棉被、春風滿馬、瀧瀧瀧ii |
 | [紅寶石](/characters/ruby/) | [寒悠悠](/characters/han-youyou/)、[璐璐卡](/characters/luruka/) | 叫我棉被、春風滿馬 |
@@ -66,6 +68,7 @@ sources:
 | 叫我棉被 | [星臨者](/characters/starborn/) | [米砂](/characters/metsa/) | [森彩靈蝶](/kibo/sencailingdie/)；[絨心布里尼](/kibo/rongxinbulini/)；[音霸蛙](/kibo/yinbawa/) |
 | [打遊戲的老二](https://www.bilibili.com/video/BV1Wey6z7E8p/) | [楓糖](/characters/maple/) | [米砂](/characters/metsa/) | [森彩靈蝶](/kibo/sencailingdie/)；[音霸蛙](/kibo/yinbawa/)；[音霸蛙](/kibo/yinbawa/) |
 | 打遊戲的老二 | [星臨者](/characters/starborn/) | [米砂](/characters/metsa/) | [森彩靈蝶](/kibo/sencailingdie/)；[絨心布里尼](/kibo/rongxinbulini/)；[音霸蛙](/kibo/yinbawa/) |
+| [牢林丶](https://www.bilibili.com/video/BV1oY1Qz6Emz/) | [莉莉](/characters/lily/) | [楓糖](/characters/maple/) | [森彩靈蝶](/kibo/sencailingdie/)；[音霸蛙](/kibo/yinbawa/)；[音霸蛙](/kibo/yinbawa/) |
 
 ## 夏兒
 
@@ -125,3 +128,4 @@ sources:
 | [瀧瀧瀧ii](https://www.bilibili.com/video/BV1KH1HzqECe/) | 畢業練度的熱啟動爆發：角色 Lv100，五星角色 0+1，四星角色滿定弦並帶滿階四星靈子，星臨者 4 定弦，畢業金裝 4 件套；敵人為 Lv100 標準首領、防禦 1000、無屬性克制；滿能量、零印記起手；奇波技能增益按上限計，不含奇波自身的傷害、隨機因子與先天因子；公測安裝版 1.0.0.30 |
 | [叫我棉被](https://www.bilibili.com/video/BV1VQ1WzRER9/) | 塗山小玉一人的攻略：開荒期的操作、靈子、裝備、奇波與配隊；部分畫面取自第三次測試（影片簡介） |
 | [打遊戲的老二](https://www.bilibili.com/video/BV1Wey6z7E8p/) | 新手入坑指南，介紹戰鬥與配隊的思路；部分畫面取自第三次測試（影片簡介） |
+| [牢林丶](https://www.bilibili.com/video/BV1oY1Qz6Emz/) | 塗山小玉一人的攻略：操作、靈子、奇波、裝備、配隊與隊伍循環，循環以深淵為例；作者打到 40 級後在深淵確認公測的技能循環沒變（置頂留言）；作者只有 0 定弦的塗山小玉，不評定弦 |

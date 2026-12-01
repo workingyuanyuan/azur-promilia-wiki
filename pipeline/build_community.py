@@ -72,7 +72,8 @@ ELEMENTS = ['火', '水', '風', '雷', '冰', '木', '地', '光', '暗', '無'
 # Claims about the home (家園) and the works of its Kibo, in the order of the source's chart.
 HOME = ('facility', 'job', 'advice')
 # Claims about how a character is built: gear, the order of raising its slots, 定弦 to pull for.
-BUILD = ('gear', 'gear_order', 'dingxian')
+BUILD = ('gear', 'gear_order', 'dingxian', 'play')
+PLAY = ['操作', '循環', '抽取', '靈子', '奇波', '裝備', '隊伍']
 # Topics of advice about running the home rather than one facility, in the order of play.
 RUNNING = ['心得', '設施擺放', '奇波派駐', '訂單看板', '貨品出售', '閃亮奇珍']
 GEAR_SLOTS = ['上裝', '下裝', '耳環', '戒指', '武器']
@@ -97,7 +98,9 @@ def main():
     gear = {(i['name_tw'], i['slot']) for i in gear_records['items']}
     gear_sets = {x['name_tw'] for x in gear_records['sets']}
     for c in claims:  # every name resolves against the site's name records
-        for slug in [*([c['subject']] if c['kind'] not in HOME else []), *c.get('second', []), *c.get('third', []), *c.get('team', [])]:
+        if c['kind'] == 'play' and c['topic'] not in PLAY:
+            raise SystemExit(f"records/community/claims.json: unknown topic {c['topic']}")
+        for slug in [*([c['subject']] if c['kind'] not in HOME else []), *([c['team_of']] if c.get('team_of') else []), *c.get('second', []), *c.get('third', []), *c.get('team', [])]:
             if slug not in chars:
                 raise SystemExit(f'records/community/claims.json: unknown character {slug}')
         if c.get('facility') and c['facility'] not in facilities:
@@ -388,7 +391,7 @@ def builds_page(srcs, claims, chars, name):
         if gear:
             body.append(table(['來源', '套裝', *GEAR_SLOTS],
                               [[cite(by_id[x['source']], x, f"{by_id[x['source']]['creator']}（{x['stage']}）"),
-                                f"[{x['set']}](/systems/gear/#套裝) 4 件", *[x['pieces'].get(slot, '—') for slot in GEAR_SLOTS]] for x in gear]))
+                                f"[{x['set']}](/systems/gear/#套裝) 4 件" + (f"（{x['quality']}）" if x.get('quality') else ''), *[x['pieces'].get(slot, '—') for slot in GEAR_SLOTS]] for x in gear]))
         for x in mine:
             s = by_id[x['source']]
             if x['kind'] == 'gear_order':
@@ -396,9 +399,12 @@ def builds_page(srcs, claims, chars, name):
                 body.append(f"- {cite(s, x)}的培養順序：{' > '.join(' = '.join(word(slot) for slot in group) for group in x['order'])}。")
             elif x['kind'] == 'dingxian':
                 body.append(f"- {cite(s, x)}推薦抽的定弦：{'、'.join(str(n) for n in x['picks'])}。")
+        for x in sorted((x for x in mine if x['kind'] == 'play'), key=lambda x: (PLAY.index(x['topic']), list(by_id).index(x['source']), x.get('at', float('inf')))):
+            team = f"（{chars[x['team_of']]['name_tw']}的隊伍）" if x.get('team_of') else ''
+            body.append(f"- {x['topic']}{team}：{cite(by_id[x['source']], x)}建議{x['text']}。")
         body.append('')
     body += ['## 來源的條件', '', table(['創作者', '條件'], [[f"[{s['creator']}]({s['url']})", s['conditions']] for s in srcs])]
-    head = front('角色養成', f"《藍色星原：旅謠》公測 1.0 的玩家養成攻略：{creators(srcs)}為主力角色選的套裝、武器、培養順序與定弦。",
+    head = front('角色養成', f"《藍色星原：旅謠》公測 1.0 的玩家養成攻略：{creators(srcs)}為角色選的裝備、靈子、奇波、定弦與操作循環。",
                  applies(srcs),
                  '裝備名稱與部位依第三次測試的遊戲資料；公測 1.0 改了多數套裝的效果數值。',
                  srcs, ['角色养成', '裝備推薦', '装备推荐', '配裝', '配装', '定弦推薦', '定弦推荐', '畢業裝備', '毕业装备'])
@@ -415,7 +421,7 @@ def index_page(sources, tier_sources, team_sources, damage_sources, home_sources
         ['[配隊](/community/teams/)', f"{creators(team_sources)}為 {n_team} 名主力排的三人隊伍"],
         ['[傷害計算](/community/damage/)', f"{creators(damage_sources)}為 {n_damage} 名主力的隊伍算出的總傷害、DPS 與靈子差距"],
         ['[家園配置](/community/housing/)', f"{creators(home_sources)}的家園設施建設先後、各工作推薦的奇波與經營建議"],
-        ['[角色養成](/community/builds/)', f"{creators(build_sources)}為主力角色選的套裝、武器、培養順序與定弦"],
+        ['[角色養成](/community/builds/)', f"{creators(build_sources)}為角色選的裝備、靈子、奇波、定弦與操作循環"],
     ])
     rows = [[s['creator'], s['platform'], f"[{s['title']}]({s['url']})", s['published'], s['version']] for s in srcs]
     head = front('社群攻略', f"《藍色星原：旅謠》公測 1.0 攻略：強度榜、配隊、傷害計算、家園配置與角色養成，出自 {len({s['creator'] for s in srcs})} 位 {'、'.join(platforms(srcs))} 創作者。",

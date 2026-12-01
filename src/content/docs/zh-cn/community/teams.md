@@ -1,9 +1,9 @@
 ---
 title: "配队"
-description: "《蓝色星原：旅谣》公测 1.0 的玩家配队：叫我棉被、春风满马、泷泷泷ii、打游戏的老二为 7 名主力排的三人队伍。"
-appliesTo: "公测 1.0；5 部 Bilibili 视频（2026-11-26 至 2026-11-27 发布，2026-11-27、2026-11-28 读取）"
-caveat: "一列的 3 号队友是择一，不是同时上场；各来源的条件不同：叫我棉被看开荒期，春风满马看高难深渊，泷泷泷ii看毕业练度的热启动伤害，叫我棉被看开荒期的涂山小玉，打游戏的老二看新手开荒。"
-lastVerified: 2026-11-28
+description: "《蓝色星原：旅谣》公测 1.0 的玩家配队：叫我棉被、春风满马、泷泷泷ii、打游戏的老二、牢林丶为 7 名主力排的三人队伍。"
+appliesTo: "公测 1.0；6 部 Bilibili 视频（2026-11-26 至 2026-11-30 发布，2026-11-27、2026-11-28、2026-12-01 读取）"
+caveat: "一列的 3 号队友是择一，不是同时上场；各来源的条件不同：叫我棉被看开荒期，春风满马看高难深渊，泷泷泷ii看毕业练度的热启动伤害，叫我棉被看开荒期的涂山小玉，打游戏的老二看新手开荒，牢林丶看公测深渊的涂山小玉。"
+lastVerified: 2026-12-01
 aliases:
   - "配隊"
   - "隊伍搭配"
@@ -21,6 +21,8 @@ sources:
     url: https://www.bilibili.com/video/BV1VQ1WzRER9/
   - title: "【蓝色星原：旅谣】公测入坑指南（Bilibili，打游戏的老二，2026-11-27）"
     url: https://www.bilibili.com/video/BV1Wey6z7E8p/
+  - title: "【蓝色星原】涂山小玉公测版攻略：强度简评/技能解析/手法讲解/灵子对比/奇波+装备/配队推荐/队伍循环（Bilibili，牢林丶，2026-11-30）"
+    url: https://www.bilibili.com/video/BV1oY1Qz6Emz/
 ---
 
 ## 两份以上都列出的队伍
@@ -31,7 +33,7 @@ sources:
 | [涂山小玉](/zh-cn/characters/tushan-xiaoyu/) | [枫糖](/zh-cn/characters/maple/)、[星临者](/zh-cn/characters/starborn/) | 叫我棉被、春风满马、[泷泷泷ii](https://www.bilibili.com/video/BV1KH1HzqECe/) |
 | [涂山小玉](/zh-cn/characters/tushan-xiaoyu/) | [星临者](/zh-cn/characters/starborn/)、[米砂](/zh-cn/characters/metsa/) | [叫我棉被](https://www.bilibili.com/video/BV1VQ1WzRER9/)、[打游戏的老二](https://www.bilibili.com/video/BV1Wey6z7E8p/) |
 | [涂山小玉](/zh-cn/characters/tushan-xiaoyu/) | [枫糖](/zh-cn/characters/maple/)、[米砂](/zh-cn/characters/metsa/) | 叫我棉被、泷泷泷ii、打游戏的老二 |
-| [涂山小玉](/zh-cn/characters/tushan-xiaoyu/) | [枫糖](/zh-cn/characters/maple/)、[莉莉](/zh-cn/characters/lily/) | 叫我棉被、春风满马、泷泷泷ii |
+| [涂山小玉](/zh-cn/characters/tushan-xiaoyu/) | [枫糖](/zh-cn/characters/maple/)、[莉莉](/zh-cn/characters/lily/) | 叫我棉被、春风满马、泷泷泷ii、[牢林丶](https://www.bilibili.com/video/BV1oY1Qz6Emz/) |
 | [夏儿](/zh-cn/characters/shalle/) | [阿比](/zh-cn/characters/abyy/)、[璐璐卡](/zh-cn/characters/luruka/) | 叫我棉被、春风满马 |
 | [末音](/zh-cn/characters/morwyn-halkon/) | [米蒂](/zh-cn/characters/mitty/)、[星临者](/zh-cn/characters/starborn/) | 叫我棉被、春风满马、泷泷泷ii |
 | [红宝石](/zh-cn/characters/ruby/) | [寒悠悠](/zh-cn/characters/han-youyou/)、[璐璐卡](/zh-cn/characters/luruka/) | 叫我棉被、春风满马 |
@@ -66,6 +68,7 @@ sources:
 | 叫我棉被 | [星临者](/zh-cn/characters/starborn/) | [米砂](/zh-cn/characters/metsa/) | [森彩灵蝶](/zh-cn/kibo/sencailingdie/)；[绒心布里尼](/zh-cn/kibo/rongxinbulini/)；[音霸蛙](/zh-cn/kibo/yinbawa/) |
 | [打游戏的老二](https://www.bilibili.com/video/BV1Wey6z7E8p/) | [枫糖](/zh-cn/characters/maple/) | [米砂](/zh-cn/characters/metsa/) | [森彩灵蝶](/zh-cn/kibo/sencailingdie/)；[音霸蛙](/zh-cn/kibo/yinbawa/)；[音霸蛙](/zh-cn/kibo/yinbawa/) |
 | 打游戏的老二 | [星临者](/zh-cn/characters/starborn/) | [米砂](/zh-cn/characters/metsa/) | [森彩灵蝶](/zh-cn/kibo/sencailingdie/)；[绒心布里尼](/zh-cn/kibo/rongxinbulini/)；[音霸蛙](/zh-cn/kibo/yinbawa/) |
+| [牢林丶](https://www.bilibili.com/video/BV1oY1Qz6Emz/) | [莉莉](/zh-cn/characters/lily/) | [枫糖](/zh-cn/characters/maple/) | [森彩灵蝶](/zh-cn/kibo/sencailingdie/)；[音霸蛙](/zh-cn/kibo/yinbawa/)；[音霸蛙](/zh-cn/kibo/yinbawa/) |
 
 ## 夏儿
 
@@ -125,3 +128,4 @@ sources:
 | [泷泷泷ii](https://www.bilibili.com/video/BV1KH1HzqECe/) | 毕业练度的热启动爆发：角色 Lv100，五星角色 0+1，四星角色满定弦并带满阶四星灵子，星临者 4 定弦，毕业金装 4 件套；敌人为 Lv100 标准首领、防御 1000、无属性克制；满能量、零印记起手；奇波技能增益按上限计，不含奇波自身的伤害、随机因子与先天因子；公测安装版 1.0.0.30 |
 | [叫我棉被](https://www.bilibili.com/video/BV1VQ1WzRER9/) | 涂山小玉一人的攻略：开荒期的操作、灵子、装备、奇波与配队；部分画面取自第三次测试（视频简介） |
 | [打游戏的老二](https://www.bilibili.com/video/BV1Wey6z7E8p/) | 新手入坑指南，介绍战斗与配队的思路；部分画面取自第三次测试（视频简介） |
+| [牢林丶](https://www.bilibili.com/video/BV1oY1Qz6Emz/) | 涂山小玉一人的攻略：操作、灵子、奇波、装备、配队与队伍循环，循环以深渊为例；作者打到 40 级后在深渊确认公测的技能循环没变（置顶留言）；作者只有 0 定弦的涂山小玉，不评定弦 |
