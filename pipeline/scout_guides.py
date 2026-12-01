@@ -64,7 +64,11 @@ MIXIN = [46, 47, 18, 2, 53, 8, 23, 32, 15, 50, 10, 31, 58, 3, 45, 35, 27, 43, 5,
 
 jar = http.cookiejar.MozillaCookieJar()
 if os.environ.get('BILIBILI_COOKIES'):
-    jar.load(os.environ['BILIBILI_COOKIES'], ignore_discard=True, ignore_expires=True)
+    try:
+        jar.load(os.environ['BILIBILI_COOKIES'], ignore_discard=True, ignore_expires=True)
+    except OSError as e:
+        print(f'error: BILIBILI_COOKIES: {e}', file=sys.stderr)
+        sys.exit(2)
 opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jar))
 _last = [0.0]
 _mixin = []
@@ -216,8 +220,8 @@ def ids_in(url):
     """The ids `watch` and `seen` use: BV id, yt:<video id>, nga:<thread id>."""
     url = url or ''
     out = set(re.findall(r'BV\w{10}', url))
-    out |= {'yt:' + m for m in re.findall(r'(?:youtube\.com/watch\?v=|youtu\.be/)([\w-]{11})', url)}
-    out |= {'nga:' + m for m in re.findall(r'nga\.cn/read\.php\?tid=(\d+)', url)}
+    out |= {'yt:' + m for m in re.findall(r'(?:youtube\.com/watch\?(?:[^#]*&)?v=|youtu\.be/|youtube\.com/(?:shorts|live)/)([\w-]{11})', url)}
+    out |= {'nga:' + m for m in re.findall(r'nga\.cn/read\.php\?(?:[^#]*&)?tid=(\d+)', url)}
     return out
 
 
@@ -348,29 +352,41 @@ def watch(days=None):
             title = e.findtext('a:title', '', ns)
             if fits(title):
                 vid = e.findtext('yt:videoId', '', ns)
-                add('YouTube', 'yt:' + vid, e.findtext('a:published', '', ns)[:10], ch['name'], title,
+                when = datetime.fromisoformat(e.findtext('a:published', '', ns).replace('Z', '+00:00'))
+                add('YouTube', 'yt:' + vid, when.astimezone(CST).strftime('%Y-%m-%d'), ch['name'], title,
                     f'https://www.youtube.com/watch?v={vid}')
 
     def board(b):
-        d = nga(f"thread.php?fid={b['fid']}&order_by=postdatedesc")
-        for t in (d.get('__T') or {}).values():
-            date = day(int(t['postdate']))
-            if any(word in t['subject'] for word in b.get('words') or ['']):
-                add('NGA', f"nga:{t['tid']}", date, t['author'], t['subject'], f"https://bbs.nga.cn/read.php?tid={t['tid']}")
+        for page in (1, 2, 3, 4, 5):
+            rows = list((nga(f"thread.php?fid={b['fid']}&order_by=postdatedesc&page={page}").get('__T') or {}).values())
+            for t in rows:
+                if any(word in t['subject'] for word in b.get('words') or ['']):
+                    add('NGA', f"nga:{t['tid']}", day(int(t['postdate'])), t['author'], t['subject'],
+                        f"https://bbs.nga.cn/read.php?tid={t['tid']}")
+            if not rows or day(int(rows[-1]['postdate'])) < since:  # newest first, below any pinned thread
+                break
 
     def thread(tid):
         vid = f'nga:{tid}'
+        # Times to the minute (UTC+8): a source's `read` is a day, so an edit on that day is listed once more.
         last = max([s.get('read', '') for s in sources if vid in ids_in(s.get('url'))] + [decided.get(vid, '')])
         d = nga(f'read.php?tid={tid}')
         t, posts = d['__T'], list((d.get('__R') or {}).values())
-        dates = [day(int(m)) for m in re.findall(r'\[E(\d+)', (posts[0].get('alterinfo') or '') if posts else '')]
-        pages = int(t.get('replies', 0)) // 20 + 1
-        if pages > 1:
-            posts = list((nga(f'read.php?tid={tid}&page={pages}').get('__R') or {}).values())
-        dates += [p['postdate'][:10] for p in posts if int(p.get('authorid', 0)) == int(t['authorid']) and p.get('postdate')]
-        newest = max(dates, default='')
-        if newest > last and since <= newest <= until:
-            found[vid] = (newest, f"new: NGA: {vid}: {newest}  {t['author']}  {t['subject']} (edited or a new post by its author after {last or 'never read'})  https://bbs.nga.cn/read.php?tid={tid}")
+        author = int(t['authorid'])
+        stamps = [datetime.fromtimestamp(int(m), CST).strftime('%Y-%m-%d %H:%M')
+                  for m in re.findall(r'\[E(\d+)', (posts[0].get('alterinfo') or '') if posts else '')]
+        # The author's posts on every page from the newest back to the first that starts before the window.
+        def by_author(rows):
+            return [p['postdate'] for p in rows if int(p.get('authorid', 0)) == author and p.get('postdate')]
+        stamps += by_author(posts)
+        for page in range(int(t.get('replies', 0)) // 20 + 1, 1, -1):
+            posts = list((nga(f'read.php?tid={tid}&page={page}').get('__R') or {}).values())
+            stamps += by_author(posts)
+            if not posts or posts[0].get('postdate', '')[:10] < since:
+                break
+        newest = max(stamps, default='')
+        if newest > last and since <= newest[:10] <= until:
+            found[vid] = (newest[:10], f"new: NGA: {vid}: {newest[:10]}  {t['author']}  {t['subject']} (edited or a new post by its author at {newest}, after {last or 'never read'})  https://bbs.nga.cn/read.php?tid={tid}")
 
     bl, yt, ng = w.get('bilibili', {}), w.get('youtube', {}), w.get('nga', {})
     for c in bl.get('creators', []):
@@ -399,7 +415,7 @@ def mark_seen(arg, opts):
     data = json.loads(f.read_text(encoding='utf-8')) if f.exists() else {}
     days = json.loads((COMMUNITY / 'watch.json').read_text(encoding='utf-8')).get('days', 45)
     keep = (datetime.now(CST) - timedelta(days=2 * days)).strftime('%Y-%m-%d')
-    entry = {'id': ids.pop(), 'published': opts['published'], 'decided': datetime.now(CST).strftime('%Y-%m-%d'),
+    entry = {'id': ids.pop(), 'published': opts['published'], 'decided': datetime.now(CST).strftime('%Y-%m-%d %H:%M'),
              'creator': opts.get('creator', ''), 'title': opts.get('title', ''), 'reason': opts['reason']}
     rows = [s for s in data.get('seen', []) if s['published'] >= keep and s['id'] != entry['id']] + [entry]
     data = {'_about': data.get('_about') or SEEN_ABOUT, 'seen': sorted(rows, key=lambda s: (s['published'], s['id']))}
