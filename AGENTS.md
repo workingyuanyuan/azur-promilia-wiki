@@ -32,6 +32,9 @@ pnpm verify      # prose check, build, acceptance checks
 pnpm upstream    # compare the official notices and BWIKI pages with what the pages were written from (upstream/README.md)
 pnpm preview     # serve dist/ with charset=utf-8
 node scripts/prose-review.mjs run      # after pnpm build: read the prose not yet in the ledger (`status` instead of `run`: count it)
+pnpm scout watch   # new guides in the places of records/community/watch.json, not yet a source or declined (../COMMUNITY.md, Unattended runs)
+pnpm scout seen <id> --published <date> --reason "<why>"   # record a declined candidate in records/community/seen.json
+pnpm scout hold <id> --published <date> --reason "<what it waits on>"   # one waiting on a decision or a script change; `release <id>` lists it again
 pnpm scout search 蓝色星原 强度榜 --since 2026-11-26   # newest guide videos on Bilibili; * = already a source
 pnpm scout read BV1KH1HzqECe   # a guide's description, tags, pinned comment and pictures, the creator's replies (to $TMPDIR/scout; BILIBILI_COOKIES = cookie file for all comments)
 uv run -q --with opencc-python-reimplemented --with pypinyin python3 -I pipeline/check_text.py char <slug>   # the site's own text of one character (char-src: its source)
