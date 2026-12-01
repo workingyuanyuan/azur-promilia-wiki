@@ -24,6 +24,13 @@
   pnpm scout seen <id or URL> --published YYYY-MM-DD --reason "<why not taken>" [--creator NAME] [--title T]
       Records a decided candidate in seen.json, so `watch` stops listing it; drops entries
       published more than twice `days` ago, which `watch` would not list anyway.
+  pnpm scout hold <id or URL> --published YYYY-MM-DD --reason "<what it waits on>" [--creator NAME] [--title T]
+      Records a candidate that waits on a decision or on a change to the site's scripts, marked
+      "held": `watch` stops listing it as new and prints it as `held: <id>: <date>  <creator>  <title>:
+      <reason>`, so the agent is not started again for it every day.
+  pnpm scout release <id or URL>
+      Deletes the candidate's entry from seen.json, so `watch` lists it again: a hold whose
+      question was settled, or a decline whose reason no longer holds.
   pnpm scout search <keyword> [<keyword> ...] [--since YYYY-MM-DD] [--pages N]
       Newest videos for each keyword, one line each: date, BV id, length, views, creator, title.
       Videos already in records/community/sources.json are marked "*".
@@ -402,44 +409,75 @@ def watch(days=None):
         place(f'nga thread {tid}', lambda tid=tid: thread(tid))
     for _, line in sorted(found.values(), reverse=True):
         print(line)
+    held = [s for s in seen if s.get('held')]
+    for s in held:
+        print(f"held: {s['id']}: {s['published']}  {s.get('creator', '')}  {s.get('title', '')}: {s['reason']}")
     for line in errors:
         print(line)
-    print(f'{len(found)} new since {since}, {len(errors)} places not read')
+    print(f'{len(found)} new since {since}, {len(held)} held, {len(errors)} places not read')
     return 2 if errors else 1 if found else 0
 
 
-def mark_seen(arg, opts):
+def one_id(arg, command):
     ids = ids_in(arg) or ({arg} if re.fullmatch(r'BV\w{10}|yt:[\w-]{11}|nga:\d+', arg) else set())
-    if len(ids) != 1 or not opts.get('published') or not opts.get('reason'):
-        raise SystemExit('scout seen: one id or URL, --published and --reason are needed')
+    if len(ids) != 1:
+        raise SystemExit(f'scout {command}: one id or URL is needed')
+    return ids.pop()
+
+
+def write_seen(data, rows):
+    data = {'_about': SEEN_ABOUT, 'seen': sorted(rows, key=lambda s: (s['published'], s['id']))}
+    (COMMUNITY / 'seen.json').write_text(json.dumps(data, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+
+
+def mark_seen(arg, opts, held=False):
+    command = 'hold' if held else 'seen'
+    vid = one_id(arg, command)
+    if not opts.get('published') or not opts.get('reason'):
+        raise SystemExit(f'scout {command}: --published and --reason are needed')
     f = COMMUNITY / 'seen.json'
     data = json.loads(f.read_text(encoding='utf-8')) if f.exists() else {}
     days = json.loads((COMMUNITY / 'watch.json').read_text(encoding='utf-8')).get('days', 45)
     keep = (datetime.now(CST) - timedelta(days=2 * days)).strftime('%Y-%m-%d')
-    entry = {'id': ids.pop(), 'published': opts['published'], 'decided': datetime.now(CST).strftime('%Y-%m-%d %H:%M'),
+    entry = {'id': vid, 'published': opts['published'], 'decided': datetime.now(CST).strftime('%Y-%m-%d %H:%M'),
              'creator': opts.get('creator', ''), 'title': opts.get('title', ''), 'reason': opts['reason']}
-    rows = [s for s in data.get('seen', []) if s['published'] >= keep and s['id'] != entry['id']] + [entry]
-    data = {'_about': data.get('_about') or SEEN_ABOUT, 'seen': sorted(rows, key=lambda s: (s['published'], s['id']))}
-    f.write_text(json.dumps(data, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
-    print(f"seen: {entry['id']}: {entry['reason']}")
+    if held:
+        entry['held'] = True
+    write_seen(data, [s for s in data.get('seen', []) if s['published'] >= keep and s['id'] != vid] + [entry])
+    print(f"{command}: {vid}: {entry['reason']}")
 
 
-SEEN_ABOUT = ('Candidates that `pnpm scout watch` listed and the agent decided not to take, so the watch stops listing them: '
-              'id (BV id, yt:<video id>, nga:<thread id>), publication date (for a thread, the edit or post that was read), '
-              'the date of the decision, creator, title and the reason. Written by `pnpm scout seen`, which drops entries '
-              'published more than twice the watch window ago.')
+def release(arg):
+    vid = one_id(arg, 'release')
+    f = COMMUNITY / 'seen.json'
+    data = json.loads(f.read_text(encoding='utf-8')) if f.exists() else {}
+    rows = data.get('seen', [])
+    if not any(s['id'] == vid for s in rows):
+        raise SystemExit(f'scout release: {vid} is not in seen.json')
+    write_seen(data, [s for s in rows if s['id'] != vid])
+    print(f'released: {vid}')
+
+
+SEEN_ABOUT = ('Candidates that `pnpm scout watch` listed and the agent decided not to take, or holds ("held": true) until '
+              'a decision or a change to the scripts, so the watch stops listing them as new: id (BV id, yt:<video id>, '
+              'nga:<thread id>), publication date (for a thread, the edit or post that was read), the date of the decision, '
+              'creator, title and the reason. Written by `pnpm scout seen` and `pnpm scout hold`, which drop entries published '
+              'more than twice the watch window ago; `pnpm scout release` deletes one.')
 
 
 def main(argv):
     if argv[:1] == ['watch']:
         opts = dict(zip(argv[1::2], argv[2::2]))
         return watch(opts.get('--days'))
-    if len(argv) < 2 or argv[0] not in ('search', 'read', 'seen'):
+    if len(argv) < 2 or argv[0] not in ('search', 'read', 'seen', 'hold', 'release'):
         print(__doc__)
         return 2
-    if argv[0] == 'seen':
+    if argv[0] in ('seen', 'hold'):
         opts = dict((k[2:], v) for k, v in zip(argv[2::2], argv[3::2]))
-        mark_seen(argv[1], opts)
+        mark_seen(argv[1], opts, held=argv[0] == 'hold')
+        return 0
+    if argv[0] == 'release':
+        release(argv[1])
         return 0
     opts = {}
     args = []
