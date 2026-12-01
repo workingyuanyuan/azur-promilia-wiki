@@ -1,0 +1,69 @@
+{
+ "_about": "The places `pnpm scout watch` reads for new guides of the community section (../COMMUNITY.md): `match`, words of which a creator's upload, a feed entry or a thread must hold one in its title (creators post other games too); `days`, how far back it looks, and `min_age_days`, how old a candidate must be before it is listed; Bilibili creators (mid), search keywords in the players' own words, and `search_floor`, the views and length a searched video by a creator not watched needs before it is listed; YouTube channels (id); NGA boards (fid, with the words a guide's subject holds) and named threads that their author updates. A creator whose guide becomes a source is added here.",
+ "days": 45,
+ "min_age_days": 2,
+ "match": [
+  "蓝色星原",
+  "藍色星原",
+  "Azur Promilia"
+ ],
+ "search_floor": {
+  "views": 20000,
+  "seconds": 240
+ },
+ "bilibili": {
+  "creators": [
+   {
+    "mid": 6014992,
+    "name": "叫我棉被"
+   },
+   {
+    "mid": 239384911,
+    "name": "春風滿馬"
+   },
+   {
+    "mid": 75,
+    "name": "丸子"
+   },
+   {
+    "mid": 400693,
+    "name": "瀧瀧瀧ii"
+   },
+   {
+    "mid": 3546583140403261,
+    "name": "打遊戲的老二"
+   }
+  ],
+  "keywords": [
+   "蓝色星原 强度榜",
+   "蓝色星原 配队",
+   "蓝色星原 攻略",
+   "蓝色星原 一图流"
+  ]
+ },
+ "youtube": {
+  "channels": [
+   {
+    "id": "UCc9C5QXzek-s2-cwjHrg3gw",
+    "name": "打遊戲的老二"
+   }
+  ]
+ },
+ "nga": {
+  "boards": [
+   {
+    "fid": 510587,
+    "words": [
+     "攻略",
+     "配队",
+     "强度",
+     "养成",
+     "一图流",
+     "测算",
+     "毕业"
+    ]
+   }
+  ],
+  "threads": []
+ }
+}
