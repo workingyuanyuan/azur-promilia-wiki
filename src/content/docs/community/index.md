@@ -1,9 +1,9 @@
 ---
 title: "社群攻略"
-description: "《藍色星原：旅謠》公測 1.0 攻略：強度榜、配隊、傷害計算、家園配置與角色養成，出自 6 位 Bilibili、YouTube 創作者。"
-appliesTo: "公測 1.0；8 部 Bilibili 影片、1 部 YouTube 影片（2026-11-26 至 2026-11-30 發布，2026-11-27、2026-11-28、2026-11-30、2026-12-01 讀取）"
+description: "《藍色星原：旅謠》公測 1.0 攻略：強度榜、配隊、傷害計算、家園配置與角色養成，出自 7 位 Bilibili、YouTube 創作者。"
+appliesTo: "公測 1.0；12 部 Bilibili 影片、1 部 YouTube 影片（2026-11-26 至 2026-11-30 發布，2026-11-27、2026-11-28、2026-11-30、2026-12-01、2026-12-02 讀取）"
 caveat: "每項評價都是具名創作者的看法，各有自己的梯度與評估條件，不是遊戲資料。"
-lastVerified: 2026-12-01
+lastVerified: 2026-12-02
 aliases:
   - "攻略"
   - "Azur Promilia guides"
@@ -26,6 +26,14 @@ sources:
     url: https://youtu.be/DEt7rLYrUHc
   - title: "【蓝色星原】涂山小玉公测版攻略：强度简评/技能解析/手法讲解/灵子对比/奇波+装备/配队推荐/队伍循环（Bilibili，牢林丶，2026-11-30）"
     url: https://www.bilibili.com/video/BV1oY1Qz6Emz/
+  - title: "【蓝色星原】末音进阶合轴手法&最优毕业奇波、灵子、装备养成|附一图流（Bilibili，瀧瀧瀧ii，2026-11-29）"
+    url: https://www.bilibili.com/video/BV1gd1yzkEUy/
+  - title: "【蓝色星原】近战之神？对单尖刃？末音雷系超限队毕业攻略！技能+装备+武器+奇波+定弦+配队！聆听剑锋划过的声音！（Bilibili，樹池來了，2026-11-27）"
+    url: https://www.bilibili.com/video/BV1hz1szQEc2/
+  - title: "【蓝色星原】龙王归来？激突猛进？夏儿水光系直伤队毕业攻略！技能+装备+武器+奇波+定弦+配队！我也不想但是她要成为我的力量耶！（Bilibili，樹池來了，2026-11-30）"
+    url: https://www.bilibili.com/video/BV1Tg1SzUEq6/
+  - title: "【蓝色星原】远程炮狙？混伤天王？红宝石火系混伤队毕业攻略！技能+装备+武器+奇波+定弦+配队！『疾雷的赤色炎光』，参上！（Bilibili，樹池來了，2026-11-29）"
+    url: https://www.bilibili.com/video/BV1YG1GzQEHc/
 ---
 
 ## 主題
@@ -33,10 +41,10 @@ sources:
 | 主題 | 內容 |
 | --- | --- |
 | [強度榜](/community/tier-list/) | 叫我棉被、春風滿馬、丸子的 3 份公測 1.0 強度榜，22 名角色在各榜的梯度 |
-| [配隊](/community/teams/) | 叫我棉被、春風滿馬、瀧瀧瀧ii、打遊戲的老二、牢林丶為 7 名主力排的三人隊伍 |
+| [配隊](/community/teams/) | 叫我棉被、春風滿馬、瀧瀧瀧ii、打遊戲的老二、牢林丶、樹池來了為 7 名主力排的三人隊伍 |
 | [傷害計算](/community/damage/) | 瀧瀧瀧ii、叫我棉被為 3 名主力的隊伍算出的總傷害、DPS 與靈子差距 |
 | [家園配置](/community/housing/) | 春風滿馬、打遊戲的老二的家園設施建設先後、各工作推薦的奇波與經營建議 |
-| [角色養成](/community/builds/) | 叫我棉被、牢林丶為角色選的裝備、靈子、奇波、定弦與操作循環 |
+| [角色養成](/community/builds/) | 叫我棉被、牢林丶、瀧瀧瀧ii、樹池來了為角色選的裝備、靈子、奇波、定弦與操作循環 |
 
 ## 來源
 
@@ -51,3 +59,7 @@ sources:
 | 打遊戲的老二 | Bilibili | [【蓝色星原：旅谣】公测入坑指南](https://www.bilibili.com/video/BV1Wey6z7E8p/) | 2026-11-27 | 公測 1.0 |
 | 打遊戲的老二 | YouTube | [【蓝色星原】家园系统详细攻略](https://youtu.be/DEt7rLYrUHc) | 2026-11-29 | 公測 1.0 |
 | 牢林丶 | Bilibili | [【蓝色星原】涂山小玉公测版攻略：强度简评/技能解析/手法讲解/灵子对比/奇波+装备/配队推荐/队伍循环](https://www.bilibili.com/video/BV1oY1Qz6Emz/) | 2026-11-30 | 公測 1.0 |
+| 瀧瀧瀧ii | Bilibili | [【蓝色星原】末音进阶合轴手法&最优毕业奇波、灵子、装备养成／附一图流](https://www.bilibili.com/video/BV1gd1yzkEUy/) | 2026-11-29 | 公測 1.0 |
+| 樹池來了 | Bilibili | [【蓝色星原】近战之神？对单尖刃？末音雷系超限队毕业攻略！技能+装备+武器+奇波+定弦+配队！聆听剑锋划过的声音！](https://www.bilibili.com/video/BV1hz1szQEc2/) | 2026-11-27 | 公測 1.0 |
+| 樹池來了 | Bilibili | [【蓝色星原】龙王归来？激突猛进？夏儿水光系直伤队毕业攻略！技能+装备+武器+奇波+定弦+配队！我也不想但是她要成为我的力量耶！](https://www.bilibili.com/video/BV1Tg1SzUEq6/) | 2026-11-30 | 公測 1.0 |
+| 樹池來了 | Bilibili | [【蓝色星原】远程炮狙？混伤天王？红宝石火系混伤队毕业攻略！技能+装备+武器+奇波+定弦+配队！『疾雷的赤色炎光』，参上！](https://www.bilibili.com/video/BV1YG1GzQEHc/) | 2026-11-29 | 公測 1.0 |
