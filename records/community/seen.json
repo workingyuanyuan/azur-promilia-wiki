@@ -1,4 +1,805 @@
 {
- "_about": "Candidates that `pnpm scout watch` listed and the agent decided not to take, so the watch stops listing them: id (BV id, yt:<video id>, nga:<thread id>), publication date (for a thread, the edit or post that was read), the date of the decision, creator, title and the reason. Written by `pnpm scout seen`, which drops entries published more than twice the watch window ago.",
- "seen": []
+ "_about": "Candidates that `pnpm scout watch` listed and the agent decided not to take, or holds (\"held\": true) until a decision or a change to the scripts, so the watch stops listing them as new: id (BV id, yt:<video id>, nga:<thread id>), publication date (for a thread, the edit or post that was read), the date of the decision, creator, title and the reason. Written by `pnpm scout seen` and `pnpm scout hold`, which drop entries published more than twice the watch window ago unless held; `pnpm scout release` deletes one.",
+ "seen": [
+  {
+   "id": "BV1Nbs26TEtj",
+   "published": "2026-11-18",
+   "decided": "2026-12-02 11:11",
+   "creator": "丸子",
+   "title": "蓝色星原新人开荒攻略（公测修正）",
+   "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略，公測後已有同類攻略"
+  },
+  {
+   "id": "BV12Ds46JE35",
+   "published": "2026-11-19",
+   "decided": "2026-12-02 11:11",
+   "creator": "丸子",
+   "title": "蓝色星原4星角色攻略(公测版)",
+   "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略，公測後已有同類攻略"
+  },
+  {
+   "id": "BV1CEypzeEWs",
+   "published": "2026-11-20",
+   "decided": "2026-12-02 11:11",
+   "creator": "超凡至臻SSR叶乐",
+   "title": "初始号怎么抽 30抽是否重开",
+   "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略，公測後已有同類攻略"
+  },
+  {
+   "id": "BV1EGyWztERe",
+   "published": "2026-11-20",
+   "decided": "2026-12-02 11:11",
+   "creator": "梦轩dada",
+   "title": "入坑必看！全面零基础教学",
+   "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略，公測後已有同類攻略"
+  },
+  {
+   "id": "BV1PxyszBEKJ",
+   "published": "2026-11-20",
+   "decided": "2026-12-02 11:11",
+   "creator": "叫我棉被",
+   "title": "公测前瞻省流",
+   "reason": "不是攻略：公測前的消息、前瞻整理或氪金內容"
+  },
+  {
+   "id": "BV1VmyszWEyX",
+   "published": "2026-11-20",
+   "decided": "2026-12-02 11:11",
+   "creator": "丸子",
+   "title": "蓝色星原公测前瞻总结",
+   "reason": "不是攻略：公測前的消息、前瞻整理或氪金內容"
+  },
+  {
+   "id": "BV1dDsq6FEC1",
+   "published": "2026-11-20",
+   "decided": "2026-12-02 11:11",
+   "creator": "丸子",
+   "title": "蓝色星原5星角色攻略(公测版)",
+   "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略，公測後已有同類攻略"
+  },
+  {
+   "id": "BV1ikyszdEP6",
+   "published": "2026-11-20",
+   "decided": "2026-12-02 11:11",
+   "creator": "妙语卧瓜",
+   "title": "影月月看蓝色星原声优祝福",
+   "reason": "不是攻略：心得、評論或雜談"
+  },
+  {
+   "id": "BV1rjsi6eELb",
+   "published": "2026-11-20",
+   "decided": "2026-12-02 11:11",
+   "creator": "龙煞_在蓝色星原养老",
+   "title": "【蓝色星原入坑指南】序章：全角色演示",
+   "reason": "不是攻略：公測前的消息、前瞻整理或氪金內容"
+  },
+  {
+   "id": "BV1HHyazWEUS",
+   "published": "2026-11-21",
+   "decided": "2026-12-02 11:11",
+   "creator": "代肝Old-天鹅",
+   "title": "专业蓝色星原代肝眼里的开荒",
+   "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略，公測後已有同類攻略"
+  },
+  {
+   "id": "BV1Utyhz8EJ6",
+   "published": "2026-11-21",
+   "decided": "2026-12-02 11:11",
+   "creator": "丸子",
+   "title": "蓝色星原涂山小玉攻略(公测版)",
+   "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略，公測後已有同類攻略"
+  },
+  {
+   "id": "BV1VByazkEfC",
+   "published": "2026-11-21",
+   "decided": "2026-12-02 11:11",
+   "creator": "忍也酱",
+   "title": "公测御三家如何选择",
+   "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略，公測後已有同類攻略"
+  },
+  {
+   "id": "BV1u4yhzwEMw",
+   "published": "2026-11-21",
+   "decided": "2026-12-02 11:11",
+   "creator": "龙煞_在蓝色星原养老",
+   "title": "【蓝色星原入坑指南】第一期",
+   "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略，公測後已有同類攻略"
+  },
+  {
+   "id": "BV15ZygzJEfS",
+   "published": "2026-11-22",
+   "decided": "2026-12-02 11:11",
+   "creator": "代肝Old-天鹅",
+   "title": "专业蓝色星原代肝是怎么抓闪光异色星彩奇波",
+   "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略，公測後已有同類攻略"
+  },
+  {
+   "id": "BV1Apy3zAE5D",
+   "published": "2026-11-22",
+   "decided": "2026-12-02 11:11",
+   "creator": "丸子",
+   "title": "蓝色星原弗利斯城邦全收集攻略",
+   "reason": "不是玩法攻略：地圖收集、跟跑路線"
+  },
+  {
+   "id": "BV1D4yvz2E3k",
+   "published": "2026-11-22",
+   "decided": "2026-12-02 11:11",
+   "creator": "卡特亚",
+   "title": "【蓝色星原入坑指南】序篇：全角色演示",
+   "reason": "不是攻略：公測前的消息、前瞻整理或氪金內容"
+  },
+  {
+   "id": "BV1N7y3ziEYD",
+   "published": "2026-11-22",
+   "decided": "2026-12-02 11:11",
+   "creator": "忍也酱",
+   "title": "公测氪金内容前瞻",
+   "reason": "不是攻略：公測前的消息、前瞻整理或氪金內容"
+  },
+  {
+   "id": "BV1WsyVzzEsH",
+   "published": "2026-11-22",
+   "decided": "2026-12-02 11:11",
+   "creator": "忍也酱",
+   "title": "公测环境巨变!别再看毒攻略啦",
+   "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略，公測後已有同類攻略"
+  },
+  {
+   "id": "BV1ceyLz3Ert",
+   "published": "2026-11-22",
+   "decided": "2026-12-02 11:11",
+   "creator": "长夜HanaZono",
+   "title": "公测前瞻隐藏的上百个细节、优化和改动",
+   "reason": "不是攻略：公測前的消息、前瞻整理或氪金內容"
+  },
+  {
+   "id": "BV1dzy3znEcY",
+   "published": "2026-11-22",
+   "decided": "2026-12-02 11:11",
+   "creator": "丸子",
+   "title": "蓝色星原新芽山谷全收集攻略",
+   "reason": "不是玩法攻略：地圖收集、跟跑路線"
+  },
+  {
+   "id": "BV1EUyJz7ETF",
+   "published": "2026-11-23",
+   "decided": "2026-12-02 11:11",
+   "creator": "龙煞_在蓝色星原养老",
+   "title": "【蓝色星原入坑指南】第三期：涂山小玉抽取建议",
+   "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略，公測後已有同類攻略"
+  },
+  {
+   "id": "BV1Suypz6ELN",
+   "published": "2026-11-23",
+   "decided": "2026-12-02 11:11",
+   "creator": "忍也酱",
+   "title": "公测必抓pvet0强力奇波推荐",
+   "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略，公測後已有同類攻略"
+  },
+  {
+   "id": "BV1UgynzAEco",
+   "published": "2026-11-23",
+   "decided": "2026-12-02 11:11",
+   "creator": "丸子",
+   "title": "蓝色星原奇波全图鉴/抓取攻略",
+   "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略，公測後已有同類攻略"
+  },
+  {
+   "id": "BV1gpyJzNEqu",
+   "published": "2026-11-23",
+   "decided": "2026-12-02 11:11",
+   "creator": "丸子",
+   "title": "蓝色星原奇波蛋全点位跟跑",
+   "reason": "不是玩法攻略：地圖收集、跟跑路線"
+  },
+  {
+   "id": "BV1x2yEzfERT",
+   "published": "2026-11-23",
+   "decided": "2026-12-02 11:11",
+   "creator": "卡特亚",
+   "title": "【蓝色星原入坑指南】第一期",
+   "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略，公測後已有同類攻略"
+  },
+  {
+   "id": "BV1FJyDzBERC",
+   "published": "2026-11-24",
+   "decided": "2026-12-02 11:11",
+   "creator": "绝不是dd",
+   "title": "蓝色星原旅谣公测全角色强度榜",
+   "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略，公測後已有同類攻略"
+  },
+  {
+   "id": "BV1Fo1FzPERJ",
+   "published": "2026-11-24",
+   "decided": "2026-12-02 11:11",
+   "creator": "玄澪蓝",
+   "title": "蓝原开服最优先做的事有哪些",
+   "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略，公測後已有同類攻略"
+  },
+  {
+   "id": "BV1GbyZzyEMG",
+   "published": "2026-11-24",
+   "decided": "2026-12-02 11:11",
+   "creator": "龙煞_在蓝色星原养老",
+   "title": "【蓝色星原入坑指南】第四期：一周开荒指南流程",
+   "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略，公測後已有同類攻略"
+  },
+  {
+   "id": "BV1JZ1FzYEYc",
+   "published": "2026-11-24",
+   "decided": "2026-12-02 11:11",
+   "creator": "花舞组Official",
+   "title": "公测前小攻略-开荒角色选择和队伍搭配",
+   "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略，公測後已有同類攻略"
+  },
+  {
+   "id": "BV1WayQzEE7z",
+   "published": "2026-11-24",
+   "decided": "2026-12-02 11:11",
+   "creator": "卡特亚",
+   "title": "【蓝色星原入坑指南】第二期：全四星角色攻略",
+   "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略，公測後已有同類攻略"
+  },
+  {
+   "id": "BV1qryfzsEFM",
+   "published": "2026-11-24",
+   "decided": "2026-12-02 11:11",
+   "creator": "丸子",
+   "title": "蓝色星原全角色强度榜！爆肝两月",
+   "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略，公測後已有同類攻略；作者公測當天的強度榜已是來源 wanzi-2026-11-26"
+  },
+  {
+   "id": "BV1tdyozTEhu",
+   "published": "2026-11-24",
+   "decided": "2026-12-02 11:11",
+   "creator": "忍也酱",
+   "title": "家园玩法攻略!每周狂赚一千万",
+   "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略，公測後已有同類攻略"
+  },
+  {
+   "id": "BV13a1FznEM2",
+   "published": "2026-11-25",
+   "decided": "2026-12-02 11:11",
+   "creator": "卡特亚",
+   "title": "【蓝色星原入坑指南】第三期：全五星角色攻略",
+   "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略，公測後已有同類攻略"
+  },
+  {
+   "id": "BV16fyzz3Efe",
+   "published": "2026-11-25",
+   "decided": "2026-12-02 11:11",
+   "creator": "XnWwa",
+   "title": "公测开荒香攻略",
+   "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略，公測後已有同類攻略"
+  },
+  {
+   "id": "BV18Hy6zxEcV",
+   "published": "2026-11-25",
+   "decided": "2026-12-02 11:11",
+   "creator": "泷泷泷ii",
+   "title": "涂山小玉前瞻全攻略",
+   "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略，公測後已有同類攻略"
+  },
+  {
+   "id": "BV19ayzzfEhH",
+   "published": "2026-11-25",
+   "decided": "2026-12-02 11:11",
+   "creator": "丸子",
+   "title": "开服考试前的最后一天 公测前夕杂谈",
+   "reason": "不是攻略：心得、評論或雜談"
+  },
+  {
+   "id": "BV1AGyrzHEda",
+   "published": "2026-11-25",
+   "decided": "2026-12-02 11:11",
+   "creator": "未来可惜r",
+   "title": "公测超限体系削弱，直伤体系加强",
+   "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略，公測後已有同類攻略"
+  },
+  {
+   "id": "BV1AmyZzaENZ",
+   "published": "2026-11-25",
+   "decided": "2026-12-02 11:11",
+   "creator": "丸子",
+   "title": "蓝色星原奇波攻略(公测版)",
+   "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略，公測後已有同類攻略"
+  },
+  {
+   "id": "BV1ZjyqzwEeZ",
+   "published": "2026-11-25",
+   "decided": "2026-12-02 11:11",
+   "creator": "牢林丶",
+   "title": "公测开荒攻略",
+   "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略，公測後已有同類攻略"
+  },
+  {
+   "id": "BV1eLykzMESn",
+   "published": "2026-11-25",
+   "decided": "2026-12-02 11:11",
+   "creator": "带侠虎",
+   "title": "公测版本五星自选推荐",
+   "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略，公測後已有同類攻略"
+  },
+  {
+   "id": "BV1fnyzzTEeF",
+   "published": "2026-11-25",
+   "decided": "2026-12-02 11:11",
+   "creator": "忍也酱",
+   "title": "公测全角色及部分灵子强度变化一览",
+   "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略，公測後已有同類攻略"
+  },
+  {
+   "id": "BV1hjy6zfEVJ",
+   "published": "2026-11-25",
+   "decided": "2026-12-02 11:11",
+   "creator": "時樂淵",
+   "title": "国服公测和谐？ 3个外服介绍",
+   "reason": "不是玩法攻略：各服務的介紹"
+  },
+  {
+   "id": "BV1n71wzBEFK",
+   "published": "2026-11-25",
+   "decided": "2026-12-02 11:11",
+   "creator": "Yuko不想努力",
+   "title": "开服冲50级保姆级逃课攻略",
+   "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略，公測後已有同類攻略"
+  },
+  {
+   "id": "BV1ogykzrErV",
+   "published": "2026-11-25",
+   "decided": "2026-12-02 11:11",
+   "creator": "忧郁团长",
+   "title": "蓝色星原开服这三件事千万别搞错",
+   "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略，公測後已有同類攻略"
+  },
+  {
+   "id": "BV1r9yzzyE96",
+   "published": "2026-11-25",
+   "decided": "2026-12-02 11:11",
+   "creator": "黑礼服え",
+   "title": "最新版入坑攻略",
+   "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略，公測後已有同類攻略"
+  },
+  {
+   "id": "BV1ttykzFEV3",
+   "published": "2026-11-25",
+   "decided": "2026-12-02 11:11",
+   "creator": "雾丸kiri",
+   "title": "你是否适合入坑蓝原",
+   "reason": "不是攻略：心得、評論或雜談"
+  },
+  {
+   "id": "BV1v9ykzGEDw",
+   "published": "2026-11-25",
+   "decided": "2026-12-02 11:11",
+   "creator": "黑芝麻嘤嘤怪",
+   "title": "开服 6 个坑，一个都别踩",
+   "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略，公測後已有同類攻略"
+  },
+  {
+   "id": "BV12R17ztEZ1",
+   "published": "2026-11-26",
+   "decided": "2026-12-02 11:11",
+   "creator": "hanabi不吃米",
+   "title": "蓝色星原首日体验报告",
+   "reason": "不是攻略：心得、評論或雜談"
+  },
+  {
+   "id": "BV15AymzQEaa",
+   "published": "2026-11-26",
+   "decided": "2026-12-02 11:11",
+   "creator": "代肝Old-天鹅",
+   "title": "蓝色星原旅谣夏露露村全收集",
+   "reason": "不是玩法攻略：地圖收集、跟跑路線"
+  },
+  {
+   "id": "BV1831JziE5U",
+   "published": "2026-11-26",
+   "decided": "2026-12-02 11:11",
+   "creator": "小马蜂Official",
+   "title": "蓝色星原DLSS5焚诀",
+   "reason": "玩家做的工具與注入：不是本站的主題"
+  },
+  {
+   "id": "BV1CKyUzBEpu",
+   "published": "2026-11-26",
+   "decided": "2026-12-02 11:11",
+   "creator": "猫姐姐nya",
+   "title": "蓝色星原一条龙全收集 新芽山谷",
+   "reason": "不是玩法攻略：地圖收集、跟跑路線"
+  },
+  {
+   "id": "BV1LFymz9ENn",
+   "published": "2026-11-26",
+   "decided": "2026-12-02 11:11",
+   "creator": "猫姐姐nya",
+   "title": "蓝色星原一条龙全收集 夏露露村",
+   "reason": "不是玩法攻略：地圖收集、跟跑路線"
+  },
+  {
+   "id": "BV1LwymzpE8c",
+   "published": "2026-11-26",
+   "decided": "2026-12-02 11:11",
+   "creator": "苦雪的清心花凉糕Suki",
+   "title": "公测1.0全资源+奇波图鉴一条龙全收集攻略",
+   "reason": "不是玩法攻略：地圖收集、跟跑路線"
+  },
+  {
+   "id": "BV1W2yUz3E1G",
+   "published": "2026-11-26",
+   "decided": "2026-12-02 11:11",
+   "creator": "你的影月月",
+   "title": "蓝色星原一条龙全收集 夏露露村",
+   "reason": "不是玩法攻略：地圖收集、跟跑路線"
+  },
+  {
+   "id": "BV1WkyyztEsD",
+   "published": "2026-11-26",
+   "decided": "2026-12-02 11:11",
+   "creator": "老袜不是老袜",
+   "title": "全角色强度榜！！公测前全角色配队推荐",
+   "reason": "標題寫明是公測前的強度榜；社群攻略收公測 1.0 的評價"
+  },
+  {
+   "id": "BV1ij1EzVE9D",
+   "published": "2026-11-26",
+   "decided": "2026-12-02 11:11",
+   "creator": "叫我棉被",
+   "title": "全奇波开荒推荐+抓取地图",
+   "reason": "奇波的抓取、選蛋與養成攻略：社群攻略沒有奇波的頁面，待決定是否收、收在哪一頁",
+   "held": true
+  },
+  {
+   "id": "BV1rr1jzEEDj",
+   "published": "2026-11-26",
+   "decided": "2026-12-02 11:11",
+   "creator": "午觉已到",
+   "title": "萌新入坑攻略！奇波全养成避坑指南",
+   "reason": "奇波的抓取、選蛋與養成攻略：社群攻略沒有奇波的頁面，待決定是否收、收在哪一頁",
+   "held": true
+  },
+  {
+   "id": "BV1tey2zrESe",
+   "published": "2026-11-26",
+   "decided": "2026-12-02 11:11",
+   "creator": "鸭鸭的呆毛",
+   "title": "弹幕：跟着影月月攻略怎么余额不足了",
+   "reason": "不是攻略：心得、評論或雜談"
+  },
+  {
+   "id": "BV1uEySzJE4z",
+   "published": "2026-11-26",
+   "decided": "2026-12-02 11:11",
+   "creator": "神奇宝贝大湿",
+   "title": "公测注意事项，抽卡角色推荐必做事项",
+   "reason": "新手開荒流程、資源規劃與問答：社群攻略沒有開荒流程的頁面，待決定是否收",
+   "held": true
+  },
+  {
+   "id": "BV1y517z9Ekm",
+   "published": "2026-11-26",
+   "decided": "2026-12-02 11:11",
+   "creator": "月见黑black",
+   "title": "保姆级角色系统攻略！印记&职业&配队&养成",
+   "reason": "新手開荒流程、資源規劃與問答：社群攻略沒有開荒流程的頁面，待決定是否收",
+   "held": true
+  },
+  {
+   "id": "nga:47985685",
+   "published": "2026-11-26",
+   "decided": "2026-12-02 11:11",
+   "creator": "666bj",
+   "title": "[抛砖引玉] 蓝原数据机制导论",
+   "reason": "講遊戲數值機制的研究：是事實頁的線索，不是社群攻略的內容"
+  },
+  {
+   "id": "BV1BR1Ez7EPR",
+   "published": "2026-11-27",
+   "decided": "2026-12-02 11:11",
+   "creator": "喵说喵有理",
+   "title": "蓝色星原开荒纯干货分享",
+   "reason": "新手開荒流程、資源規劃與問答：社群攻略沒有開荒流程的頁面，待決定是否收",
+   "held": true
+  },
+  {
+   "id": "BV1D91HzyE1U",
+   "published": "2026-11-27",
+   "decided": "2026-12-02 11:11",
+   "creator": "只属于希儿的病患",
+   "title": "异色小蝴蝶刷取路线",
+   "reason": "不是玩法攻略：地圖收集、跟跑路線"
+  },
+  {
+   "id": "BV1Fq1WzNE6h",
+   "published": "2026-11-27",
+   "decided": "2026-12-02 11:11",
+   "creator": "你的影月月",
+   "title": "蓝色星原一条龙全收集 新芽山谷",
+   "reason": "不是玩法攻略：地圖收集、跟跑路線"
+  },
+  {
+   "id": "BV1Nb1Wz6E6D",
+   "published": "2026-11-27",
+   "decided": "2026-12-02 11:11",
+   "creator": "带侠虎",
+   "title": "萌新必看战斗原理+配队底层逻辑讲解",
+   "reason": "講戰鬥的底層規則：是事實頁的線索，不是社群攻略的內容"
+  },
+  {
+   "id": "BV1Qn1tzaEDg",
+   "published": "2026-11-27",
+   "decided": "2026-12-02 11:11",
+   "creator": "月见黑black",
+   "title": "公测萌新开荒必看的保姆级攻略",
+   "reason": "新手開荒流程、資源規劃與問答：社群攻略沒有開荒流程的頁面，待決定是否收",
+   "held": true
+  },
+  {
+   "id": "BV1Tp1WzyEWu",
+   "published": "2026-11-27",
+   "decided": "2026-12-02 11:11",
+   "creator": "春风满马",
+   "title": "奇波获取&养成全解析",
+   "reason": "奇波的抓取、選蛋與養成攻略：社群攻略沒有奇波的頁面，待決定是否收、收在哪一頁",
+   "held": true
+  },
+  {
+   "id": "BV1UT14zHEt7",
+   "published": "2026-11-27",
+   "decided": "2026-12-02 11:11",
+   "creator": "丸子",
+   "title": "蓝色星原奇波全图鉴/抓取攻略（公测版）",
+   "reason": "奇波的分布、時段與進化條件是遊戲資料，是 kibo 頁的線索，不是玩法建議"
+  },
+  {
+   "id": "BV1ck1xzzEtz",
+   "published": "2026-11-27",
+   "decided": "2026-12-02 11:11",
+   "creator": "喵说喵有理",
+   "title": "第二期蓝色星原开荒纯干货分享",
+   "reason": "新手開荒流程、資源規劃與問答：社群攻略沒有開荒流程的頁面，待決定是否收",
+   "held": true
+  },
+  {
+   "id": "BV1mM14zDEx9",
+   "published": "2026-11-27",
+   "decided": "2026-12-02 11:11",
+   "creator": "服部平次",
+   "title": "出异色了！粉色的森彩灵蝶",
+   "reason": "不是攻略：抽到異色奇波的展示"
+  },
+  {
+   "id": "BV1mP1sz1EeM",
+   "published": "2026-11-27",
+   "decided": "2026-12-02 11:11",
+   "creator": "moligod",
+   "title": "首日37级！主线清完去哪补经验",
+   "reason": "新手開荒流程、資源規劃與問答：社群攻略沒有開荒流程的頁面，待決定是否收",
+   "held": true
+  },
+  {
+   "id": "BV1oQ1tzgEHi",
+   "published": "2026-11-27",
+   "decided": "2026-12-02 11:11",
+   "creator": "赞是免费的",
+   "title": "弗利斯一条龙全收集",
+   "reason": "不是玩法攻略：地圖收集、跟跑路線"
+  },
+  {
+   "id": "BV1wh1HzhEk9",
+   "published": "2026-11-27",
+   "decided": "2026-12-02 11:11",
+   "creator": "长夜HanaZono",
+   "title": "公测开荒首天8大高频问题解答合集",
+   "reason": "新手開荒流程、資源規劃與問答：社群攻略沒有開荒流程的頁面，待決定是否收",
+   "held": true
+  },
+  {
+   "id": "BV1xq1EzfEXj",
+   "published": "2026-11-27",
+   "decided": "2026-12-02 11:11",
+   "creator": "卡比恶灵",
+   "title": "从夯到拉锐评蓝原全角色的星能力",
+   "reason": "角色星能力（探索能力）的排名：社群攻略沒有探索的頁面，待決定是否收",
+   "held": true
+  },
+  {
+   "id": "yt:Vd-WAxahHEs",
+   "published": "2026-11-27",
+   "decided": "2026-12-02 11:11",
+   "creator": "打遊戲的老二",
+   "title": "【蓝色星原：旅谣】公测入坑指南",
+   "reason": "已收來源的另一份上傳：同一部影片的 Bilibili 版 BV1Wey6z7E8p 已是來源 laoer-2026-11-27"
+  },
+  {
+   "id": "BV1Bt1PzzELv",
+   "published": "2026-11-28",
+   "decided": "2026-12-02 11:11",
+   "creator": "长夜HanaZono",
+   "title": "公测开荒攻略：8个高频问题解答第二期",
+   "reason": "新手開荒流程、資源規劃與問答：社群攻略沒有開荒流程的頁面，待決定是否收",
+   "held": true
+  },
+  {
+   "id": "BV1Zg1TzmEzt",
+   "published": "2026-11-28",
+   "decided": "2026-12-02 11:11",
+   "creator": "黑礼服え",
+   "title": "恒光之蛋自选推荐，20~50级新手开荒攻略②",
+   "reason": "新手開荒流程、資源規劃與問答：社群攻略沒有開荒流程的頁面，待決定是否收",
+   "held": true
+  },
+  {
+   "id": "BV1a418zKE1m",
+   "published": "2026-11-28",
+   "decided": "2026-12-02 11:11",
+   "creator": "南柯星梦stardream",
+   "title": "友商叫小厂都是谦称",
+   "reason": "不是攻略：心得、評論或雜談"
+  },
+  {
+   "id": "BV1aK1MzgErw",
+   "published": "2026-11-28",
+   "decided": "2026-12-02 11:11",
+   "creator": "Spzy暖光",
+   "title": "前期开荒避坑指南",
+   "reason": "新手開荒流程、資源規劃與問答：社群攻略沒有開荒流程的頁面，待決定是否收",
+   "held": true
+  },
+  {
+   "id": "BV1aZ1AzFEi7",
+   "published": "2026-11-28",
+   "decided": "2026-12-02 11:11",
+   "creator": "非酋大大丶",
+   "title": "蓝色星原公测地图奇波全收集",
+   "reason": "不是玩法攻略：地圖收集、跟跑路線"
+  },
+  {
+   "id": "BV1eP1gzJEHz",
+   "published": "2026-11-28",
+   "decided": "2026-12-02 11:11",
+   "creator": "月见黑black",
+   "title": "萌新中后期规划必看的保姆级攻略",
+   "reason": "新手開荒流程、資源規劃與問答：社群攻略沒有開荒流程的頁面，待決定是否收",
+   "held": true
+  },
+  {
+   "id": "BV1sE1KzWEYe",
+   "published": "2026-11-28",
+   "decided": "2026-12-02 11:11",
+   "creator": "忍也酱",
+   "title": "公测首周必看",
+   "reason": "公測首週的資源與商店建議（有時限的內容）"
+  },
+  {
+   "id": "BV13k1LzfEwq",
+   "published": "2026-11-29",
+   "decided": "2026-12-02 11:11",
+   "creator": "打游戏的老二",
+   "title": "【蓝色星原】家园系统详细攻略",
+   "reason": "已收來源的另一份上傳：同一部影片的 YouTube 版 DEt7rLYrUHc 已是來源 laoer-2026-11-29-home"
+  },
+  {
+   "id": "BV19p1uz7EZS",
+   "published": "2026-11-29",
+   "decided": "2026-12-02 11:11",
+   "creator": "春风满马",
+   "title": "角色奇波难养成？全材料全资源全系统讲解",
+   "reason": "角色與奇波的養成材料與資源整理：社群攻略沒有養成資源的頁面，待決定是否收",
+   "held": true
+  },
+  {
+   "id": "BV1G61LzcEQk",
+   "published": "2026-11-29",
+   "decided": "2026-12-02 11:11",
+   "creator": "忍也酱",
+   "title": "公测版本恒光之蛋自选攻略",
+   "reason": "奇波的抓取、選蛋與養成攻略：社群攻略沒有奇波的頁面，待決定是否收、收在哪一頁",
+   "held": true
+  },
+  {
+   "id": "BV1GX1yzyEV1",
+   "published": "2026-11-29",
+   "decided": "2026-12-02 11:11",
+   "creator": "渴望力量的胖ci君",
+   "title": "蓝原恒光蛋推荐一图流",
+   "reason": "奇波的抓取、選蛋與養成攻略：社群攻略沒有奇波的頁面，待決定是否收、收在哪一頁",
+   "held": true
+  },
+  {
+   "id": "BV1PD1Vz1EnA",
+   "published": "2026-11-29",
+   "decided": "2026-12-02 11:11",
+   "creator": "永办",
+   "title": "必得炫彩/异色毕业宠物方法",
+   "reason": "奇波的抓取、選蛋與養成攻略：社群攻略沒有奇波的頁面，待決定是否收、收在哪一頁",
+   "held": true
+  },
+  {
+   "id": "BV1Ym1MzGEHt",
+   "published": "2026-11-29",
+   "decided": "2026-12-02 11:11",
+   "creator": "南条鸡腿子",
+   "title": "限购道具还有2天",
+   "reason": "商店限購道具的購買建議，以期限為主（有時限的內容）"
+  },
+  {
+   "id": "BV1nb1MzsEoc",
+   "published": "2026-11-29",
+   "decided": "2026-12-02 11:11",
+   "creator": "雷云cong",
+   "title": "公测奇波养成最全攻略",
+   "reason": "奇波的抓取、選蛋與養成攻略：社群攻略沒有奇波的頁面，待決定是否收、收在哪一頁",
+   "held": true
+  },
+  {
+   "id": "BV1tj1gz3EUY",
+   "published": "2026-11-29",
+   "decided": "2026-12-02 11:11",
+   "creator": "午觉已到",
+   "title": "奇波之王盘点",
+   "reason": "奇波的抓取、選蛋與養成攻略：社群攻略沒有奇波的頁面，待決定是否收、收在哪一頁",
+   "held": true
+  },
+  {
+   "id": "BV1w81yzhE1r",
+   "published": "2026-11-29",
+   "decided": "2026-12-02 11:11",
+   "creator": "月见黑black",
+   "title": "保姆级奇波系统攻略",
+   "reason": "奇波的抓取、選蛋與養成攻略：社群攻略沒有奇波的頁面，待決定是否收、收在哪一頁",
+   "held": true
+  },
+  {
+   "id": "BV1xJ1gzuEZt",
+   "published": "2026-11-29",
+   "decided": "2026-12-02 11:11",
+   "creator": "虾头的灰帝",
+   "title": "锐评蓝色星原审美",
+   "reason": "不是攻略：心得、評論或雜談"
+  },
+  {
+   "id": "BV1xa15z2EJJ",
+   "published": "2026-11-29",
+   "decided": "2026-12-02 11:11",
+   "creator": "芦毛灰姑娘_",
+   "title": "我爱说实话！蓝色星原真的挺好玩的",
+   "reason": "不是攻略：心得、評論或雜談"
+  },
+  {
+   "id": "BV12t12zzET5",
+   "published": "2026-11-30",
+   "decided": "2026-12-02 11:11",
+   "creator": "小问号Official",
+   "title": "0-50级毕业纯干货攻略分享",
+   "reason": "新手開荒流程、資源規劃與問答：社群攻略沒有開荒流程的頁面，待決定是否收",
+   "held": true
+  },
+  {
+   "id": "BV1MV1QzsE3C",
+   "published": "2026-11-30",
+   "decided": "2026-12-02 11:11",
+   "creator": "羽落丶秋",
+   "title": "游戏掉帧卡优化解决方法汇总①",
+   "reason": "不是玩法攻略：電腦效能設定"
+  },
+  {
+   "id": "BV1ch19zDEWe",
+   "published": "2026-11-30",
+   "decided": "2026-12-02 11:11",
+   "creator": "道樂宴Channel",
+   "title": "这种后出的新手攻略最硬了",
+   "reason": "新手開荒流程、資源規劃與問答：社群攻略沒有開荒流程的頁面，待決定是否收",
+   "held": true
+  },
+  {
+   "id": "BV1qM1UzcE25",
+   "published": "2026-11-30",
+   "decided": "2026-12-02 11:11",
+   "creator": "漆黑ら",
+   "title": "50级装备掉落",
+   "reason": "裝備掉落是遊戲資料，不是玩家的玩法建議；是 systems/gear 的線索"
+  }
+ ]
 }

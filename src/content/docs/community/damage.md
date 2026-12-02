@@ -1,9 +1,9 @@
 ---
 title: "傷害計算"
 description: "《藍色星原：旅謠》公測 1.0 的玩家傷害計算：瀧瀧瀧ii、叫我棉被為 3 名主力的隊伍算出的總傷害、DPS 與靈子差距。"
-appliesTo: "公測 1.0；2 部 Bilibili 影片（2026-11-27 發布，2026-11-27、2026-11-28 讀取）"
-caveat: "DPS 只在同一來源的條件內可比：瀧瀧瀧ii算的是畢業練度的熱啟動傷害，敵人為 Lv100 首領、防禦 1000，不含先天因子特性；叫我棉被算的是開荒期的塗山小玉，靈子以花之舞 1 階為 100%，滿階與 1 階並列。"
-lastVerified: 2026-11-28
+appliesTo: "公測 1.0；3 部 Bilibili 影片（2026-11-27 至 2026-11-29 發布，2026-11-27、2026-11-28、2026-12-02 讀取）"
+caveat: "DPS 只在同一來源的條件內可比：瀧瀧瀧ii算的是畢業練度的熱啟動傷害，敵人為 Lv100 首領、防禦 1000，不含先天因子特性；叫我棉被算的是開荒期的塗山小玉，靈子以花之舞 1 階為 100%，滿階與 1 階並列；瀧瀧瀧ii算的是畢業練度的末音合軸，末音 0 定弦帶廚房的秘密 1 階、輔助 6 定弦，含奇波先天因子增益。"
+lastVerified: 2026-12-02
 aliases:
   - "伤害计算"
   - "配隊傷害"
@@ -16,6 +16,8 @@ sources:
     url: https://www.bilibili.com/video/BV1KH1HzqECe/
   - title: "【蓝色星原】涂山小玉攻略！开荒T0大C 兼顾对单&对群 细节养成作业+进阶技巧（Bilibili，叫我棉被，2026-11-27）"
     url: https://www.bilibili.com/video/BV1VQ1WzRER9/
+  - title: "【蓝色星原】末音进阶合轴手法&最优毕业奇波、灵子、装备养成|附一图流（Bilibili，瀧瀧瀧ii，2026-11-29）"
+    url: https://www.bilibili.com/video/BV1gd1yzkEUy/
 ---
 
 ## 隊伍傷害
@@ -28,6 +30,7 @@ sources:
 | [塗山小玉](/characters/tushan-xiaoyu/)（[森彩靈蝶](/kibo/sencailingdie/)）、[楓糖](/characters/maple/)（[摩空球](/kibo/mokongqiu/)）、[米砂](/characters/metsa/)（[音霸蛙](/kibo/yinbawa/)） | 32.85 | 267.3萬 | 81,368 | 瀧瀧瀧ii |
 | [塗山小玉](/characters/tushan-xiaoyu/)、[莉莉](/characters/lily/)、[楓糖](/characters/maple/) | 約27 | 298萬 | 約10.9萬 | 瀧瀧瀧ii（含先天因子特性；不含時約 280 萬） |
 | [末音](/characters/morwyn-halkon/)（[電鋸螳](/kibo/dianjutang/)）、[米蒂](/characters/mitty/)（[霆羽獸](/kibo/tingyushou/)）、[星臨者](/characters/starborn/)（[音霸蛙](/kibo/yinbawa/)） | 23.67 | 198.6萬 | 83,896 | 瀧瀧瀧ii |
+| [末音](/characters/morwyn-halkon/)（[電鋸螳](/kibo/dianjutang/)）、[米蒂](/characters/mitty/)（[鐵鬃霸主](/kibo/tiezongbazhu/)）、[星臨者](/characters/starborn/)（[音霸蛙](/kibo/yinbawa/)） | 23.83 | 291.7萬 | 122,376 | [瀧瀧瀧ii](https://www.bilibili.com/video/BV1gd1yzkEUy/#reply321694689713) |
 | [忒拉拉](/characters/terara/)（[炎晶甲](/kibo/yanjingjia/)）、[寒悠悠](/characters/han-youyou/)（[摩空球](/kibo/mokongqiu/)）、[星臨者](/characters/starborn/)（[音霸蛙](/kibo/yinbawa/)） | 21.60 | 161.9萬 | 74,951 | 瀧瀧瀧ii |
 
 - [忒拉拉](/characters/terara/)：瀧瀧瀧ii寫明長線可把奇波換成[夢華九尾](/kibo/menghuajiuwei/)。
@@ -67,6 +70,18 @@ sources:
 | 廚房的秘密 | SSR | 1 | 100.0% | 83,896 |
 | 星晚的追憶 | SR | 5 | 92.0% | 77,210 |
 
+- [瀧瀧瀧ii](https://www.bilibili.com/video/BV1gd1yzkEUy/#reply321694689713)比較末音帶各靈子的傷害，以廚房的秘密 1 階為 100%。
+
+| 靈子 | 稀有度 | 階 | 傷害比（瀧瀧瀧ii） |
+| --- | --- | --- | --- |
+| 花之舞 | SSR | 5 | 113.3% |
+| 廚房的秘密 | SSR | 5 | 108.6% |
+| 花之舞 | SSR | 1 | 102.6% |
+| 猛攻對決 | SSR | 5 | 102.6% |
+| 廚房的秘密 | SSR | 1 | 100.0% |
+| 猛攻對決 | SSR | 1 | 95.8% |
+| 星晚的追憶 | SR | 5 | 88.4% |
+
 ## 忒拉拉的靈子
 
 - [瀧瀧瀧ii](https://www.bilibili.com/video/BV1KH1HzqECe/#reply321412649201)在[忒拉拉](/characters/terara/)、[寒悠悠](/characters/han-youyou/)、[星臨者](/characters/starborn/)的隊伍中比較主力的靈子，以狩獵姿態 5 階的隊伍傷害為 100%。
@@ -84,3 +99,4 @@ sources:
 | --- | --- |
 | [瀧瀧瀧ii](https://www.bilibili.com/video/BV1KH1HzqECe/) | 畢業練度的熱啟動爆發：角色 Lv100，五星角色 0+1，四星角色滿定弦並帶滿階四星靈子，星臨者 4 定弦，畢業金裝 4 件套；敵人為 Lv100 標準首領、防禦 1000、無屬性克制；滿能量、零印記起手；奇波技能增益按上限計，不含奇波自身的傷害、隨機因子與先天因子；公測安裝版 1.0.0.30 |
 | [叫我棉被](https://www.bilibili.com/video/BV1VQ1WzRER9/) | 塗山小玉一人的攻略：開荒期的操作、靈子、裝備、奇波與配隊；部分畫面取自第三次測試（影片簡介） |
+| [瀧瀧瀧ii](https://www.bilibili.com/video/BV1gd1yzkEUy/) | 末音一人的進階合軸與配裝，數據出自作者留言的一圖流：Lv100 畢業練度、兩金配置（末音 0 定弦帶廚房的秘密 1 階），米蒂與星臨者 6 定弦，畢業金裝 4 件套，含奇波先天因子增益；公測安裝版 1.0.0.30 |
