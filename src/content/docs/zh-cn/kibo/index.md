@@ -1,7 +1,7 @@
 ---
 title: "奇波列表"
 description: "《蓝色星原：旅谣》的 215 只奇波，分属火、水、风、雷、冰、木、地、光、暗九种属性。"
-appliesTo: "公测 1.0 的游戏资料：国服 PC 客户端 1.0.0.30（资源 3217420），奇波名称为台服客户端（资源 3221745）的原文，由星原档案室解出，2026-12-08 读取；星彩栏为 BWIKI 整理的公测前测试版资料（2026-11-22 读取）"
+appliesTo: "公测 1.0 的游戏资料：国服 PC 客户端 1.0.0.30（资源 3217420），奇波名称为台服客户端（资源 3221745）的原文，由星原档案室解出，2026-12-08 读取"
 caveat: "同一系列的幼年期与成熟期是不同的奇波，各有自己的技能与家园工作；「（特殊）」是剧情用的另一个版本。"
 lastVerified: 2026-12-08
 aliases:
@@ -11,8 +11,6 @@ aliases:
 sources:
   - title: "星原档案室：奇波（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）"
     url: https://promilia.wiki/zh-Hant/pet
-  - title: "BWIKI：奇波分类"
-    url: https://wiki.biligame.com/ap/Category%3A%E5%A5%87%E6%B3%A2
 ---
 
 ## 奇波
@@ -87,9 +85,9 @@ sources:
 | [风灵偶](/zh-cn/kibo/fenglingou/) | 风 | 成长期 | 辅助 | 元素 | — |
 | [风灵仔](/zh-cn/kibo/fenglingzai/) | 风 | 幼年期 | 辅助 | 元素 | — |
 | [风翼狮鹫](/zh-cn/kibo/fengyishijiu/) | 风、光 | 成熟期 | 输出 | 照料 | — |
-| [浮蝶](/zh-cn/kibo/fudie/) | 风、光 | 成长期 | 输出 | 手工、照料 | — |
+| [浮蝶](/zh-cn/kibo/fudie/) | 风、光 | 成长期 | 输出 | 手工、照料 | 有 |
 | [哈加](/zh-cn/kibo/hajia/) | 风 | 成熟期 | 输出 | 采矿 | 有 |
-| [幻蝶](/zh-cn/kibo/huandie/) | 风、光 | 成熟期 | 输出 | 手工、照料 | — |
+| [幻蝶](/zh-cn/kibo/huandie/) | 风、光 | 成熟期 | 输出 | 手工、照料 | 有 |
 | [库库](/zh-cn/kibo/kuku/) | 风、水 | 幼年期 | 输出 | 锻造 | 有 |
 | [库库尔](/zh-cn/kibo/kukuer/) | 风、水 | 成长期 | 输出 | 锻造 | 有 |
 | [库库尔克](/zh-cn/kibo/kukuerke/) | 风、水 | 成熟期 | 输出 | 锻造 | 有 |
@@ -100,8 +98,8 @@ sources:
 | [摩空球](/zh-cn/kibo/mokongqiu/) | 风 | 成熟期 | 辅助 | 照料 | — |
 | [绒绒云](/zh-cn/kibo/rongrongyun/) | 风、木 | 成熟期 | 恢复 | 耕作 | — |
 | [柔风鹰](/zh-cn/kibo/roufengying/) | 风 | 幼年期 | 击破 | 照料 | — |
-| [森彩灵蝶](/zh-cn/kibo/sencailingdie/) | 风、光 | 超限体 | 输出 | 锻造 | — |
-| [小浮蝶](/zh-cn/kibo/xiaofudie/) | 风、光 | 幼年期 | 输出 | 手工、照料 | — |
+| [森彩灵蝶](/zh-cn/kibo/sencailingdie/) | 风、光 | 超限体 | 输出 | 锻造 | 有 |
+| [小浮蝶](/zh-cn/kibo/xiaofudie/) | 风、光 | 幼年期 | 输出 | 手工、照料 | 有 |
 | [小狮鹫](/zh-cn/kibo/xiaoshijiu/) | 风、光 | 成长期 | 输出 | 照料 | — |
 | [小音浮](/zh-cn/kibo/xiaoyinfu/) | 风、雷 | 幼年期 | 辅助 | 手工 | — |
 | [旋风鹰](/zh-cn/kibo/xuanfengying/) | 风 | 成长期 | 击破 | 照料 | — |

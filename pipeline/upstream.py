@@ -16,9 +16,9 @@ Watched:
      notice that matches no known kind; activities, pre-download and other previews are notes.
   2. The text of every cited notice: a SHA-256 in the manifest.
   3. The BWIKI pages that the records were built from (`source.revid` in records/characters.json,
-     lingzi.json and kibo.json, the saddles of a Kibo included), and any other BWIKI page a page
+     lingzi.json and kibo.json), and any other BWIKI page a page
      cites by `oldid=` (元素), against their newest revision.
-  4. The members of the BWIKI categories 角色, 奇波, 灵子 and 鞍具: a member that no record or
+  4. The members of the BWIKI categories 角色, 奇波 and 灵子: a member that no record or
      manifest entry knows is a difference.
 
   5. The launch-build data of 星原檔案室 (promilia.wiki) that records/launch.json was built from:
@@ -64,9 +64,9 @@ BWIKI_RETRY = (20, 60, 180)
 BWIKI_TRIES = len(BWIKI_RETRY) + 1
 BWIKI_BATCH = 50
 OLDID = re.compile(r'https://wiki\.biligame\.com/ap/index\.php\?title=([^&\s]+)&oldid=(\d+)')
-# Category -> the record file whose entries carry `source: {title, revid}`. The 鞍具 pages give
-# the `saddles` of records/kibo.json, each with its own source.
-CATEGORIES = {'角色': 'characters', '奇波': 'kibo', '灵子': 'lingzi', '鞍具': None}
+# Category -> the record file whose entries carry `source: {title, revid}`. The saddles come from
+# the launch data (check 5) since 2026-12-08, so BWIKI's 鞍具 pages are not watched.
+CATEGORIES = {'角色': 'characters', '奇波': 'kibo', '灵子': 'lingzi'}
 
 # Kinds of a new notice, by title. The first that matches wins.
 KINDS = [
@@ -260,11 +260,8 @@ def records():
     """{category: {title: (revid, slug)}} from the records."""
     out = {cat: {} for cat in CATEGORIES}
     for cat, name in CATEGORIES.items():
-        if name:
-            for r in json.loads((ROOT / 'records' / f'{name}.json').read_text(encoding='utf-8')):
-                out[cat][r['source']['title']] = (r['source']['revid'], r.get('slug'))
-                for s in r.get('saddles') or []:
-                    out['鞍具'][s['source']['title']] = (s['source']['revid'], f'riding of {r.get("slug")}')
+        for r in json.loads((ROOT / 'records' / f'{name}.json').read_text(encoding='utf-8')):
+            out[cat][r['source']['title']] = (r['source']['revid'], r.get('slug'))
     return out
 
 
@@ -399,7 +396,7 @@ def main():
     # 5. The launch build (records/launch.json, pipeline/build_launch.py).
     launch = json.loads((ROOT / 'records' / 'launch.json').read_text(encoding='utf-8'))
     sys.path.insert(0, str(ROOT / 'pipeline'))
-    from build_launch import launch_signature
+    from launch_signature import launch_signature
     live = launch_signature(promilia_tw_manifest())
     old_sig = launch['signature']
     for k in sorted(set(old_sig) | set(live)):

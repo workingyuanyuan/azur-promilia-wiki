@@ -62,9 +62,9 @@ KIBO_LAUNCH_SOURCE = {'title': f"星原檔案室：奇波（國服公測 {LSRC['
 
 def launch_kibo(old):
     """The Kibo of the launch build (records/launch.json), in its order, each joined by id to its
-    record of records/kibo.json for what only BWIKI gives: 特徵, 系列, 星彩（異色）, 首次出現 and
-    the saddles (named as the Taiwan client names them). A Kibo absent from the launch build has
-    no page and no row. `old` is None for a Kibo only in the launch build."""
+    record of records/kibo.json for what only BWIKI gives: 特徵, 系列 and 首次出現. A Kibo is
+    rideable (`ride`) when the launch build has a saddle for it. A Kibo absent from the launch
+    build has no page and no row. `old` is None for a Kibo only in the launch build."""
     by_id = {k['id']: k for k in old}
     renamed = {}
     out = []
@@ -74,8 +74,8 @@ def launch_kibo(old):
             renamed[o['name_tw'].replace('（特殊）', '')] = L['name'].replace('（特殊）', '')
         out.append({'slug': slug, 'id': L['id'], 'name_tw': L['name'], 'name_cn': L['name_cn'],
                     'name_en': o and o.get('name_en'), **{f: L[f] for f in ('element', 'race', 'stage', 'tag', 'height', 'size', 'work', 'drops')},
-                    'trait': o['trait'] if o else [], 'line': o and o['line'], 'shiny': o and o['shiny'], 'build': o and o['build'],
-                    'saddles': [{**x, 'name_tw': LAUNCH_DATA['saddles'].get(x['name_tw'], x['name_tw'])} for x in (o['saddles'] if o else [])],
+                    'trait': o['trait'] if o else [], 'line': o and o['line'], 'shiny': L['shiny'], 'build': o and o['build'],
+                    'ride': L['mount'] if L['mount'] and L['mount']['saddle'] else None,
                     'old': o, 'L': L})
     for k in out:
         # BWIKI names a line after one of its Kibo: the Taiwan name of that Kibo stands in it.
@@ -271,11 +271,13 @@ def kibo_page(k, by_id):
         ['身高', k['height']], ['體型', k['size']], ['特徵', '、'.join(k['trait'])],
         ['家園工作', '、'.join(f'[{w}](/kibo/work/#{w})' for w in k['work'])], ['掉落素材', '、'.join(k['drops'])],
     ]
-    if o:  # fields only BWIKI gives; a Kibo only in the launch build leaves them out
-        facts += [['星彩（異色）', '有' if k['shiny'] else '無'], ['首次出現', BUILD.get(k['build'], k['build'])]]
+    facts.append(['星彩（異色）', '有' if k['shiny'] else '無'])
+    if o:  # a field only BWIKI gives; a Kibo only in the launch build leaves it out
+        facts.append(['首次出現', BUILD.get(k['build'], k['build'])])
     facts = [f for f in facts if f[1]]
-    if k['saddles']:
-        facts.insert(8, ['騎乘', '可騎乘，鞍具：' + '、'.join(f"[{x['name_tw']}](/kibo/riding/)" for x in k['saddles'])])
+    if k['ride']:
+        r = k['ride']
+        facts.insert(8, ['騎乘', f"可騎乘（{'、'.join(r['movement'])}），鞍具：[{r['saddle']['name']}](/kibo/riding/)"])
     rows = [[s['name'], s['kind'], game_text(s['text'])] for s in L['skills']]
     evo = []
     if L['evolves_from']:
@@ -298,8 +300,8 @@ def kibo_page(k, by_id):
         applies += '；台服客戶端未收錄的文字為國服原文轉為繁體字'
     sources = [launch_source('pet', k['id'], k['name_tw'])]
     if o:
-        bw = (['特徵'] if k['trait'] else []) + (['系列'] if evo and k['line'] else []) + ['星彩', '首次出現'] + (['鞍具'] if k['saddles'] else [])
-        applies += f"；{'、'.join(bw[:-1])}與{bw[-1]}為 BWIKI 整理的公測前測試版資料"
+        bw = (['特徵'] if k['trait'] else []) + (['系列'] if evo and k['line'] else []) + ['首次出現']
+        applies += f"；{'、'.join(bw[:-1]) + '與' if len(bw) > 1 else ''}{bw[-1]}為 BWIKI 整理的公測前測試版資料"
         sources.append(bwiki_source(o))
     aliases = [k['name_cn'], k.get('name_en')] + ([o['name_tw'], o['name_cn']] if o else [])
     head = front(k['name_tw'], desc, applies,
@@ -311,9 +313,9 @@ def kibo_page(k, by_id):
 def kibo_index(kibo):
     rows = [[kibo_link(k), k['element'], k['stage'], k['tag'], '、'.join(k['work']), '有' if k['shiny'] else ''] for k in kibo]
     head = front('奇波列表', f'《藍色星原：旅謠》的 {len(kibo)} 隻奇波，分屬火、水、風、雷、冰、木、地、光、暗九種屬性。',
-                 KIBO_LIST_APPLIES + '；星彩欄為 BWIKI 整理的公測前測試版資料（2026-11-22 讀取）',
+                 KIBO_LIST_APPLIES,
                  '同一系列的幼年期與成熟期是不同的奇波，各有自己的技能與家園工作；「（特殊）」是劇情用的另一個版本。',
-                 [KIBO_LAUNCH_SOURCE, {'title': 'BWIKI：奇波分類', 'url': BWIKI + quote('Category:奇波')}],
+                 [KIBO_LAUNCH_SOURCE],
                  aliases=['奇波一覽', '奇波图鉴', 'Kibo list'], verified=LSRC['read'])
     return head + '\n## 奇波\n\n' + table(['奇波', '屬性', '階段', '定位', '家園工作', '星彩'], rows)
 
@@ -337,18 +339,21 @@ def kibo_work(kibo):
 
 
 def kibo_riding(kibo):
-    ride = [k for k in kibo if k.get('saddles')]
+    ride = [k for k in kibo if k['ride']]
+    rarity = {k['ride']['saddle']['rarity'] for k in ride}
+    if rarity != {'5星'}:
+        sys.exit(f'saddle rarities {rarity}: the riding page says every saddle is 五星')
     head = front('騎乘查詢', f'《藍色星原：旅謠》有 {len(ride)} 隻奇波可以騎乘，每隻要用牠專用的鞍具。',
-                 f"鞍具：BWIKI 整理的遊戲資料（二測與三測加入的 {sum(len(k['saddles']) for k in ride)} 種），2026-11-22 與 2026-11-25 讀取；"
-                 f"奇波的屬性、體型、階段與奇波、鞍具的名稱：公測 1.0 的國服 PC 客戶端 {LSRC['client']}（資源 {LSRC['package']}）與台服客戶端（資源 {LSRC['tw_package']}），"
-                 f"由星原檔案室解出，{LSRC['read']} 讀取",
-                 '騎乘一隻奇波要先捕捉到牠，再做出牠專用的鞍具；鞍具只對應一隻奇波，進化前後也不通用。',
-                 [{'title': 'BWIKI：鞍具分類', 'url': BWIKI + quote('Category:鞍具')}, KIBO_LAUNCH_SOURCE],
-                 aliases=['奇波 騎乘', '坐騎', '坐骑', '鞍具', '哪些奇波可以騎'], verified='2026-11-25')
-    rows = [[kibo_link(k), k['element'], k['size'], k['stage'], '、'.join(f"{x['name_tw']}（{x['rarity'].replace('5星', '五星')}）" for x in k['saddles'])] for k in ride]
-    two = [k['name_tw'] for k in ride if len(k['saddles']) > 1]
-    lead = f"{'、'.join(two)}有兩種鞍具，其他奇波各一種。" if two else '每隻奇波各有一種鞍具。'
-    return head + '\n## 可騎乘的奇波\n\n' + lead + '\n\n' + table(['奇波', '屬性', '體型', '階段', '鞍具'], rows)
+                 f"公測 1.0 的遊戲資料：國服 PC 客戶端 {LSRC['client']}（資源 {LSRC['package']}），"
+                 f"奇波、鞍具與材料的名稱為台服客戶端（資源 {LSRC['tw_package']}）的原文，由星原檔案室解出，{LSRC['read']} 讀取",
+                 '一種鞍具只對應一隻奇波，進化前後也不通用。',
+                 [KIBO_LAUNCH_SOURCE, {'title': f"星原檔案室：物品（國服公測 {LSRC['client']}，資源 {LSRC['package']}；{LSRC['read']} 讀取）",
+                                       'url': 'https://promilia.wiki/zh-Hant/items'}],
+                 aliases=['奇波 騎乘', '坐騎', '坐骑', '鞍具', '哪些奇波可以騎', '飛行坐騎', '會飛的奇波'], verified=LSRC['read'])
+    rows = [[kibo_link(k), k['element'], k['size'], k['stage'], '、'.join(k['ride']['movement']), k['ride']['saddle']['name'],
+             '、'.join(f"{m['name']} ×{m['count']}" for m in k['ride']['saddle']['materials'])] for k in ride]
+    lead = '鞍具都是五星。'
+    return head + '\n## 可騎乘的奇波\n\n' + lead + '\n\n' + table(['奇波', '屬性', '體型', '階段', '移動方式', '鞍具', '製作材料'], rows)
 
 
 ELEMENT_SLUG = {'火': 'fire', '水': 'water', '風': 'wind', '雷': 'thunder', '冰': 'ice', '木': 'wood', '地': 'earth', '光': 'light', '暗': 'dark', '無': 'none'}
@@ -375,12 +380,12 @@ def kibo_elements(kibo):
 
 
 def kibo_element_page(e, ks):
-    head = front(f'{e}屬性奇波', f"《藍色星原：旅謠》的 {len(ks)} 隻{e}屬性奇波，其中 {sum(bool(k.get('saddles')) for k in ks)} 隻可以騎乘。",
-                 KIBO_LIST_APPLIES + '；騎乘欄為 BWIKI 整理的公測前測試版鞍具資料（2026-11-22 讀取）',
+    head = front(f'{e}屬性奇波', f"《藍色星原：旅謠》的 {len(ks)} 隻{e}屬性奇波，其中 {sum(bool(k['ride']) for k in ks)} 隻可以騎乘。",
+                 KIBO_LIST_APPLIES,
                  '部分奇波兼有兩種屬性；同一系列進化前後是不同的奇波，各有自己的技能與家園工作。',
-                 [KIBO_LAUNCH_SOURCE, {'title': 'BWIKI：鞍具分類', 'url': BWIKI + quote('Category:鞍具')}],
+                 [KIBO_LAUNCH_SOURCE],
                  aliases=[f'{e}屬性奇波', tw2s.convert(f'{e}屬性奇波'), f'{e}系奇波'], verified=LSRC['read'])
-    rows = [[kibo_link(k), k['element'], k['stage'], k['tag'], '、'.join(k['work']), '可' if k.get('saddles') else ''] for k in ks]
+    rows = [[kibo_link(k), k['element'], k['stage'], k['tag'], '、'.join(k['work']), '可' if k['ride'] else ''] for k in ks]
     return head + '\n' + f'## {e}屬性奇波\n\n' + table(['奇波', '屬性', '階段', '定位', '家園工作', '騎乘'], rows)
 
 

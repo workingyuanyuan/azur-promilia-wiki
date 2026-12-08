@@ -1,6 +1,6 @@
 # Following the sources of this site
 
-The pages of characters, Kibo, 靈子 and gear rest on the launch-build data of 星原檔案室 (`records/launch.json`, 2026-12-08), with BWIKI's pages of each character, Kibo, 靈子 and saddle for what it lacks (voice actors, roles, saddles); the notices of the Taiwan official site, and a few news articles and Bahamut posts. `pnpm upstream` compares the sources with what the pages were written from.
+The pages of characters, Kibo, 靈子 and gear rest on the launch-build data of 星原檔案室 (`records/launch.json`, 2026-12-08), with BWIKI's pages of each character, Kibo and 靈子 for what it lacks (voice actors, roles, a Kibo's 特徵 and 系列); the notices of the Taiwan official site, and a few news articles and Bahamut posts. `pnpm upstream` compares the sources with what the pages were written from.
 
 ```
 pnpm upstream            # report. Exit 0: no difference. 1: differences. 2: the check could not be made
@@ -15,10 +15,10 @@ It changes no page and needs no token or package: Python's standard library and 
 | --- | --- | --- |
 | The notice list of the Taiwan official site: every page of the announcement API that `azurpromilia.jimi-global.com/home/news` calls (`api-grp-rgn1.jimi-global.com/announce/web/announcement/pagelatestlist`, signed as the site's script signs it: `sign` = MD5 of the milliseconds in `timestamp` followed by the sorted query). The reading must give as many notices as the list states | The notices known: those the pages cite (links to `azurpromilia.jimi-global.com/home/news/detail/<id>`) and those read at the last `--write`, with title and date | The pages and `manifest.json` (`notices`) |
 | The text of every cited notice (`getdetail?id=<id>`, then the HTML it names, tags removed) | A SHA-256 from the last `--write` | `manifest.json` (`cited`) |
-| The newest revision of each BWIKI page a record was built from: characters, Kibo, 靈子 and saddles | `source.revid` in `records/characters.json`, `kibo.json` (and in each of its `saddles`) and `lingzi.json`; the character and Kibo pages cite the same revision (`oldid=`) | The records and the pages |
+| The newest revision of each BWIKI page a record was built from: characters, Kibo and 靈子 | `source.revid` in `records/characters.json`, `kibo.json` and `lingzi.json`; the character and Kibo pages cite the same revision (`oldid=`) | The records and the pages |
 | The newest revision of any other BWIKI page that a page cites by `oldid=` (元素, for `systems/elements`) | The `oldid` the pages cite | The pages |
 | The launch-build data of 星原檔案室 (`promilia.wiki`): the fingerprints its Taiwan-text manifest publishes of the mainland files and Taiwan tables it was built from, and the two package numbers (one request) | `signature` in `records/launch.json` | `records/launch.json` |
-| The members of the BWIKI categories 角色, 奇波, 灵子 and 鞍具 | The records' titles and the members read at the last `--write` | The records and `manifest.json` (`entries`) |
+| The members of the BWIKI categories 角色, 奇波 and 灵子 (since 2026-12-08 the saddles come from the launch data, and 鞍具 is not watched) | The records' titles and the members read at the last `--write` | The records and `manifest.json` (`entries`) |
 
 The first manifest (2026-11-25) holds what the pages were built from on 2026-11-22: the category members fetched into `cache/bwiki/`, and the one notice the pages cite, checked against the home page. 14 saddle pages were listed in Category 鞍具 then and never fetched; they were fetched and the riding page rebuilt with them on 2026-11-25 (43 rideable Kibo). After that `--write`, the five notices no page used yet (two banners, three to classify) were taken out of `notices` again, so that they stay reported until a page rests on them. The two banners went into `systems/gacha` the same day; on 2026-11-26 the rewards notice went into `systems/gacha`, the FAQ into the home page (platforms, requirements), and 公平營運 (account rules) became a note; it is cited by `systems/servers` since the same day. The five rate notices of launch day (始源, 恆常, 恆序, 弦定, 羈點) are cited by `systems/gacha`; the launch notice (正式開啟) is a note. The manifest must exist: without it the check stops, because a new one would take the present sources as what the pages were written from.
 
@@ -39,7 +39,7 @@ One line for each difference, then the notes, then a count. A line reads `kind: 
 | `not in the manifest` | A cited notice has no fingerprint yet | Check that the pages it names agree with it, then `--write` |
 | `bwiki page changed` | A BWIKI page has a newer revision than the one its record (or, for `page/…`, the page) was built from; the line links the diff | Read the diff. For `page/…`: update the hand-written page and its `oldid`. Otherwise, a change to a fact the page shows: `fetch_bwiki.py` again (delete the page's entry from `cache/bwiki/<category>.json` first, as the fetch keeps cached pages), then `build_records.py`, `build_pages.py` and `to-zh-cn.py`. Edits that change no fact (layout, typos): rebuild anyway, so the record cites the newest revision |
 | `bwiki page gone` / `bwiki entry left the category` | The page a record was built from is gone or renamed, or left its category | Find the new title (BWIKI moves pages on renames); update the record's source |
-| `new bwiki entry` | A member of a category that no record knows: a new character, Kibo, 靈子 or saddle | Delete `cache/bwiki/<category>.titles.json` (the fetch keeps the member list it read first), fetch, and build its record and page; a character dated after the current version stays out (as 洛卿 did) and `--write` records it as known |
+| `new bwiki entry` | A member of a category that no record knows: a new character, Kibo or 靈子 | Delete `cache/bwiki/<category>.titles.json` (the fetch keeps the member list it read first), fetch, and build its record and page; a character dated after the current version stays out (as 洛卿 did) and `--write` records it as known |
 | `launch data changed` | 星原檔案室 rebuilt a file the launch pages rest on (`promilia/cn/…`, `promilia/tw/…`), or moved to another package (`cn_package`, `tw_package`: a hotfix or version) | `fetch_promilia.py --refresh`, `build_launch.py` (it stops on a shape it does not know: read the files and extend it), `build_pages.py`, `to-zh-cn.py`; read the diff of the generated pages. A new package also moves the build named in `appliesTo` |
 | `note: new notice` | An activity, pre-download, preview or other notice no page rests on | Nothing is due; `--write` records it as known |
 | `note: notice changed` | A known notice that no page cites has a new title or date | Nothing is due |
@@ -50,7 +50,7 @@ One line for each difference, then the notes, then a count. A line reads `kind: 
 
 ## After launch (2026-11-26)
 
-Every page was written from test builds. After launch, BWIKI moves to launch data and nearly every page will be reported changed. Take them by category: the characters first, then the saddles and riding, then the Kibo, then 靈子. For each, refetch, rebuild the records and pages, read the diff of the generated pages, and set `appliesTo` to the launch build where the facts now rest on it. Names from the launch build replace the converted Traditional names (`name_tw_source: "converted"`).
+Every page was written from test builds. After launch, BWIKI moves to launch data and nearly every page will be reported changed. Take them by category: the characters first, then the Kibo, then 靈子. For each, refetch, rebuild the records and pages, read the diff of the generated pages, and set `appliesTo` to the launch build where the facts now rest on it. Names from the launch build replace the converted Traditional names (`name_tw_source: "converted"`).
 
 ## After updating
 
@@ -58,7 +58,7 @@ Every page was written from test builds. After launch, BWIKI moves to launch dat
 2. `pnpm upstream --write`, then `pnpm upstream` until no line is left, then `pnpm verify`.
 3. What goes live by itself is named in `../WATCH.md`: a diff that touches only `upstream/manifest.json`, or that only replaces a cited notice URL that answers 404 with one on the same host that answers 200. Everything else waits for the owner's Merge.
 
-`--write` records every notice read as known, every cited notice as it is now, and every category member as now. Run it after the pages agree with them, not before: a banner notice or a new saddle recorded as seen is no longer reported. It cannot hide a changed character, Kibo, 靈子 or saddle page: those revisions are read from the records.
+`--write` records every notice read as known, every cited notice as it is now, and every category member as now. Run it after the pages agree with them, not before: a banner notice or a new category member recorded as seen is no longer reported. It cannot hide a changed character, Kibo or 靈子 page: those revisions are read from the records.
 
 `lastVerified` moves only for a page that was read against its sources again. A run without a difference moves nothing.
 

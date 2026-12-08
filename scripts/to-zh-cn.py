@@ -78,7 +78,11 @@ if os.path.exists(launch):
             GAME[one_line(s['text'])] = one_line(s['text_cn'])
             if cc.convert(s['name']) != s['name_cn']:
                 GAME[s['name']] = s['name_cn']
-        for a, b in zip(k['drops'], k['drops_cn']):
+        pairs = list(zip(k['drops'], k['drops_cn']))
+        sd = k.get('mount') and k['mount']['saddle']
+        if sd:
+            pairs += [(sd['name'], sd['name_cn'])] + [(m['name'], m['name_cn']) for m in sd['materials']]
+        for a, b in pairs:
             if cc.convert(a) != b:
                 GAME[a] = b
     gear = data.get('gear', {})

@@ -1,7 +1,7 @@
 ---
 title: "火属性奇波"
-description: "《蓝色星原：旅谣》的 46 只火属性奇波，其中 8 只可以骑乘。"
-appliesTo: "公测 1.0 的游戏资料：国服 PC 客户端 1.0.0.30（资源 3217420），奇波名称为台服客户端（资源 3221745）的原文，由星原档案室解出，2026-12-08 读取；骑乘栏为 BWIKI 整理的公测前测试版鞍具资料（2026-11-22 读取）"
+description: "《蓝色星原：旅谣》的 46 只火属性奇波，其中 9 只可以骑乘。"
+appliesTo: "公测 1.0 的游戏资料：国服 PC 客户端 1.0.0.30（资源 3217420），奇波名称为台服客户端（资源 3221745）的原文，由星原档案室解出，2026-12-08 读取"
 caveat: "部分奇波兼有两种属性；同一系列进化前后是不同的奇波，各有自己的技能与家园工作。"
 lastVerified: 2026-12-08
 aliases:
@@ -10,8 +10,6 @@ aliases:
 sources:
   - title: "星原档案室：奇波（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）"
     url: https://promilia.wiki/zh-Hant/pet
-  - title: "BWIKI：鞍具分类"
-    url: https://wiki.biligame.com/ap/Category%3A%E9%9E%8D%E5%85%B7
 ---
 
 ## 火属性奇波
@@ -29,7 +27,7 @@ sources:
 | [火灵偶](/zh-cn/kibo/huolingou/) | 火 | 成长期 | 辅助 | 元素、燃火 | — |
 | [火灵仔](/zh-cn/kibo/huolingzai/) | 火 | 幼年期 | 辅助 | 元素、燃火 | — |
 | [火岩灵](/zh-cn/kibo/huoyanling/) | 火 | 幼年期 | 辅助 | 燃火、元素 | — |
-| [火岩卫](/zh-cn/kibo/huoyanwei/) | 火 | 成熟期 | 辅助 | 燃火、元素 | — |
+| [火岩卫](/zh-cn/kibo/huoyanwei/) | 火 | 成熟期 | 辅助 | 燃火、元素 | 可 |
 | [椒鸡](/zh-cn/kibo/jiaoji/) | 火 | 幼年期 | 辅助 | 耕作、燃火 | — |
 | [辣鸡](/zh-cn/kibo/laji/) | 火 | 成熟期 | 辅助 | 耕作、燃火 | — |
 | [燎焰炽龙](/zh-cn/kibo/liaoyanchilong/) | 火 | 成熟期 | 输出 | 锻造、采矿 | 可 |

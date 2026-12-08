@@ -43,8 +43,8 @@ def main():
     manifest = get('manifest.json.gz')
     for m in ('hero', 'pet', 'soulessence', 'equipment', 'items'):
         cat = get(f'catalogs/{m}.json.gz')
-        if m != 'items':  # items: the catalog is enough
-            for it in cat['items']:
+        for it in cat['items']:  # items: only the saddles' details (their recipes)
+            if m != 'items' or it['category'] == '奇波鞍具':
                 get(it['detailUrl'].removeprefix('/content/v2/'))
     tw = get('i18n/zh-Hant/manifest.json.gz')
     for m, c in tw['catalogs'].items():

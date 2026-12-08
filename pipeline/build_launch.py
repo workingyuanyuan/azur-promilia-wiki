@@ -35,11 +35,20 @@ from pathlib import Path
 
 from opencc import OpenCC
 
-# The slug rule of the records (pipeline/build_records.py); `-I` leaves this folder off sys.path.
+# The slug rule of the records (pipeline/build_records.py) and the fingerprints
+# (pipeline/launch_signature.py); `-I` leaves this folder off sys.path.
 import importlib.util
-_spec = importlib.util.spec_from_file_location('build_records', Path(__file__).with_name('build_records.py'))
-build_records = importlib.util.module_from_spec(_spec)
-_spec.loader.exec_module(build_records)
+
+
+def _sibling(name):
+    spec = importlib.util.spec_from_file_location(name, Path(__file__).with_name(f'{name}.py'))
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+build_records = _sibling('build_records')
+launch_signature = _sibling('launch_signature').launch_signature
 
 ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / 'cache' / 'promilia'
@@ -203,6 +212,25 @@ def kibo():
             sys.exit(f'{where}: item {cn} has Taiwan names {sorted(names)}')
         return next(iter(names))
 
+    # Saddles (item category 奇波鞍具): a saddle's id is the id of the Kibo it is for, and its
+    # text names that Kibo. Materials come from its recipe; a saddle with none has no materials.
+    saddle = {}
+    for it in load(CACHE / 'catalogs' / 'items.json')['items']:
+        if it['category'] != '奇波鞍具':
+            continue
+        sd = load(CACHE / 'details' / 'items' / f"{it['id']}.json")
+        where = f"saddle {it['id']} {it['title']}"
+        recipes = {json.dumps([(x['name'], x['quantity']) for x in r['required']], ensure_ascii=False)
+                   for r in sd.get('productRecipes', [])}
+        if len(recipes) > 1 or any(r['choices'] or r['quantity'] != 1 for r in sd.get('productRecipes', [])):
+            sys.exit(f'{where}: recipes {sorted(recipes)}')
+        mats = json.loads(next(iter(recipes))) if recipes else []
+        rarity = {x['label']: x['value'] for x in sd['attributes']}.get('稀有度')
+        if rarity != it['subtitle']:
+            sys.exit(f'{where}: rarity {rarity} and {it["subtitle"]}')
+        saddle[it['id']] = {'name': item_name(it['title'], where), 'name_cn': it['title'], 'rarity': rarity,
+                            'materials': [{'name': item_name(n, where), 'name_cn': n, 'count': q} for n, q in mats]}
+
     rows = []
     for c in cat:
         i = c['id']
@@ -262,6 +290,16 @@ def kibo():
         if len(up) > 1 or len(down) > 1:
             sys.exit(f'{where}: branching evolution')
         drops = [item_name(x, where) for x in a['掉落素材'].split('、') if x]
+        # 异色: the attribute is there only for a Kibo with a colour variant ('1' or '1,2,3').
+        if a.get('异色', '1') not in ('1', '1,2,3'):
+            sys.exit(f"{where}: 异色 {a['异色']}")
+        m = d['petEcology'].get('mount')
+        if m and not re.fullmatch(r'(支持(陆行|飞行|游泳)(/(陆行|飞行|游泳))*|滑翔伞)', m['movement']):
+            sys.exit(f"{where}: movement {m['movement']}")
+        if i in saddle and not m:
+            sys.exit(f'{where}: a saddle and no riding data')
+        mount = m and {'movement': [s2tw.convert(x) for x in m['movement'].removeprefix('支持').split('/')],
+                       'saddle': saddle.pop(i, None)}
         o = old.get(i)
         if o:
             slug = o['slug']
@@ -272,6 +310,7 @@ def kibo():
                      'stage': s2tw.convert(a['阶段']), 'tag': s2tw.convert(a['标签']), 'height': a['身高'],
                      'size': s2tw.convert(a['体型']), 'work': [s2tw.convert(w) for w in work], 'drops': drops,
                      'drops_cn': [x for x in a['掉落素材'].split('、') if x],
+                     'shiny': '异色' in a, 'mount': mount,
                      'skills': skills, 'traits': traits,
                      'evolves_from': {'id': up[0]['from'], 'level': up[0]['requiredLevel']} if up else None,
                      'evolves_to': {'id': down[0]['to'], 'level': down[0]['requiredLevel']} if down else None})
@@ -289,6 +328,8 @@ def kibo():
         copies[0]['name_cn'] += '（特殊）'
         if not copies[0]['slug'].endswith('-special'):
             sys.exit(f'{name}: the story copy {copies[0]["id"]} has slug {copies[0]["slug"]}')
+    if saddle:
+        sys.exit(f'saddles for no Kibo of the catalog: {sorted(saddle)}')
     slugs = [r['slug'] for r in rows]
     if len(set(slugs)) != len(slugs) or len({r['name'] for r in rows}) != len(rows):
         sys.exit('Kibo slugs or names are not unique')
@@ -301,22 +342,6 @@ def kibo():
     rows.sort(key=lambda r: (order.get(r['element'].split('、')[0], 99), r['slug']))
     return {r.pop('slug'): r for r in rows}
 
-
-
-def saddles():
-    """Saddle names: the mainland name converted (as records/kibo.json writes the saddles that
-    BWIKI lists) -> the Taiwan client's name, for the saddle items (category 奇波鞍具)."""
-    tw_items = load(TW / 'catalogs' / 'items.json')['items']
-    out = {}
-    for it in load(CACHE / 'catalogs' / 'items.json')['items']:
-        if it['category'] != '奇波鞍具':
-            continue
-        f = tw_items.get(it['id'], {}).get('title', {})
-        name = f['value'] if f.get('status') == 'official' else s2tw.convert(it['title'])
-        if out.get(s2tw.convert(it['title']), name) != name:
-            sys.exit(f"saddle {it['title']}: two Taiwan names")
-        out[s2tw.convert(it['title'])] = name
-    return out
 
 
 def gear():
@@ -360,16 +385,6 @@ def gear():
             'quality': [{'name': s2tw.convert(nm), 'multiplier': m} for nm, m in quality]}
 
 
-def launch_signature(tw_manifest):
-    """{name: fingerprint} from promilia's Taiwan-text manifest: the mainland files it was built
-    from (cnFilesSha256), the Taiwan client's tables, and the two package numbers."""
-    sig, tgt = tw_manifest['sourceSignature'], tw_manifest['targetSource']
-    out = {'cn_package': sig['cnPackageVersion'], 'tw_package': tgt['packageVersion']}
-    out.update({f'cn/{k}': v for k, v in sig['cnFilesSha256'].items()})
-    out.update({f'tw/{k}': v for k, v in {**tgt.get('configTableHashes', {}), **tgt.get('langTableHashes', {})}.items()})
-    return out
-
-
 def main():
     m = load(CACHE / 'manifest.json')['source']
     tw = load(TW / 'manifest.json')['targetSource']
@@ -384,7 +399,6 @@ def main():
         'characters': characters(),
         'lingzi': lingzi(),
         'kibo': kibo(),
-        'saddles': saddles(),
         'gear': gear(),
     }
     (RECORDS / 'launch.json').write_text(json.dumps(out, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')

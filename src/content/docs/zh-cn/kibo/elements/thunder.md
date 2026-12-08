@@ -1,7 +1,7 @@
 ---
 title: "雷属性奇波"
-description: "《蓝色星原：旅谣》的 30 只雷属性奇波，其中 7 只可以骑乘。"
-appliesTo: "公测 1.0 的游戏资料：国服 PC 客户端 1.0.0.30（资源 3217420），奇波名称为台服客户端（资源 3221745）的原文，由星原档案室解出，2026-12-08 读取；骑乘栏为 BWIKI 整理的公测前测试版鞍具资料（2026-11-22 读取）"
+description: "《蓝色星原：旅谣》的 30 只雷属性奇波，其中 8 只可以骑乘。"
+appliesTo: "公测 1.0 的游戏资料：国服 PC 客户端 1.0.0.30（资源 3217420），奇波名称为台服客户端（资源 3221745）的原文，由星原档案室解出，2026-12-08 读取"
 caveat: "部分奇波兼有两种属性；同一系列进化前后是不同的奇波，各有自己的技能与家园工作。"
 lastVerified: 2026-12-08
 aliases:
@@ -10,8 +10,6 @@ aliases:
 sources:
   - title: "星原档案室：奇波（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）"
     url: https://promilia.wiki/zh-Hant/pet
-  - title: "BWIKI：鞍具分类"
-    url: https://wiki.biligame.com/ap/Category%3A%E9%9E%8D%E5%85%B7
 ---
 
 ## 雷属性奇波
@@ -33,7 +31,7 @@ sources:
 | [拉加野猪](/zh-cn/kibo/lajiayezhu/) | 雷、地 | 成熟期 | 辅助 | 耕作 | 可 |
 | [雷咚咚](/zh-cn/kibo/leidongdong/) | 雷、地 | 幼年期 | 输出 | 伐木、采矿 | — |
 | [雷冠牦](/zh-cn/kibo/leiguanmao/) | 雷、地 | 超限体 | 输出 | 采矿、伐木 | 可 |
-| [雷雷云](/zh-cn/kibo/leileiyun/) | 雷 | 成熟期 | 辅助 | 浇水、元素 | — |
+| [雷雷云](/zh-cn/kibo/leileiyun/) | 雷 | 成熟期 | 辅助 | 浇水、元素 | 可 |
 | [雷灵苞](/zh-cn/kibo/leilingbao/) | 雷 | 幼年期 | 辅助 | 手工、元素 | — |
 | [雷灵朵](/zh-cn/kibo/leilingduo/) | 雷 | 成长期 | 辅助 | 手工、元素 | — |
 | [雷灵偶](/zh-cn/kibo/leilingou/) | 雷 | 成长期 | 输出 | 元素 | — |
