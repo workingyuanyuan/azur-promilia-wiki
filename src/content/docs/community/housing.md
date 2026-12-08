@@ -26,7 +26,7 @@ sources:
 | 類別 | 設施 | 建設先後（春風滿馬） | 圖上的建議 |
 | --- | --- | --- | --- |
 | 採集 | [林果園](/systems/housing/#採集設施) | T0 | — |
-| 採集 | [礦場](/systems/housing/#礦場) | T0 | — |
+| 採集 | [礦場](/systems/housing/#採集設施) | T0 | — |
 | 採集 | [元素祭壇](/systems/housing/#採集設施) | T0 | 關鍵養成素材 |
 | 採集 | [投食點](/systems/housing/#採集設施) | T1 | 偏後期 |
 | 採集 | [農場](/systems/housing/#農場) | T0 | — |

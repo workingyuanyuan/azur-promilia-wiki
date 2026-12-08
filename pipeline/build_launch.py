@@ -18,12 +18,17 @@ Only these fields are read, and the script stops when one of them is not what it
   靈子        attributes (稀有度, 职业, 属性), numeric.attributes (values at levels 1 and 100),
               skills[0].levels (one star, full stars); promilia marks only their pictures 三测.
   奇波        attributes (元素, 种族, 阶段, 标签, 身高, 体型, 家园工种 checked against
-              petEcology.labor, 掉落素材), petSkills.battle (level 1 of its one variant 当前原生配置;
-              特技 = 固定技能, 技能, 合击 = 合擊技能), petTraits, petAcquisition.evolution, the catalog's
+              petEcology.labor, 掉落素材 checked against petEcology.ranch), petEcology.labor (score
+              range), talentPools (home talents, mainland text: the Taiwan text has none),
+              ranch (pasture products), petSkills.battle (level 1 of its one variant 当前原生配置;
+              特技 = 固定技能, 技能, 合击 = 合擊技能), petTraits, petAcquisition.evolution (the line,
+              levels and items), the catalog's
               特殊 facet. Not read: the top-level `skills` (the third test's skills), petSkills.duel
               (the 奇波對決 card game), `relations` (dated 2302423, the third test). Joined to
               records/kibo.json by id: its slug is kept; a Kibo only in the launch data gets the slug
               rule of build_records.py (English name of records/kibo_en.json, else pinyin).
+  家園        the home catalog's gathering facilities (采集建筑, collection-*): their one plan's
+              products (dropType 1 = occasional).
 Unnamed entries (`被动技能N`) are internal copies of the talent and are left out.
 The Taiwan text and the mainland text of one string must carry the same numbers; a string where
 they differ stops the script, because the two languages of a page must state the same facts.
@@ -290,6 +295,40 @@ def kibo():
         if len(up) > 1 or len(down) > 1:
             sys.exit(f'{where}: branching evolution')
         drops = [item_name(x, where) for x in a['掉落素材'].split('、') if x]
+        # Home: the score range of each work (petEcology.labor, in the order of 家园工种), the
+        # talents an individual can carry (talentPools, three levels each, mainland text: the
+        # Taiwan text has none) and what it yields on the pasture (ranch, the items of 掉落素材).
+        eco = d['petEcology']
+        lab = {x['id']: x for x in eco['labor']}
+        labor = [{'work': s2tw.convert(x['name']), 'min': x['min'], 'max': x['max']} for x in eco['labor']]
+        talents = []
+        for tp in eco['talentPools']:
+            lv = tp['levels']
+            if tp['laborTypeId'] not in lab or [x['level'] for x in lv] != [1, 2, 3] or any(x['name'] != tp['name'] for x in lv):
+                sys.exit(f"{where}: talent {tp['groupId']} {tp['name']}")
+            talents.append({'work': s2tw.convert(lab[tp['laborTypeId']]['name']), 'name': s2tw.convert(tp['name']),
+                            'name_cn': tp['name'], 'levels': [s2tw.convert(x['description']) for x in lv],
+                            'levels_cn': [x['description'] for x in lv], 'status': 'converted'})
+        ranch = []
+        for x in eco['ranch']:
+            if x['probabilityPercent'] != 100 or x['min'] != x['max'] or x['intervalSeconds'] % 60:
+                sys.exit(f"{where}: ranch {x['name']} {x['probabilityPercent']}% {x['min']}-{x['max']} {x['intervalSeconds']} s")
+            ranch.append({'name': item_name(x['name'], where), 'name_cn': x['name'], 'count': x['min'],
+                          'minutes': x['intervalSeconds'] // 60})
+        if sorted(x['name_cn'] for x in ranch) != sorted(x for x in a['掉落素材'].split('、') if x):
+            sys.exit(f"{where}: ranch {[x['name_cn'] for x in ranch]} and 掉落素材 {a['掉落素材']}")
+
+        def step(st):
+            items = []
+            for x in st['materials']:
+                if x['kind'] != '3' or x['href'] != f"/items/{x['id']}":
+                    sys.exit(f"{where}: evolution item {x}")
+                items.append({'name': item_name(x['name'], where), 'name_cn': x['name'], 'count': x['quantity']})
+            return {'level': st['requiredLevel'], 'items': items}
+        # The whole line, first to last: the steps run from one node to the next.
+        chain = [n['id'] for n in evo['nodes']]
+        if sorted((x['from'], x['to']) for x in evo['steps']) != sorted(zip(chain, chain[1:])):
+            sys.exit(f'{where}: evolution steps out of the order of its nodes')
         # 异色: the attribute is there only for a Kibo with a colour variant ('1' or '1,2,3').
         if a.get('异色', '1') not in ('1', '1,2,3'):
             sys.exit(f"{where}: 异色 {a['异色']}")
@@ -312,8 +351,10 @@ def kibo():
                      'drops_cn': [x for x in a['掉落素材'].split('、') if x],
                      'shiny': '异色' in a, 'mount': mount,
                      'skills': skills, 'traits': traits,
-                     'evolves_from': {'id': up[0]['from'], 'level': up[0]['requiredLevel']} if up else None,
-                     'evolves_to': {'id': down[0]['to'], 'level': down[0]['requiredLevel']} if down else None})
+                     'labor': labor, 'talents': talents, 'ranch': ranch,
+                     'chain': chain if len(chain) > 1 else [],
+                     'evolves_from': {'id': up[0]['from'], **step(up[0])} if up else None,
+                     'evolves_to': {'id': down[0]['to'], **step(down[0])} if down else None})
     # Two Kibo of one name: the story copy (特殊) keeps the site's （特殊）; anything else stops.
     by_name = {}
     for r in rows:
@@ -338,10 +379,43 @@ def kibo():
         for e in (r['evolves_from'], r['evolves_to']):
             if e and e['id'] not in ids:
                 sys.exit(f"Kibo {r['id']}: evolution names {e['id']}, not in the catalog")
+        if any(x not in ids for x in r['chain']) or (r['chain'] and r['id'] not in r['chain']):
+            sys.exit(f"Kibo {r['id']}: evolution line {r['chain']}")
+        if [x['work'] for x in r['labor']] != r['work']:
+            sys.exit(f"Kibo {r['id']}: labor {[x['work'] for x in r['labor']]} and 家园工种 {r['work']}")
     order = {e: n for n, e in enumerate(build_records.ELEMENTS)}
     rows.sort(key=lambda r: (order.get(r['element'].split('、')[0], 99), r['slug']))
     return {r.pop('slug'): r for r in rows}
 
+
+
+def home():
+    """The home's gathering facilities (catalog home, category 采集建筑, ids collection-*), in the
+    catalog's order, each with its one plan's products. A product of dropType 1 is the one promilia
+    labels 周期稀有 (an occasional product). Names: the Taiwan client's item names through the item
+    id; a product outside the item catalog (料理 such as 紅果) is the mainland name converted."""
+    tw_items = load(TW / 'catalogs' / 'items.json')['items']
+    cn_items = {it['id']: it['title'] for it in load(CACHE / 'catalogs' / 'items.json')['items']}
+    out = []
+    for it in load(CACHE / 'catalogs' / 'home.json')['items']:
+        if it['category'] != '采集建筑' or not it['id'].startswith('collection-'):
+            continue
+        d = load(CACHE / 'details' / 'home' / f"{it['id']}.json")
+        plans = d['collectionPlans']['plans']
+        if len(plans) != 1:
+            sys.exit(f"home {it['id']}: {len(plans)} plans")
+        products = []
+        for x in plans[0]['products']:
+            if x['quantity'] != 1 or x['dropType'] not in (1, 2, 3):
+                sys.exit(f"home {it['id']}: product {x['name']} {x['quantity']} {x['dropType']}")
+            iid = x['href'].removeprefix('/items/') if x['href'].startswith('/items/') else None
+            if iid and cn_items.get(iid) != x['name']:
+                sys.exit(f"home {it['id']}: product {x['name']} is item {iid} {cn_items.get(iid)}")
+            f = tw_items.get(iid, {}).get('title') if iid else None
+            name = f['value'] if f and f.get('status') == 'official' else s2tw.convert(x['name'])
+            products.append({'name': name, 'name_cn': x['name'], 'rare': x['dropType'] == 1})
+        out.append({'id': it['id'], 'name': s2tw.convert(d['title']), 'name_cn': d['title'], 'products': products})
+    return {'gathering': out}
 
 
 def gear():
@@ -400,6 +474,7 @@ def main():
         'lingzi': lingzi(),
         'kibo': kibo(),
         'gear': gear(),
+        'home': home(),
     }
     (RECORDS / 'launch.json').write_text(json.dumps(out, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     conv = sum(s['status'] != 'official' for c in out['characters'].values() for s in c['skills'] + c['grades'])

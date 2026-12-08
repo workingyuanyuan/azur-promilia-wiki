@@ -26,7 +26,7 @@ sources:
 | 类别 | 设施 | 建设先后（春风满马） | 图上的建议 |
 | --- | --- | --- | --- |
 | 采集 | [林果园](/zh-cn/systems/housing/#采集设施) | T0 | — |
-| 采集 | [矿场](/zh-cn/systems/housing/#矿场) | T0 | — |
+| 采集 | [矿场](/zh-cn/systems/housing/#采集设施) | T0 | — |
 | 采集 | [元素祭坛](/zh-cn/systems/housing/#采集设施) | T0 | 关键养成素材 |
 | 采集 | [投食点](/zh-cn/systems/housing/#采集设施) | T1 | 偏后期 |
 | 采集 | [农场](/zh-cn/systems/housing/#农场) | T0 | — |

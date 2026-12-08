@@ -1,6 +1,6 @@
 # Following the sources of this site
 
-The pages of characters, Kibo, 靈子 and gear rest on the launch-build data of 星原檔案室 (`records/launch.json`, 2026-12-08), with BWIKI's pages of each character, Kibo and 靈子 for what it lacks (voice actors, roles, a Kibo's 特徵 and 系列); the notices of the Taiwan official site, and a few news articles and Bahamut posts. `pnpm upstream` compares the sources with what the pages were written from.
+The pages of characters, Kibo, 靈子 and gear rest on the launch-build data of 星原檔案室 (`records/launch.json`, 2026-12-08), with BWIKI's pages of each character, Kibo and 靈子 for what it lacks (voice actors, roles, a Kibo's 特徵); the notices of the Taiwan official site, and a few news articles and Bahamut posts. `pnpm upstream` compares the sources with what the pages were written from.
 
 ```
 pnpm upstream            # report. Exit 0: no difference. 1: differences. 2: the check could not be made

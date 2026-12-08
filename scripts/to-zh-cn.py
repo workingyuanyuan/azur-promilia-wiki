@@ -79,10 +79,19 @@ if os.path.exists(launch):
             if cc.convert(s['name']) != s['name_cn']:
                 GAME[s['name']] = s['name_cn']
         pairs = list(zip(k['drops'], k['drops_cn']))
+        for t in k.get('talents', []):
+            GAME[one_line(t['levels'][0])] = one_line(t['levels_cn'][0])
+            pairs.append((t['name'], t['name_cn']))
+        for e in (k.get('evolves_from'), k.get('evolves_to')):
+            pairs += [(x['name'], x['name_cn']) for x in (e or {}).get('items', [])]
         sd = k.get('mount') and k['mount']['saddle']
         if sd:
             pairs += [(sd['name'], sd['name_cn'])] + [(m['name'], m['name_cn']) for m in sd['materials']]
         for a, b in pairs:
+            if cc.convert(a) != b:
+                GAME[a] = b
+    for g in data.get('home', {}).get('gathering', []):
+        for a, b in [(g['name'], g['name_cn'])] + [(x['name'], x['name_cn']) for x in g['products']]:
             if cc.convert(a) != b:
                 GAME[a] = b
     gear = data.get('gear', {})

@@ -342,7 +342,7 @@ def housing_page(srcs, claims, facilities, kibo_name):
     # Advice in the order of the fact page: gathering, then processing, then the rest.
     order = ['採集設施', *[k for k, f in facilities.items() if f['group'] == '採集'],
              '加工設施', *[k for k, f in facilities.items() if f['group'] == '加工'], '大地圖的設施']
-    section = {'kuangchang': '礦場', 'muchang': '牧場', 'nongchang': '農場'}
+    section = {'muchang': '牧場', 'nongchang': '農場'}
 
     def kibos(c, when):
         return '、'.join(kibo_name(k) + ('及其進化型' if k in c.get('evolutions', []) else '') for k in c[when])

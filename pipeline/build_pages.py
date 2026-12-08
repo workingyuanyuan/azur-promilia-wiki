@@ -10,6 +10,7 @@ Usage: uv run --with opencc-python-reimplemented python3 -I pipeline/build_pages
 """
 
 import json
+import sys
 import urllib.parse
 import re
 from pathlib import Path
@@ -42,6 +43,7 @@ LAUNCH = json.loads((ROOT / 'records' / 'launch_changes.json').read_text(encodin
 # The launch build's data and game text (pipeline/build_launch.py, owner decision 2026-12-08).
 # Where an entry is here, its page rests on the launch build and the records above give way.
 LAUNCH_DATA = json.loads((ROOT / 'records' / 'launch.json').read_text(encoding='utf-8'))
+NUM = re.compile(r'\d+(?:\.\d+)?%?')
 LSRC = LAUNCH_DATA['source']
 LAUNCH_APPLIES = (f"公測 1.0 的遊戲資料：國服 PC 客戶端 {LSRC['client']}（資源 {LSRC['package']}），"
                   f"技能文字為台服客戶端（資源 {LSRC['tw_package']}）的原文，由星原檔案室解出，{LSRC['read']} 讀取")
@@ -62,26 +64,18 @@ KIBO_LAUNCH_SOURCE = {'title': f"星原檔案室：奇波（國服公測 {LSRC['
 
 def launch_kibo(old):
     """The Kibo of the launch build (records/launch.json), in its order, each joined by id to its
-    record of records/kibo.json for what only BWIKI gives: 特徵, 系列 and 首次出現. A Kibo is
+    record of records/kibo.json for what only BWIKI gives: 特徵 and 首次出現. A Kibo is
     rideable (`ride`) when the launch build has a saddle for it. A Kibo absent from the launch
     build has no page and no row. `old` is None for a Kibo only in the launch build."""
     by_id = {k['id']: k for k in old}
-    renamed = {}
     out = []
     for slug, L in LAUNCH_DATA['kibo'].items():
         o = by_id.get(L['id'])
-        if o and o['name_tw'] != L['name']:
-            renamed[o['name_tw'].replace('（特殊）', '')] = L['name'].replace('（特殊）', '')
         out.append({'slug': slug, 'id': L['id'], 'name_tw': L['name'], 'name_cn': L['name_cn'],
                     'name_en': o and o.get('name_en'), **{f: L[f] for f in ('element', 'race', 'stage', 'tag', 'height', 'size', 'work', 'drops')},
-                    'trait': o['trait'] if o else [], 'line': o and o['line'], 'shiny': L['shiny'], 'build': o and o['build'],
+                    'trait': o['trait'] if o else [], 'shiny': L['shiny'], 'build': o and o['build'],
                     'ride': L['mount'] if L['mount'] and L['mount']['saddle'] else None,
                     'old': o, 'L': L})
-    for k in out:
-        # BWIKI names a line after one of its Kibo: the Taiwan name of that Kibo stands in it.
-        for a, b in renamed.items():
-            if k['line'] and a in k['line']:
-                k['line'] = k['line'].replace(a, b)
     return out
 
 
@@ -260,6 +254,15 @@ def characters_index(chars, written):
 
 # ---------------------------------------------------------------- Kibo
 
+def talent_up(t):
+    """The values of a home talent at levels 2 and 3: '5%、10%'. Its three texts differ only there."""
+    a, b, c = (NUM.findall(x) for x in t['levels'])
+    diff = [(y, z) for x, y, z in zip(a, b, c) if not x == y == z]
+    if len(a) != len(b) or len(a) != len(c) or len(diff) != 1:
+        sys.exit(f"talent {t['name']}: levels differ in shape {t['levels']}")
+    return '、'.join(diff[0])
+
+
 def kibo_page(k, by_id):
     """One Kibo of the launch build (launch_kibo)."""
     L, o = k['L'], k['old']
@@ -269,7 +272,6 @@ def kibo_page(k, by_id):
     facts = [
         ['屬性', k['element']], ['種族', k['race']], ['成長階段', k['stage']], ['定位', k['tag']],
         ['身高', k['height']], ['體型', k['size']], ['特徵', '、'.join(k['trait'])],
-        ['家園工作', '、'.join(f'[{w}](/kibo/work/#{w})' for w in k['work'])], ['掉落素材', '、'.join(k['drops'])],
     ]
     facts.append(['星彩（異色）', '有' if k['shiny'] else '無'])
     if o:  # a field only BWIKI gives; a Kibo only in the launch build leaves it out
@@ -277,17 +279,21 @@ def kibo_page(k, by_id):
     facts = [f for f in facts if f[1]]
     if k['ride']:
         r = k['ride']
-        facts.insert(8, ['騎乘', f"可騎乘（{'、'.join(r['movement'])}），鞍具：[{r['saddle']['name']}](/kibo/riding/)"])
+        facts.insert([f[0] for f in facts].index('星彩（異色）'), ['騎乘', f"可騎乘（{'、'.join(r['movement'])}），鞍具：[{r['saddle']['name']}](/kibo/riding/)"])
     rows = [[s['name'], s['kind'], game_text(s['text'])] for s in L['skills']]
+    def need(e, start):
+        items = '、'.join(f"{x['name']} ×{x['count']}" for x in e['items'])
+        return f"等級 {e['level']}{start}" + (f"，道具：{items}" if items else '')
     evo = []
+    if L['chain']:
+        evo.append(['進化鏈', ' → '.join((f"**{by_id[i]['name_tw']}**" if i == k['id'] else link(i)) + f"（{by_id[i]['stage']}）"
+                                        for i in L['chain'])])
     if L['evolves_from']:
         e = L['evolves_from']
-        evo.append(['進化自', f"{link(e['id'])}（等級 {e['level']}）"])
+        evo.append(['進化自', f"{link(e['id'])}（{need(e, '')}）"])
     if L['evolves_to']:
         e = L['evolves_to']
-        evo.append(['進化為', f"{link(e['id'])}（等級 {e['level']} 起）"])
-    if evo and k['line']:
-        evo.insert(0, ['系列', k['line']])
+        evo.append(['進化為', f"{link(e['id'])}（{need(e, ' 起')}）"])
     work = '、'.join(k['work']) or '無'
     desc = f"{k['name_tw']}是{k['element']}屬性奇波，{k['stage']}，家園工作：{work}。"
     body = ['## 基本資料', '', table(['項目', '內容'], facts)]
@@ -295,12 +301,23 @@ def kibo_page(k, by_id):
     body += ['## 技能', '', table(['技能', '種類', '效果（等級 1）'], rows)]
     if evo:
         body += ['## 進化', '', table(['項目', '內容'], evo)]
+    if L['labor']:
+        body += ['## 家園工作', '', table(['工作', '初始評分（世界等級 1）'],
+                                       [[f"[{x['work']}](/kibo/work/#{x['work']})", f"{x['min']}–{x['max']}"] for x in L['labor']])]
+    if L['talents']:
+        body += ['## 家園天賦', '', table(['天賦', '工作', '效果（第 1 級）', '第 2、3 級'], [
+            [t['name'], t['work'], game_text(t['levels'][0]), talent_up(t)] for t in L['talents']])]
+    if L['ranch']:
+        body += ['## 牧場產物', '', table(['產物', '數量', '間隔'],
+                                       [[x['name'], x['count'], f"每 {x['minutes']} 分鐘"] for x in L['ranch']])]
     applies = KIBO_APPLIES
     if any(x['status'] != 'official' for x in L['skills'] + L['traits']):
         applies += '；台服客戶端未收錄的文字為國服原文轉為繁體字'
+    if L['talents']:
+        applies += '；家園天賦文字為國服原文轉為繁體字'
     sources = [launch_source('pet', k['id'], k['name_tw'])]
     if o:
-        bw = (['特徵'] if k['trait'] else []) + (['系列'] if evo and k['line'] else []) + ['首次出現']
+        bw = (['特徵'] if k['trait'] else []) + ['首次出現']
         applies += f"；{'、'.join(bw[:-1]) + '與' if len(bw) > 1 else ''}{bw[-1]}為 BWIKI 整理的公測前測試版資料"
         sources.append(bwiki_source(o))
     aliases = [k['name_cn'], k.get('name_en')] + ([o['name_tw'], o['name_cn']] if o else [])
@@ -326,15 +343,33 @@ def kibo_work(kibo):
         for w in k['work']:
             jobs.setdefault(w, []).append(k)
     order = sorted(jobs, key=lambda w: -len(jobs[w]))
-    head = front('家園工作查詢', '《藍色星原：旅謠》奇波的家園工作：耕作、澆水、照料、採礦、伐木等，每隻奇波能做的工作不同。',
-                 KIBO_LIST_APPLIES, '一隻奇波可做多種工作；同一系列進化前後的工作可能不同。',
+    # Home talents: one row per talent and work (小胃口的好帮手 names another facility for each
+    # work); every Kibo that can carry it is counted.
+    talents = {}
+    for k in kibo:
+        for t in k['L']['talents']:
+            row = talents.setdefault((t['work'], t['name']), {'t': t, 'n': 0})
+            if row['t']['levels'] != t['levels']:
+                sys.exit(f"talent {t['name']} ({t['work']}): two texts")
+            row['n'] += 1
+    trows = [[f"[{w}](#{w})", t['t']['name'], game_text(t['t']['levels'][0]), talent_up(t['t']), t['n']]
+             for w in order for (w2, _), t in talents.items() if w2 == w]
+    head = front('家園工作查詢', '《藍色星原：旅謠》奇波的家園工作：耕作、澆水、照料、採礦、伐木等，每隻奇波能做的工作與評分不同。',
+                 KIBO_LIST_APPLIES + '；家園天賦文字為國服原文轉為繁體字',
+                 '初始評分是世界等級 1 的範圍，隨已解鎖的最高世界等級提高；家園天賦是個體可能帶的天賦，不是每隻都有。',
                  [KIBO_LAUNCH_SOURCE],
-                 aliases=['家园工种', '奇波 家園 工作', '哪隻奇波會澆水'], verified=LSRC['read'])
+                 aliases=['家园工种', '奇波 家園 工作', '哪隻奇波會澆水', '奇波 工作評分', '家园天赋', '奇波 家園天賦'],
+                 verified=LSRC['read'])
     summary = table(['工作', '奇波數'], [[f'[{w}](#{w})', len(jobs[w])] for w in order])
-    parts = [head, '\n## 各工作的奇波數', '', summary]
+    parts = [head, '\n## 各工作的奇波數', '', summary, '## 家園天賦', '',
+             table(['工作', '天賦', '效果（第 1 級）', '第 2、3 級', '奇波數'], trows)]
     for w in order:
-        rows = [[kibo_link(k), k['element'], k['stage'], '、'.join(x for x in k['work'] if x != w)] for k in jobs[w]]
-        parts += [f'## {w}', '', table(['奇波', '屬性', '階段', '其他工作'], rows)]
+        rows = []
+        score = lambda k: next(x for x in k['L']['labor'] if x['work'] == w)
+        for k in sorted(jobs[w], key=lambda k: (-score(k)['max'], -score(k)['min'])):
+            x = score(k)
+            rows.append([kibo_link(k), k['element'], k['stage'], f"{x['min']}–{x['max']}", '、'.join(y for y in k['work'] if y != w)])
+        parts += [f'## {w}', '', table(['奇波', '屬性', '階段', '初始評分', '其他工作'], rows)]
     return '\n'.join(parts)
 
 
@@ -440,47 +475,74 @@ VIDEO_HOME = {'title': '【蓝色星原】一键毕业家园！最细最全萌�
 
 
 def housing_page(kibo):
+    """The home. Gathering outputs and the pasture: the launch build (records/launch.json: home,
+    and each Kibo's ranch). Which work a facility takes: the launch Kibo talents where their text
+    names the facility (派駐於林果園時), else 666bj's table (footnote 1). Processing outputs:
+    春風滿馬's chart (records/housing.json)."""
     h = load('housing.json')
-    work = lambda f: '、'.join(f'[{w}](/kibo/work/#{w})' for w in f['work'])
+    by_name = {f['name_tw']: f for f in h['facilities']}
+    talk = {}  # work -> the text of its talents
+    for k in kibo:
+        for t in k['L']['talents']:
+            talk[t['work']] = talk.get(t['work'], '') + ''.join(t['levels']).replace('臺', '台')  # s2tw writes 臺
+
+    def work(name, f):
+        named = all((name.endswith('礦場') and '礦場' in talk.get(w, '')) or name in talk.get(w, '') for w in f['work'])
+        return '、'.join(f'[{w}](/kibo/work/#{w})' for w in f['work']) + ('' if named else '[^1]')
 
     def made(f):
         out = '、'.join(o['name_tw'] for o in f.get('outputs', [])) or f.get('text', '')
         return out + (f"；{f['note']}" if f.get('note') else '')
-    gather = [[f['name_tw'], work(f), made(f)] for f in h['facilities'] if f['group'] == '採集']
-    process = [[f['name_tw'], work(f), made(f)] for f in h['facilities'] if f['group'] == '加工']
-    mines = [[m['name_tw'], '、'.join(m['outputs_tw'])] for m in h['mines']]
-    rare = {o['name_tw'] for o in h['pasture'] if o['rarity'] == '3星'}
+    gather = []
+    for g in LAUNCH_DATA['home']['gathering']:
+        f = by_name.get(g['name']) or (by_name['礦場'] if g['name'].endswith('礦場') else None)
+        if not f:
+            sys.exit(f"home: gathering facility {g['name']} has no work in records/housing.json")
+        out = '、'.join(x['name'] for x in g['products'] if not x['rare'])
+        rare = '、'.join(x['name'] for x in g['products'] if x['rare'])
+        gather.append([g['name'], work(g['name'], f), out + (f'；偶爾產出{rare}' if rare else '')])
+    gather.sort(key=lambda r: (0 if r[0] == '林果園' else 1 if r[0].endswith('礦場') else 2, r[0] == '星輝礦場'))
+    gather += [[f['name_tw'], work(f['name_tw'], f), made(f)] for f in h['facilities']
+               if f['group'] == '採集' and f['name_tw'] in ('牧場', '農場')]
+    process = [[f['name_tw'], work(f['name_tw'], f), made(f)] for f in h['facilities'] if f['group'] == '加工']
+    # The pasture: each Kibo's ranch products. Those every 12 or 18 minutes, one at a time, by 族;
+    # the others by product.
+    common = lambda x: x['count'] == 1 and x['minutes'] in (12, 18)
+    if any(x['minutes'] not in (12, 18) and x['count'] == 1 and x['minutes'] != 120 for k in kibo for x in k['L']['ranch']):
+        sys.exit('home: a ranch product at an interval the page does not describe')
     families = {}
     for k in kibo:
+        if not any(common(x) for x in k['L']['ranch']):
+            continue
         fam = families.setdefault(k['race'].split('·')[-1], {'n': 0, 'drops': {}})
         fam['n'] += 1
-        for d in k['drops']:
-            fam['drops'][d] = fam['drops'].get(d, 0) + 1
-    special = ['新鮮的蛋', '醇厚的奶', '蜜汁']
-    fam_rows = [[name, '、'.join(d for d in f['drops'] if d not in rare and d not in special),
-                 '、'.join(d for d in f['drops'] if d in rare) or '—', f['n']]
-                for name, f in sorted(families.items(), key=lambda x: -x[1]['n'])]
-    extra_rows = [[d, '、'.join(kibo_link(k) for k in kibo if d in k['drops'])] for d in special]
-    items = [o for f in h['facilities'] for o in f.get('outputs', [])] + h['pasture']
-    item_sources = [bwiki_source(o) for o in {o['name_cn']: o for o in items}.values()]
+        for x in k['L']['ranch']:
+            if common(x):
+                fam['drops'][x['name']] = 1
+    fam_rows = [[name, '、'.join(f['drops']), f['n']] for name, f in sorted(families.items(), key=lambda x: -x[1]['n'])]
+    other = {}
+    for k in kibo:
+        for x in k['L']['ranch']:
+            if not common(x):
+                other.setdefault((x['name'], x['count'], x['minutes']), []).append(k)
+    every = lambda m: f'每 {m // 60} 小時' if m % 60 == 0 else f'每 {m} 分鐘'
+    other_rows = [[n, c, every(m), '、'.join(kibo_link(k) for k in ks)] for (n, c, m), ks in other.items()]
     body = [
         '## 採集設施', '', table(['設施', '奇波的工作', '產出'], gather),
         '- 採集設施只在派駐做該工作的奇波時產出。',
-        '- 春風滿馬的影片說投食點也產蛋與奶，且要先在牧場配置奇波才會產出；第三次測試的遊戲資料與 666bj 的整理都把蛋與奶列為牧場的產物。', '',
-        '## 礦場', '',
-        '- 第三次測試的遊戲資料裡，上表的礦石都出自一座綜合採礦場。公測的礦場有五座，各出不同的礦石：[^1][^2]', '',
-        table(['礦場', '產出[^1]'], mines),
-        '## 加工設施', '', table(['設施', '奇波的工作[^1]', '產出[^2]'], process),
+        '- 春風滿馬的影片說投食點也產蛋與奶，且要先在牧場配置奇波才會產出；公測的遊戲資料把新鮮的蛋與醇厚的奶列為部分奇波的牧場產物。', '',
+        '## 加工設施', '', table(['設施', '奇波的工作', '產出[^2]'], process),
         '- 加工設施有較大的版本（紡織鋪、製革鋪、熔煉鋪、料理鋪、工作室），做的工作與基本版本相同。',
         '- 加工設施沒有派駐奇波時也會加工，只是很慢。[^2]',
         '- 孵化樁孵一顆奇波蛋要 5 小時，派駐的奇波照料評分越高越快。',
         '- 鍛造鋪隨機產出裝備；用織造圖譜可指定產出的裝備。',
         '- 奇波工作會消耗飽腹值，餓了會到奇波餐桌吃那裡的料理；料理由烹飪鍋做。', '',
         '## 牧場', '',
-        '- 牧場有兩種奇波：做照料的奇波照顧牧場，放牧的奇波產出材料。放牧的奇波依族產出：', '',
-        table(['族', '產物', '偶爾產出（三星）', '奇波數'], fam_rows),
-        '- 部分奇波另外產出料理的食材：', '',
-        table(['食材', '奇波'], extra_rows),
+        '- 牧場有兩種奇波：做照料的奇波照顧牧場，放牧的奇波產出材料。',
+        '- 放牧的奇波大多依族產出兩種材料，每 12 或 18 分鐘各產出 1 個，間隔依奇波而定：', '',
+        table(['族', '產物', '奇波數'], fam_rows),
+        '- 部分奇波另外產出：', '',
+        table(['產物', '數量', '間隔', '奇波'], other_rows),
         '## 農場', '',
         '- 農場的田地要搭配耕作小屋，奇波才會自動耕作：做耕作的奇波播種、收割，做澆水的奇波灌溉。',
         '- 一開始只有旱田；家園等級提高後有良田，產量較高，可種特殊果樹。',
@@ -494,17 +556,19 @@ def housing_page(kibo):
         f"[^2]: [春風滿馬，家園系統全解影片]({VIDEO_HOME['url']})與[置頂的家園設施與奇波圖]({VIDEO_HOME['url']}#reply325160025184)（Bilibili，2026-11-26）", '',
     ]
     head = front('家園', '《藍色星原：旅謠》的家園：奇波在採集、加工、牧場與農場設施工作，產出星結卡、靈子、裝備與料理的材料。',
-                 '第三次測試的遊戲資料（BWIKI，2026-09-24 修訂）與公測 1.0 首日的兩份玩家整理（NGA、Bilibili，2026-11-26）',
+                 f"公測 1.0 的遊戲資料：國服 PC 客戶端 {LSRC['client']}（資源 {LSRC['package']}），由星原檔案室解出，{LSRC['read']} 讀取；"
+                 '設施的工作與加工產出另依公測首日的兩份玩家整理（NGA、Bilibili，2026-11-26）',
                  '採集設施只在派駐做該工作的奇波時產出；公測的礦場分成五座，各出不同的礦石。',
-                 [{'title': '《藍色星原：旅謠》| 公測前瞻節目回顧（YouTube，藍色星原旅謠官方頻道，2026-11-20）：30:40 起的家園',
+                 [{'title': f"星原檔案室：家園（國服公測 {LSRC['client']}，資源 {LSRC['package']}；{LSRC['read']} 讀取）",
+                   'url': 'https://promilia.wiki/home'},
+                  KIBO_LAUNCH_SOURCE,
+                  {'title': '《藍色星原：旅謠》| 公測前瞻節目回顧（YouTube，藍色星原旅謠官方頻道，2026-11-20）：30:40 起的家園',
                    'url': 'https://www.youtube.com/watch?v=1mlQZJMWxOo&t=1840s'},
                   NGA_HOME, VIDEO_HOME, {'title': '春風滿馬置頂的家園設施與奇波圖（Bilibili，2026-11-26）',
                                          'url': 'https://www.bilibili.com/video/BV1yky2zKEAu/#reply325160025184'},
-                  {'title': 'BWIKI：奇波分類（種族與牧場產物）', 'url': BWIKI + quote('Category:奇波')},
-                  {'title': 'BWIKI：家園建築分類（2026-06 的建築資料：基本版本與較大版本的設施）', 'url': BWIKI + quote('Category:家园建筑')},
-                  *item_sources],
+                  {'title': 'BWIKI：家園建築分類（2026-06 的建築資料：基本版本與較大版本的設施）', 'url': BWIKI + quote('Category:家园建筑')}],
                  aliases=['家园', '家園系統', '家园系统', '家園設施', '家园设施', '蓝原家园', '奇波 牧場 產出', '家園 礦場'],
-                 verified='2026-11-27')
+                 verified=LSRC['read'])
     return head + '\n' + '\n'.join(body)
 
 
@@ -644,8 +708,7 @@ def main():
     write('systems/elements.md', elements_page())
     # The home page rests on the third test's records (its appliesTo says so), not on the launch build.
     # Its Kibo carry the launch build's names, and a Kibo absent from the launch build is left out.
-    names = {k['id']: k['name_tw'] for k in kibo}
-    write('systems/housing.md', housing_page([{**k, 'name_tw': names[k['id']]} for k in records_kibo if k['id'] in names]))
+    write('systems/housing.md', housing_page(kibo))
     if LAUNCH_DATA.get('gear'):
         write('systems/gear.md', gear_page())
     print('characters with pages:', len(written), 'kibo pages:', pages)

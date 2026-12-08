@@ -4,7 +4,8 @@
 //   scripts/to-zh-cn.py); their prose is the root locale's, converted, and is read there.
 // - skip(path, lang): text the page shows as the game gives it (records/gametext.json, written by
 //   pipeline/gametext.py, and records/launch.json, written by pipeline/build_launch.py): the skill,
-//   定弦 and trait text of characters, Kibo and 靈子, and the names of those skills and traits. It is the game's text, not the site's prose. Each line is looked up on its own,
+//   定弦 and trait text of characters, Kibo and 靈子, the Kibo home talents (on the Kibo pages and
+//   kibo/work), and the names of those skills, traits and talents. It is the game's text, not the site's prose. Each line is looked up on its own,
 //   because a table cell joins the lines with a space.
 
 import { readFileSync } from 'node:fs';
@@ -24,7 +25,8 @@ export default {
 		if (ch && g.characters[ch[1]]) return lines(Object.values(g.characters[ch[1]]).flatMap((s) => [s.name, s.text]));
 		const kb = /^kibo\/([a-z0-9-]+)\/$/.exec(bare);
 		const lk = kb && launch.kibo?.[kb[1]];
-		if (lk) return lines([...lk.skills, ...lk.traits].flatMap((s) => [s.name, s.text]));
+		if (lk) return lines([...lk.skills, ...lk.traits].flatMap((s) => [s.name, s.text]).concat((lk.talents || []).flatMap((t) => [t.name, t.levels[0]])));
+		if (bare === 'kibo/work/' && launch.kibo) return lines(Object.values(launch.kibo).flatMap((k) => (k.talents || []).flatMap((t) => [t.name, t.levels[0]])));
 		if (/^kibo\/[a-z0-9-]+\/$/.test(bare) && !/^kibo\/(work|riding|elements)\/$/.test(bare)) {
 			const kibo = json('records/kibo.json').find((k) => `kibo/${k.slug}/` === bare);
 			if (!kibo) return [];
