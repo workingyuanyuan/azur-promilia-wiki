@@ -1,12 +1,13 @@
 ---
 title: "艾妮丝"
 description: "艾妮丝是四星角色，光、地双属性，职业为赋予，使用法杖，以全队治疗与攻击力增益支援队伍。"
-appliesTo: "公测 1.0 的游戏资料：国服 PC 客户端 1.0.0.30（资源 3217420），技能文字为台服客户端（资源 3221745）的原文，由星原档案室解出，2026-12-08 读取"
+appliesTo: "公测 1.0 的游戏资料：国服 PC 客户端 1.0.0.30（资源 3217420），技能文字为台服客户端（资源 3221745）的原文，由星原档案室解出，2026-12-08 读取；战斗定位、日文配音与加入版本为 BWIKI 整理的资料；类型依官方机率公告的卡池名单"
 caveat: "治疗量按艾妮丝自身的生命值上限计算，不看攻击力；技能说明写的是技能等级 1 的倍率。"
 lastVerified: 2026-12-08
 aliases:
   - "艾妮絲"
   - "Anais"
+  - "ANAIS"
   - "アニス"
 art:
   - title: "港澳台官方网站（角色）"
@@ -18,6 +19,8 @@ sources:
     url: https://promilia.wiki/zh-Hant/hero/112002
   - title: "BWIKI：艾妮丝（修订 24292，2026-11-21）"
     url: https://wiki.biligame.com/ap/index.php?title=%E8%89%BE%E5%A6%AE%E4%B8%9D&oldid=24292
+  - title: "《蓝色星原：旅谣》「恒常观测」玩法机率公告（港澳台官方网站，2026-11-26）：常驻角色"
+    url: https://azurpromilia.jimi-global.com/home/news/detail/898706509226184704
   - title: "アズールプロミリア有志Wiki：アニス（日服名称，2026-11-25 读取）"
     url: https://azurpromilia.wikiru.jp/?%E3%82%A2%E3%83%8B%E3%82%B9
   - title: "蓝色星原：旅谣 港澳台官方网站（角色）"

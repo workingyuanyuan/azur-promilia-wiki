@@ -1,7 +1,7 @@
 """Write records/launch.json: the launch-build (公測 1.0) game data and game text that the pages
 take in place of the third test's, from cache/promilia/ (pipeline/fetch_promilia.py).
 
-Usage (in the site folder), after build_records.py, gametext.py and build_gear.py:
+Usage (in the site folder), after build_records.py and gametext.py:
   uv run -q --with opencc-python-reimplemented --with pypinyin python3 -I pipeline/build_launch.py
 
 Source (owner decision, 2026-12-08): 星原檔案室 (promilia.wiki), which extracted the mainland PC
@@ -13,11 +13,13 @@ OpenCC s2tw and nothing else (`status: converted`); the mainland text is kept be
 
 Only these fields are read, and the script stops when one of them is not what it expects:
   characters  skills[].levels[].description / cooldownSeconds / energyCost (promilia's
-              skillBreakNotice dates the skill text to 3217420), attributes (主属性, 副属性,
-              阵营, 角色势力, 种族), the weapon tag of the catalog, heroProfile.grades (定弦).
+              skillBreakNotice dates the skill text to 3217420), attributes (稀有度, 职业,
+              英文名, 主属性, 副属性, 阵营, 角色势力, 种族), the weapon tag of the catalog,
+              heroProfile.grades (定弦). The class is the Taiwan text of the subtitle where it
+              is official.
   靈子        attributes (稀有度, 职业, 属性), numeric.attributes (values at levels 1 and 100),
               skills[0].levels (one star, full stars); promilia marks only their pictures 三测.
-  奇波        attributes (元素, 种族, 阶段, 标签, 身高, 体型, 家园工种 checked against
+  奇波        attributes (图鉴编号, 元素, 种族, 阶段, 标签, 身高, 体型, 家园工种 checked against
               petEcology.labor, 掉落素材 checked against petEcology.ranch), petEcology.labor (score
               range), talentPools (home talents, mainland text: the Taiwan text has none),
               ranch (pasture products), petSkills.battle (level 1 of its one variant 当前原生配置;
@@ -126,6 +128,12 @@ def characters():
         camp_tw = tw_cat.get(c['id'], {}).get('faction', {})
         camp = camp_tw['value'] if camp_tw.get('status') == 'official' else s2tw.convert(attr['阵营'])
         power = s2tw.convert(attr['角色势力'])
+        if attr['稀有度'] not in ('4星', '5星') or not re.fullmatch(r'[A-Z][A-Z ]*', attr['英文名']):
+            sys.exit(f"{c['slug']}: 稀有度 {attr['稀有度']} 英文名 {attr['英文名']}")
+        sub = tw_cat.get(c['id'], {}).get('subtitle', {})
+        cls = sub['value'].split(' · ')[0] if sub.get('status') == 'official' else s2tw.convert(attr['职业'])
+        if NUM.findall(cls) or s2tw.convert(cls) != s2tw.convert(attr['职业']):
+            sys.exit(f"{c['slug']}: class {cls} and {attr['职业']} disagree")
         skills = []
         for s in d['skills']:
             if s['title'].startswith('被动技能'):
@@ -147,7 +155,8 @@ def characters():
             name, name_cn, _ = text_pair(g['title'], tg.get('title'), f"{c['slug']} 定弦 {g['grade']} name")
             text, text_cn, st = text_pair(g['description'], tg.get('description'), f"{c['slug']} 定弦 {g['grade']}")
             grades.append({'grade': g['grade'], 'name': name, 'name_cn': name_cn, 'text': text, 'text_cn': text_cn, 'status': st})
-        out[c['slug']] = {'id': c['id'], 'element': element, 'weapon': s2tw.convert(weapon[0]),
+        out[c['slug']] = {'id': c['id'], 'rarity': attr['稀有度'], 'class': cls, 'name_en': attr['英文名'],
+                          'element': element, 'weapon': s2tw.convert(weapon[0]),
                           'faction': camp if power in (camp, s2tw.convert(attr['阵营'])) else f'{power}-{camp}',
                           'race': s2tw.convert(attr['种族']), 'skills': sorted(skills, key=lambda x: x['n']), 'grades': grades}
     return out
@@ -344,7 +353,9 @@ def kibo():
             slug = o['slug']
         else:
             slug = (build_records.slug_latin(en[name_cn]) if name_cn in en else build_records.slug_latin(build_records.slug_pinyin(name_cn)))
-        rows.append({'slug': slug, 'id': i, 'name': name, 'name_cn': name_cn, 'special': special == ['是'],
+        if not re.fullmatch(r'NO\.\d+[AB]?', a['图鉴编号']):
+            sys.exit(f"{where}: 图鉴编号 {a['图鉴编号']}")
+        rows.append({'slug': slug, 'id': i, 'no': a['图鉴编号'], 'name': name, 'name_cn': name_cn, 'special': special == ['是'],
                      'element': '、'.join(s2tw.convert(e) for e in a['元素'].split('、')), 'race': race,
                      'stage': s2tw.convert(a['阶段']), 'tag': s2tw.convert(a['标签']), 'height': a['身高'],
                      'size': s2tw.convert(a['体型']), 'work': [s2tw.convert(w) for w in work], 'drops': drops,

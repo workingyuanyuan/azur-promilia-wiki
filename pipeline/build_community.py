@@ -94,16 +94,19 @@ def main():
     claims = load('community/claims.json')['claims']
     chars = {c['slug']: c for c in load('characters.json')}
     kibo = {k['slug']: k for k in load('kibo.json')}
-    # Kibo bear the launch build's names (records/launch.json), as their pages do.
-    for slug, L in json.loads((ROOT / 'records' / 'launch.json').read_text(encoding='utf-8')).get('kibo', {}).items():
+    # Kibo, 靈子 and gear bear the launch build's names (records/launch.json), as their pages do.
+    launch = load('launch.json')
+    for slug, L in launch['kibo'].items():
         kibo[slug] = {**kibo.get(slug, {}), 'slug': slug, 'name_tw': L['name']}
-    lingzi = {l['slug']: l for l in load('lingzi.json')}
+    # A 靈子 keeps the slug of records/lingzi.json, joined to the launch build by id.
+    lingzi = {l['slug']: {**l, 'name_tw': launch['lingzi'][l['id']]['name'], 'rarity': launch['lingzi'][l['id']]['rarity']}
+              for l in load('lingzi.json') if l['id'] in launch['lingzi']}
     pages = {p.stem for p in (DOCS / 'characters').glob('*.md')}
     kibo_pages = {p.stem for p in (DOCS / 'kibo').glob('*.md')}
     facilities = {f['id']: f for f in load('housing.json')['facilities']}
-    gear_records = load('gear.json')
-    gear = {(i['name_tw'], i['slot']) for i in gear_records['items']}
-    gear_sets = {x['name_tw'] for x in gear_records['sets']}
+    gear_items = launch['gear']['items']
+    gear = {(i['name'], i['slot']) for i in (gear_items.values() if isinstance(gear_items, dict) else gear_items)}
+    gear_sets = {x['name'] for x in launch['gear']['sets']}
     for c in claims:  # every name resolves against the site's name records
         if c['kind'] == 'play' and c['topic'] not in PLAY:
             raise SystemExit(f"records/community/claims.json: unknown topic {c['topic']}")
@@ -413,7 +416,7 @@ def builds_page(srcs, claims, chars, name):
     body += ['## 來源的條件', '', table(['創作者', '條件'], [[f"[{s['creator']}]({s['url']})", s['conditions']] for s in srcs])]
     head = front('角色養成', f"《藍色星原：旅謠》公測 1.0 的玩家養成攻略：{creators(srcs)}為角色選的裝備、靈子、奇波、定弦與操作循環。",
                  applies(srcs),
-                 '裝備名稱與部位依第三次測試的遊戲資料；公測 1.0 改了多數套裝的效果數值。',
+                 '裝備、套裝與靈子的名稱依公測 1.0 的遊戲資料；部分攻略的畫面取自第三次測試。',
                  srcs, ['角色养成', '裝備推薦', '装备推荐', '配裝', '配装', '定弦推薦', '定弦推荐', '畢業裝備', '毕业装备'])
     return head + '\n' + '\n'.join(body)
 

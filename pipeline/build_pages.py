@@ -64,7 +64,8 @@ KIBO_LAUNCH_SOURCE = {'title': f"星原檔案室：奇波（國服公測 {LSRC['
 
 def launch_kibo(old):
     """The Kibo of the launch build (records/launch.json), in its order, each joined by id to its
-    record of records/kibo.json for what only BWIKI gives: 特徵 and 首次出現. A Kibo is
+    record of records/kibo.json for its slug, its English name and its test-build names, which
+    stay as aliases. A Kibo is
     rideable (`ride`) when the launch build has a saddle for it. A Kibo absent from the launch
     build has no page and no row. `old` is None for a Kibo only in the launch build."""
     by_id = {k['id']: k for k in old}
@@ -73,7 +74,7 @@ def launch_kibo(old):
         o = by_id.get(L['id'])
         out.append({'slug': slug, 'id': L['id'], 'name_tw': L['name'], 'name_cn': L['name_cn'],
                     'name_en': o and o.get('name_en'), **{f: L[f] for f in ('element', 'race', 'stage', 'tag', 'height', 'size', 'work', 'drops')},
-                    'trait': o['trait'] if o else [], 'shiny': L['shiny'], 'build': o and o['build'],
+                    'no': L['no'], 'shiny': L['shiny'],
                     'ride': L['mount'] if L['mount'] and L['mount']['saddle'] else None,
                     'old': o, 'L': L})
     return out
@@ -151,10 +152,47 @@ def kibo_link(k):
 
 # ---------------------------------------------------------------- characters
 
-def character_page(c, text, kibo_by_cn):
+# The standard pool of 恆常觀測 and the limited characters of 弦定觀測, as systems/gacha.md
+# lists them from the official rate notices.
+POOL_SOURCES = [
+    {'title': '《藍色星原：旅謠》「恆常觀測」玩法機率公告（台港澳官方網站，2026-11-26）：常駐角色',
+     'url': 'https://azurpromilia.jimi-global.com/home/news/detail/898706509226184704'},
+    {'title': '《藍色星原：旅謠》「弦定觀測」玩法機率公告（台港澳官方網站，2026-11-26）：限定角色',
+     'url': 'https://azurpromilia.jimi-global.com/home/news/detail/841385703681167360'},
+]
+
+
+def pools():
+    """slug -> 常駐 or 限定, from the pool lists of systems/gacha.md."""
+    text = (DOCS / 'systems' / 'gacha.md').read_text(encoding='utf-8')
+    def section(h):
+        return text.split(f'\n## {h}\n', 1)[1].split('\n## ', 1)[0]
+    out = {s: '常駐' for s in re.findall(r'/characters/([a-z-]+)/', section('常駐角色'))}
+    for row in section('公測首期限定卡池').splitlines():
+        cells = row.split('|')
+        if len(cells) > 4 and cells[2].strip() == '弦定觀測':
+            out.update({s: '限定' for s in re.findall(r'五星角色\[[^]]+\]\(/characters/([a-z-]+)/\)', cells[3])})
+    if list(out.values()).count('常駐') != 20 or '限定' not in out.values():
+        sys.exit(f'pool lists of systems/gacha.md: {out}')
+    return out
+
+
+POOLS = pools()
+
+
+def launch_character(c):
+    """A character with the launch build's values where it has them; 類型 from the pool lists."""
     L = LAUNCH_DATA['characters'].get(c['slug'])
-    if L:
-        c = {**c, **{k: L[k] for k in ('element', 'weapon', 'faction', 'race')}}
+    if not L:
+        return c, None
+    t = POOLS.get(c['slug'])
+    if t and c['type'] != t:
+        sys.exit(f"{c['slug']}: BWIKI 類型 {c['type']}, pool lists {t}")
+    return {**c, **{k: L[k] for k in ('element', 'weapon', 'faction', 'race', 'rarity', 'class', 'name_en')}, 'type': t}, L
+
+
+def character_page(c, text, kibo_by_cn):
+    c, L = launch_character(c)
     skills = []
     for s in (L['skills'] if L else []):
         cost = [f"冷卻 {s['cooldown']:g} 秒"] if s['cooldown'] else []
@@ -215,7 +253,10 @@ def character_page(c, text, kibo_by_cn):
     if text.get('kibo'):
         body += ['## 奇波', '', text['kibo'], '']
     sources = ([launch_source('hero', L['id'], c['name_tw'])] if L else []) + [bwiki_source(c)]
-    applies = LAUNCH_APPLIES if L else text['applies']
+    if L and c['type']:
+        sources.append(POOL_SOURCES[c['type'] == '限定'])
+    applies = (LAUNCH_APPLIES + '；戰鬥定位、日文配音與加入版本為 BWIKI 整理的資料' + ('；類型依官方機率公告的卡池名單' if c['type'] else '')
+               if L else text['applies'])
     if changes:
         sources.append({'title': src['title'], 'url': src['url']})
         applies += f"；公測改動讀自 {src['label']} 的 Bilibili 影片（{src['date']}）"
@@ -225,7 +266,7 @@ def character_page(c, text, kibo_by_cn):
     if c['name_tw_source'] == 'official-tw':
         sources.append({'title': '藍色星原：旅謠 台港澳官方網站（角色）', 'url': TW_SITE})
     head = front(c['name_tw'], text['description'], applies, text['caveat'], sources,
-                 aliases=[c['name_cn'], c.get('romaji'), ja and ja['name_ja']],
+                 aliases=[c['name_cn'], c.get('romaji'), c.get('name_en'), ja and ja['name_ja']],
                  art=credits, verified=LSRC['read'] if L else None)
     return head + '\n' + '\n'.join(body).replace('\n\n\n', '\n\n')
 
@@ -236,18 +277,24 @@ def released(c):
 
 
 def characters_index(chars, written):
-    chars = [c for c in chars if released(c)]
+    chars = [launch_character(c) for c in chars if released(c)]
     rows = []
-    for c in sorted(chars, key=lambda c: (-int((c['rarity'] or '0')[0]), ELEMENTS.index(c['element']) if c['element'] in ELEMENTS else 99, c['name_tw'])):
+    for c, L in sorted(chars, key=lambda x: (-int((x[0]['rarity'] or '0')[0]), ELEMENTS.index(x[0]['element'].split('、')[0]), x[0]['name_tw'])):
         name = f"[{c['name_tw']}](/characters/{c['slug']}/)" if c['slug'] in written else c['name_tw']
-        rows.append([name, c['name_cn'], c.get('romaji'), stars(c['rarity']), c['element'], c['class'], c['weapon'], c['type']])
+        rows.append([name, c['name_cn'], c['name_en'] if L else c.get('romaji'), stars(c['rarity']), c['element'], c['class'], c['weapon'], c['type']])
     rows.sort(key=lambda r: 0 if r[0].startswith('[') else 1)
-    n5 = sum(c['rarity'] == '5星' for c in chars)
-    head = front('角色列表', f'《藍色星原：旅謠》的 {len(chars)} 名可用角色，其中 {n5} 名是 5 星。',
-                 'BWIKI 整理的遊戲資料，2026-11-22 讀取', '名稱以台港澳服官網為準；官網未列出的角色，繁體名稱由簡體名稱逐字轉寫。',
-                 [{'title': 'BWIKI：角色分類', 'url': BWIKI + quote('Category:角色')}, {'title': '藍色星原：旅謠 台港澳官方網站', 'url': TW_SITE}],
-                 aliases=['角色一覽', '角色图鉴', 'Azur Promilia characters'])
-    n5 = sum(c['rarity'] == '5星' for c in chars)
+    n5 = sum(c['rarity'] == '5星' for c, _ in chars)
+    old = [c for c, L in chars if not L]  # in the records, not in the launch client (源千代)
+    applies = (f"公測 1.0 的遊戲資料：國服 PC 客戶端 {LSRC['client']}（資源 {LSRC['package']}），角色名稱為台服客戶端（資源 {LSRC['tw_package']}）的原文，"
+               f"由星原檔案室解出，{LSRC['read']} 讀取；類型依官方機率公告的卡池名單")
+    if old:
+        applies += f"；{'、'.join(c['name_tw'] for c in old)}為 BWIKI 整理的公測前測試版資料"
+    head = front('角色列表', f'《藍色星原：旅謠》的 {len(chars)} 名可用角色，其中 {n5} 名是 5 星。', applies,
+                 '限定角色只在限定卡池（弦定觀測）抽得到；主角星臨者不在任何卡池。',
+                 [{'title': f"星原檔案室：角色（國服公測 {LSRC['client']}，資源 {LSRC['package']}；{LSRC['read']} 讀取）",
+                   'url': 'https://promilia.wiki/zh-Hant/hero'}, *POOL_SOURCES,
+                  *[bwiki_source(c) for c in old], {'title': '藍色星原：旅謠 台港澳官方網站', 'url': TW_SITE}],
+                 aliases=['角色一覽', '角色图鉴', 'Azur Promilia characters'], verified=LSRC['read'])
     lead = f"其餘 {len(chars) - n5} 名是四星；名單含玩家操作的主角「星臨者」。"
     return head + '\n## 角色\n\n' + lead + '\n\n' + table(['名稱', '簡體', '英文名', '稀有度', '屬性', '職業', '武器', '類型'], rows)
 
@@ -270,12 +317,9 @@ def kibo_page(k, by_id):
     def link(id_):
         return kibo_link(by_id[id_])
     facts = [
-        ['屬性', k['element']], ['種族', k['race']], ['成長階段', k['stage']], ['定位', k['tag']],
-        ['身高', k['height']], ['體型', k['size']], ['特徵', '、'.join(k['trait'])],
+        ['圖鑑編號', k['no']], ['屬性', k['element']], ['種族', k['race']], ['成長階段', k['stage']], ['定位', k['tag']],
+        ['身高', k['height']], ['體型', k['size']], ['星彩（異色）', '有' if k['shiny'] else '無'],
     ]
-    facts.append(['星彩（異色）', '有' if k['shiny'] else '無'])
-    if o:  # a field only BWIKI gives; a Kibo only in the launch build leaves it out
-        facts.append(['首次出現', BUILD.get(k['build'], k['build'])])
     facts = [f for f in facts if f[1]]
     if k['ride']:
         r = k['ride']
@@ -316,10 +360,6 @@ def kibo_page(k, by_id):
     if L['talents']:
         applies += '；家園天賦文字為國服原文轉為繁體字'
     sources = [launch_source('pet', k['id'], k['name_tw'])]
-    if o:
-        bw = (['特徵'] if k['trait'] else []) + ['首次出現']
-        applies += f"；{'、'.join(bw[:-1]) + '與' if len(bw) > 1 else ''}{bw[-1]}為 BWIKI 整理的公測前測試版資料"
-        sources.append(bwiki_source(o))
     aliases = [k['name_cn'], k.get('name_en')] + ([o['name_tw'], o['name_cn']] if o else [])
     head = front(k['name_tw'], desc, applies,
                  '進化後是另一隻奇波，有自己的技能、特性與家園工作；技能倍率為技能等級 1 的數值。',
@@ -459,9 +499,14 @@ def elements_page():
     pairs = [(x, y) for i, x in enumerate(order) for y in order[i + 1:]]
     dual = [[f'{x}、{y}'] + [f'{100 + rate(a, x) + rate(a, y)}%' for a in order] for x, y in pairs]
     head = front('屬性克制', '《藍色星原：旅謠》的屬性克制：七種屬性各克制兩種、被兩種克制，光與暗互相克制，無屬性不克制也不被克制。',
-                 '公測前測試版的遊戲資料，2026-11-25 讀取；BWIKI 與日服 wikiru 的表相同',
+                 f"克制關係為公測 1.0 的遊戲內教學（國服 PC 客戶端 {LSRC['client']}，資源 {LSRC['package']}，由星原檔案室解出，{LSRC['read']} 讀取）；"
+                 '傷害倍率為公測前測試版的資料，2026-11-25 讀取，BWIKI 與日服 wikiru 的表相同',
                  '克制時傷害 +25%、被克時 −25%；敵人有兩種屬性時兩者分別計算後相加，範圍是 50% 到 150%。',
-                 e['sources'], aliases=['屬性相剋', '元素克制', '属性相性表', 'element weakness'], verified='2026-11-25')
+                 [{'title': f"星原檔案室：教程「元素屬性」與其克制圖（國服公測 {LSRC['client']}，資源 {LSRC['package']}；{LSRC['read']} 讀取）",
+                   'url': 'https://promilia.wiki/guide/5401'},
+                  {'title': f"星原檔案室：教程「元素屬性·複數屬性」（國服公測 {LSRC['client']}，資源 {LSRC['package']}；{LSRC['read']} 讀取）",
+                   'url': 'https://promilia.wiki/guide/5405'}, *e['sources']],
+                 aliases=['屬性相剋', '元素克制', '属性相性表', 'element weakness'], verified=LSRC['read'])
     body = ['## 單一屬性', '', table(['攻擊屬性', '傷害 125% 的敵人屬性', '傷害 75% 的敵人屬性'], single),
             '## 雙屬性敵人', '', table(['敵人屬性'] + [f'{a}攻擊' for a in order], dual)]
     return head + '\n' + '\n'.join(body)
@@ -532,7 +577,7 @@ def housing_page(kibo):
         '- 採集設施只在派駐做該工作的奇波時產出。',
         '- 春風滿馬的影片說投食點也產蛋與奶，且要先在牧場配置奇波才會產出；公測的遊戲資料把新鮮的蛋與醇厚的奶列為部分奇波的牧場產物。', '',
         '## 加工設施', '', table(['設施', '奇波的工作', '產出[^2]'], process),
-        '- 加工設施有較大的版本（紡織鋪、製革鋪、熔煉鋪、料理鋪、工作室），做的工作與基本版本相同。',
+        '- 加工設施有較大的版本：熔煉鋪、製革鋪、紡織鋪、工作室與料理鋪，各只能建一座，做比熔爐、製革台、紡車、工作台與烹飪鍋更高級的產物。',
         '- 加工設施沒有派駐奇波時也會加工，只是很慢。[^2]',
         '- 孵化樁孵一顆奇波蛋要 5 小時，派駐的奇波照料評分越高越快。',
         '- 鍛造鋪隨機產出裝備；用織造圖譜可指定產出的裝備。',
@@ -565,8 +610,7 @@ def housing_page(kibo):
                   {'title': '《藍色星原：旅謠》| 公測前瞻節目回顧（YouTube，藍色星原旅謠官方頻道，2026-11-20）：30:40 起的家園',
                    'url': 'https://www.youtube.com/watch?v=1mlQZJMWxOo&t=1840s'},
                   NGA_HOME, VIDEO_HOME, {'title': '春風滿馬置頂的家園設施與奇波圖（Bilibili，2026-11-26）',
-                                         'url': 'https://www.bilibili.com/video/BV1yky2zKEAu/#reply325160025184'},
-                  {'title': 'BWIKI：家園建築分類（2026-06 的建築資料：基本版本與較大版本的設施）', 'url': BWIKI + quote('Category:家园建筑')}],
+                                         'url': 'https://www.bilibili.com/video/BV1yky2zKEAu/#reply325160025184'}],
                  aliases=['家园', '家園系統', '家园系统', '家園設施', '家园设施', '蓝原家园', '奇波 牧場 產出', '家園 礦場'],
                  verified=LSRC['read'])
     return head + '\n' + '\n'.join(body)

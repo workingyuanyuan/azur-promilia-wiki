@@ -1,9 +1,9 @@
 ---
 title: "属性克制"
 description: "《蓝色星原：旅谣》的属性克制：七种属性各克制两种、被两种克制，光与暗互相克制，无属性不克制也不被克制。"
-appliesTo: "公测前测试版的游戏资料，2026-11-25 读取；BWIKI 与日服 wikiru 的表相同"
+appliesTo: "克制关系为公测 1.0 的游戏内教学（国服 PC 客户端 1.0.0.30，资源 3217420，由星原档案室解出，2026-12-08 读取）；伤害倍率为公测前测试版的资料，2026-11-25 读取，BWIKI 与日服 wikiru 的表相同"
 caveat: "克制时伤害 +25%、被克时 −25%；敌人有两种属性时两者分别计算后相加，范围是 50% 到 150%。"
-lastVerified: 2026-11-25
+lastVerified: 2026-12-08
 aliases:
   - "屬性相剋"
   - "元素克制"
@@ -11,6 +11,10 @@ aliases:
   - "element weakness"
   - "屬性克制"
 sources:
+  - title: "星原档案室：教程「元素属性」与其克制图（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）"
+    url: https://promilia.wiki/guide/5401
+  - title: "星原档案室：教程「元素属性·复数属性」（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）"
+    url: https://promilia.wiki/guide/5405
   - title: "BWIKI：元素（修订 24270，2026-11-21）"
     url: https://wiki.biligame.com/ap/index.php?title=%E5%85%83%E7%B4%A0&oldid=24270
   - title: "アズールプロミリア有志Wiki：属性相性表（2026-11-25 读取）"

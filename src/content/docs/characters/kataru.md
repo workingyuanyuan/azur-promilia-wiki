@@ -1,11 +1,12 @@
 ---
 title: "卡塔露"
 description: "卡塔露是四星角色，地、火雙屬性，職業為賦予，使用長柄武器，靠自身護盾與防禦力倍率作戰。"
-appliesTo: "公測 1.0 的遊戲資料：國服 PC 客戶端 1.0.0.30（資源 3217420），技能文字為台服客戶端（資源 3221745）的原文，由星原檔案室解出，2026-12-08 讀取"
+appliesTo: "公測 1.0 的遊戲資料：國服 PC 客戶端 1.0.0.30（資源 3217420），技能文字為台服客戶端（資源 3221745）的原文，由星原檔案室解出，2026-12-08 讀取；戰鬥定位、日文配音與加入版本為 BWIKI 整理的資料；類型依官方機率公告的卡池名單"
 caveat: "星鳴技、星決技與星攜技的傷害按防禦力計算，不是攻擊力；技能說明寫的是技能等級 1 的倍率。"
 lastVerified: 2026-12-08
 aliases:
   - "Kataru"
+  - "KATALUA"
   - "カタル"
 art:
   - title: "アズールプロミリア有志Wiki（カタル）"
@@ -17,6 +18,8 @@ sources:
     url: https://promilia.wiki/zh-Hant/hero/108005
   - title: "BWIKI：卡塔露（修訂 24277，2026-11-21）"
     url: https://wiki.biligame.com/ap/index.php?title=%E5%8D%A1%E5%A1%94%E9%9C%B2&oldid=24277
+  - title: "《藍色星原：旅謠》「恆常觀測」玩法機率公告（台港澳官方網站，2026-11-26）：常駐角色"
+    url: https://azurpromilia.jimi-global.com/home/news/detail/898706509226184704
   - title: "アズールプロミリア有志Wiki：カタル（日服名稱，2026-11-25 讀取）"
     url: https://azurpromilia.wikiru.jp/?%E3%82%AB%E3%82%BF%E3%83%AB
 ---

@@ -1,12 +1,13 @@
 ---
 title: "夏儿"
 description: "夏儿是五星角色，水、光双属性，职业为爆发，使用双刀，靠「勇毅」把重击换成投枪。"
-appliesTo: "公测 1.0 的游戏资料：国服 PC 客户端 1.0.0.30（资源 3217420），技能文字为台服客户端（资源 3221745）的原文，由星原档案室解出，2026-12-08 读取"
+appliesTo: "公测 1.0 的游戏资料：国服 PC 客户端 1.0.0.30（资源 3217420），技能文字为台服客户端（资源 3221745）的原文，由星原档案室解出，2026-12-08 读取；战斗定位、日文配音与加入版本为 BWIKI 整理的资料；类型依官方机率公告的卡池名单"
 caveat: "投枪伤害 +300% 只在星鸣技或星决技后 8 秒内、且身上有 2 枚水印记或光印记时成立；技能说明写的是技能等级 1 的倍率。"
 lastVerified: 2026-12-08
 aliases:
   - "夏兒"
   - "Shalle"
+  - "SHALLE"
   - "シャル"
 art:
   - title: "港澳台官方网站（角色）"
@@ -18,6 +19,8 @@ sources:
     url: https://promilia.wiki/zh-Hant/hero/109002
   - title: "BWIKI：夏儿（修订 24302，2026-11-21）"
     url: https://wiki.biligame.com/ap/index.php?title=%E5%A4%8F%E5%84%BF&oldid=24302
+  - title: "《蓝色星原：旅谣》「恒常观测」玩法机率公告（港澳台官方网站，2026-11-26）：常驻角色"
+    url: https://azurpromilia.jimi-global.com/home/news/detail/898706509226184704
   - title: "アズールプロミリア有志Wiki：シャル（日服名称，2026-11-25 读取）"
     url: https://azurpromilia.wikiru.jp/?%E3%82%B7%E3%83%A3%E3%83%AB
   - title: "蓝色星原：旅谣 港澳台官方网站（角色）"

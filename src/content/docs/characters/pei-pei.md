@@ -1,11 +1,12 @@
 ---
 title: "佩佩"
 description: "佩佩是五星角色，地、光雙屬性，職業為爆發，靠「陰陽聚氣」施放強化重擊。"
-appliesTo: "公測 1.0 的遊戲資料：國服 PC 客戶端 1.0.0.30（資源 3217420），技能文字為台服客戶端（資源 3221745）的原文，由星原檔案室解出，2026-12-08 讀取"
+appliesTo: "公測 1.0 的遊戲資料：國服 PC 客戶端 1.0.0.30（資源 3217420），技能文字為台服客戶端（資源 3221745）的原文，由星原檔案室解出，2026-12-08 讀取；戰鬥定位、日文配音與加入版本為 BWIKI 整理的資料；類型依官方機率公告的卡池名單"
 caveat: "強化重擊要先有「陰陽聚氣」（星鳴技或星決技後 15 秒），並長按攻擊鍵到出現閃光才放開；技能說明寫的是技能等級 1 的倍率。"
 lastVerified: 2026-12-08
 aliases:
   - "Pei Pei"
+  - "PEIPEI"
   - "ペイペイ"
 art:
   - title: "台港澳官方網站（角色）"
@@ -17,6 +18,8 @@ sources:
     url: https://promilia.wiki/zh-Hant/hero/101008
   - title: "BWIKI：佩佩（修訂 24274，2026-11-21）"
     url: https://wiki.biligame.com/ap/index.php?title=%E4%BD%A9%E4%BD%A9&oldid=24274
+  - title: "《藍色星原：旅謠》「恆常觀測」玩法機率公告（台港澳官方網站，2026-11-26）：常駐角色"
+    url: https://azurpromilia.jimi-global.com/home/news/detail/898706509226184704
   - title: "アズールプロミリア有志Wiki：ペイペイ（日服名稱，2026-11-25 讀取）"
     url: https://azurpromilia.wikiru.jp/?%E3%83%9A%E3%82%A4%E3%83%9A%E3%82%A4
   - title: "藍色星原：旅謠 台港澳官方網站（角色）"

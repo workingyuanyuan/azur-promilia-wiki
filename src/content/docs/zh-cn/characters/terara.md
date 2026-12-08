@@ -1,11 +1,12 @@
 ---
 title: "忒拉拉"
 description: "忒拉拉是四星角色，火、风双属性，职业为猛攻，使用长柄武器，靠「炽腾」接派生重击与超限伤害。"
-appliesTo: "公测 1.0 的游戏资料：国服 PC 客户端 1.0.0.30（资源 3217420），技能文字为台服客户端（资源 3221745）的原文，由星原档案室解出，2026-12-08 读取"
+appliesTo: "公测 1.0 的游戏资料：国服 PC 客户端 1.0.0.30（资源 3217420），技能文字为台服客户端（资源 3221745）的原文，由星原档案室解出，2026-12-08 读取；战斗定位、日文配音与加入版本为 BWIKI 整理的资料；类型依官方机率公告的卡池名单"
 caveat: "派生重击要在「炽腾」状态下长按攻击键才能施放，施放后「炽腾」立即结束；技能说明写的是技能等级 1 的倍率。"
 lastVerified: 2026-12-08
 aliases:
   - "Terara"
+  - "TERARA"
   - "テララ"
 art:
   - title: "港澳台官方网站（角色）"
@@ -17,6 +18,8 @@ sources:
     url: https://promilia.wiki/zh-Hant/hero/108001
   - title: "BWIKI：忒拉拉（修订 24280，2026-11-21）"
     url: https://wiki.biligame.com/ap/index.php?title=%E5%BF%92%E6%8B%89%E6%8B%89&oldid=24280
+  - title: "《蓝色星原：旅谣》「恒常观测」玩法机率公告（港澳台官方网站，2026-11-26）：常驻角色"
+    url: https://azurpromilia.jimi-global.com/home/news/detail/898706509226184704
   - title: "アズールプロミリア有志Wiki：テララ（日服名称，2026-11-25 读取）"
     url: https://azurpromilia.wikiru.jp/?%E3%83%86%E3%83%A9%E3%83%A9
   - title: "蓝色星原：旅谣 港澳台官方网站（角色）"

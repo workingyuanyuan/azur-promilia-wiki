@@ -1,12 +1,13 @@
 ---
 title: "红宝石"
 description: "红宝石是五星角色，火、雷双属性，职业为猛攻，使用火枪，靠弹药打出强化普攻连段。"
-appliesTo: "公测 1.0 的游戏资料：国服 PC 客户端 1.0.0.30（资源 3217420），技能文字为台服客户端（资源 3221745）的原文，由星原档案室解出，2026-12-08 读取"
+appliesTo: "公测 1.0 的游戏资料：国服 PC 客户端 1.0.0.30（资源 3217420），技能文字为台服客户端（资源 3221745）的原文，由星原档案室解出，2026-12-08 读取；战斗定位、日文配音与加入版本为 BWIKI 整理的资料；类型依官方机率公告的卡池名单"
 caveat: "强化普攻要有弹药，每一下消耗 1 发；重击只补 1 发，每次消耗印记补 12 发；技能说明写的是技能等级 1 的倍率。"
 lastVerified: 2026-12-08
 aliases:
   - "紅寶石"
   - "Ruby"
+  - "RUBY"
   - "ルビーナ"
 art:
   - title: "アズールプロミリア有志Wiki（ルビーナ）"
@@ -18,6 +19,8 @@ sources:
     url: https://promilia.wiki/zh-Hant/hero/103002
   - title: "BWIKI：红宝石（修订 24291，2026-11-21）"
     url: https://wiki.biligame.com/ap/index.php?title=%E7%BA%A2%E5%AE%9D%E7%9F%B3&oldid=24291
+  - title: "《蓝色星原：旅谣》「恒常观测」玩法机率公告（港澳台官方网站，2026-11-26）：常驻角色"
+    url: https://azurpromilia.jimi-global.com/home/news/detail/898706509226184704
   - title: "アズールプロミリア有志Wiki：ルビーナ（日服名称，2026-11-25 读取）"
     url: https://azurpromilia.wikiru.jp/?%E3%83%AB%E3%83%93%E3%83%BC%E3%83%8A
 ---

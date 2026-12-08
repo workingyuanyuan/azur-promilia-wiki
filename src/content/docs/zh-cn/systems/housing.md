@@ -26,8 +26,6 @@ sources:
     url: https://www.bilibili.com/video/BV1yky2zKEAu/
   - title: "春风满马置顶的家园设施与奇波图（Bilibili，2026-11-26）"
     url: https://www.bilibili.com/video/BV1yky2zKEAu/#reply325160025184
-  - title: "BWIKI：家园建筑分类（2026-06 的建筑资料：基本版本与较大版本的设施）"
-    url: https://wiki.biligame.com/ap/Category%3A%E5%AE%B6%E5%9B%AD%E5%BB%BA%E7%AD%91
 ---
 
 ## 采集设施
@@ -64,7 +62,7 @@ sources:
 | 锻造铺 | [锻造](/zh-cn/kibo/work/#锻造) | 装备 |
 | 孵化桩 | [照料](/zh-cn/kibo/work/#照料)[^1] | 孵化奇波蛋 |
 
-- 加工设施有较大的版本（纺织铺、制革铺、熔炼铺、料理铺、工作室），做的工作与基本版本相同。
+- 加工设施有较大的版本：熔炼铺、制革铺、纺织铺、工作室与料理铺，各只能建一座，做比熔炉、制革台、纺车、工作台与烹饪锅更高级的产物。
 - 加工设施没有派驻奇波时也会加工，只是很慢。[^2]
 - 孵化桩孵一颗奇波蛋要 5 小时，派驻的奇波照料评分越高越快。
 - 锻造铺随机产出装备；用织造图谱可指定产出的装备。

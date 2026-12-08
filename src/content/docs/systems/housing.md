@@ -26,8 +26,6 @@ sources:
     url: https://www.bilibili.com/video/BV1yky2zKEAu/
   - title: "春風滿馬置頂的家園設施與奇波圖（Bilibili，2026-11-26）"
     url: https://www.bilibili.com/video/BV1yky2zKEAu/#reply325160025184
-  - title: "BWIKI：家園建築分類（2026-06 的建築資料：基本版本與較大版本的設施）"
-    url: https://wiki.biligame.com/ap/Category%3A%E5%AE%B6%E5%9B%AD%E5%BB%BA%E7%AD%91
 ---
 
 ## 採集設施
@@ -64,7 +62,7 @@ sources:
 | 鍛造鋪 | [鍛造](/kibo/work/#鍛造) | 裝備 |
 | 孵化樁 | [照料](/kibo/work/#照料)[^1] | 孵化奇波蛋 |
 
-- 加工設施有較大的版本（紡織鋪、製革鋪、熔煉鋪、料理鋪、工作室），做的工作與基本版本相同。
+- 加工設施有較大的版本：熔煉鋪、製革鋪、紡織鋪、工作室與料理鋪，各只能建一座，做比熔爐、製革台、紡車、工作台與烹飪鍋更高級的產物。
 - 加工設施沒有派駐奇波時也會加工，只是很慢。[^2]
 - 孵化樁孵一顆奇波蛋要 5 小時，派駐的奇波照料評分越高越快。
 - 鍛造鋪隨機產出裝備；用織造圖譜可指定產出的裝備。

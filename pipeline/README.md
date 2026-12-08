@@ -3,10 +3,9 @@
 Read this before running a script in this folder. `../AGENTS.md` holds the rules and the commands every change needs; `../SOURCES.md` the sources; each script's header says what it reads and writes. Run in this order:
 
 ```
-python3 -I pipeline/fetch_bwiki.py 角色 奇波 鞍具 灵子 装备   # refill cache/bwiki/ (resumable; exit 3 = blocked, run again later)
+python3 -I pipeline/fetch_bwiki.py 角色 奇波 鞍具 灵子   # refill cache/bwiki/ (resumable; exit 3 = blocked, run again later)
 uv run --with opencc-python-reimplemented --with pypinyin python3 -I pipeline/build_records.py   # cache/bwiki -> records/characters.json, records/kibo.json
 uv run -q --with opencc-python-reimplemented --with pypinyin python3 -I pipeline/gametext.py     # cache/bwiki -> records/gametext.json
-uv run -q --with opencc-python-reimplemented python3 -I pipeline/build_gear.py                   # cache/bwiki/装备.json -> records/gear.json
 python3 -I pipeline/fetch_promilia.py                                                           # refill cache/promilia/ (launch build, 星原檔案室)
 uv run -q --with opencc-python-reimplemented python3 -I pipeline/build_launch.py                 # cache/promilia -> records/launch.json (stops on an unexpected shape)
 uv run --with opencc-python-reimplemented --with pypinyin python3 -I pipeline/build_pages.py                     # records -> generated root pages, community section included
