@@ -17,8 +17,8 @@ art:
 sources:
   - title: "星原檔案室：艾妮絲（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）"
     url: https://promilia.wiki/zh-Hant/hero/112002
-  - title: "BWIKI：艾妮丝（修訂 24292，2026-11-21）"
-    url: https://wiki.biligame.com/ap/index.php?title=%E8%89%BE%E5%A6%AE%E4%B8%9D&oldid=24292
+  - title: "BWIKI：艾妮丝（修訂 25004，2026-11-29）"
+    url: https://wiki.biligame.com/ap/index.php?title=%E8%89%BE%E5%A6%AE%E4%B8%9D&oldid=25004
   - title: "《藍色星原：旅謠》「恆常觀測」玩法機率公告（台港澳官方網站，2026-11-26）：常駐角色"
     url: https://azurpromilia.jimi-global.com/home/news/detail/898706509226184704
   - title: "アズールプロミリア有志Wiki：アニス（日服名稱，2026-11-25 讀取）"

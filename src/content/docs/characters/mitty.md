@@ -16,8 +16,8 @@ art:
 sources:
   - title: "星原檔案室：米蒂（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）"
     url: https://promilia.wiki/zh-Hant/hero/108003
-  - title: "BWIKI：米蒂（修訂 24290，2026-11-21）"
-    url: https://wiki.biligame.com/ap/index.php?title=%E7%B1%B3%E8%92%82&oldid=24290
+  - title: "BWIKI：米蒂（修訂 24976，2026-11-29）"
+    url: https://wiki.biligame.com/ap/index.php?title=%E7%B1%B3%E8%92%82&oldid=24976
   - title: "《藍色星原：旅謠》「恆常觀測」玩法機率公告（台港澳官方網站，2026-11-26）：常駐角色"
     url: https://azurpromilia.jimi-global.com/home/news/detail/898706509226184704
   - title: "アズールプロミリア有志Wiki：ミィティ（日服名稱，2026-11-25 讀取）"

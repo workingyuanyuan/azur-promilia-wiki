@@ -16,8 +16,8 @@ art:
 sources:
   - title: "星原檔案室：芃芃（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）"
     url: https://promilia.wiki/zh-Hant/hero/101007
-  - title: "BWIKI：芃芃（修訂 24293，2026-11-21）"
-    url: https://wiki.biligame.com/ap/index.php?title=%E8%8A%83%E8%8A%83&oldid=24293
+  - title: "BWIKI：芃芃（修訂 24994，2026-11-29）"
+    url: https://wiki.biligame.com/ap/index.php?title=%E8%8A%83%E8%8A%83&oldid=24994
   - title: "《藍色星原：旅謠》「恆常觀測」玩法機率公告（台港澳官方網站，2026-11-26）：常駐角色"
     url: https://azurpromilia.jimi-global.com/home/news/detail/898706509226184704
   - title: "アズールプロミリア有志Wiki：ポンポン（日服名稱，2026-11-25 讀取）"

@@ -16,8 +16,8 @@ art:
 sources:
   - title: "星原檔案室：末音（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）"
     url: https://promilia.wiki/zh-Hant/hero/109001
-  - title: "BWIKI：末音（修訂 24282，2026-11-21）"
-    url: https://wiki.biligame.com/ap/index.php?title=%E6%9C%AB%E9%9F%B3&oldid=24282
+  - title: "BWIKI：末音（修訂 25001，2026-11-29）"
+    url: https://wiki.biligame.com/ap/index.php?title=%E6%9C%AB%E9%9F%B3&oldid=25001
   - title: "《藍色星原：旅謠》「恆常觀測」玩法機率公告（台港澳官方網站，2026-11-26）：常駐角色"
     url: https://azurpromilia.jimi-global.com/home/news/detail/898706509226184704
   - title: "アズールプロミリア有志Wiki：モーレン ハクオン（日服名稱，2026-11-25 讀取）"

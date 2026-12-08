@@ -16,8 +16,8 @@ art:
 sources:
   - title: "星原檔案室：莉莉（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）"
     url: https://promilia.wiki/zh-Hant/hero/102001
-  - title: "BWIKI：莉莉（修訂 24294，2026-11-21）"
-    url: https://wiki.biligame.com/ap/index.php?title=%E8%8E%89%E8%8E%89&oldid=24294
+  - title: "BWIKI：莉莉（修訂 24988，2026-11-29）"
+    url: https://wiki.biligame.com/ap/index.php?title=%E8%8E%89%E8%8E%89&oldid=24988
   - title: "《藍色星原：旅謠》「恆常觀測」玩法機率公告（台港澳官方網站，2026-11-26）：常駐角色"
     url: https://azurpromilia.jimi-global.com/home/news/detail/898706509226184704
   - title: "アズールプロミリア有志Wiki：リリィ（日服名稱，2026-11-25 讀取）"

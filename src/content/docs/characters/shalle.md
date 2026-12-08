@@ -17,8 +17,8 @@ art:
 sources:
   - title: "星原檔案室：夏兒（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）"
     url: https://promilia.wiki/zh-Hant/hero/109002
-  - title: "BWIKI：夏儿（修訂 24302，2026-11-21）"
-    url: https://wiki.biligame.com/ap/index.php?title=%E5%A4%8F%E5%84%BF&oldid=24302
+  - title: "BWIKI：夏儿（修訂 25002，2026-11-29）"
+    url: https://wiki.biligame.com/ap/index.php?title=%E5%A4%8F%E5%84%BF&oldid=25002
   - title: "《藍色星原：旅謠》「恆常觀測」玩法機率公告（台港澳官方網站，2026-11-26）：常駐角色"
     url: https://azurpromilia.jimi-global.com/home/news/detail/898706509226184704
   - title: "アズールプロミリア有志Wiki：シャル（日服名稱，2026-11-25 讀取）"

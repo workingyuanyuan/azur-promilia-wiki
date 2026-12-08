@@ -16,8 +16,8 @@ art:
 sources:
   - title: "星原档案室：星临者（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）"
     url: https://promilia.wiki/zh-Hant/hero/199001
-  - title: "BWIKI：星临者（修订 24281，2026-11-21）"
-    url: https://wiki.biligame.com/ap/index.php?title=%E6%98%9F%E4%B8%B4%E8%80%85&oldid=24281
+  - title: "BWIKI：星临者（修订 24983，2026-11-29）"
+    url: https://wiki.biligame.com/ap/index.php?title=%E6%98%9F%E4%B8%B4%E8%80%85&oldid=24983
   - title: "アズールプロミリア有志Wiki：星临者（日服名称，2026-11-25 读取）"
     url: https://azurpromilia.wikiru.jp/?%E6%98%9F%E8%87%A8%E8%80%85
 ---

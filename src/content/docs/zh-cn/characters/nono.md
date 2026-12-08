@@ -17,8 +17,8 @@ art:
 sources:
   - title: "星原档案室：诺诺（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）"
     url: https://promilia.wiki/zh-Hant/hero/199003
-  - title: "BWIKI：诺诺（修订 24296，2026-11-21）"
-    url: https://wiki.biligame.com/ap/index.php?title=%E8%AF%BA%E8%AF%BA&oldid=24296
+  - title: "BWIKI：诺诺（修订 25005，2026-11-29）"
+    url: https://wiki.biligame.com/ap/index.php?title=%E8%AF%BA%E8%AF%BA&oldid=25005
   - title: "《蓝色星原：旅谣》「恒常观测」玩法机率公告（港澳台官方网站，2026-11-26）：常驻角色"
     url: https://azurpromilia.jimi-global.com/home/news/detail/898706509226184704
   - title: "アズールプロミリア有志Wiki：ノノ（日服名称，2026-11-25 读取）"

@@ -16,8 +16,8 @@ art:
 sources:
   - title: "星原档案室：忒拉拉（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）"
     url: https://promilia.wiki/zh-Hant/hero/108001
-  - title: "BWIKI：忒拉拉（修订 24280，2026-11-21）"
-    url: https://wiki.biligame.com/ap/index.php?title=%E5%BF%92%E6%8B%89%E6%8B%89&oldid=24280
+  - title: "BWIKI：忒拉拉（修订 24974，2026-11-29）"
+    url: https://wiki.biligame.com/ap/index.php?title=%E5%BF%92%E6%8B%89%E6%8B%89&oldid=24974
   - title: "《蓝色星原：旅谣》「恒常观测」玩法机率公告（港澳台官方网站，2026-11-26）：常驻角色"
     url: https://azurpromilia.jimi-global.com/home/news/detail/898706509226184704
   - title: "アズールプロミリア有志Wiki：テララ（日服名称，2026-11-25 读取）"

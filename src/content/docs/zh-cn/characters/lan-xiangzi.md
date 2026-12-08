@@ -16,8 +16,8 @@ art:
 sources:
   - title: "星原档案室：兰香子（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）"
     url: https://promilia.wiki/zh-Hant/hero/101014
-  - title: "BWIKI：兰香子（修订 24275，2026-11-21）"
-    url: https://wiki.biligame.com/ap/index.php?title=%E5%85%B0%E9%A6%99%E5%AD%90&oldid=24275
+  - title: "BWIKI：兰香子（修订 24997，2026-11-29）"
+    url: https://wiki.biligame.com/ap/index.php?title=%E5%85%B0%E9%A6%99%E5%AD%90&oldid=24997
   - title: "《蓝色星原：旅谣》「恒常观测」玩法机率公告（港澳台官方网站，2026-11-26）：常驻角色"
     url: https://azurpromilia.jimi-global.com/home/news/detail/898706509226184704
   - title: "アズールプロミリア有志Wiki：兰香子（日服名称，2026-11-25 读取）"

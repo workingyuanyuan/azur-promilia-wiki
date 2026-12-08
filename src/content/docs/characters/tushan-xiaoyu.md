@@ -16,8 +16,8 @@ art:
 sources:
   - title: "星原檔案室：塗山小玉（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）"
     url: https://promilia.wiki/zh-Hant/hero/101010
-  - title: "BWIKI：涂山小玉（修訂 24928，2026-11-28）"
-    url: https://wiki.biligame.com/ap/index.php?title=%E6%B6%82%E5%B1%B1%E5%B0%8F%E7%8E%89&oldid=24928
+  - title: "BWIKI：涂山小玉（修訂 24996，2026-11-29）"
+    url: https://wiki.biligame.com/ap/index.php?title=%E6%B6%82%E5%B1%B1%E5%B0%8F%E7%8E%89&oldid=24996
   - title: "《藍色星原：旅謠》「弦定觀測」玩法機率公告（台港澳官方網站，2026-11-26）：限定角色"
     url: https://azurpromilia.jimi-global.com/home/news/detail/841385703681167360
   - title: "アズールプロミリア有志Wiki：塗山小玉（日服名稱，2026-11-25 讀取）"

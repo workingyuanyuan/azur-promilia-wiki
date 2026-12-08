@@ -17,8 +17,8 @@ art:
 sources:
   - title: "星原档案室：法兰塔（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）"
     url: https://promilia.wiki/zh-Hant/hero/111001
-  - title: "BWIKI：法兰塔（修订 24284，2026-11-21）"
-    url: https://wiki.biligame.com/ap/index.php?title=%E6%B3%95%E5%85%B0%E5%A1%94&oldid=24284
+  - title: "BWIKI：法兰塔（修订 24992，2026-11-29）"
+    url: https://wiki.biligame.com/ap/index.php?title=%E6%B3%95%E5%85%B0%E5%A1%94&oldid=24992
   - title: "《蓝色星原：旅谣》「恒常观测」玩法机率公告（港澳台官方网站，2026-11-26）：常驻角色"
     url: https://azurpromilia.jimi-global.com/home/news/detail/898706509226184704
   - title: "アズールプロミリア有志Wiki：ファランタ（日服名称，2026-11-25 读取）"

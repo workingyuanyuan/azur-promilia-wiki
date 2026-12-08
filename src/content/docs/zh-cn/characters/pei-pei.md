@@ -16,8 +16,8 @@ art:
 sources:
   - title: "星原档案室：佩佩（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）"
     url: https://promilia.wiki/zh-Hant/hero/101008
-  - title: "BWIKI：佩佩（修订 24274，2026-11-21）"
-    url: https://wiki.biligame.com/ap/index.php?title=%E4%BD%A9%E4%BD%A9&oldid=24274
+  - title: "BWIKI：佩佩（修订 24995，2026-11-29）"
+    url: https://wiki.biligame.com/ap/index.php?title=%E4%BD%A9%E4%BD%A9&oldid=24995
   - title: "《蓝色星原：旅谣》「恒常观测」玩法机率公告（港澳台官方网站，2026-11-26）：常驻角色"
     url: https://azurpromilia.jimi-global.com/home/news/detail/898706509226184704
   - title: "アズールプロミリア有志Wiki：ペイペイ（日服名称，2026-11-25 读取）"

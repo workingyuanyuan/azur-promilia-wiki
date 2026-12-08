@@ -15,8 +15,8 @@ art:
 sources:
   - title: "星原档案室：寒悠悠（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）"
     url: https://promilia.wiki/zh-Hant/hero/101003
-  - title: "BWIKI：寒悠悠（修订 24278，2026-11-21）"
-    url: https://wiki.biligame.com/ap/index.php?title=%E5%AF%92%E6%82%A0%E6%82%A0&oldid=24278
+  - title: "BWIKI：寒悠悠（修订 24964，2026-11-29）"
+    url: https://wiki.biligame.com/ap/index.php?title=%E5%AF%92%E6%82%A0%E6%82%A0&oldid=24964
   - title: "《蓝色星原：旅谣》「恒常观测」玩法机率公告（港澳台官方网站，2026-11-26）：常驻角色"
     url: https://azurpromilia.jimi-global.com/home/news/detail/898706509226184704
   - title: "アズールプロミリア有志Wiki：寒悠悠（日服名称，2026-11-25 读取）"

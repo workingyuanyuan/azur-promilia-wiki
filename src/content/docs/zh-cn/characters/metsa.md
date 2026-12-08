@@ -16,8 +16,8 @@ art:
 sources:
   - title: "星原档案室：米砂（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）"
     url: https://promilia.wiki/zh-Hant/hero/107002
-  - title: "BWIKI：米砂（修订 24289，2026-11-21）"
-    url: https://wiki.biligame.com/ap/index.php?title=%E7%B1%B3%E7%A0%82&oldid=24289
+  - title: "BWIKI：米砂（修订 24972，2026-11-29）"
+    url: https://wiki.biligame.com/ap/index.php?title=%E7%B1%B3%E7%A0%82&oldid=24972
   - title: "《蓝色星原：旅谣》「恒常观测」玩法机率公告（港澳台官方网站，2026-11-26）：常驻角色"
     url: https://azurpromilia.jimi-global.com/home/news/detail/898706509226184704
   - title: "アズールプロミリア有志Wiki：メーツァ（日服名称，2026-11-25 读取）"

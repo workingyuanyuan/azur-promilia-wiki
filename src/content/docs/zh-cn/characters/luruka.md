@@ -16,8 +16,8 @@ art:
 sources:
   - title: "星原档案室：璐璐卡（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）"
     url: https://promilia.wiki/zh-Hant/hero/108002
-  - title: "BWIKI：璐璐卡（修订 24288，2026-11-21）"
-    url: https://wiki.biligame.com/ap/index.php?title=%E7%92%90%E7%92%90%E5%8D%A1&oldid=24288
+  - title: "BWIKI：璐璐卡（修订 24975，2026-11-29）"
+    url: https://wiki.biligame.com/ap/index.php?title=%E7%92%90%E7%92%90%E5%8D%A1&oldid=24975
   - title: "《蓝色星原：旅谣》「恒常观测」玩法机率公告（港澳台官方网站，2026-11-26）：常驻角色"
     url: https://azurpromilia.jimi-global.com/home/news/detail/898706509226184704
   - title: "アズールプロミリア有志Wiki：ルルカ（日服名称，2026-11-25 读取）"

@@ -12,8 +12,8 @@ art:
   - title: "源千代立繪原圖（去背前）"
     url: https://webstatic.jimi-global.com/web/static/azurpromilia.jimi-global.com/home/assets/background-DHu48Cek.png
 sources:
-  - title: "BWIKI：源千代（修訂 24301，2026-11-21）"
-    url: https://wiki.biligame.com/ap/index.php?title=%E6%BA%90%E5%8D%83%E4%BB%A3&oldid=24301
+  - title: "BWIKI：源千代（修訂 24989，2026-11-29）"
+    url: https://wiki.biligame.com/ap/index.php?title=%E6%BA%90%E5%8D%83%E4%BB%A3&oldid=24989
   - title: "アズールプロミリア有志Wiki：源千代（日服名稱，2026-11-25 讀取）"
     url: https://azurpromilia.wikiru.jp/?%E6%BA%90%E5%8D%83%E4%BB%A3
   - title: "藍色星原：旅謠 台港澳官方網站（角色）"

@@ -15,8 +15,8 @@ sources:
     url: https://azurpromilia.jimi-global.com/home/news/detail/898706509226184704
   - title: "《藍色星原：旅謠》「弦定觀測」玩法機率公告（台港澳官方網站，2026-11-26）：限定角色"
     url: https://azurpromilia.jimi-global.com/home/news/detail/841385703681167360
-  - title: "BWIKI：源千代（修訂 24301，2026-11-21）"
-    url: https://wiki.biligame.com/ap/index.php?title=%E6%BA%90%E5%8D%83%E4%BB%A3&oldid=24301
+  - title: "BWIKI：源千代（修訂 24989，2026-11-29）"
+    url: https://wiki.biligame.com/ap/index.php?title=%E6%BA%90%E5%8D%83%E4%BB%A3&oldid=24989
   - title: "藍色星原：旅謠 台港澳官方網站"
     url: https://azurpromilia.com/zh-tw/home/
 ---
