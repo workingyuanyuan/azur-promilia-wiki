@@ -2292,6 +2292,927 @@
    "text": "武器隨意，套裝帶陷陣勇志 4 件",
    "team_of": "tushan-xiaoyu",
    "at": 726
+  },
+  {
+   "source": "longlonglong-2026-11-29-morwyn",
+   "reply": 321694689713,
+   "kind": "damage",
+   "subject": "morwyn-halkon",
+   "team": [
+    "morwyn-halkon",
+    "mitty",
+    "starborn"
+   ],
+   "kibo": [
+    "dianjutang",
+    "tiezongbazhu",
+    "yinbawa"
+   ],
+   "seconds": "23.83",
+   "total": "291.7萬",
+   "dps": "122,376"
+  },
+  {
+   "source": "longlonglong-2026-11-29-morwyn",
+   "reply": 321694689713,
+   "kind": "team",
+   "subject": "morwyn-halkon",
+   "second": [
+    "mitty"
+   ],
+   "third": [
+    "starborn"
+   ],
+   "member_kibo": [
+    [
+     "dianjutang"
+    ],
+    [
+     "tiezongbazhu"
+    ],
+    [
+     "yinbawa"
+    ]
+   ]
+  },
+  {
+   "source": "longlonglong-2026-11-29-morwyn",
+   "reply": 321763462945,
+   "kind": "team",
+   "subject": "morwyn-halkon",
+   "second": [
+    "mitty"
+   ],
+   "third": [
+    "lan-xiangzi"
+   ],
+   "label": "蘭香子 0+1，置頂留言的粗算"
+  },
+  {
+   "source": "longlonglong-2026-11-29-morwyn",
+   "reply": 321694689713,
+   "kind": "lingzi",
+   "subject": "morwyn-halkon",
+   "lingzi": "huazhiwu",
+   "step": 5,
+   "ratio": "113.3%"
+  },
+  {
+   "source": "longlonglong-2026-11-29-morwyn",
+   "reply": 321694689713,
+   "kind": "lingzi",
+   "subject": "morwyn-halkon",
+   "lingzi": "chufangdemimi",
+   "step": 5,
+   "ratio": "108.6%"
+  },
+  {
+   "source": "longlonglong-2026-11-29-morwyn",
+   "reply": 321694689713,
+   "kind": "lingzi",
+   "subject": "morwyn-halkon",
+   "lingzi": "huazhiwu",
+   "step": 1,
+   "ratio": "102.6%"
+  },
+  {
+   "source": "longlonglong-2026-11-29-morwyn",
+   "reply": 321694689713,
+   "kind": "lingzi",
+   "subject": "morwyn-halkon",
+   "lingzi": "menggongduijue",
+   "step": 5,
+   "ratio": "102.6%"
+  },
+  {
+   "source": "longlonglong-2026-11-29-morwyn",
+   "reply": 321694689713,
+   "kind": "lingzi",
+   "subject": "morwyn-halkon",
+   "lingzi": "chufangdemimi",
+   "step": 1,
+   "ratio": "100.0%"
+  },
+  {
+   "source": "longlonglong-2026-11-29-morwyn",
+   "reply": 321694689713,
+   "kind": "lingzi",
+   "subject": "morwyn-halkon",
+   "lingzi": "menggongduijue",
+   "step": 1,
+   "ratio": "95.8%"
+  },
+  {
+   "source": "longlonglong-2026-11-29-morwyn",
+   "reply": 321694689713,
+   "kind": "lingzi",
+   "subject": "morwyn-halkon",
+   "lingzi": "xingwandezhuiyi",
+   "step": 5,
+   "ratio": "88.4%"
+  },
+  {
+   "source": "longlonglong-2026-11-29-morwyn",
+   "reply": 321694689713,
+   "kind": "gear",
+   "subject": "morwyn-halkon",
+   "stage": "畢業",
+   "set": "星月齊音",
+   "quality": "金色品質",
+   "pieces": {}
+  },
+  {
+   "source": "longlonglong-2026-11-29-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "裝備",
+   "text": "帶星月齊音 4 件，因為長空協奏 4 件的隊伍傷害只有它的 83.0%",
+   "reply": 321694689713
+  },
+  {
+   "source": "longlonglong-2026-11-29-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "奇波",
+   "text": "帶電鋸螳：以它的隊伍傷害為 100%，電音花是 98.2%、森彩靈蝶是 88.4%",
+   "reply": 321694689713
+  },
+  {
+   "source": "longlonglong-2026-11-29-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "循環",
+   "text": "米蒂放星鳴技後合軸切末音，末音入場放星攜技接追擊，再放星鳴技、追擊與普攻第 4、5 段；切米蒂放星決技、奇波特技與滿蓄重擊；切星臨者放奇波特技、星鳴技與星決技，三連後離場；切回末音放星鳴技、追擊與普攻第 4、5 段，再放電鋸螳特技與星決技，接兩套星鳴技、追擊與普攻第 4、5 段",
+   "reply": 321694689713
+  },
+  {
+   "source": "longlonglong-2026-11-29-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "循環",
+   "text": "星鳴技快轉好時先打一層再放星決技，因為星決技只刷新正在冷卻的那層星鳴技",
+   "reply": 321694689713
+  },
+  {
+   "source": "longlonglong-2026-11-29-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "隊伍",
+   "text": "除非缺治療，3 號位不帶米砂，因為末音的傷害大多是雷屬性，吃不到米砂的風、木增傷",
+   "reply": 321763462945
+  },
+  {
+   "source": "longlonglong-2026-11-29-morwyn",
+   "kind": "play",
+   "subject": "mitty",
+   "topic": "裝備",
+   "text": "帶陷陣勇志 4 件",
+   "team_of": "morwyn-halkon",
+   "reply": 321694689713
+  },
+  {
+   "source": "longlonglong-2026-11-29-morwyn",
+   "kind": "play",
+   "subject": "mitty",
+   "topic": "靈子",
+   "text": "帶飛行試驗 5 階",
+   "team_of": "morwyn-halkon",
+   "reply": 321694689713
+  },
+  {
+   "source": "longlonglong-2026-11-29-morwyn",
+   "kind": "play",
+   "subject": "mitty",
+   "topic": "奇波",
+   "text": "畢業帶鐵鬃霸主，因為拱拱和電音花的超限強度較難堆，鐵鬃霸主較容易達到增益上限",
+   "team_of": "morwyn-halkon",
+   "reply": 321695919633
+  },
+  {
+   "source": "longlonglong-2026-11-29-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "靈子",
+   "text": "六定弦的末音帶廚房的秘密，因為以 0 定弦帶廚房的秘密 1 階為 100%，六定弦時它的隊伍傷害是 1 階 149.5%、5 階 161.2%，超過花之舞",
+   "reply": 321694689713
+  },
+  {
+   "source": "longlonglong-2026-11-29-morwyn",
+   "kind": "play",
+   "subject": "mitty",
+   "topic": "奇波",
+   "text": "奇波的差距不大，有什麼帶什麼；鐵鬃霸主較好養成，較推薦",
+   "team_of": "morwyn-halkon",
+   "reply": 321701094673
+  },
+  {
+   "source": "longlonglong-2026-11-29-morwyn",
+   "kind": "play",
+   "subject": "starborn",
+   "topic": "裝備",
+   "text": "帶行旅磨鋒 4 件，為全隊加 25% 全屬性傷害；陷陣勇志 4 件的效果不能疊加",
+   "team_of": "morwyn-halkon",
+   "reply": 321694689713
+  },
+  {
+   "source": "longlonglong-2026-11-29-morwyn",
+   "kind": "play",
+   "subject": "starborn",
+   "topic": "靈子",
+   "text": "帶今日風平浪靜 5 階",
+   "team_of": "morwyn-halkon",
+   "reply": 321694689713
+  },
+  {
+   "source": "longlonglong-2026-11-29-morwyn",
+   "kind": "play",
+   "subject": "starborn",
+   "topic": "奇波",
+   "text": "帶音霸蛙，先天因子選啦啦隊",
+   "team_of": "morwyn-halkon",
+   "reply": 321700555713
+  },
+  {
+   "source": "shuchi-2026-11-27-morwyn",
+   "at": 231,
+   "kind": "team",
+   "subject": "morwyn-halkon",
+   "second": [
+    "mitty"
+   ],
+   "third": [
+    "starborn",
+    "kataru"
+   ],
+   "member_kibo": [
+    [
+     "dianyinhua",
+     "tingyushou"
+    ],
+    [
+     "yinbawa"
+    ],
+    [
+     "yinbawa"
+    ]
+   ]
+  },
+  {
+   "source": "shuchi-2026-11-27-morwyn",
+   "at": 128,
+   "kind": "gear",
+   "subject": "morwyn-halkon",
+   "stage": "首選",
+   "set": "長空協奏",
+   "pieces": {}
+  },
+  {
+   "source": "shuchi-2026-11-27-morwyn",
+   "at": 134,
+   "kind": "gear",
+   "subject": "morwyn-halkon",
+   "stage": "另一套",
+   "set": "星月齊音",
+   "pieces": {}
+  },
+  {
+   "source": "shuchi-2026-11-27-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "靈子",
+   "text": "首選廚房的秘密，次選星晚的追憶，因為猛攻職業的靈子只有這兩把加超限傷害或雷屬性傷害",
+   "at": 110
+  },
+  {
+   "source": "shuchi-2026-11-27-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "裝備",
+   "text": "想省事就帶長空協奏 4 件；星月齊音 4 件除了超限傷害，還加超限會心率與穿透防禦",
+   "at": 134
+  },
+  {
+   "source": "shuchi-2026-11-27-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "奇波",
+   "text": "帶電音花或霆羽獸：電音花加雷屬性傷害與超限強度，霆羽獸給易傷、全屬性增傷與雷印記",
+   "at": 143
+  },
+  {
+   "source": "shuchi-2026-11-27-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "奇波",
+   "text": "不想把軸卡得太死時帶霆羽獸，減輕產印記的壓力",
+   "at": 160
+  },
+  {
+   "source": "shuchi-2026-11-27-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "抽取",
+   "text": "微氪玩家抽到 2 定弦，重氪玩家抽到 6 定弦",
+   "at": 225
+  },
+  {
+   "source": "shuchi-2026-11-27-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "隊伍",
+   "text": "一定帶米蒂，因為公測 1.0 的角色中只有她能大量產雷印記",
+   "at": 231
+  },
+  {
+   "source": "shuchi-2026-11-27-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "隊伍",
+   "text": "在 3 號位帶星臨者，因為能保證印記充足；生存壓力大時換卡塔露",
+   "at": 237
+  },
+  {
+   "source": "shuchi-2026-11-27-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "循環",
+   "text": "米蒂開場放星鳴技、蓄滿後普攻射箭取得雷印記，切星臨者放星鳴技後馬上切末音；末音入場放奇波特技，再用星鳴技接普攻第 4、5 段消耗雷印記；兩輪後切米蒂放星決技，再切星臨者放星決技，最後切末音放星決技",
+   "at": 303
+  },
+  {
+   "source": "shuchi-2026-11-27-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "循環",
+   "text": "米蒂多射一輪箭，因為公測把每輪射出的雷印記從 3 枚減成 2 枚",
+   "reply": 321448241137
+  },
+  {
+   "source": "shuchi-2026-11-27-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "隊伍",
+   "text": "3 號位也可以帶米砂，負責聚怪、給風印記和一點增傷，但數值不如星臨者",
+   "reply": 321441823601
+  },
+  {
+   "source": "shuchi-2026-11-27-morwyn",
+   "kind": "play",
+   "subject": "mitty",
+   "topic": "裝備",
+   "text": "帶陷陣勇志 4 件",
+   "team_of": "morwyn-halkon",
+   "at": 259
+  },
+  {
+   "source": "shuchi-2026-11-27-morwyn",
+   "kind": "play",
+   "subject": "mitty",
+   "topic": "靈子",
+   "text": "末音 6 定弦時帶夜棲鴞語，末音 2 定弦以下時帶飛行試驗",
+   "team_of": "morwyn-halkon",
+   "at": 263
+  },
+  {
+   "source": "shuchi-2026-11-27-morwyn",
+   "kind": "play",
+   "subject": "mitty",
+   "topic": "奇波",
+   "text": "帶音霸蛙，產風印記給末音放星決技",
+   "team_of": "morwyn-halkon",
+   "at": 270
+  },
+  {
+   "source": "shuchi-2026-11-27-morwyn",
+   "kind": "play",
+   "subject": "starborn",
+   "topic": "裝備",
+   "text": "帶行旅磨鋒 4 件，因為它給全屬性增傷，3 號位方便換人",
+   "team_of": "morwyn-halkon",
+   "at": 278
+  },
+  {
+   "source": "shuchi-2026-11-27-morwyn",
+   "kind": "play",
+   "subject": "starborn",
+   "topic": "靈子",
+   "text": "帶未來之星或星之意志",
+   "team_of": "morwyn-halkon",
+   "at": 286
+  },
+  {
+   "source": "shuchi-2026-11-27-morwyn",
+   "kind": "play",
+   "subject": "starborn",
+   "topic": "奇波",
+   "text": "帶第二隻音霸蛙，和米蒂的音霸蛙連放，穩定產兩枚風印記給末音的星決技",
+   "team_of": "morwyn-halkon",
+   "at": 291
+  },
+  {
+   "source": "shuchi-2026-11-27-morwyn",
+   "kind": "play",
+   "subject": "kataru",
+   "topic": "裝備",
+   "text": "帶行旅磨鋒 4 件",
+   "team_of": "morwyn-halkon",
+   "at": 278
+  },
+  {
+   "source": "shuchi-2026-11-27-morwyn",
+   "kind": "play",
+   "subject": "kataru",
+   "topic": "靈子",
+   "text": "帶攀高的幼崽",
+   "team_of": "morwyn-halkon",
+   "at": 289
+  },
+  {
+   "source": "shuchi-2026-11-30-shalle",
+   "at": 169,
+   "kind": "team",
+   "subject": "shalle",
+   "second": [
+    "luruka"
+   ],
+   "third": [
+    "abyy"
+   ],
+   "label": "中期"
+  },
+  {
+   "source": "shuchi-2026-11-30-shalle",
+   "at": 197,
+   "kind": "team",
+   "subject": "shalle",
+   "second": [
+    "luruka",
+    "abyy"
+   ],
+   "third": [
+    "maple",
+    "anais"
+   ],
+   "label": "前期"
+  },
+  {
+   "source": "shuchi-2026-11-30-shalle",
+   "at": 97,
+   "kind": "gear",
+   "subject": "shalle",
+   "stage": "前期",
+   "set": "昂揚巡禮",
+   "pieces": {}
+  },
+  {
+   "source": "shuchi-2026-11-30-shalle",
+   "at": 97,
+   "kind": "gear",
+   "subject": "shalle",
+   "stage": "後期",
+   "set": "藏鋒破勢",
+   "pieces": {}
+  },
+  {
+   "source": "shuchi-2026-11-30-shalle",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "靈子",
+   "text": "前期首選羽夜的思念，後期換碧水激浪，過渡時次選陪伴",
+   "at": 93
+  },
+  {
+   "source": "shuchi-2026-11-30-shalle",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "靈子",
+   "text": "羽夜的思念直接用到畢業，因為它在公測改為加暴擊率與暴擊傷害",
+   "reply": 321745170177
+  },
+  {
+   "source": "shuchi-2026-11-30-shalle",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "裝備",
+   "text": "詞條前期以攻擊力、光屬性增傷與直接增傷為主，因為前期暴擊率不夠；後期暴擊率滿了再換成全暴擊傷害",
+   "at": 102
+  },
+  {
+   "source": "shuchi-2026-11-30-shalle",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "裝備",
+   "text": "武器先用承啟黎明過渡，最好是輝光裂痕，後期換破曉之光",
+   "at": 114
+  },
+  {
+   "source": "shuchi-2026-11-30-shalle",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "奇波",
+   "text": "前期帶蘿冠靈狐過渡，主要補暴擊率，好感度刷滿後換洛伊萊",
+   "at": 120
+  },
+  {
+   "source": "shuchi-2026-11-30-shalle",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "抽取",
+   "text": "抽 4 或 6 定弦最好，4 定弦對循環的優化很大；幾定弦都能玩",
+   "at": 163
+  },
+  {
+   "source": "shuchi-2026-11-30-shalle",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "隊伍",
+   "text": "前期不首推夏兒、璐璐卡、阿比的隊伍，因為璐璐卡和阿比會消耗大量水印記，要等夏兒放出第二次星決技才能常駐兩枚光印記",
+   "at": 177
+  },
+  {
+   "source": "shuchi-2026-11-30-shalle",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "隊伍",
+   "text": "前期帶艾妮絲或楓糖，因為兩人都能保證開局就打出投槍，楓糖還自己產、自己消耗光印記並治療、增傷",
+   "at": 186
+  },
+  {
+   "source": "shuchi-2026-11-30-shalle",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "循環",
+   "text": "艾妮絲放星鳴技與星決技上增益，切阿比長按攻擊打出噴水重擊，阿比放完星鳴技先不放星決技，否則印記不夠吃投槍的增傷；切夏兒放星鳴技聚怪、長按普攻打出第一發投槍，再放星決技取得第二次勇毅、再打一發投槍，然後輪流切艾妮絲和阿比",
+   "at": 257
+  },
+  {
+   "source": "shuchi-2026-11-30-shalle",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "裝備",
+   "text": "想輕鬆就帶摧鋒，想操作就帶隙間銳影，打星鳴技與重擊的循環",
+   "team_of": "shalle",
+   "at": 206
+  },
+  {
+   "source": "shuchi-2026-11-30-shalle",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "靈子",
+   "text": "充能時間、破壞大王、可以吃嗎差距不大，有什麼帶什麼",
+   "team_of": "shalle",
+   "at": 213
+  },
+  {
+   "source": "shuchi-2026-11-30-shalle",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "奇波",
+   "text": "帶河狸大師",
+   "team_of": "shalle",
+   "at": 222
+  },
+  {
+   "source": "shuchi-2026-11-30-shalle",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "裝備",
+   "text": "帶愈傷的慈悲 4 件",
+   "team_of": "shalle",
+   "at": 224
+  },
+  {
+   "source": "shuchi-2026-11-30-shalle",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "靈子",
+   "text": "喚靈、林間舞會、藥草大豐收、暗中觀察都可以；只看增傷時林間舞會數值最高，生存有壓力時換喚靈",
+   "team_of": "shalle",
+   "at": 225
+  },
+  {
+   "source": "shuchi-2026-11-30-shalle",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "奇波",
+   "text": "帶阿瑪爾蒂亞",
+   "team_of": "shalle",
+   "at": 235
+  },
+  {
+   "source": "shuchi-2026-11-30-shalle",
+   "kind": "play",
+   "subject": "maple",
+   "topic": "裝備",
+   "text": "帶行旅磨鋒 4 件",
+   "team_of": "shalle",
+   "at": 236
+  },
+  {
+   "source": "shuchi-2026-11-30-shalle",
+   "kind": "play",
+   "subject": "maple",
+   "topic": "靈子",
+   "text": "帶未來之星或星之意志",
+   "team_of": "shalle",
+   "at": 239
+  },
+  {
+   "source": "shuchi-2026-11-30-shalle",
+   "kind": "play",
+   "subject": "maple",
+   "topic": "奇波",
+   "text": "帶阿瑪爾蒂亞",
+   "team_of": "shalle",
+   "at": 241
+  },
+  {
+   "source": "shuchi-2026-11-30-shalle",
+   "kind": "play",
+   "subject": "anais",
+   "topic": "裝備",
+   "text": "帶愈傷的慈悲 4 件",
+   "team_of": "shalle",
+   "at": 242
+  },
+  {
+   "source": "shuchi-2026-11-30-shalle",
+   "kind": "play",
+   "subject": "anais",
+   "topic": "靈子",
+   "text": "喚靈、林間舞會、藥草大豐收、暗中觀察都可以，選法和璐璐卡一樣",
+   "team_of": "shalle",
+   "at": 245
+  },
+  {
+   "source": "shuchi-2026-11-30-shalle",
+   "kind": "play",
+   "subject": "anais",
+   "topic": "奇波",
+   "text": "帶阿瑪爾蒂亞，因為楓糖和艾妮絲自己產印記就夠，團隊增傷型的奇波最合適",
+   "team_of": "shalle",
+   "at": 249
+  },
+  {
+   "source": "shuchi-2026-11-29-ruby",
+   "at": 211,
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "han-youyou"
+   ],
+   "third": [
+    "starborn",
+    "anais"
+   ],
+   "label": "首選",
+   "member_kibo": [
+    [
+     "liaoyanchilong"
+    ],
+    [
+     "menghuajiuwei",
+     "yanjingjia",
+     "yanlingou",
+     "laji"
+    ],
+    [
+     "tingyushou"
+    ]
+   ]
+  },
+  {
+   "source": "shuchi-2026-11-29-ruby",
+   "at": 214,
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "terara"
+   ],
+   "third": [
+    "starborn",
+    "anais"
+   ],
+   "label": "過渡",
+   "member_kibo": [
+    [
+     "liaoyanchilong"
+    ],
+    [
+     "menghuajiuwei",
+     "yanjingjia",
+     "yanlingou",
+     "laji"
+    ],
+    [
+     "tingyushou"
+    ]
+   ]
+  },
+  {
+   "source": "shuchi-2026-11-29-ruby",
+   "at": 143,
+   "kind": "gear",
+   "subject": "ruby",
+   "stage": "前期",
+   "set": "長空協奏",
+   "pieces": {}
+  },
+  {
+   "source": "shuchi-2026-11-29-ruby",
+   "at": 143,
+   "kind": "gear",
+   "subject": "ruby",
+   "stage": "後期",
+   "set": "藏鋒破勢",
+   "pieces": {}
+  },
+  {
+   "source": "shuchi-2026-11-29-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "靈子",
+   "text": "首選月下秘儀，次選狩獵姿態",
+   "at": 132
+  },
+  {
+   "source": "shuchi-2026-11-29-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "靈子",
+   "text": "前期帶惡作劇前奏也可以，專武月下秘儀是後期轉直傷時用的",
+   "reply": 321627884129
+  },
+  {
+   "source": "shuchi-2026-11-29-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "裝備",
+   "text": "前期走超限打法，後期要追求傷害上限就轉直傷，因為後期的裝備與定弦大多強化直傷",
+   "at": 136
+  },
+  {
+   "source": "shuchi-2026-11-29-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "裝備",
+   "text": "武器前期帶燃鐵之響過渡，後期換曠野烈陽或不熄的炎光",
+   "at": 154
+  },
+  {
+   "source": "shuchi-2026-11-29-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "奇波",
+   "text": "帶燎焰熾龍",
+   "at": 157
+  },
+  {
+   "source": "shuchi-2026-11-29-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "抽取",
+   "text": "只建議 0、4、6 定弦的玩法：2 定弦加成較低，4 定弦開始發力，6 定弦提升最大；定弦不改機制，所以 0 定弦也能玩",
+   "at": 201
+  },
+  {
+   "source": "shuchi-2026-11-29-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "2 號位寒悠悠最好，沒有時前期用忒拉拉過渡",
+   "at": 211
+  },
+  {
+   "source": "shuchi-2026-11-29-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "不帶破壞位，因為公測 1.0 的破壞位都不給火印記，會卡住循環；硬要帶對操作要求太高，等之後的破壞位再入隊",
+   "at": 216
+  },
+  {
+   "source": "shuchi-2026-11-29-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "3 號位選星臨者或艾妮絲，因為卡塔露的增傷太弱",
+   "at": 229
+  },
+  {
+   "source": "shuchi-2026-11-29-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "實在卡手時帶一隻產火印記的奇波來順循環",
+   "at": 240
+  },
+  {
+   "source": "shuchi-2026-11-29-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "循環",
+   "text": "忒拉拉開場放奇波特技與星鳴技囤兩枚火印記，先不放星決技，否則會缺印記；切星臨者放星鳴技與星決技，湊到四枚火印記；切紅寶石放星鳴技消耗火印記開始十二連射，射完一輪再放星決技進入無限彈藥，星鳴技轉好後再消耗一枚火印記；三輪後切忒拉拉放星鳴技、奇波特技與星決技，再接星臨者、紅寶石",
+   "at": 284
+  },
+  {
+   "source": "shuchi-2026-11-29-ruby",
+   "kind": "play",
+   "subject": "han-youyou",
+   "topic": "裝備",
+   "text": "在 2 號位帶陷陣勇志 4 件",
+   "team_of": "ruby",
+   "at": 243
+  },
+  {
+   "source": "shuchi-2026-11-29-ruby",
+   "kind": "play",
+   "subject": "han-youyou",
+   "topic": "靈子",
+   "text": "在 2 號位帶夜棲鴞語或失控飛行",
+   "team_of": "ruby",
+   "at": 245
+  },
+  {
+   "source": "shuchi-2026-11-29-ruby",
+   "kind": "play",
+   "subject": "han-youyou",
+   "topic": "奇波",
+   "text": "在 2 號位最好帶夢華九尾；它較難取得時從炎晶甲、焰靈偶、辣雞選一隻過渡，作者自己帶炎晶甲",
+   "team_of": "ruby",
+   "at": 248
+  },
+  {
+   "source": "shuchi-2026-11-29-ruby",
+   "kind": "play",
+   "subject": "terara",
+   "topic": "裝備",
+   "text": "在 2 號位帶陷陣勇志 4 件",
+   "team_of": "ruby",
+   "at": 243
+  },
+  {
+   "source": "shuchi-2026-11-29-ruby",
+   "kind": "play",
+   "subject": "terara",
+   "topic": "靈子",
+   "text": "在 2 號位帶夜棲鴞語或失控飛行",
+   "team_of": "ruby",
+   "at": 245
+  },
+  {
+   "source": "shuchi-2026-11-29-ruby",
+   "kind": "play",
+   "subject": "terara",
+   "topic": "奇波",
+   "text": "在 2 號位最好帶夢華九尾；它較難取得時從炎晶甲、焰靈偶、辣雞選一隻過渡，作者自己帶炎晶甲",
+   "team_of": "ruby",
+   "at": 248
+  },
+  {
+   "source": "shuchi-2026-11-29-ruby",
+   "kind": "play",
+   "subject": "starborn",
+   "topic": "裝備",
+   "text": "在 3 號位帶行旅磨鋒 4 件",
+   "team_of": "ruby",
+   "at": 259
+  },
+  {
+   "source": "shuchi-2026-11-29-ruby",
+   "kind": "play",
+   "subject": "starborn",
+   "topic": "靈子",
+   "text": "帶未來之星或星之意志",
+   "team_of": "ruby",
+   "at": 261
+  },
+  {
+   "source": "shuchi-2026-11-29-ruby",
+   "kind": "play",
+   "subject": "starborn",
+   "topic": "奇波",
+   "text": "帶霆羽獸，最好由星臨者帶，因為紅寶石的星決技和星攜技都能消耗雷印記打超限傷害，配合星臨者複製印記能很快取得兩、三枚雷印記",
+   "team_of": "ruby",
+   "at": 267
+  },
+  {
+   "source": "shuchi-2026-11-29-ruby",
+   "kind": "play",
+   "subject": "anais",
+   "topic": "裝備",
+   "text": "在 3 號位帶行旅磨鋒 4 件",
+   "team_of": "ruby",
+   "at": 259
+  },
+  {
+   "source": "shuchi-2026-11-29-ruby",
+   "kind": "play",
+   "subject": "anais",
+   "topic": "靈子",
+   "text": "帶暗中觀察或一點都不痛",
+   "team_of": "ruby",
+   "at": 264
   }
  ]
 }

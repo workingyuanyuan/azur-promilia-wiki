@@ -1,9 +1,9 @@
 ---
 title: "配隊"
-description: "《藍色星原：旅謠》公測 1.0 的玩家配隊：叫我棉被、春風滿馬、瀧瀧瀧ii、打遊戲的老二、牢林丶為 7 名主力排的三人隊伍。"
-appliesTo: "公測 1.0；6 部 Bilibili 影片（2026-11-26 至 2026-11-30 發布，2026-11-27、2026-11-28、2026-12-01 讀取）"
-caveat: "一列的 3 號隊友是擇一，不是同時上場；各來源的條件不同：叫我棉被看開荒期，春風滿馬看高難深淵，瀧瀧瀧ii看畢業練度的熱啟動傷害，叫我棉被看開荒期的塗山小玉，打遊戲的老二看新手開荒，牢林丶看公測深淵的塗山小玉。"
-lastVerified: 2026-12-01
+description: "《藍色星原：旅謠》公測 1.0 的玩家配隊：叫我棉被、春風滿馬、瀧瀧瀧ii、打遊戲的老二、牢林丶、樹池來了為 7 名主力排的三人隊伍。"
+appliesTo: "公測 1.0；10 部 Bilibili 影片（2026-11-26 至 2026-11-30 發布，2026-11-27、2026-11-28、2026-12-01、2026-12-02 讀取）"
+caveat: "一列的 3 號隊友是擇一，不是同時上場；各來源的條件不同：叫我棉被看開荒期，春風滿馬看高難深淵，瀧瀧瀧ii看畢業練度的熱啟動傷害，叫我棉被看開荒期的塗山小玉，打遊戲的老二看新手開荒，牢林丶看公測深淵的塗山小玉，瀧瀧瀧ii看畢業練度的末音合軸，樹池來了看末音的養成與配隊，樹池來了看夏兒的養成與配隊，樹池來了看前期超限的紅寶石。"
+lastVerified: 2026-12-02
 aliases:
   - "配队"
   - "隊伍搭配"
@@ -23,6 +23,14 @@ sources:
     url: https://www.bilibili.com/video/BV1Wey6z7E8p/
   - title: "【蓝色星原】涂山小玉公测版攻略：强度简评/技能解析/手法讲解/灵子对比/奇波+装备/配队推荐/队伍循环（Bilibili，牢林丶，2026-11-30）"
     url: https://www.bilibili.com/video/BV1oY1Qz6Emz/
+  - title: "【蓝色星原】末音进阶合轴手法&最优毕业奇波、灵子、装备养成|附一图流（Bilibili，瀧瀧瀧ii，2026-11-29）"
+    url: https://www.bilibili.com/video/BV1gd1yzkEUy/
+  - title: "【蓝色星原】近战之神？对单尖刃？末音雷系超限队毕业攻略！技能+装备+武器+奇波+定弦+配队！聆听剑锋划过的声音！（Bilibili，樹池來了，2026-11-27）"
+    url: https://www.bilibili.com/video/BV1hz1szQEc2/
+  - title: "【蓝色星原】龙王归来？激突猛进？夏儿水光系直伤队毕业攻略！技能+装备+武器+奇波+定弦+配队！我也不想但是她要成为我的力量耶！（Bilibili，樹池來了，2026-11-30）"
+    url: https://www.bilibili.com/video/BV1Tg1SzUEq6/
+  - title: "【蓝色星原】远程炮狙？混伤天王？红宝石火系混伤队毕业攻略！技能+装备+武器+奇波+定弦+配队！『疾雷的赤色炎光』，参上！（Bilibili，樹池來了，2026-11-29）"
+    url: https://www.bilibili.com/video/BV1YG1GzQEHc/
 ---
 
 ## 兩份以上都列出的隊伍
@@ -34,9 +42,12 @@ sources:
 | [塗山小玉](/characters/tushan-xiaoyu/) | [星臨者](/characters/starborn/)、[米砂](/characters/metsa/) | [叫我棉被](https://www.bilibili.com/video/BV1VQ1WzRER9/)、[打遊戲的老二](https://www.bilibili.com/video/BV1Wey6z7E8p/) |
 | [塗山小玉](/characters/tushan-xiaoyu/) | [楓糖](/characters/maple/)、[米砂](/characters/metsa/) | 叫我棉被、瀧瀧瀧ii、打遊戲的老二 |
 | [塗山小玉](/characters/tushan-xiaoyu/) | [楓糖](/characters/maple/)、[莉莉](/characters/lily/) | 叫我棉被、春風滿馬、瀧瀧瀧ii、[牢林丶](https://www.bilibili.com/video/BV1oY1Qz6Emz/) |
-| [夏兒](/characters/shalle/) | [阿比](/characters/abyy/)、[璐璐卡](/characters/luruka/) | 叫我棉被、春風滿馬 |
-| [末音](/characters/morwyn-halkon/) | [米蒂](/characters/mitty/)、[星臨者](/characters/starborn/) | 叫我棉被、春風滿馬、瀧瀧瀧ii |
+| [夏兒](/characters/shalle/) | [阿比](/characters/abyy/)、[璐璐卡](/characters/luruka/) | 叫我棉被、春風滿馬、[樹池來了](https://www.bilibili.com/video/BV1Tg1SzUEq6/) |
+| [末音](/characters/morwyn-halkon/) | [米蒂](/characters/mitty/)、[卡塔露](/characters/kataru/) | 叫我棉被、[樹池來了](https://www.bilibili.com/video/BV1hz1szQEc2/) |
+| [末音](/characters/morwyn-halkon/) | [米蒂](/characters/mitty/)、[星臨者](/characters/starborn/) | 叫我棉被、春風滿馬、瀧瀧瀧ii、樹池來了 |
+| [末音](/characters/morwyn-halkon/) | [米蒂](/characters/mitty/)、[蘭香子](/characters/lan-xiangzi/) | 叫我棉被、[瀧瀧瀧ii](https://www.bilibili.com/video/BV1gd1yzkEUy/#reply321763462945) |
 | [紅寶石](/characters/ruby/) | [寒悠悠](/characters/han-youyou/)、[璐璐卡](/characters/luruka/) | 叫我棉被、春風滿馬 |
+| [紅寶石](/characters/ruby/) | [寒悠悠](/characters/han-youyou/)、[艾妮絲](/characters/anais/) | 叫我棉被、[樹池來了](https://www.bilibili.com/video/BV1YG1GzQEHc/) |
 | [紅寶石](/characters/ruby/) | [法蘭塔](/characters/faridah/)、[米蒂](/characters/mitty/) | 叫我棉被、春風滿馬 |
 | [忒拉拉](/characters/terara/) | [寒悠悠](/characters/han-youyou/)、[星臨者](/characters/starborn/) | 春風滿馬、瀧瀧瀧ii、打遊戲的老二 |
 | [忒拉拉](/characters/terara/) | [寒悠悠](/characters/han-youyou/)、[艾妮絲](/characters/anais/) | 叫我棉被、春風滿馬 |
@@ -80,28 +91,35 @@ sources:
 | 叫我棉被 | [法蘭塔](/characters/faridah/) | [星臨者](/characters/starborn/)、[米蒂](/characters/mitty/) |
 | 叫我棉被 | [姬瑟貝露](/characters/cathbelle/) | [蘭香子](/characters/lan-xiangzi/) |
 | [春風滿馬](https://www.bilibili.com/video/BV11R17ztEXK/)（主推） | [阿比](/characters/abyy/) | [璐璐卡](/characters/luruka/) |
+| [樹池來了](https://www.bilibili.com/video/BV1Tg1SzUEq6/)（中期） | [璐璐卡](/characters/luruka/) | [阿比](/characters/abyy/) |
+| 樹池來了（前期） | [璐璐卡](/characters/luruka/)、[阿比](/characters/abyy/) | [楓糖](/characters/maple/)、[艾妮絲](/characters/anais/) |
 
 ## 末音
 
-| 創作者 | 2 號隊友 | 3 號隊友（擇一） |
-| --- | --- | --- |
-| [叫我棉被](https://www.bilibili.com/video/BV1A4ymzKEmY/) | [米蒂](/characters/mitty/) | [蘭香子](/characters/lan-xiangzi/)、[卡塔露](/characters/kataru/)、[艾妮絲](/characters/anais/)、[星臨者](/characters/starborn/)、[米砂](/characters/metsa/) |
-| [春風滿馬](https://www.bilibili.com/video/BV11R17ztEXK/)（主推） | [米蒂](/characters/mitty/) | [莉莉](/characters/lily/) |
-| 春風滿馬（備選） | [米蒂](/characters/mitty/) | [星臨者](/characters/starborn/) |
-| [瀧瀧瀧ii](https://www.bilibili.com/video/BV1KH1HzqECe/#reply321412649201) | [米蒂](/characters/mitty/) | [星臨者](/characters/starborn/) |
+| 創作者 | 2 號隊友 | 3 號隊友（擇一） | 奇波（主力；2 號；3 號） |
+| --- | --- | --- | --- |
+| [叫我棉被](https://www.bilibili.com/video/BV1A4ymzKEmY/) | [米蒂](/characters/mitty/) | [蘭香子](/characters/lan-xiangzi/)、[卡塔露](/characters/kataru/)、[艾妮絲](/characters/anais/)、[星臨者](/characters/starborn/)、[米砂](/characters/metsa/) | — |
+| [春風滿馬](https://www.bilibili.com/video/BV11R17ztEXK/)（主推） | [米蒂](/characters/mitty/) | [莉莉](/characters/lily/) | — |
+| 春風滿馬（備選） | [米蒂](/characters/mitty/) | [星臨者](/characters/starborn/) | — |
+| [瀧瀧瀧ii](https://www.bilibili.com/video/BV1KH1HzqECe/#reply321412649201) | [米蒂](/characters/mitty/) | [星臨者](/characters/starborn/) | — |
+| [瀧瀧瀧ii](https://www.bilibili.com/video/BV1gd1yzkEUy/) | [米蒂](/characters/mitty/) | [星臨者](/characters/starborn/) | [電鋸螳](/kibo/dianjutang/)；[鐵鬃霸主](/kibo/tiezongbazhu/)；[音霸蛙](/kibo/yinbawa/) |
+| 瀧瀧瀧ii（蘭香子 0+1，置頂留言的粗算） | [米蒂](/characters/mitty/) | [蘭香子](/characters/lan-xiangzi/) | — |
+| [樹池來了](https://www.bilibili.com/video/BV1hz1szQEc2/) | [米蒂](/characters/mitty/) | [星臨者](/characters/starborn/)、[卡塔露](/characters/kataru/) | [電音花](/kibo/dianyinhua/)或[霆羽獸](/kibo/tingyushou/)；[音霸蛙](/kibo/yinbawa/)；[音霸蛙](/kibo/yinbawa/) |
 
 ## 紅寶石
 
-| 創作者 | 2 號隊友 | 3 號隊友（擇一） |
-| --- | --- | --- |
-| [叫我棉被](https://www.bilibili.com/video/BV1A4ymzKEmY/) | [寒悠悠](/characters/han-youyou/) | [蘭香子](/characters/lan-xiangzi/)、[璐璐卡](/characters/luruka/)、[艾妮絲](/characters/anais/)、[卡塔露](/characters/kataru/) |
-| 叫我棉被 | [阿比](/characters/abyy/) | [璐璐卡](/characters/luruka/) |
-| 叫我棉被 | [姬瑟貝露](/characters/cathbelle/) | [蘭香子](/characters/lan-xiangzi/) |
-| 叫我棉被 | [法蘭塔](/characters/faridah/) | [米蒂](/characters/mitty/)、[星臨者](/characters/starborn/) |
-| [春風滿馬](https://www.bilibili.com/video/BV11R17ztEXK/)（主推） | [寒悠悠](/characters/han-youyou/) | [璐璐卡](/characters/luruka/) |
-| 春風滿馬（備選） | [米蒂](/characters/mitty/) | [法蘭塔](/characters/faridah/)、[姬瑟貝露](/characters/cathbelle/) |
-| 春風滿馬（主推） | [米蒂](/characters/mitty/) | [姬瑟貝露](/characters/cathbelle/) |
-| 春風滿馬（主推） | [米蒂](/characters/mitty/) | [法蘭塔](/characters/faridah/) |
+| 創作者 | 2 號隊友 | 3 號隊友（擇一） | 奇波（主力；2 號；3 號） |
+| --- | --- | --- | --- |
+| [叫我棉被](https://www.bilibili.com/video/BV1A4ymzKEmY/) | [寒悠悠](/characters/han-youyou/) | [蘭香子](/characters/lan-xiangzi/)、[璐璐卡](/characters/luruka/)、[艾妮絲](/characters/anais/)、[卡塔露](/characters/kataru/) | — |
+| 叫我棉被 | [阿比](/characters/abyy/) | [璐璐卡](/characters/luruka/) | — |
+| 叫我棉被 | [姬瑟貝露](/characters/cathbelle/) | [蘭香子](/characters/lan-xiangzi/) | — |
+| 叫我棉被 | [法蘭塔](/characters/faridah/) | [米蒂](/characters/mitty/)、[星臨者](/characters/starborn/) | — |
+| [春風滿馬](https://www.bilibili.com/video/BV11R17ztEXK/)（主推） | [寒悠悠](/characters/han-youyou/) | [璐璐卡](/characters/luruka/) | — |
+| 春風滿馬（備選） | [米蒂](/characters/mitty/) | [法蘭塔](/characters/faridah/)、[姬瑟貝露](/characters/cathbelle/) | — |
+| 春風滿馬（主推） | [米蒂](/characters/mitty/) | [姬瑟貝露](/characters/cathbelle/) | — |
+| 春風滿馬（主推） | [米蒂](/characters/mitty/) | [法蘭塔](/characters/faridah/) | — |
+| [樹池來了](https://www.bilibili.com/video/BV1YG1GzQEHc/)（首選） | [寒悠悠](/characters/han-youyou/) | [星臨者](/characters/starborn/)、[艾妮絲](/characters/anais/) | [燎焰熾龍](/kibo/liaoyanchilong/)；[夢華九尾](/kibo/menghuajiuwei/)或[炎晶甲](/kibo/yanjingjia/)或[焰靈偶](/kibo/yanlingou/)或[辣雞](/kibo/laji/)；[霆羽獸](/kibo/tingyushou/) |
+| 樹池來了（過渡） | [忒拉拉](/characters/terara/) | [星臨者](/characters/starborn/)、[艾妮絲](/characters/anais/) | [燎焰熾龍](/kibo/liaoyanchilong/)；[夢華九尾](/kibo/menghuajiuwei/)或[炎晶甲](/kibo/yanjingjia/)或[焰靈偶](/kibo/yanlingou/)或[辣雞](/kibo/laji/)；[霆羽獸](/kibo/tingyushou/) |
 
 ## 忒拉拉
 
@@ -129,3 +147,7 @@ sources:
 | [叫我棉被](https://www.bilibili.com/video/BV1VQ1WzRER9/) | 塗山小玉一人的攻略：開荒期的操作、靈子、裝備、奇波與配隊；部分畫面取自第三次測試（影片簡介） |
 | [打遊戲的老二](https://www.bilibili.com/video/BV1Wey6z7E8p/) | 新手入坑指南，介紹戰鬥與配隊的思路；部分畫面取自第三次測試（影片簡介） |
 | [牢林丶](https://www.bilibili.com/video/BV1oY1Qz6Emz/) | 塗山小玉一人的攻略：操作、靈子、奇波、裝備、配隊與隊伍循環，循環以深淵為例；作者打到 40 級後在深淵確認公測的技能循環沒變（置頂留言）；作者只有 0 定弦的塗山小玉，不評定弦 |
+| [瀧瀧瀧ii](https://www.bilibili.com/video/BV1gd1yzkEUy/) | 末音一人的進階合軸與配裝，數據出自作者留言的一圖流：Lv100 畢業練度、兩金配置（末音 0 定弦帶廚房的秘密 1 階），米蒂與星臨者 6 定弦，畢業金裝 4 件套，含奇波先天因子增益；公測安裝版 1.0.0.30 |
+| [樹池來了](https://www.bilibili.com/video/BV1hz1szQEc2/) | 末音一人的攻略：靈子、裝備、奇波、定弦與配隊，循環以深淵實戰示範；影片把靈子叫作武器 |
+| [樹池來了](https://www.bilibili.com/video/BV1Tg1SzUEq6/) | 夏兒一人的攻略：靈子、裝備、武器、奇波、定弦與配隊；作者在留言說畫面上的靈子數值取自官網圖，是內測的數值，並更正羽夜的思念在公測改為加暴擊率與暴擊傷害 |
+| [樹池來了](https://www.bilibili.com/video/BV1YG1GzQEHc/) | 紅寶石一人的攻略：靈子、裝備、武器、奇波、定弦與配隊，循環以深淵實戰示範；只講前期走超限的配置，作者說後期要轉直傷，直傷的配置留待之後 |
