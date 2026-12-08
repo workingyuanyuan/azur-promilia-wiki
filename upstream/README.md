@@ -54,8 +54,16 @@ Every page was written from test builds. After launch, BWIKI moves to launch dat
 
 1. Set `lastVerified` of each page that was read again.
 2. `pnpm upstream --write`, then `pnpm upstream` until no line is left, then `pnpm verify`.
-3. The owner confirms the content before the push.
+3. What goes live by itself is named in `../WATCH.md`: a diff that touches only `upstream/manifest.json`, or that only replaces a cited notice URL that answers 404 with one on the same host that answers 200. Everything else waits for the owner's Merge.
 
 `--write` records every notice read as known, every cited notice as it is now, and every category member as now. Run it after the pages agree with them, not before: a banner notice or a new saddle recorded as seen is no longer reported. It cannot hide a changed character, Kibo, 靈子 or saddle page: those revisions are read from the records.
 
 `lastVerified` moves only for a page that was read against its sources again. A run without a difference moves nothing.
+
+## Held lines
+
+`upstream/held.json`, where it exists, maps the first two fields of a line (`"<kind>: <id>"`) to what the line waits on: the owner under a rule, a change to the scripts, a tool the unattended run lacks. A held line prints as `held: <line> — <reason>` and does not count as a difference, and `--write` records neither its notice as known, nor its fingerprint, nor its category member. An entry whose line is no longer reported prints as `note: held, not reported: <key>`; remove it then, and when what it waited on is done. A report with held lines only exits 0, so the workflow closes its issue.
+
+## Unattended runs
+
+`../site-watch.sh` runs this command every day and, when it reports a line, has an agent follow this file on a pull request (`../WATCH.md`). `upstream/unattended.json` names the lines whose change may go live by itself, the lines of a new version, and when notes are recorded without an agent.

@@ -22,6 +22,10 @@ Watched:
      manifest entry knows is a difference.
 
 UPSTREAM_SKIP_BWIKI=1 skips 3 and 4 and says so in a note.
+
+A line whose `kind: id` is a key of upstream/held.json is printed as `held: <line> — <reason>`,
+does not count as a difference, and --write does not record its notice, fingerprint or category
+member (upstream/README.md).
 """
 
 import hashlib
@@ -39,6 +43,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / 'src' / 'content' / 'docs'
 MANIFEST = ROOT / 'upstream' / 'manifest.json'
+HELD = ROOT / 'upstream' / 'held.json'
 WRITE = '--write' in sys.argv
 
 UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
@@ -261,6 +266,11 @@ def records():
     return out
 
 
+def key_of(line):
+    """The key a line is held by: its kind and id, the first two fields."""
+    return ': '.join(line.split(': ')[:2])
+
+
 def main():
     if not MANIFEST.exists():
         raise NotMade(f'{MANIFEST.relative_to(ROOT)} is missing: restore it from git; a new one would take the present sources as what the pages were written from')
@@ -268,6 +278,9 @@ def main():
     known = manifest.get('notices', {})
     fingerprints = manifest.get('cited', {})
     entries = manifest.get('entries', {})
+    held = json.loads(HELD.read_text(encoding='utf-8')) if HELD.exists() else {}
+    # The ids of held lines: --write leaves their notices, fingerprints and members as they were.
+    held_ids = {key.split(': ')[1] for key in held if ': ' in key}
     differences, notes, summary = [], [], []
 
     # What the pages cite.
@@ -368,16 +381,24 @@ def main():
                     differences.append(f'bwiki page changed: {where}: r{old}..r{new} {diff_link(title, old, new)}')
         summary.append(', '.join(f'{len(members[c])} in {c}' for c in CATEGORIES) + f', {len(page_only)} cited by pages only; {changed} pages written from changed')
 
-    for line in differences + notes:
+    holding = [line for line in differences if key_of(line) in held]
+    differences = [line for line in differences if key_of(line) not in held]
+    notes += [f'note: held, not reported: {key}' for key in held if not any(key_of(line) == key for line in differences + holding)]
+    for line in differences:
         print(line)
-    print(f'{"; ".join(summary)}; {len(differences)} differences, {len(notes)} notes.')
+    for line in holding:
+        print(f'held: {line} — {held[key_of(line)]}')
+    for line in notes:
+        print(line)
+    print(f'{"; ".join(summary)}; {len(differences)} differences, {len(notes)} notes, {len(holding)} held.')
 
     if WRITE:
-        manifest['notices'] = {**known, **notices}
+        manifest['notices'] = {**known, **{k: v for k, v in notices.items() if k in known or k not in held_ids}}
+        new_prints = {k: v for k, v in new_prints.items() if k not in held_ids}
         manifest['cited'] = {**{k: v for k, v in fingerprints.items() if k in cited}, **new_prints}
         manifest.pop('saddles', None)
         if members:
-            manifest['entries'] = {cat: sorted(members[cat]) for cat in CATEGORIES}
+            manifest['entries'] = {cat: sorted(t for t in members[cat] if f'{cat}/{t}' not in held_ids or t in entries.get(cat, [])) for cat in CATEGORIES}
         MANIFEST.parent.mkdir(exist_ok=True)
         MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=1, sort_keys=True) + '\n', encoding='utf-8')
         print(f'wrote {MANIFEST.relative_to(ROOT)}')
