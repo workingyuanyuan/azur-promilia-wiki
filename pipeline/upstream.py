@@ -21,6 +21,8 @@ Watched:
   4. The members of the BWIKI categories 角色, 奇波, 灵子 and 鞍具: a member that no record or
      manifest entry knows is a difference.
 
+  5. The launch-build data of 星原檔案室 (promilia.wiki) that records/launch.json was built from:
+     the fingerprints in its Taiwan-text manifest (one request) against `signature` there.
 UPSTREAM_SKIP_BWIKI=1 skips 3 and 4 and says so in a note.
 
 A line whose `kind: id` is a key of upstream/held.json is printed as `held: <line> — <reason>`,
@@ -266,6 +268,19 @@ def records():
     return out
 
 
+def promilia_tw_manifest():
+    """星原檔案室's Taiwan-text manifest (a gzip file; curl's text mode cannot carry it)."""
+    import gzip
+    import urllib.request
+    req = urllib.request.Request('https://promilia.wiki/content/v2/i18n/zh-Hant/manifest.json.gz', headers={'User-Agent': UA})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            raw = r.read()
+    except OSError as e:
+        raise NotMade(f'promilia.wiki: {e}')
+    return json.loads(gzip.decompress(raw) if raw[:2] == b'\x1f\x8b' else raw)
+
+
 def key_of(line):
     """The key a line is held by: its kind and id, the first two fields."""
     return ': '.join(line.split(': ')[:2])
@@ -380,6 +395,17 @@ def main():
                     changed += 1
                     differences.append(f'bwiki page changed: {where}: r{old}..r{new} {diff_link(title, old, new)}')
         summary.append(', '.join(f'{len(members[c])} in {c}' for c in CATEGORIES) + f', {len(page_only)} cited by pages only; {changed} pages written from changed')
+
+    # 5. The launch build (records/launch.json, pipeline/build_launch.py).
+    launch = json.loads((ROOT / 'records' / 'launch.json').read_text(encoding='utf-8'))
+    sys.path.insert(0, str(ROOT / 'pipeline'))
+    from build_launch import launch_signature
+    live = launch_signature(promilia_tw_manifest())
+    old_sig = launch['signature']
+    for k in sorted(set(old_sig) | set(live)):
+        if old_sig.get(k) != live.get(k):
+            differences.append(f'launch data changed: promilia/{k}: {str(old_sig.get(k))[:12]}..{str(live.get(k))[:12]}')
+    summary.append(f"launch data: {sum(old_sig.get(k) == live.get(k) for k in live)} of {len(live)} fingerprints unchanged")
 
     holding = [line for line in differences if key_of(line) in held]
     differences = [line for line in differences if key_of(line) not in held]

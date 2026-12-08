@@ -94,6 +94,9 @@ def main():
     claims = load('community/claims.json')['claims']
     chars = {c['slug']: c for c in load('characters.json')}
     kibo = {k['slug']: k for k in load('kibo.json')}
+    # Kibo bear the launch build's names (records/launch.json), as their pages do.
+    for slug, L in json.loads((ROOT / 'records' / 'launch.json').read_text(encoding='utf-8')).get('kibo', {}).items():
+        kibo[slug] = {**kibo.get(slug, {}), 'slug': slug, 'name_tw': L['name']}
     lingzi = {l['slug']: l for l in load('lingzi.json')}
     pages = {p.stem for p in (DOCS / 'characters').glob('*.md')}
     kibo_pages = {p.stem for p in (DOCS / 'kibo').glob('*.md')}

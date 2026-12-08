@@ -12,6 +12,10 @@ Fable, Astra and Neon were asked about the plan (`~/.local/state/delegation-log/
 
 - Timing: write the pages now from the test builds (星至測試, 恆序測試 and earlier) and correct them against the launch build after 2026-11-26. The advisors had all three proposed waiting for launch data; the owner chose to write now. `appliesTo` of every page names the build its facts come from, so that the pass after launch can find every page still resting on a test build.
 
+## Launch build (2026-12-08)
+
+The character, Kibo, 靈子 and gear pages moved to the launch data that 星原檔案室 (`promilia.wiki`) decodes from the clients (mainland PC 1.0.0.30, package 3217420; Taiwan text from package 3221745). `pipeline/build_launch.py` writes `records/launch.json` from the cached JSON and stops where a Taiwan string and its mainland string carry different numbers. Claude Opus wrote the scripts, the gear page and the character prose in `records/text/characters/`; a second Claude Opus agent moved the Kibo pages (215, 11 new; the three found only in the second test removed). The prose reader (Gemini via agy) passed every new unit after one flag on the home caveat, which was rewritten. Gemini (gemini-4-neon-medium via agy) checked the 22 character records against `records/launch.json`: 317 claims, 212 agreeing, 101 not in the launch data (rarity, role, banner and story lines, which rest on the earlier sources, and 源千代, absent from the launch data), and 4 wrong: 西芙莉雅 gains 「風語」 from her own arrows only, not 露米's; 阿比 and 姬瑟貝露 also reach their 重擊 types after other skills; 艾妮絲's skill text gives no element for her 超限傷害. All four were corrected and reread. The Kibo, 靈子 and gear values come from the data by script, with no second reader.
+
 ## Community section
 
 2026-11-30, `community/housing`: 20 advice records from 打遊戲的老二's YouTube guide (`DEt7rLYrUHc`), written by Claude Opus from local speech recognition and a Gemini 3.8 Flash list of the advice, each checked against the frames and burned-in subtitles at its second; how in `SOURCES.md`. The prose reader (Gemini via agy) passed the 26 new units.

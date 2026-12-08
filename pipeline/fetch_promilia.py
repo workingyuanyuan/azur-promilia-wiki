@@ -1,0 +1,62 @@
+"""Refill cache/promilia/ from 星原檔案室 (promilia.wiki): the launch-build game data it extracted
+from the mainland PC client (1.0.0.30, resources 3217420) and, for characters, Kibo, items and
+靈子, the Taiwan service's own text from the Taiwan client's language tables (obt-tw).
+
+Usage (in the site folder):
+  python3 -I pipeline/fetch_promilia.py            # fetch what is missing
+  python3 -I pipeline/fetch_promilia.py --refresh  # fetch everything again
+
+robots.txt (read 2026-12-08) disallows /_admin/, /_stats/, /api/ingest/ and /api/dataset/ only;
+this script reads the static files under /content/v2/ that the site's own pages load, 2 s apart.
+The cache is not committed (SOURCES.md: what may be reused).
+"""
+import gzip
+import json
+import sys
+import time
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+CACHE = ROOT / 'cache' / 'promilia'
+BASE = 'https://promilia.wiki/content/v2/'
+UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
+REFRESH = '--refresh' in sys.argv
+
+
+def get(path):
+    out = CACHE / path.removesuffix('.gz')
+    if out.exists() and not REFRESH:
+        return json.loads(out.read_text(encoding='utf-8'))
+    req = urllib.request.Request(BASE + path, headers={'User-Agent': UA})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        raw = r.read()
+    data = gzip.decompress(raw) if raw[:2] == b'\x1f\x8b' else raw
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_bytes(data)
+    print(path, len(data), file=sys.stderr)
+    time.sleep(2)
+    return json.loads(data)
+
+
+def main():
+    manifest = get('manifest.json.gz')
+    for m in ('hero', 'pet', 'soulessence', 'equipment', 'items'):
+        cat = get(f'catalogs/{m}.json.gz')
+        if m != 'items':  # items: the catalog is enough
+            for it in cat['items']:
+                get(it['detailUrl'].removeprefix('/content/v2/'))
+    tw = get('i18n/zh-Hant/manifest.json.gz')
+    for m, c in tw['catalogs'].items():
+        get(c['path'].removeprefix('/content/v2/'))
+    for m, d in tw['details'].items():
+        if d['layout'] == 'module':
+            get(d['path'].removeprefix('/content/v2/'))
+        else:
+            for id_ in get(tw['catalogs'][m]['path'].removeprefix('/content/v2/'))['items']:  # keyed by id
+                get(d['pathTemplate'].removeprefix('/content/v2/').replace('{id}', id_))
+    print('source', manifest['source']['displayLabel'], '| Taiwan text', tw['targetSource']['id'], file=sys.stderr)
+
+
+if __name__ == '__main__':
+    main()

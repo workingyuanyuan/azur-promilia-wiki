@@ -62,6 +62,22 @@ ALLOW = {
 
 ALL_PAGES = False
 
+# The game's own text of the launch build (records/launch.json, pipeline/build_launch.py) is shown
+# as the game gives it and is not the site's prose: its words (目前 in a skill text) are not hedges.
+# Each string is cut out of a line, as the page writes it (lines joined by a space, | as ／).
+_launch = pathlib.Path(__file__).resolve().parent.parent / 'records' / 'launch.json'
+GAME_TEXT = []
+if _launch.exists():
+    import json
+    _data = json.loads(_launch.read_text(encoding='utf-8'))
+    for _c in _data.get('characters', {}).values():
+        GAME_TEXT += [g['text'] for g in _c['skills'] + _c['grades']]
+    for _k in _data.get('kibo', {}).values():
+        GAME_TEXT += [g['text'] for g in _k['skills'] + _k['traits']]
+    for _x in _data.get('lingzi', {}).values():
+        GAME_TEXT += [_x['one'], _x['full']]
+    GAME_TEXT = sorted({' '.join(t.strip() for t in g.split('\n') if t.strip()).replace('|', '／') for g in GAME_TEXT}, key=len, reverse=True)
+
 
 def body_of(text):
     m = re.match(r'---\n.*?\n---\n', text, flags=re.S)
@@ -82,6 +98,9 @@ def check(path):
         if re.match(r'\[\^\w+\]:', line):
             continue  # a footnote's note names its source on purpose
         line = re.sub(r'\]\([^)]*\)', ']', line)  # link targets are addresses, not prose
+        for g in GAME_TEXT:
+            if g in line:
+                line = line.replace(g, '')
         for kind, pats in PATTERNS.items():
             if kind in allowed:
                 continue

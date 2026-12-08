@@ -1,0 +1,400 @@
+"""Write records/launch.json: the launch-build (公測 1.0) game data and game text that the pages
+take in place of the third test's, from cache/promilia/ (pipeline/fetch_promilia.py).
+
+Usage (in the site folder), after build_records.py, gametext.py and build_gear.py:
+  uv run -q --with opencc-python-reimplemented --with pypinyin python3 -I pipeline/build_launch.py
+
+Source (owner decision, 2026-12-08): 星原檔案室 (promilia.wiki), which extracted the mainland PC
+client 1.0.0.30 (resources 3217420) and the Taiwan client's language tables (obt-tw 3221745).
+Values come from the mainland client. Game text is the game's own expression, shown as given:
+the Taiwan client's text where promilia marks it `official`, else the mainland text converted by
+OpenCC s2tw and nothing else (`status: converted`); the mainland text is kept beside it for
+/zh-cn/ (scripts/to-zh-cn.py shows it there in place of a conversion of the Taiwan text).
+
+Only these fields are read, and the script stops when one of them is not what it expects:
+  characters  skills[].levels[].description / cooldownSeconds / energyCost (promilia's
+              skillBreakNotice dates the skill text to 3217420), attributes (主属性, 副属性,
+              阵营, 角色势力, 种族), the weapon tag of the catalog, heroProfile.grades (定弦).
+  靈子        attributes (稀有度, 职业, 属性), numeric.attributes (values at levels 1 and 100),
+              skills[0].levels (one star, full stars); promilia marks only their pictures 三测.
+  奇波        attributes (元素, 种族, 阶段, 标签, 身高, 体型, 家园工种 checked against
+              petEcology.labor, 掉落素材), petSkills.battle (level 1 of its one variant 当前原生配置;
+              特技 = 固定技能, 技能, 合击 = 合擊技能), petTraits, petAcquisition.evolution, the catalog's
+              特殊 facet. Not read: the top-level `skills` (the third test's skills), petSkills.duel
+              (the 奇波對決 card game), `relations` (dated 2302423, the third test). Joined to
+              records/kibo.json by id: its slug is kept; a Kibo only in the launch data gets the slug
+              rule of build_records.py (English name of records/kibo_en.json, else pinyin).
+Unnamed entries (`被动技能N`) are internal copies of the talent and are left out.
+The Taiwan text and the mainland text of one string must carry the same numbers; a string where
+they differ stops the script, because the two languages of a page must state the same facts.
+"""
+import json
+import re
+import sys
+from pathlib import Path
+
+from opencc import OpenCC
+
+# The slug rule of the records (pipeline/build_records.py); `-I` leaves this folder off sys.path.
+import importlib.util
+_spec = importlib.util.spec_from_file_location('build_records', Path(__file__).with_name('build_records.py'))
+build_records = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(build_records)
+
+ROOT = Path(__file__).resolve().parent.parent
+CACHE = ROOT / 'cache' / 'promilia'
+TW = CACHE / 'i18n' / 'zh-Hant'
+RECORDS = ROOT / 'records'
+s2tw = OpenCC('s2tw')
+NUM = re.compile(r'\d+(?:\.\d+)?%?')
+SLOT = {'普攻': 1, '星鸣技': 2, '星决技': 3, '星携技': 4, '天赋技': 5}
+KIND_TW = {'普攻': '普攻', '星鸣技': '星鳴技', '星决技': '星決技', '星携技': '星攜技', '天赋技': '天賦技'}
+READ = '2026-12-08'
+
+
+def load(path):
+    return json.loads(path.read_text(encoding='utf-8'))
+
+
+def text_pair(cn, tw_field, where):
+    """(Traditional text, mainland text, status) of one string."""
+    if tw_field and tw_field.get('status') == 'official':
+        tw = tw_field['value']
+        if NUM.findall(tw) != NUM.findall(cn):
+            sys.exit(f'{where}: the Taiwan and mainland text give different numbers')
+        return tw, cn, 'official'
+    return s2tw.convert(cn), cn, 'converted'
+
+
+def level12(l1, l12):
+    """The values that change from level 1 to level 12, grouped under the 【section】 of the text
+    they stand in: '普攻 771%；重擊 126%、357%'. Empty when the text has one level."""
+    if l1 == l12:
+        return ''
+    a, b = NUM.findall(l1), NUM.findall(l12)
+    if len(a) != len(b):
+        sys.exit(f'level 1 and level 12 text differ in shape: {l1[:40]}')
+    groups, label = [], None
+    pos = 0
+    for m, new in zip(NUM.finditer(l1), b):
+        tags = re.findall(r'【([^】]+)】', l1[pos:m.start()])
+        if tags:
+            label = tags[-1]
+        pos = m.end()
+        if m.group() == new:
+            continue
+        if groups and groups[-1][0] == label:
+            groups[-1][1].append(new)
+        else:
+            groups.append([label, [new]])
+    return '；'.join((f'{s2tw.convert(lab)} ' if lab else '') + '、'.join(v) for lab, v in groups)
+
+
+def characters():
+    cat = {x['id']: x for x in load(CACHE / 'catalogs' / 'hero.json')['items']}
+    tw_cat = load(TW / 'catalogs' / 'hero.json')['items']
+    out = {}
+    for c in load(RECORDS / 'characters.json'):
+        if c['id'] not in cat:
+            continue
+        d = load(CACHE / 'details' / 'hero' / f"{c['id']}.json")
+        t = load(TW / 'details' / 'hero' / f"{c['id']}.json")
+        if '3217420' not in d.get('skillBreakNotice', ''):
+            sys.exit(f"{c['slug']}: promilia no longer dates the skill text to 3217420")
+        attr = {a['label']: a['value'] for a in d['attributes']}
+        facets = cat[c['id']]['facets']
+        other = set(sum((facets.get(k, []) for k in ('稀有度', '职业', '元素', '种族')), []))
+        weapon = [x for x in cat[c['id']]['tags'] if x not in other and '、' not in x]
+        if len(weapon) != 1:
+            sys.exit(f"{c['slug']}: weapon tag not found in {cat[c['id']]['tags']}")
+        main, second = attr['主属性'], attr.get('副属性')
+        element = s2tw.convert(main + ('、' + second if second and second != '无' else ''))
+        camp_tw = tw_cat.get(c['id'], {}).get('faction', {})
+        camp = camp_tw['value'] if camp_tw.get('status') == 'official' else s2tw.convert(attr['阵营'])
+        power = s2tw.convert(attr['角色势力'])
+        skills = []
+        for s in d['skills']:
+            if s['title'].startswith('被动技能'):
+                continue
+            n = SLOT[s['kind']]
+            ts = t['skills'].get(s['id'], {})
+            name, name_cn, name_st = text_pair(s['title'], ts.get('title'), f"{c['slug']} skill {n} name")
+            l1 = s['levels'][0]
+            text, text_cn, st = text_pair(l1['description'], ts.get('levels', {}).get('1', {}).get('description'), f"{c['slug']} skill {n}")
+            skills.append({'n': n, 'id': s['id'], 'kind': KIND_TW[s['kind']], 'name': name, 'name_cn': name_cn,
+                           'text': text, 'text_cn': text_cn, 'status': st if name_st == st else 'converted',
+                           'level12': level12(l1['description'], s['levels'][-1]['description']) if len(s['levels']) > 1 else '',
+                           'cooldown': l1.get('cooldownSeconds') or 0, 'energy': l1.get('energyCost') or 0})
+        if sorted(x['n'] for x in skills) != [1, 2, 3, 4, 5]:
+            sys.exit(f"{c['slug']}: skills {[x['n'] for x in skills]}")
+        grades = []
+        for g in d['heroProfile']['grades']:
+            tg = t.get('grades', {}).get(g['id'], {})
+            name, name_cn, _ = text_pair(g['title'], tg.get('title'), f"{c['slug']} 定弦 {g['grade']} name")
+            text, text_cn, st = text_pair(g['description'], tg.get('description'), f"{c['slug']} 定弦 {g['grade']}")
+            grades.append({'grade': g['grade'], 'name': name, 'name_cn': name_cn, 'text': text, 'text_cn': text_cn, 'status': st})
+        out[c['slug']] = {'id': c['id'], 'element': element, 'weapon': s2tw.convert(weapon[0]),
+                          'faction': camp if power in (camp, s2tw.convert(attr['阵营'])) else f'{power}-{camp}',
+                          'race': s2tw.convert(attr['种族']), 'skills': sorted(skills, key=lambda x: x['n']), 'grades': grades}
+    return out
+
+
+RARITY = {'5星': 'SSR', '4星': 'SR', '3星': 'R'}
+
+
+def fmt(v, ratio):
+    return f'{v / 100:g}%' if ratio else str(v)
+
+
+def lingzi():
+    """靈子, in the catalog's order. The Taiwan client gives their names, not their skill text,
+    so the skill text is the mainland text converted (status converted)."""
+    tw = load(TW / 'details' / 'soulessence.json')['items']
+    out = {}
+    for it in load(CACHE / 'catalogs' / 'soulessence.json')['items']:
+        d = load(CACHE / 'details' / 'soulessence' / f"{it['id']}.json")
+        attr = {a['label']: a['value'] for a in d['attributes']}
+        stats = {a['name']: a for a in d['numeric']['attributes']}
+        sub = [a for n, a in stats.items() if n not in ('攻击', '防御', '生命')]
+        if len(sub) != 1 or len(d['skills']) != 1 or attr['属性'] != sub[0]['name']:
+            sys.exit(f"靈子 {it['id']}: unexpected attributes")
+        sk = d['skills'][0]
+        if len(sk['levels']) != d['numeric']['maxStar'] + 1:
+            sys.exit(f"靈子 {it['id']}: {len(sk['levels'])} skill levels for {d['numeric']['maxStar']} stars")
+        name, name_cn, _ = text_pair(d['title'], tw.get(it['id'], {}).get('fields', {}).get('title'), f"靈子 {it['id']} name")
+        one, one_cn, _ = text_pair(sk['levels'][0]['description'], None, '')
+        full, full_cn, _ = text_pair(sk['levels'][-1]['description'], None, '')
+        out[it['id']] = {
+            'name': name, 'name_cn': name_cn, 'rarity': RARITY[attr['稀有度']], 'class': s2tw.convert(attr['职业']),
+            'stat': s2tw.convert(sub[0]['name']), 'stat_1': fmt(sub[0]['values'][0], sub[0]['isRatio']),
+            'stat_100': fmt(sub[0]['values'][-1], sub[0]['isRatio']),
+            'hp_100': stats['生命']['values'][-1], 'atk_100': stats['攻击']['values'][-1], 'def_100': stats['防御']['values'][-1],
+            # A 靈子's skill bears its name; the Taiwan spelling of the name stands for both.
+            'skill': name if sk['title'] == d['title'] else s2tw.convert(sk['title']), 'skill_cn': sk['title'],
+            'one': one, 'one_cn': one_cn, 'full': full, 'full_cn': full_cn, 'status': 'converted'}
+    return out
+
+
+KIBO_KIND = {'特技': '固定技能', '技能': '技能', '合击': '合擊技能'}
+KIBO_ATTRS = {'元素', '种族', '阶段', '标签', '身高', '体型', '家园工种', '掉落素材', '异色', '图鉴编号'}
+
+
+def kibo():
+    """奇波, keyed by the site's slug, in the site's order (element, then slug). A Kibo of
+    records/kibo.json keeps its slug; the story copy whose name another Kibo bears keeps the site's
+    （特殊） (AGENTS.md, Names), and only where the catalog marks it 特殊."""
+    cat = load(CACHE / 'catalogs' / 'pet.json')['items']
+    tw = load(TW / 'details' / 'pet.json')['items']
+    old = {k['id']: k for k in load(RECORDS / 'kibo.json')}
+    en = {k: v for k, v in load(RECORDS / 'kibo_en.json').items() if not k.startswith('_')}
+    # Item names (drops): mainland name -> Taiwan name, through the item ids.
+    tw_items = load(TW / 'catalogs' / 'items.json')['items']
+    item_tw = {}
+    for it in load(CACHE / 'catalogs' / 'items.json')['items']:
+        f = tw_items.get(it['id'], {}).get('title')
+        name = f['value'] if f and f.get('status') == 'official' else s2tw.convert(it['title'])
+        item_tw.setdefault(it['title'], set()).add(name)
+
+    def item_name(cn, where):
+        names = item_tw.get(cn)
+        if not names:
+            sys.exit(f'{where}: item {cn} not in the item catalog')
+        if len(names) > 1:
+            sys.exit(f'{where}: item {cn} has Taiwan names {sorted(names)}')
+        return next(iter(names))
+
+    rows = []
+    for c in cat:
+        i = c['id']
+        d = load(CACHE / 'details' / 'pet' / f'{i}.json')
+        t = tw.get(i)
+        if not t:
+            sys.exit(f'Kibo {i}: no Taiwan text')
+        where = f"Kibo {i} {d['title']}"
+        labels = [a['label'] for a in d['attributes']]
+        if len(set(labels)) != len(labels) or not KIBO_ATTRS >= set(labels) or not set(labels) >= KIBO_ATTRS - {'异色'}:
+            sys.exit(f'{where}: attributes {labels}')
+        a = {x['label']: x['value'] for x in d['attributes']}
+        work = [w for w in a['家园工种'].split('、') if w]
+        labor = [x['name'] for x in d['petEcology']['labor']]
+        if sorted(work) != sorted(labor):
+            sys.exit(f'{where}: 家园工种 {work} and petEcology.labor {labor} disagree')
+        name, name_cn, _ = text_pair(d['title'], t['fields'].get('title'), f'{where} name')
+        if name_cn != c['title']:
+            sys.exit(f'{where}: catalog name {c["title"]}')
+        race_tw = t['fields'].get('race', {})
+        race = race_tw['value'] if race_tw.get('status') == 'official' else s2tw.convert(a['种族'])
+        special = c['facets'].get('特殊')
+        if special not in (['是'], ['否']):
+            sys.exit(f'{where}: 特殊 {special}')
+        skills = []
+        for s in d['petSkills']['battle']:
+            if s['category'] not in KIBO_KIND or len(s['variants']) != 1 or s['variants'][0]['label'] != '当前原生配置':
+                sys.exit(f"{where}: skill {s['id']} {s['category']} {[v['label'] for v in s['variants']]}")
+            v = s['variants'][0]
+            l1 = v['levels'][0]
+            if l1['level'] != 1 or l1.get('missingValue'):
+                sys.exit(f"{where}: skill {s['id']} level 1 missing")
+            ts = t['skills'].get(s['id'], {})
+            sname, sname_cn, name_st = text_pair(s['title'], ts.get('title'), f"{where} skill {s['id']} name")
+            tl = ts.get('variants', {}).get(v['sourceRange'], {}).get('levels', {}).get('1', {}).get('description')
+            text, text_cn, st = text_pair(l1['description'], tl, f"{where} skill {s['id']}")
+            skills.append({'id': s['id'], 'kind': KIBO_KIND[s['category']], 'name': sname, 'name_cn': sname_cn,
+                           'text': text, 'text_cn': text_cn, 'status': st if name_st == st else 'converted'})
+        kinds = [x['kind'] for x in skills]
+        if kinds not in (['固定技能', '技能', '合擊技能'], ['固定技能', '技能', '技能', '合擊技能']):
+            sys.exit(f'{where}: skills {kinds}')
+        traits = []
+        for p in d['petTraits']:
+            tt = t.get('traits', {}).get(p['id'], {})
+            pname, pname_cn, name_st = text_pair(p['title'], tt.get('title'), f"{where} trait {p['id']} name")
+            text, text_cn, st = text_pair(p['body'], tt.get('body'), f"{where} trait {p['id']}")
+            traits.append({'id': p['id'], 'name': pname, 'name_cn': pname_cn, 'text': text, 'text_cn': text_cn,
+                           'status': st if name_st == st else 'converted'})
+        if not traits:
+            sys.exit(f'{where}: no traits')
+        evo = d['petAcquisition']['evolution']
+        ids = [n['id'] for n in evo['nodes']]
+        if i not in ids or len(evo['steps']) != len(ids) - 1:
+            sys.exit(f'{where}: evolution {ids} with {len(evo["steps"])} steps')
+        up = [s for s in evo['steps'] if s['to'] == i]
+        down = [s for s in evo['steps'] if s['from'] == i]
+        if len(up) > 1 or len(down) > 1:
+            sys.exit(f'{where}: branching evolution')
+        drops = [item_name(x, where) for x in a['掉落素材'].split('、') if x]
+        o = old.get(i)
+        if o:
+            slug = o['slug']
+        else:
+            slug = (build_records.slug_latin(en[name_cn]) if name_cn in en else build_records.slug_latin(build_records.slug_pinyin(name_cn)))
+        rows.append({'slug': slug, 'id': i, 'name': name, 'name_cn': name_cn, 'special': special == ['是'],
+                     'element': '、'.join(s2tw.convert(e) for e in a['元素'].split('、')), 'race': race,
+                     'stage': s2tw.convert(a['阶段']), 'tag': s2tw.convert(a['标签']), 'height': a['身高'],
+                     'size': s2tw.convert(a['体型']), 'work': [s2tw.convert(w) for w in work], 'drops': drops,
+                     'drops_cn': [x for x in a['掉落素材'].split('、') if x],
+                     'skills': skills, 'traits': traits,
+                     'evolves_from': {'id': up[0]['from'], 'level': up[0]['requiredLevel']} if up else None,
+                     'evolves_to': {'id': down[0]['to'], 'level': down[0]['requiredLevel']} if down else None})
+    # Two Kibo of one name: the story copy (特殊) keeps the site's （特殊）; anything else stops.
+    by_name = {}
+    for r in rows:
+        by_name.setdefault(r['name'], []).append(r)
+    for name, group in by_name.items():
+        if len(group) == 1:
+            continue
+        copies = [r for r in group if r['special']]
+        if len(group) != 2 or len(copies) != 1:
+            sys.exit(f'Kibo name {name} is borne by {[r["id"] for r in group]}: no rule tells them apart')
+        copies[0]['name'] += '（特殊）'
+        copies[0]['name_cn'] += '（特殊）'
+        if not copies[0]['slug'].endswith('-special'):
+            sys.exit(f'{name}: the story copy {copies[0]["id"]} has slug {copies[0]["slug"]}')
+    slugs = [r['slug'] for r in rows]
+    if len(set(slugs)) != len(slugs) or len({r['name'] for r in rows}) != len(rows):
+        sys.exit('Kibo slugs or names are not unique')
+    ids = {r['id'] for r in rows}
+    for r in rows:
+        for e in (r['evolves_from'], r['evolves_to']):
+            if e and e['id'] not in ids:
+                sys.exit(f"Kibo {r['id']}: evolution names {e['id']}, not in the catalog")
+    order = {e: n for n, e in enumerate(build_records.ELEMENTS)}
+    rows.sort(key=lambda r: (order.get(r['element'].split('、')[0], 99), r['slug']))
+    return {r.pop('slug'): r for r in rows}
+
+
+
+def saddles():
+    """Saddle names: the mainland name converted (as records/kibo.json writes the saddles that
+    BWIKI lists) -> the Taiwan client's name, for the saddle items (category 奇波鞍具)."""
+    tw_items = load(TW / 'catalogs' / 'items.json')['items']
+    out = {}
+    for it in load(CACHE / 'catalogs' / 'items.json')['items']:
+        if it['category'] != '奇波鞍具':
+            continue
+        f = tw_items.get(it['id'], {}).get('title', {})
+        name = f['value'] if f.get('status') == 'official' else s2tw.convert(it['title'])
+        if out.get(s2tw.convert(it['title']), name) != name:
+            sys.exit(f"saddle {it['title']}: two Taiwan names")
+        out[s2tw.convert(it['title'])] = name
+    return out
+
+
+def gear():
+    """Gear in the catalog's order, and its sets. The Taiwan client's text has no gear, so names
+    and effects are the mainland text converted (status converted). Main stats are the stored
+    values before the quality (品級) multiplier; `quality` gives the multipliers."""
+    items, sets, quality = {}, {}, None
+    for it in load(CACHE / 'catalogs' / 'equipment.json')['items']:
+        d = load(CACHE / 'details' / 'equipment' / f"{it['id']}.json")
+        a = {x['label']: x['value'] for x in d['attributes']}
+        n = d['numeric']
+        if a.get('适用职业') != '全职业通用' or any(r.get('sourcePackageVersion') != '3217420' for r in d['relations']):
+            sys.exit(f"gear {it['id']}: unexpected class or a relation of another build")
+        q = [(x['name'], x['multiplier']) for x in n['quality']]
+        if quality is None:
+            quality = q
+        elif q != quality:
+            sys.exit(f"gear {it['id']}: other quality multipliers")
+        main = [{'stat': s2tw.convert(m['name'].rstrip('%')),
+                 'lv0': fmt(m['levels'][0]['value'], m['ratio']), 'max': fmt(m['levels'][-1]['value'], m['ratio'])} for m in n['main']]
+        entries = [{'star': e['star'], 'name': s2tw.convert(e['name']), 'level': e['level'],
+                    'text': s2tw.convert(e['description']), 'text_cn': e['description']} for e in n['entries']]
+        s = n.get('set')
+        if s:
+            fx = {e['pieces']: e['description'] for e in s['effects']}
+            if sorted(fx) != [2, 4]:
+                sys.exit(f"gear {it['id']}: set effects for {sorted(fx)} pieces")
+            name = s2tw.convert(s['name'])
+            sets.setdefault(name, {'name': name, 'name_cn': s['name'], 'two': s2tw.convert(fx[2]), 'two_cn': fx[2],
+                                   'four': s2tw.convert(fx[4]), 'four_cn': fx[4]})
+            if (sets[name]['two_cn'], sets[name]['four_cn']) != (fx[2], fx[4]):
+                sys.exit(f'set {name}: two pieces give different effects')
+        items[it['id']] = {
+            'name': s2tw.convert(d['title']), 'name_cn': d['title'], 'slot': s2tw.convert(a['类型']),
+            'rarity': a['稀有度'], 'set': s2tw.convert(s['name']) if s else '', 'max_level': n['maxLevel'],
+            'max_star': n['maxStar'], 'copies': [u['copies'] for u in n['upgrades']],
+            'main': main, 'entries': entries,
+            'obtain': [s2tw.convert(r['target']) for r in d['relations'] if r['relation'] == '获取方式'],
+            'status': 'converted'}
+    return {'items': items, 'sets': list(sets.values()),
+            'quality': [{'name': s2tw.convert(nm), 'multiplier': m} for nm, m in quality]}
+
+
+def launch_signature(tw_manifest):
+    """{name: fingerprint} from promilia's Taiwan-text manifest: the mainland files it was built
+    from (cnFilesSha256), the Taiwan client's tables, and the two package numbers."""
+    sig, tgt = tw_manifest['sourceSignature'], tw_manifest['targetSource']
+    out = {'cn_package': sig['cnPackageVersion'], 'tw_package': tgt['packageVersion']}
+    out.update({f'cn/{k}': v for k, v in sig['cnFilesSha256'].items()})
+    out.update({f'tw/{k}': v for k, v in {**tgt.get('configTableHashes', {}), **tgt.get('langTableHashes', {})}.items()})
+    return out
+
+
+def main():
+    m = load(CACHE / 'manifest.json')['source']
+    tw = load(TW / 'manifest.json')['targetSource']
+    out = {
+        '_about': 'Written by pipeline/build_launch.py from cache/promilia/; do not edit by hand.',
+        'source': {'name': '星原檔案室', 'url': 'https://promilia.wiki/', 'read': READ,
+                   'client': m['clientVersion'], 'package': m['packageVersion'],
+                   'tw_client': tw['clientVersion'], 'tw_package': tw['packageVersion']},
+        # What pnpm upstream compares (pipeline/upstream.py): the fingerprints promilia publishes
+        # of the files this was built from, in its Taiwan-text manifest.
+        'signature': launch_signature(load(TW / 'manifest.json')),
+        'characters': characters(),
+        'lingzi': lingzi(),
+        'kibo': kibo(),
+        'saddles': saddles(),
+        'gear': gear(),
+    }
+    (RECORDS / 'launch.json').write_text(json.dumps(out, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    conv = sum(s['status'] != 'official' for c in out['characters'].values() for s in c['skills'] + c['grades'])
+    kconv = sum(s['status'] != 'official' for k in out['kibo'].values() for s in k['skills'] + k['traits'])
+    kall = sum(len(k['skills']) + len(k['traits']) for k in out['kibo'].values())
+    print('characters', len(out['characters']), 'strings not in Taiwan text', conv, '| 靈子', len(out['lingzi']),
+          '| 奇波', len(out['kibo']), 'skills and traits', kall, 'not in Taiwan text', kconv,
+          '| 裝備', len(out['gear']['items']), 'sets', len(out['gear']['sets']))
+
+
+if __name__ == '__main__':
+    main()

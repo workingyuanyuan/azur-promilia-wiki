@@ -23,13 +23,22 @@ records = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'record
 
 # Names: the mainland name of every character and Kibo whose Traditional name does not
 # convert to it (the Taiwan service chose another name, or another character form).
+# A Kibo of the launch build (records/launch.json) takes its two names from there.
 NAMES = []
+launch = os.path.join(records, 'launch.json')
+LAUNCH_KIBO = json.load(open(launch, encoding='utf-8')).get('kibo', {}) if os.path.exists(launch) else {}
+launch_ids = {k['id'] for k in LAUNCH_KIBO.values()}
 for f in ('characters.json', 'kibo.json'):
     path = os.path.join(records, f)
     if os.path.exists(path):
         for r in json.load(open(path, encoding='utf-8')):
+            if f == 'kibo.json' and r['id'] in launch_ids:
+                continue
             if cc.convert(r['name_tw']) != r['name_cn']:
                 NAMES.append((r['name_tw'], r['name_cn']))
+for k in LAUNCH_KIBO.values():
+    if cc.convert(k['name']) != k['name_cn']:
+        NAMES.append((k['name'], k['name_cn']))
 NAMES.sort(key=lambda p: -len(p[0]))
 
 # Taiwan wording -> mainland wording. Applied after the names, before the character
@@ -41,6 +50,49 @@ VOC = [
 ]
 
 NAMES_FIX = []
+
+# Game text of the launch build (records/launch.json): the Simplified page shows the mainland
+# client's own text, not a conversion of the Taiwan client's. Each Traditional string, as the
+# page writes it (lines joined by a space, | as ／), is set aside before the conversion and the
+# mainland string is put in its place after it. Names are swapped where the conversion differs.
+def one_line(t):
+    return ' '.join(x.strip() for x in t.split('\n') if x.strip()).replace('|', '／')
+
+
+GAME = {}
+if os.path.exists(launch):
+    data = json.load(open(launch, encoding='utf-8'))
+    for c in data.get('characters', {}).values():
+        for s in c['skills'] + c['grades']:
+            GAME[one_line(s['text'])] = one_line(s['text_cn'])
+            if cc.convert(s['name']) != s['name_cn']:
+                GAME[s['name']] = s['name_cn']
+    for x in data.get('lingzi', {}).values():
+        for k in ('one', 'full'):
+            GAME[one_line(x[k])] = one_line(x[k + '_cn'])
+        for a, b in ((x['name'], x['name_cn']), (x['skill'], x['skill_cn'])):
+            if cc.convert(a) != b:
+                GAME[a] = b
+    for k in data.get('kibo', {}).values():
+        for s in k['skills'] + k['traits']:
+            GAME[one_line(s['text'])] = one_line(s['text_cn'])
+            if cc.convert(s['name']) != s['name_cn']:
+                GAME[s['name']] = s['name_cn']
+        for a, b in zip(k['drops'], k['drops_cn']):
+            if cc.convert(a) != b:
+                GAME[a] = b
+    gear = data.get('gear', {})
+    for x in gear.get('sets', []):
+        for k in ('two', 'four'):
+            GAME[one_line(x[k])] = one_line(x[k + '_cn'])
+        if cc.convert(x['name']) != x['name_cn']:
+            GAME[x['name']] = x['name_cn']
+    for i in gear.get('items', {}).values():
+        if cc.convert(i['name']) != i['name_cn']:
+            GAME[i['name']] = i['name_cn']
+        for e in i['entries']:
+            GAME[one_line(e['text'])] = one_line(e['text_cn'])
+GAME_KEYS = sorted(GAME, key=len, reverse=True)
 
 
 def conv(s):
@@ -86,7 +138,13 @@ def page(src, rel):
 
     if '```' in body:
         sys.exit(f'{rel}: code blocks are not handled; keep them unconverted before using them')
+    kept = []
+    for k in GAME_KEYS:
+        if k in body:
+            body = body.replace(k, f'\ue000{len(kept)}\ue001')
+            kept.append(GAME[k])
     body = conv(body)
+    body = re.sub('\ue000(\\d+)\ue001', lambda m: kept[int(m.group(1))], body)
     # Internal links are root-relative (/characters/lily/); the Simplified page links its own language.
     # Images under /art/ are shared by both languages and keep their path.
     body = re.sub(r'\]\((/(?!/|art/))', r'](/zh-cn\1', body)

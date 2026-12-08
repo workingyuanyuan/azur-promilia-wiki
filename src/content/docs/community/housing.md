@@ -51,12 +51,12 @@ sources:
 | 工作 | 前期（春風滿馬） | 後期 |
 | --- | --- | --- |
 | [伐木](/kibo/work/#伐木) | [棕木鹿](/kibo/zongmulu/)及其進化型 | [雷冠犛](/kibo/leiguanmao/) |
-| [採礦](/kibo/work/#採礦) | [巖甲蜥](/kibo/yanjiaxi/)及其進化型 | [雷冠犛](/kibo/leiguanmao/) |
-| [元素](/kibo/work/#元素) | [火靈仔](/kibo/huolingzai/)及其進化型 | [水巖靈](/kibo/shuiyanling/)及其進化型 |
+| [採礦](/kibo/work/#採礦) | [岩甲蜥](/kibo/yanjiaxi/)及其進化型 | [雷冠犛](/kibo/leiguanmao/) |
+| [元素](/kibo/work/#元素) | [火靈仔](/kibo/huolingzai/)及其進化型 | [水岩靈](/kibo/shuiyanling/)及其進化型 |
 | [照料](/kibo/work/#照料) | [風靈苞](/kibo/fenglingbao/)及其進化型 | [小星喵](/kibo/xiaoxingmiao/)及其進化型 |
 | [燃火](/kibo/work/#燃火) | [火烈鷹](/kibo/huolieying/) | [豬勇力](/kibo/zhuyongli/)及其進化型 |
 | [手工](/kibo/work/#手工) | [風靈苞](/kibo/fenglingbao/)及其進化型 | [豎耳蝠](/kibo/shuerfu/)及其進化型 |
-| [澆水](/kibo/work/#澆水) | [水靈仔](/kibo/shuilingzai/)及其進化型 | [水巖靈](/kibo/shuiyanling/)及其進化型 |
+| [澆水](/kibo/work/#澆水) | [水靈仔](/kibo/shuilingzai/)及其進化型 | [水岩靈](/kibo/shuiyanling/)及其進化型 |
 | [耕作](/kibo/work/#耕作) | [馱馱龍](/kibo/tuotuolong/) | [寶藍雛龍](/kibo/baolanchulong/)及其進化型 |
 | [鍛造](/kibo/work/#鍛造) | [森彩靈蝶](/kibo/sencailingdie/) | [豎耳蝠](/kibo/shuerfu/)及其進化型 |
 

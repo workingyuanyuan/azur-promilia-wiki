@@ -1,9 +1,9 @@
 ---
 title: 藍色星原：旅謠 Wiki
 description: 《藍色星原：旅謠》(Azur Promilia) 是積咪網路開發的開放世界動作角色扮演遊戲，與奇波結伴冒險，2026-11-26 公測。
-appliesTo: 《藍色星原：旅謠》台港澳服；2026-11-26 公測前的測試版資料
-caveat: 遊戲 2026-11-26 公測；公測前的測試版（旅跡測試、恆序測試等）與公測版的數值、卡池與角色可能不同。英文服尚未營運，英文 Open Beta 預定 2027 年夏季。
-lastVerified: 2026-11-26
+appliesTo: 《藍色星原：旅謠》台港澳服；角色、奇波、靈子與裝備為公測 1.0 的遊戲資料（國服 PC 客戶端 1.0.0.30；角色與奇波的文字為台服客戶端的原文），其他頁面各自註明資料的版本
+caveat: 公測前的測試版（旅跡測試、恆序測試等）與公測 1.0 的數值與技能不同，例如多數靈子的副屬性在公測改過。英文 Open Beta 預定 2027 年夏季。
+lastVerified: 2026-12-08
 effectiveDate: 2026-11-20
 aliases:
   - Azur Promilia wiki
@@ -37,7 +37,7 @@ sources:
 
 | 項目 | 內容 |
 | --- | --- |
-| [角色](/characters/) | 可用角色的稀有度、屬性、職業、武器與技能 |
+| [角色](/characters/) | 可用角色的稀有度、屬性、職業、武器、技能與定弦 |
 | [奇波](/kibo/) | 可捕捉、可騎乘、在家園工作的夥伴；[家園工作查詢](/kibo/work/)、[騎乘查詢](/kibo/riding/)；[依屬性](/kibo/elements/)：[火](/kibo/elements/fire/)、[水](/kibo/elements/water/)、[風](/kibo/elements/wind/)、[雷](/kibo/elements/thunder/)、[冰](/kibo/elements/ice/)、[木](/kibo/elements/wood/)、[地](/kibo/elements/earth/)、[光](/kibo/elements/light/)、[暗](/kibo/elements/dark/) |
 | [系統](/systems/) | [觀測（抽卡）](/systems/gacha/)的卡池與保底；[靈子](/systems/lingzi/)；[裝備](/systems/gear/)；[奇波養成](/systems/kibo/)；[屬性克制](/systems/elements/)；[戰鬥公式](/systems/combat/)；[家園](/systems/housing/)；[伺服器與語言](/systems/servers/) |
 | [社群攻略](/community/) | 玩家發表的[強度榜](/community/tier-list/)、[配隊](/community/teams/)、[傷害計算](/community/damage/)、[家園配置](/community/housing/)與[角色養成](/community/builds/) |

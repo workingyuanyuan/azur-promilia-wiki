@@ -1,40 +1,42 @@
 ---
 title: "水屬性奇波"
 description: "《藍色星原：旅謠》的 25 隻水屬性奇波，其中 7 隻可以騎乘。"
-appliesTo: "BWIKI 整理的遊戲資料，2026-11-22 讀取"
+appliesTo: "公測 1.0 的遊戲資料：國服 PC 客戶端 1.0.0.30（資源 3217420），奇波名稱為台服客戶端（資源 3221745）的原文，由星原檔案室解出，2026-12-08 讀取；騎乘欄為 BWIKI 整理的公測前測試版鞍具資料（2026-11-22 讀取）"
 caveat: "部分奇波兼有兩種屬性；同一系列進化前後是不同的奇波，各有自己的技能與家園工作。"
-lastVerified: 2026-11-22
+lastVerified: 2026-12-08
 aliases:
   - "水属性奇波"
   - "水系奇波"
 sources:
-  - title: "BWIKI：奇波分類"
-    url: https://wiki.biligame.com/ap/Category%3A%E5%A5%87%E6%B3%A2
+  - title: "星原檔案室：奇波（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）"
+    url: https://promilia.wiki/zh-Hant/pet
+  - title: "BWIKI：鞍具分類"
+    url: https://wiki.biligame.com/ap/Category%3A%E9%9E%8D%E5%85%B7
 ---
 
 ## 水屬性奇波
 
 | 奇波 | 屬性 | 階段 | 定位 | 家園工作 | 騎乘 |
 | --- | --- | --- | --- | --- | --- |
-| [阿瑪爾蒂亞](/kibo/amaerdiya/) | 水、光 | 完全體 | 輔助 | 澆水、耕作 | — |
+| [阿瑪爾蒂亞](/kibo/amaerdiya/) | 水、光 | 超限體 | 輔助 | 澆水、耕作 | — |
 | [爆爆鯊](/kibo/baobaosha/) | 水、火 | 幼年期 | 輸出 | 澆水、燃火 | — |
-| [寶藍雛龍](/kibo/baolanchulong/) | 水、木 | 幼年期 | 輸出 | 澆水、耕作 | — |
-| [碧空幼龍](/kibo/bikongyoulong/) | 水、木 | 成長期 | 輸出 | 澆水、耕作 | — |
-| [碧羽靈龍](/kibo/biyulinglong/) | 水、木 | 成熟期 | 輸出 | 澆水、耕作 | 可 |
-| [波河狸](/kibo/boheli/) | 水 | 成長期 | 輸出 | 伐木 | — |
-| [布魯達](/kibo/buluda/) | 水 | 幼年期 | 輔助 | 澆水 | — |
+| [寶藍雛龍](/kibo/baolanchulong/) | 水、木 | 幼年期 | 擊破 | 澆水、耕作 | — |
+| [碧空幼龍](/kibo/bikongyoulong/) | 水、木 | 成長期 | 擊破 | 澆水、耕作 | — |
+| [碧羽靈龍](/kibo/biyulinglong/) | 水、木 | 成熟期 | 擊破 | 澆水、耕作 | 可 |
+| [波河狸](/kibo/boheli/) | 水 | 成長期 | 擊破 | 澆水 | — |
+| [布魯達](/kibo/buluda/) | 水 | 幼年期 | 擊破 | 澆水 | — |
 | [飛鰩](/kibo/feiyao/) | 水 | 成長期 | 輸出 | 澆水 | — |
 | [浮雲](/kibo/fuyun/) | 水 | 成熟期 | 恢復 | 照料、澆水 | — |
 | [蓋婭](/kibo/gaiya/) | 水 | 成熟期 | 輔助 | 澆水 | 可 |
-| [河狸大師](/kibo/helidashi/) | 水 | 成熟期 | 輸出 | 伐木 | 可 |
-| [河狸仔](/kibo/helizai/) | 水 | 幼年期 | 輸出 | 伐木 | — |
-| [藍羽西格尼](/kibo/lanyuxigeni/) | 水 | 成熟期 | 輔助 | 澆水 | — |
+| [河狸大師](/kibo/helidashi/) | 水 | 成熟期 | 擊破 | 澆水 | 可 |
+| [河狸仔](/kibo/helizai/) | 水 | 幼年期 | 擊破 | 澆水 | — |
+| [藍羽西格尼](/kibo/lanyuxigeni/) | 水 | 成熟期 | 擊破 | 澆水 | — |
 | [烈猛鯊](/kibo/liemengsha/) | 水、火 | 成長期 | 輸出 | 澆水、燃火 | — |
 | [獵燃狂鯊](/kibo/lierankuangsha/) | 水、火 | 成熟期 | 輸出 | 澆水、燃火 | 可 |
 | [水靈偶](/kibo/shuilingou/) | 水 | 成長期 | 恢復 | 元素、澆水 | — |
 | [水靈仔](/kibo/shuilingzai/) | 水 | 幼年期 | 恢復 | 元素、澆水 | — |
-| [水巖靈](/kibo/shuiyanling/) | 水 | 幼年期 | 擊破 | 元素、澆水 | — |
-| [水巖衛](/kibo/shuiyanwei/) | 水 | 成熟期 | 擊破 | 元素、澆水 | 可 |
+| [水岩靈](/kibo/shuiyanling/) | 水 | 幼年期 | 輔助 | 元素、澆水 | — |
+| [水岩衛](/kibo/shuiyanwei/) | 水 | 成熟期 | 輔助 | 元素、澆水 | 可 |
 | [星鰩](/kibo/staray/) | 水 | 成熟期 | 輸出 | 澆水 | 可 |
 | [兔耳鰩](/kibo/tueryao/) | 水 | 幼年期 | 輸出 | 澆水 | — |
 | [汐靈偶](/kibo/xilingou/) | 水 | 成熟期 | 恢復 | 元素、澆水 | — |

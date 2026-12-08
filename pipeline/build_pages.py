@@ -1,7 +1,8 @@
 """Write the generated pages (Traditional Chinese, the root language) from records/.
 
 Pages: characters/index, characters/<slug> (for characters with restated text in
-records/text/characters/<slug>.json), kibo/index, kibo/work, kibo/elements, kibo/<slug>,
+records/text/characters/<slug>.json), kibo/index, kibo/work, kibo/elements, kibo/riding,
+kibo/<slug> (the Kibo of records/launch.json, joined to records/kibo.json by id),
 systems/lingzi, systems/elements, systems/housing (records/housing.json).
 Simplified Chinese is written from these by scripts/to-zh-cn.py; never edit either by hand.
 
@@ -38,6 +39,50 @@ GAMETEXT = json.loads((ROOT / 'records' / 'gametext.json').read_text(encoding='u
 # Changes of the launch build (公測 1.0) against the third test, per character, read from a
 # player's video while the game text above is still the test build's (records/launch_changes.json).
 LAUNCH = json.loads((ROOT / 'records' / 'launch_changes.json').read_text(encoding='utf-8'))
+# The launch build's data and game text (pipeline/build_launch.py, owner decision 2026-12-08).
+# Where an entry is here, its page rests on the launch build and the records above give way.
+LAUNCH_DATA = json.loads((ROOT / 'records' / 'launch.json').read_text(encoding='utf-8'))
+LSRC = LAUNCH_DATA['source']
+LAUNCH_APPLIES = (f"公測 1.0 的遊戲資料：國服 PC 客戶端 {LSRC['client']}（資源 {LSRC['package']}），"
+                  f"技能文字為台服客戶端（資源 {LSRC['tw_package']}）的原文，由星原檔案室解出，{LSRC['read']} 讀取")
+
+
+def launch_source(module, id_, title):
+    return {'title': f"星原檔案室：{title}（國服公測 {LSRC['client']}，資源 {LSRC['package']}；{LSRC['read']} 讀取）",
+            'url': f"https://promilia.wiki/zh-Hant/{module}/{id_}"}
+
+
+KIBO_APPLIES = (f"公測 1.0 的遊戲資料：國服 PC 客戶端 {LSRC['client']}（資源 {LSRC['package']}），"
+                f"奇波名稱與技能、特性文字為台服客戶端（資源 {LSRC['tw_package']}）的原文，由星原檔案室解出，{LSRC['read']} 讀取")
+KIBO_LIST_APPLIES = (f"公測 1.0 的遊戲資料：國服 PC 客戶端 {LSRC['client']}（資源 {LSRC['package']}），"
+                     f"奇波名稱為台服客戶端（資源 {LSRC['tw_package']}）的原文，由星原檔案室解出，{LSRC['read']} 讀取")
+KIBO_LAUNCH_SOURCE = {'title': f"星原檔案室：奇波（國服公測 {LSRC['client']}，資源 {LSRC['package']}；{LSRC['read']} 讀取）",
+                      'url': 'https://promilia.wiki/zh-Hant/pet'}
+
+
+def launch_kibo(old):
+    """The Kibo of the launch build (records/launch.json), in its order, each joined by id to its
+    record of records/kibo.json for what only BWIKI gives: 特徵, 系列, 星彩（異色）, 首次出現 and
+    the saddles (named as the Taiwan client names them). A Kibo absent from the launch build has
+    no page and no row. `old` is None for a Kibo only in the launch build."""
+    by_id = {k['id']: k for k in old}
+    renamed = {}
+    out = []
+    for slug, L in LAUNCH_DATA['kibo'].items():
+        o = by_id.get(L['id'])
+        if o and o['name_tw'] != L['name']:
+            renamed[o['name_tw'].replace('（特殊）', '')] = L['name'].replace('（特殊）', '')
+        out.append({'slug': slug, 'id': L['id'], 'name_tw': L['name'], 'name_cn': L['name_cn'],
+                    'name_en': o and o.get('name_en'), **{f: L[f] for f in ('element', 'race', 'stage', 'tag', 'height', 'size', 'work', 'drops')},
+                    'trait': o['trait'] if o else [], 'line': o and o['line'], 'shiny': o and o['shiny'], 'build': o and o['build'],
+                    'saddles': [{**x, 'name_tw': LAUNCH_DATA['saddles'].get(x['name_tw'], x['name_tw'])} for x in (o['saddles'] if o else [])],
+                    'old': o, 'L': L})
+    for k in out:
+        # BWIKI names a line after one of its Kibo: the Taiwan name of that Kibo stands in it.
+        for a, b in renamed.items():
+            if k['line'] and a in k['line']:
+                k['line'] = k['line'].replace(a, b)
+    return out
 
 
 def game_text(s):
@@ -113,8 +158,15 @@ def kibo_link(k):
 # ---------------------------------------------------------------- characters
 
 def character_page(c, text, kibo_by_cn):
+    L = LAUNCH_DATA['characters'].get(c['slug'])
+    if L:
+        c = {**c, **{k: L[k] for k in ('element', 'weapon', 'faction', 'race')}}
     skills = []
-    for s in c['skills']:
+    for s in (L['skills'] if L else []):
+        cost = [f"冷卻 {s['cooldown']:g} 秒"] if s['cooldown'] else []
+        cost += [f"能量 {s['energy']:g}"] if s['energy'] else []
+        skills.append([s['name'], s['kind'], game_text(s['text']), s['level12'], '、'.join(cost)])
+    for s in ([] if L else c['skills']):
         g = GAMETEXT['characters'].get(c['slug'], {}).get(str(s['n']))
         if not g:  # a slot the game data leaves empty (no name, no text)
             continue
@@ -150,7 +202,9 @@ def character_page(c, text, kibo_by_cn):
         body, credits = [], None
     body += ['## 人物與打法', '', text['lead'], '', '## 基本資料', '', table(['項目', '內容'], facts)]
     body += ['## 技能', '', text.get('skills_intro', ''), '', table(['技能', '種類', '效果（技能等級 1）', '技能等級 12 的倍率', '冷卻與消耗'], skills)]
-    changes = LAUNCH['characters'].get(c['slug'])
+    if L:
+        body += ['## 定弦', '', table(['定弦', '名稱', '效果'], [[g['grade'], g['name'], game_text(g['text'])] for g in L['grades']])]
+    changes = None if L else LAUNCH['characters'].get(c['slug'])
     if changes:
         # A skill kind becomes the skill's name on this page; slot 5 is the passive.
         slot = {'普攻': 1, '星鳴技': 2, '星決技': 3, '星攜技': 4, '被動': 5}
@@ -166,8 +220,8 @@ def character_page(c, text, kibo_by_cn):
                  f"[^1]: [{src['title']}]({src['url']})", '']
     if text.get('kibo'):
         body += ['## 奇波', '', text['kibo'], '']
-    sources = [bwiki_source(c)]
-    applies = text['applies']
+    sources = ([launch_source('hero', L['id'], c['name_tw'])] if L else []) + [bwiki_source(c)]
+    applies = LAUNCH_APPLIES if L else text['applies']
     if changes:
         sources.append({'title': src['title'], 'url': src['url']})
         applies += f"；公測改動讀自 {src['label']} 的 Bilibili 影片（{src['date']}）"
@@ -178,7 +232,7 @@ def character_page(c, text, kibo_by_cn):
         sources.append({'title': '藍色星原：旅謠 台港澳官方網站（角色）', 'url': TW_SITE})
     head = front(c['name_tw'], text['description'], applies, text['caveat'], sources,
                  aliases=[c['name_cn'], c.get('romaji'), ja and ja['name_ja']],
-                 art=credits)
+                 art=credits, verified=LSRC['read'] if L else None)
     return head + '\n' + '\n'.join(body).replace('\n\n\n', '\n\n')
 
 
@@ -206,56 +260,61 @@ def characters_index(chars, written):
 
 # ---------------------------------------------------------------- Kibo
 
-def text_for(k, name, skill_text):
-    """The game's text of a Kibo's skill or trait: `name@fingerprint` first, then `name`."""
-    s = skill_text.get(f"{name}@{k['skill_fp'].get(name)}") or skill_text.get(name)
-    return game_text(s) if s else s
+def kibo_page(k, by_id):
+    """One Kibo of the launch build (launch_kibo)."""
+    L, o = k['L'], k['old']
 
-
-def kibo_page(k, by_tw, skill_text):
-    def link(name):
-        other = by_tw.get(name)
-        return kibo_link(other) if other else name
+    def link(id_):
+        return kibo_link(by_id[id_])
     facts = [
         ['屬性', k['element']], ['種族', k['race']], ['成長階段', k['stage']], ['定位', k['tag']],
         ['身高', k['height']], ['體型', k['size']], ['特徵', '、'.join(k['trait'])],
         ['家園工作', '、'.join(f'[{w}](/kibo/work/#{w})' for w in k['work'])], ['掉落素材', '、'.join(k['drops'])],
-        ['星彩（異色）', '有' if k['shiny'] else '無'], ['首次出現', BUILD.get(k['build'], k['build'])],
     ]
-    if k.get('saddles'):
+    if o:  # fields only BWIKI gives; a Kibo only in the launch build leaves them out
+        facts += [['星彩（異色）', '有' if k['shiny'] else '無'], ['首次出現', BUILD.get(k['build'], k['build'])]]
+    facts = [f for f in facts if f[1]]
+    if k['saddles']:
         facts.insert(8, ['騎乘', '可騎乘，鞍具：' + '、'.join(f"[{x['name_tw']}](/kibo/riding/)" for x in k['saddles'])])
-    rows = []
-    for kind, name in [('固定技能', k['fixed_skill'])] + [('技能', s) for s in k['skills']] + [('合擊技能', k['combo_skill'])]:
-        if name:
-            rows.append([name, kind, text_for(k, name, skill_text)])
+    rows = [[s['name'], s['kind'], game_text(s['text'])] for s in L['skills']]
     evo = []
-    parents = [o for o in by_tw.values() if o['evolves_to'] == k['name_tw']]
-    if parents:
-        evo.append(['進化自', '、'.join(link(o['name_tw']) + (f"（等級 {o['evolve_level']}）" if o['evolve_level'] else '') for o in parents)])
-    if k['evolves_to']:
-        evo.append(['進化為', link(k['evolves_to']) + (f"（等級 {k['evolve_level']} 起）" if k['evolve_level'] else '')])
-    if k['line']:
+    if L['evolves_from']:
+        e = L['evolves_from']
+        evo.append(['進化自', f"{link(e['id'])}（等級 {e['level']}）"])
+    if L['evolves_to']:
+        e = L['evolves_to']
+        evo.append(['進化為', f"{link(e['id'])}（等級 {e['level']} 起）"])
+    if evo and k['line']:
         evo.insert(0, ['系列', k['line']])
     work = '、'.join(k['work']) or '無'
     desc = f"{k['name_tw']}是{k['element']}屬性奇波，{k['stage']}，家園工作：{work}。"
     body = ['## 基本資料', '', table(['項目', '內容'], facts)]
-    if k['passives']:
-        body += ['## 特性', '', table(['特性', '效果'], [[p['name_tw'], text_for(k, p['name_tw'], skill_text)] for p in k['passives']])]
+    body += ['## 特性', '', table(['特性', '效果'], [[t['name'], game_text(t['text'])] for t in L['traits']])]
     body += ['## 技能', '', table(['技能', '種類', '效果（等級 1）'], rows)]
     if evo:
         body += ['## 進化', '', table(['項目', '內容'], evo)]
-    head = front(k['name_tw'], desc, f"公測前測試版的遊戲資料；此奇波自{BUILD.get(k['build'], k['build'])}起出現",
+    applies = KIBO_APPLIES
+    if any(x['status'] != 'official' for x in L['skills'] + L['traits']):
+        applies += '；台服客戶端未收錄的文字為國服原文轉為繁體字'
+    sources = [launch_source('pet', k['id'], k['name_tw'])]
+    if o:
+        bw = (['特徵'] if k['trait'] else []) + (['系列'] if evo and k['line'] else []) + ['星彩', '首次出現'] + (['鞍具'] if k['saddles'] else [])
+        applies += f"；{'、'.join(bw[:-1])}與{bw[-1]}為 BWIKI 整理的公測前測試版資料"
+        sources.append(bwiki_source(o))
+    aliases = [k['name_cn'], k.get('name_en')] + ([o['name_tw'], o['name_cn']] if o else [])
+    head = front(k['name_tw'], desc, applies,
                  '進化後是另一隻奇波，有自己的技能、特性與家園工作；技能倍率為技能等級 1 的數值。',
-                 [bwiki_source(k)], aliases=[k['name_cn'], k.get('name_en')])
+                 sources, aliases=aliases, verified=LSRC['read'])
     return head + '\n' + '\n'.join(body)
 
 
 def kibo_index(kibo):
     rows = [[kibo_link(k), k['element'], k['stage'], k['tag'], '、'.join(k['work']), '有' if k['shiny'] else ''] for k in kibo]
     head = front('奇波列表', f'《藍色星原：旅謠》的 {len(kibo)} 隻奇波，分屬火、水、風、雷、冰、木、地、光、暗九種屬性。',
-                 'BWIKI 整理的遊戲資料，2026-11-22 讀取', '同一系列的幼年期與成熟期是不同的奇波，各有自己的技能與家園工作；「（特殊）」是劇情用的另一個版本。',
-                 [{'title': 'BWIKI：奇波分類', 'url': BWIKI + quote('Category:奇波')}],
-                 aliases=['奇波一覽', '奇波图鉴', 'Kibo list'])
+                 KIBO_LIST_APPLIES + '；星彩欄為 BWIKI 整理的公測前測試版資料（2026-11-22 讀取）',
+                 '同一系列的幼年期與成熟期是不同的奇波，各有自己的技能與家園工作；「（特殊）」是劇情用的另一個版本。',
+                 [KIBO_LAUNCH_SOURCE, {'title': 'BWIKI：奇波分類', 'url': BWIKI + quote('Category:奇波')}],
+                 aliases=['奇波一覽', '奇波图鉴', 'Kibo list'], verified=LSRC['read'])
     return head + '\n## 奇波\n\n' + table(['奇波', '屬性', '階段', '定位', '家園工作', '星彩'], rows)
 
 
@@ -266,9 +325,9 @@ def kibo_work(kibo):
             jobs.setdefault(w, []).append(k)
     order = sorted(jobs, key=lambda w: -len(jobs[w]))
     head = front('家園工作查詢', '《藍色星原：旅謠》奇波的家園工作：耕作、澆水、照料、採礦、伐木等，每隻奇波能做的工作不同。',
-                 'BWIKI 整理的遊戲資料，2026-11-22 讀取', '一隻奇波可做多種工作；同一系列進化前後的工作可能不同。',
-                 [{'title': 'BWIKI：奇波分類', 'url': BWIKI + quote('Category:奇波')}],
-                 aliases=['家园工种', '奇波 家園 工作', '哪隻奇波會澆水'])
+                 KIBO_LIST_APPLIES, '一隻奇波可做多種工作；同一系列進化前後的工作可能不同。',
+                 [KIBO_LAUNCH_SOURCE],
+                 aliases=['家园工种', '奇波 家園 工作', '哪隻奇波會澆水'], verified=LSRC['read'])
     summary = table(['工作', '奇波數'], [[f'[{w}](#{w})', len(jobs[w])] for w in order])
     parts = [head, '\n## 各工作的奇波數', '', summary]
     for w in order:
@@ -280,9 +339,11 @@ def kibo_work(kibo):
 def kibo_riding(kibo):
     ride = [k for k in kibo if k.get('saddles')]
     head = front('騎乘查詢', f'《藍色星原：旅謠》有 {len(ride)} 隻奇波可以騎乘，每隻要用牠專用的鞍具。',
-                 'BWIKI 整理的遊戲資料（鞍具 44 種），2026-11-22 與 2026-11-25 讀取；二測與三測加入的鞍具',
+                 f"鞍具：BWIKI 整理的遊戲資料（二測與三測加入的 {sum(len(k['saddles']) for k in ride)} 種），2026-11-22 與 2026-11-25 讀取；"
+                 f"奇波的屬性、體型、階段與奇波、鞍具的名稱：公測 1.0 的國服 PC 客戶端 {LSRC['client']}（資源 {LSRC['package']}）與台服客戶端（資源 {LSRC['tw_package']}），"
+                 f"由星原檔案室解出，{LSRC['read']} 讀取",
                  '騎乘一隻奇波要先捕捉到牠，再做出牠專用的鞍具；鞍具只對應一隻奇波，進化前後也不通用。',
-                 [{'title': 'BWIKI：鞍具分類', 'url': BWIKI + quote('Category:鞍具')}],
+                 [{'title': 'BWIKI：鞍具分類', 'url': BWIKI + quote('Category:鞍具')}, KIBO_LAUNCH_SOURCE],
                  aliases=['奇波 騎乘', '坐騎', '坐骑', '鞍具', '哪些奇波可以騎'], verified='2026-11-25')
     rows = [[kibo_link(k), k['element'], k['size'], k['stage'], '、'.join(f"{x['name_tw']}（{x['rarity'].replace('5星', '五星')}）" for x in k['saddles'])] for k in ride]
     two = [k['name_tw'] for k in ride if len(k['saddles']) > 1]
@@ -306,31 +367,37 @@ def kibo_elements(kibo):
     """The summary page: how many Kibo per element, each linking its element page."""
     by = kibo_by_element(kibo)
     head = front('屬性查詢', '《藍色星原：旅謠》的奇波分九種屬性：火、水、風、雷、冰、木、地、光、暗，部分奇波兼有兩種。',
-                 'BWIKI 整理的遊戲資料，2026-11-22 讀取', '一隻奇波可以有兩種屬性，因此各屬性的奇波數相加多於奇波總數；奇波的屬性決定牠技能的傷害屬性，與角色的屬性分開計算。',
-                 [{'title': 'BWIKI：奇波分類', 'url': BWIKI + quote('Category:奇波')}],
-                 aliases=['奇波 属性', '奇波 元素'])
+                 KIBO_LIST_APPLIES, '一隻奇波可以有兩種屬性，因此各屬性的奇波數相加多於奇波總數；奇波的屬性決定牠技能的傷害屬性，與角色的屬性分開計算。',
+                 [KIBO_LAUNCH_SOURCE],
+                 aliases=['奇波 属性', '奇波 元素'], verified=LSRC['read'])
     rows = [[f'[{e}屬性奇波](/kibo/elements/{ELEMENT_SLUG[e]}/)', len(by[e])] for e in by]
     return head + '\n' + table(['屬性', '奇波數'], rows)
 
 
 def kibo_element_page(e, ks):
     head = front(f'{e}屬性奇波', f"《藍色星原：旅謠》的 {len(ks)} 隻{e}屬性奇波，其中 {sum(bool(k.get('saddles')) for k in ks)} 隻可以騎乘。",
-                 'BWIKI 整理的遊戲資料，2026-11-22 讀取', '部分奇波兼有兩種屬性；同一系列進化前後是不同的奇波，各有自己的技能與家園工作。',
-                 [{'title': 'BWIKI：奇波分類', 'url': BWIKI + quote('Category:奇波')}],
-                 aliases=[f'{e}屬性奇波', tw2s.convert(f'{e}屬性奇波'), f'{e}系奇波'])
+                 KIBO_LIST_APPLIES + '；騎乘欄為 BWIKI 整理的公測前測試版鞍具資料（2026-11-22 讀取）',
+                 '部分奇波兼有兩種屬性；同一系列進化前後是不同的奇波，各有自己的技能與家園工作。',
+                 [KIBO_LAUNCH_SOURCE, {'title': 'BWIKI：鞍具分類', 'url': BWIKI + quote('Category:鞍具')}],
+                 aliases=[f'{e}屬性奇波', tw2s.convert(f'{e}屬性奇波'), f'{e}系奇波'], verified=LSRC['read'])
     rows = [[kibo_link(k), k['element'], k['stage'], k['tag'], '、'.join(k['work']), '可' if k.get('saddles') else ''] for k in ks]
     return head + '\n' + f'## {e}屬性奇波\n\n' + table(['奇波', '屬性', '階段', '定位', '家園工作', '騎乘'], rows)
 
 
-def lingzi_page(items, texts, intro):
+def lingzi_page(items, texts, intro, launch=False):
     rows = [[x['name_tw'], x['class'] or '', f"{x['stat']} {x['stat_1']} → {x['stat_100']}",
              f"{x['hp_100']} / {x['atk_100']} / {x['def_100']}",
              f"**{texts[x['name_tw']]['skill']}** 一星：{game_text(texts[x['name_tw']]['one'])} 滿星：{game_text(texts[x['name_tw']]['full'])}"] for x in items]
-    head = front('靈子', intro['description'], f"BWIKI 整理的遊戲資料（三測），2026-11-22 讀取；共 {len(items)} 種靈子",
-                 intro['caveat'], [{'title': 'BWIKI：靈子分類', 'url': BWIKI + quote('Category:灵子')},
-                                   {'title': '《藍色星原：旅謠》「恆序觀測」玩法機率公告（台港澳官方網站，2026-11-26）：靈子的台服名稱',
-                                    'url': 'https://azurpromilia.jimi-global.com/home/news/detail/912439441941991424'}],
-                 aliases=['灵子', '靈子 是什麼', '靈子列表', '靈子 專武'])
+    sources = ([{'title': f"星原檔案室：靈子（國服公測 {LSRC['client']}，資源 {LSRC['package']}；{LSRC['read']} 讀取）",
+                 'url': 'https://promilia.wiki/zh-Hant/soulessence'}] if launch else
+               [{'title': 'BWIKI：靈子分類', 'url': BWIKI + quote('Category:灵子')}])
+    sources.append({'title': '《藍色星原：旅謠》「恆序觀測」玩法機率公告（台港澳官方網站，2026-11-26）：靈子的台服名稱',
+                    'url': 'https://azurpromilia.jimi-global.com/home/news/detail/912439441941991424'})
+    applies = (f"公測 1.0 的遊戲資料：國服 PC 客戶端 {LSRC['client']}（資源 {LSRC['package']}），靈子名稱為台服客戶端（資源 {LSRC['tw_package']}）的原文，"
+               f"由星原檔案室解出，{LSRC['read']} 讀取；共 {len(items)} 種靈子" if launch else
+               f"BWIKI 整理的遊戲資料（三測），2026-11-22 讀取；共 {len(items)} 種靈子")
+    head = front('靈子', intro['description'], applies, intro['caveat'], sources,
+                 aliases=['灵子', '靈子 是什麼', '靈子列表', '靈子 專武'], verified=LSRC['read'] if launch else None)
     parts = [head, '\n## 數值與取得', '', intro['lead'], '']
     for r in ('SSR', 'SR', 'R'):
         group = [row for row, x in zip(rows, items) if x['rarity'] == r]
@@ -452,62 +519,58 @@ ROMAN = ['Ⅰ', 'Ⅱ', 'Ⅲ', 'Ⅳ', 'Ⅴ']
 
 
 def gear_page():
-    g = load('gear.json')
-    items, sets, launch = g['items'], g['sets'], load('gear_launch.json')
+    """systems/gear from the launch build (records/launch.json `gear`, pipeline/build_launch.py).
+    The rules of 繼承 and of affix levels summed across gear rest on players' guides (footnotes)."""
+    G = LAUNCH_DATA['gear']
+    items, sets = list(G['items'].values()), G['sets']
     rarities = sorted({i['rarity'] for i in items}, reverse=True)
-    order = [x['set'] for x in launch['sets']]
     diffs = {}
     for r in rarities:
-        lv = {o[-1] for i in items if i['rarity'] == r for o in i['obtain'] if o.startswith('委託')}
+        lv = {o[-1] for i in items if i['rarity'] == r for o in i['obtain'] if o.startswith('委託') and o[-1] in ROMAN}
         if lv:
             diffs[r] = lv
-    sets = sorted(sets, key=lambda s: order.index(s['name_tw']) if s['name_tw'] in order else len(order))
-    stat = lambda i: '；'.join(f"{s['stat']} {s['lv0']} → {s['max']}" for s in i['stats'])
+    stat = lambda i: '；'.join(f"{s['stat']} {s['lv0']} → {s['max']}" for s in i['main'])
     obtain = lambda i: '、'.join(x.replace('委託-', '委託 ') for x in i['obtain'])
-    affixes = lambda i: '、'.join(f"{a['name']} {a['level']}" for a in i['affixes'])
+    affixes = lambda i: '、'.join(f"{a['name']} {a['level']}" for a in i['entries'])
     slot_rows = [[s] + [sum(1 for i in items if i['slot'] == s and i['rarity'] == r) or '—' for r in rarities] for s in GEAR_SLOTS]
-    cap_rows = [[STARS.get(r, r), '、'.join(str(c) for c in sorted({i['max_level'] for i in items if i['rarity'] == r}))] for r in rarities]
+    cap_rows = [[STARS.get(r, r), '、'.join(str(c) for c in sorted({i['max_level'] for i in items if i['rarity'] == r})),
+                 '、'.join(str(c) for c in sorted({i['max_star'] for i in items if i['rarity'] == r})),
+                 '、'.join(sorted({'、'.join(map(str, i['copies'])) for i in items if i['rarity'] == r}))] for r in rarities]
     set_rows = []
     for s in sets:
-        pieces = [i for i in items if i['set'] == s['name_tw']]
-        by_slot = '；'.join(f"{slot}：{'、'.join(i['name_tw'] for i in pieces if i['slot'] == slot)}"
+        pieces = [i for i in items if i['set'] == s['name']]
+        by_slot = '；'.join(f"{slot}：{'、'.join(i['name'] for i in pieces if i['slot'] == slot)}"
                            for slot in GEAR_SLOTS if any(i['slot'] == slot for i in pieces))
-        set_rows.append([s['name_tw'], game_text(s['two']), game_text(s['four']), by_slot])
-    launch_rows = [[x['set'], x['two'], x['four']] for x in launch['sets']]
+        set_rows.append([s['name'], game_text(s['two']), game_text(s['four']), by_slot])
     seen, affix_rows = set(), []
     for i in items:
-        for a in i['affixes']:
+        for a in i['entries']:
             if (a['name'], a['level']) not in seen:
                 seen.add((a['name'], a['level']))
                 affix_rows.append([a['name'], a['level'], game_text(a['text'])])
     affix_rows.sort(key=lambda r: (r[0], r[1]))
 
     def slot_table(slots):
-        rows = [[i['name_tw'], i['slot'], STARS.get(i['rarity'], i['rarity']), i['set'] or '—', i['class'] or '—', stat(i), affixes(i), obtain(i)]
+        rows = [[i['name'], i['slot'], STARS.get(i['rarity'], i['rarity']), i['set'] or '—', stat(i), affixes(i), obtain(i)]
                 for r in rarities for i in items if i['slot'] in slots and i['rarity'] == r]
-        return table(['裝備', '部位', '稀有度', '套裝', '適配職業', '主屬性（強化 0 → 滿級）', '詞條與等級', '取得'], rows)
-    weapons = [[i['name_tw'], STARS.get(i['rarity'], i['rarity']), stat(i), affixes(i), obtain(i)]
+        return table(['裝備', '部位', '稀有度', '套裝', '主屬性（強化 0 → 滿級）', '詞條與等級', '取得'], rows)
+    weapons = [[i['name'], STARS.get(i['rarity'], i['rarity']), stat(i), affixes(i), obtain(i)]
                for r in rarities for i in items if i['slot'] == '武器' and i['rarity'] == r]
+    quality = '、'.join(f"{q['name']} {q['multiplier']:g} 倍" for q in G['quality'])
     body = [
         '## 部位', '',
         table(['部位'] + [STARS.get(r, r) for r in rarities], slot_rows),
         '- 上裝、下裝、耳環、戒指屬於套裝，穿同一套的 2 件或 4 件有套裝效果；武器不屬於任何套裝。',
-        '- 同名裝備的副詞條固定且相同；主屬性依品級而不同。',
-        f"- {'、'.join(s for s in GEAR_SLOTS if any(i['class'] for i in items if i['slot'] == s))}有的標有適配職業；任何職業都能穿，屬性照常生效。[^1]", '',
-        '## 強化上限', '',
-        table(['稀有度', '強化上限'], cap_rows),
+        '- 每件裝備都是全職業通用。', '',
+        '## 品級', '',
+        f'- 同名裝備有五種品級，主屬性依品級乘上倍率：{quality}。下方表中的主屬性是乘上倍率前的數值。', '',
+        '## 強化與升星', '',
+        table(['稀有度', '強化上限', '升星上限', '每升 1 星消耗的同名裝備'], cap_rows),
+        '- 升星依序解鎖詞條，或提高詞條等級；表中「詞條與等級」依解鎖順序排列，五星裝備的第一個詞條不需升星。',
+        '- 繼承：低品級裝備的強化與升星可以轉到高品級的同名裝備上。[^1][^2]',
+        '- 同名詞條的等級在全身的裝備間相加。[^1]', '',
         '## 套裝', '',
         table(['套裝', '2 件', '4 件', '裝備'], set_rows),
-        '## 公測的套裝效果', '',
-        '- 公測 1.0 改了多數套裝的數值，摧鋒的 4 件效果也換了。下表是公測 1.0 的套裝數值。[^1][^2]', '',
-        table(['套裝', '2 件', '4 件'], launch_rows),
-        '## 升星、強化與繼承', '',
-        table(['培養', '公測的規則[^1][^3]'], [
-            ['強化', '提高主屬性；五星裝備最高 15 級'],
-            ['升星', '消耗同名裝備，最高 6 星；1 到 6 星依序要 1、1、2、2、4、5 件，加上本體共 16 件。升星解鎖詞條、提高詞條等級'],
-            ['繼承', '同名裝備有高低不同的品級，主屬性不同；低品級裝備的強化與升星可以轉到高品級的同名裝備上'],
-        ]),
-        '- 同名詞條的等級在全身的裝備間相加。[^1]', '',
         '## 武器', '',
         table(['武器', '稀有度', '主屬性（強化 0 → 滿級）', '詞條與等級', '取得'], weapons),
         '## 上裝與下裝', '', slot_table({'上裝', '下裝'}),
@@ -518,19 +581,18 @@ def gear_page():
         '- 通關某一難度的裝備副本（委託，例如烈炎之佑、蒼雷之衛）後，就能在家園的鍛造鋪製作這個副本可能掉落的裝備；武器與防具在同一處製作。',
         '- ' + '；'.join(f"{STARS[r]}裝備出自{'、'.join(sorted(lv, key=ROMAN.index))}難度的委託" for r, lv in diffs.items()) + '。', '',
         # Facts from one player's guide alone carry a footnote that links it (../AGENTS.md, Visible page).
-        f"[^1]: [666bj，蓝原数据机制导论 7.5 装备品级成长体系、9.3 套装效果速查表（NGA 玩家社區，簡體中文，2026-11-26）]({NGA_GEAR['url']})",
-        f"[^2]: [叫我棉被，涂山小玉攻略，2:30 的長空協奏 4 件套畫面（Bilibili，2026-11-27）]({VIDEO_MIANBEI['url']})",
-        f"[^3]: [打遊戲的老二，公测入坑指南，17:09 起的裝備系統（Bilibili，2026-11-27）]({VIDEO_LAOER['url']})", '',
+        f"[^1]: [666bj，蓝原数据机制导论 7.5 装备品级成长体系（NGA 玩家社區，簡體中文，2026-11-26）]({NGA_GEAR['url']})",
+        f"[^2]: [打遊戲的老二，公测入坑指南，17:09 起的裝備系統（Bilibili，2026-11-27）]({VIDEO_LAOER['url']})", '',
     ]
     head = front('裝備', '裝備是角色的武器、上裝、下裝、耳環與戒指五個部位，上裝到戒指四個部位可湊成套裝。',
-                 f'第三次測試的遊戲資料（BWIKI，{len(items)} 件，2026-11-28 讀取）；公測 1.0 的套裝數值與培養規則讀自 NGA 與 Bilibili 的玩家整理（2026-11-26、27）',
-                 '「套裝」表是第三次測試的遊戲文字；公測 1.0 改了多數套裝的數值，摧鋒的 4 件效果也換了。',
-                 [VIDEO_OFFICIAL, NGA_GEAR, VIDEO_LAOER, VIDEO_MIANBEI,
-                  {'title': 'BWIKI：裝備分類（第三次測試）', 'url': BWIKI + quote('Category:装备')},
-                  *[bwiki_source(i) for i in items]],
+                 f"公測 1.0 的遊戲資料：國服 PC 客戶端 {LSRC['client']}（資源 {LSRC['package']}），由星原檔案室解出，{LSRC['read']} 讀取；"
+                 f"共 {len(items)} 件；繼承與詞條等級相加讀自 NGA 與 Bilibili 的玩家整理（2026-11-26、27）",
+                 '表中的主屬性是乘上品級倍率前的數值；同名裝備的品級越高，主屬性越高，傳奇品級是 2 倍。',
+                 [{'title': f"星原檔案室：裝備（國服公測 {LSRC['client']}，資源 {LSRC['package']}；{LSRC['read']} 讀取）",
+                   'url': 'https://promilia.wiki/equipment'}, VIDEO_OFFICIAL, NGA_GEAR, VIDEO_LAOER],
                  aliases=['装备', '裝備系統', '装备系统', '套裝', '套装', '裝備套裝', '武器', '詞條', '词条', '升星', '裝備 升星 幾件',
-                          '长空协奏', '蓝原 装备'],
-                 verified='2026-11-28')
+                          '长空协奏', '蓝原 装备', '裝備 品級'],
+                 verified=LSRC['read'])
     return head + '\n' + '\n'.join(body)
 
 
@@ -546,27 +608,16 @@ def main():
             write(f"characters/{c['slug']}.md", character_page(c, json.loads(f.read_text(encoding='utf-8')), kibo_by_cn))
             written.add(c['slug'])
     write('characters/index.md', characters_index(chars, written))
-    skill_text = GAMETEXT['kibo']
-    by_tw = {k['name_tw']: k for k in kibo}
-    # A skill name whose level-1 text differs between Kibo must be keyed `name@fingerprint`.
-    fps = {}
-    for k in kibo:
-        for name, fp in k.get('skill_fp', {}).items():
-            fps.setdefault(name, set()).add(fp)
-    for name, text in list(skill_text.items()):
-        if '@' not in name and len(fps.get(name, ())) > 1:
-            raise SystemExit(f'gametext.json: "{name}" has {len(fps[name])} different texts in the game data; key it as {name}@<fingerprint>')
+    # 奇波: the launch build (records/launch.json), joined to records/kibo.json (launch_kibo).
+    # Every Kibo of the launch build has its skill and trait text, so each has a page.
+    records_kibo = kibo
+    kibo = launch_kibo(records_kibo)
+    by_id = {k['id']: k for k in kibo}
+    KIBO_PAGES.update(k['slug'] for k in kibo)
     pages = 0
     for k in kibo:
-        names = [k['fixed_skill'], k['combo_skill'], *k['skills'], *[p['name_tw'] for p in k['passives']]]
-        # A page only once every skill and trait has text.
-        if all(text_for(k, n, skill_text) for n in names if n):
-            KIBO_PAGES.add(k['slug'])
-    by_tw.update({k['name_tw']: k for k in kibo})
-    for k in kibo:
-        if k['slug'] in KIBO_PAGES:
-            write(f"kibo/{k['slug']}.md", kibo_page(k, by_tw, skill_text))
-            pages += 1
+        write(f"kibo/{k['slug']}.md", kibo_page(k, by_id))
+        pages += 1
     write('kibo/index.md', kibo_index(kibo))
     write('kibo/work.md', kibo_work(kibo))
     write('kibo/elements.md', kibo_elements(kibo))
@@ -578,11 +629,19 @@ def main():
     if lz_path.exists():
         items, texts = load('lingzi.json'), GAMETEXT['lingzi']
         intro = json.loads((RECORDS / 'text' / 'lingzi.json').read_text(encoding='utf-8'))
-        if all(x['name_tw'] in texts for x in items):
+        if LAUNCH_DATA.get('lingzi'):
+            # The launch build: its 靈子 and their text (records/launch.json) replace the test's.
+            items = [{**x, 'name_tw': x['name']} for x in LAUNCH_DATA['lingzi'].values()]
+            texts = {x['name_tw']: x for x in items}
+            write('systems/lingzi.md', lingzi_page(items, texts, intro, launch=True))
+        elif all(x['name_tw'] in texts for x in items):
             write('systems/lingzi.md', lingzi_page(items, texts, intro))
     write('systems/elements.md', elements_page())
-    write('systems/housing.md', housing_page(kibo))
-    if (RECORDS / 'gear.json').exists():
+    # The home page rests on the third test's records (its appliesTo says so), not on the launch build.
+    # Its Kibo carry the launch build's names, and a Kibo absent from the launch build is left out.
+    names = {k['id']: k['name_tw'] for k in kibo}
+    write('systems/housing.md', housing_page([{**k, 'name_tw': names[k['id']]} for k in records_kibo if k['id'] in names]))
+    if LAUNCH_DATA.get('gear'):
         write('systems/gear.md', gear_page())
     print('characters with pages:', len(written), 'kibo pages:', pages)
     build_community.main()

@@ -7,15 +7,19 @@ python3 -I pipeline/fetch_bwiki.py 角色 奇波 鞍具 灵子 装备   # refill
 uv run --with opencc-python-reimplemented --with pypinyin python3 -I pipeline/build_records.py   # cache/bwiki -> records/characters.json, records/kibo.json
 uv run -q --with opencc-python-reimplemented --with pypinyin python3 -I pipeline/gametext.py     # cache/bwiki -> records/gametext.json
 uv run -q --with opencc-python-reimplemented python3 -I pipeline/build_gear.py                   # cache/bwiki/装备.json -> records/gear.json
-uv run --with opencc-python-reimplemented python3 -I pipeline/build_pages.py                     # records -> generated root pages, community section included
+python3 -I pipeline/fetch_promilia.py                                                           # refill cache/promilia/ (launch build, 星原檔案室)
+uv run -q --with opencc-python-reimplemented python3 -I pipeline/build_launch.py                 # cache/promilia -> records/launch.json (stops on an unexpected shape)
+uv run --with opencc-python-reimplemented --with pypinyin python3 -I pipeline/build_pages.py                     # records -> generated root pages, community section included
 uv run --with opencc-python-reimplemented python3 -I scripts/to-zh-cn.py                         # root pages -> src/content/docs/zh-cn/
 ```
 
 | Path | What |
 | --- | --- |
 | `records/housing.json`, `records/elements.json`, `records/kibo_en.json` | The home (facilities, the work each takes, outputs from BWIKI item pages of the third test, the launch mines from 666bj, pasture products), element advantage, English Kibo names |
-| `cache/` | Copies of sources, not committed: `bwiki/`, `art-tw/`, `baha/`, `wikiru/` |
+| `records/launch.json` | The launch build's data and game text (Taiwan and mainland strings side by side); where an entry is here, its page rests on it and the BWIKI records give way |
+| `cache/` | Copies of sources, not committed: `bwiki/`, `promilia/`, `art-tw/`, `baha/`, `wikiru/` |
 
 ## Game text
 
-- Game text is written by `pipeline/gametext.py` into `records/gametext.json`: markup removed, line breaks joined with a space; character skills use the template filled with level-1 values where the template is complete, else the written text. `scripts/to-zh-cn.py` turns it back into BWIKI's Simplified text. Flavour text of gear is left out.
+- Launch-build game text is in `records/launch.json` (`pipeline/build_launch.py`): the Taiwan client's string, or the mainland string by `s2tw` where promilia marks none `official`; `scripts/to-zh-cn.py` puts the mainland string on `/zh-cn/` in its place.
+- Test-build game text (pages not yet on the launch build) is written by `pipeline/gametext.py` into `records/gametext.json`: markup removed, line breaks joined with a space; character skills use the template filled with level-1 values where the template is complete, else the written text. `scripts/to-zh-cn.py` turns it back into BWIKI's Simplified text. Flavour text of gear is left out.

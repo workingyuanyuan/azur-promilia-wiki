@@ -1,12 +1,14 @@
 ---
 title: "雷灵偶"
 description: "雷灵偶是雷属性奇波，成长期，家园工作：元素。"
-appliesTo: "公测前测试版的游戏资料；此奇波自第二次测试起出现"
+appliesTo: "公测 1.0 的游戏资料：国服 PC 客户端 1.0.0.30（资源 3217420），奇波名称与技能、特性文字为台服客户端（资源 3221745）的原文，由星原档案室解出，2026-12-08 读取；特征、系列、星彩与首次出现为 BWIKI 整理的公测前测试版资料"
 caveat: "进化后是另一只奇波，有自己的技能、特性与家园工作；技能倍率为技能等级 1 的数值。"
-lastVerified: 2026-11-22
+lastVerified: 2026-12-08
 aliases:
   - "雷靈偶"
 sources:
+  - title: "星原档案室：雷灵偶（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）"
+    url: https://promilia.wiki/zh-Hant/pet/500174
   - title: "BWIKI：雷灵偶（修订 20411，2026-09-24）"
     url: https://wiki.biligame.com/ap/index.php?title=%E9%9B%B7%E7%81%B5%E5%81%B6&oldid=20411
 ---
