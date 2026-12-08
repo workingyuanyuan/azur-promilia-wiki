@@ -413,6 +413,12 @@ def kibo_work(kibo):
     return '\n'.join(parts)
 
 
+# The team's letter of 2026-12-07: what the build in play changed and what 1.1 plans. Pages take
+# from it only what holds in the build in play.
+LETTER = {'title': '《藍色星原：旅謠》公測版本 項目組來信（台港澳官方網站，2026-12-07）',
+          'url': 'https://azurpromilia.jimi-global.com/home/news/detail/918296694548992000'}
+
+
 def kibo_riding(kibo):
     ride = [k for k in kibo if k['ride']]
     rarity = {k['ride']['saddle']['rarity'] for k in ride}
@@ -420,15 +426,17 @@ def kibo_riding(kibo):
         sys.exit(f'saddle rarities {rarity}: the riding page says every saddle is 五星')
     head = front('騎乘查詢', f'《藍色星原：旅謠》有 {len(ride)} 隻奇波可以騎乘，每隻要用牠專用的鞍具。',
                  f"公測 1.0 的遊戲資料：國服 PC 客戶端 {LSRC['client']}（資源 {LSRC['package']}），"
-                 f"奇波、鞍具與材料的名稱為台服客戶端（資源 {LSRC['tw_package']}）的原文，由星原檔案室解出，{LSRC['read']} 讀取",
+                 f"奇波、鞍具與材料的名稱為台服客戶端（資源 {LSRC['tw_package']}）的原文，由星原檔案室解出，{LSRC['read']} 讀取；"
+                 '鞍具製造的入口依官方 2026-12-07 的項目組來信',
                  '一種鞍具只對應一隻奇波，進化前後也不通用。',
                  [KIBO_LAUNCH_SOURCE, {'title': f"星原檔案室：物品（國服公測 {LSRC['client']}，資源 {LSRC['package']}；{LSRC['read']} 讀取）",
-                                       'url': 'https://promilia.wiki/zh-Hant/items'}],
+                                       'url': 'https://promilia.wiki/zh-Hant/items'}, LETTER],
                  aliases=['奇波 騎乘', '坐騎', '坐骑', '鞍具', '哪些奇波可以騎', '飛行坐騎', '會飛的奇波'], verified=LSRC['read'])
     rows = [[kibo_link(k), k['element'], k['size'], k['stage'], '、'.join(k['ride']['movement']), k['ride']['saddle']['name'],
              '、'.join(f"{m['name']} ×{m['count']}" for m in k['ride']['saddle']['materials'])] for k in ride]
     lead = '鞍具都是五星。'
-    return head + '\n## 可騎乘的奇波\n\n' + lead + '\n\n' + table(['奇波', '屬性', '體型', '階段', '移動方式', '鞍具', '製作材料'], rows)
+    return (head + '\n## 可騎乘的奇波\n\n' + lead + '\n\n' + table(['奇波', '屬性', '體型', '階段', '移動方式', '鞍具', '製作材料'], rows)
+            + '\n- 坐騎輪盤有「鞍具製造」入口，可直接打開鞍具製造介面。\n')
 
 
 ELEMENT_SLUG = {'火': 'fire', '水': 'water', '風': 'wind', '雷': 'thunder', '冰': 'ice', '木': 'wood', '地': 'earth', '光': 'light', '暗': 'dark', '無': 'none'}
@@ -591,6 +599,7 @@ def housing_page(kibo):
         '## 農場', '',
         '- 農場的田地要搭配耕作小屋，奇波才會自動耕作：做耕作的奇波播種、收割，做澆水的奇波灌溉。',
         '- 一開始只有旱田；家園等級提高後有良田，產量較高，可種特殊果樹。',
+        '- 因子果樹的種子要手動種植，耕作小屋不會自動播種。',
         '- 作物有做料理的麥子，以及加工成布料的月麻、棉花。', '',
         '## 家園等級', '',
         '- 家園等級提高後，作物的品質、可派駐奇波的數量上限、田地數量上限與奇波餐桌的食物上限都隨之提高。', '',
@@ -602,7 +611,7 @@ def housing_page(kibo):
     ]
     head = front('家園', '《藍色星原：旅謠》的家園：奇波在採集、加工、牧場與農場設施工作，產出星結卡、靈子、裝備與料理的材料。',
                  f"公測 1.0 的遊戲資料：國服 PC 客戶端 {LSRC['client']}（資源 {LSRC['package']}），由星原檔案室解出，{LSRC['read']} 讀取；"
-                 '設施的工作與加工產出另依公測首日的兩份玩家整理（NGA、Bilibili，2026-11-26）',
+                 '設施的工作與加工產出另依公測首日的兩份玩家整理（NGA、Bilibili，2026-11-26）；因子果樹的播種依官方 2026-12-07 的項目組來信',
                  '採集設施只在派駐做該工作的奇波時產出；公測的礦場分成五座，各出不同的礦石。',
                  [{'title': f"星原檔案室：家園（國服公測 {LSRC['client']}，資源 {LSRC['package']}；{LSRC['read']} 讀取）",
                    'url': 'https://promilia.wiki/home'},
@@ -610,7 +619,7 @@ def housing_page(kibo):
                   {'title': '《藍色星原：旅謠》| 公測前瞻節目回顧（YouTube，藍色星原旅謠官方頻道，2026-11-20）：30:40 起的家園',
                    'url': 'https://www.youtube.com/watch?v=1mlQZJMWxOo&t=1840s'},
                   NGA_HOME, VIDEO_HOME, {'title': '春風滿馬置頂的家園設施與奇波圖（Bilibili，2026-11-26）',
-                                         'url': 'https://www.bilibili.com/video/BV1yky2zKEAu/#reply325160025184'}],
+                                         'url': 'https://www.bilibili.com/video/BV1yky2zKEAu/#reply325160025184'}, LETTER],
                  aliases=['家园', '家園系統', '家园系统', '家園設施', '家园设施', '蓝原家园', '奇波 牧場 產出', '家園 礦場'],
                  verified=LSRC['read'])
     return head + '\n' + '\n'.join(body)
