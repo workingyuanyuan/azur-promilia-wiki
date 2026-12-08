@@ -21,6 +21,10 @@ RECORDS = ROOT / 'records'
 DOCS = ROOT / 'src' / 'content' / 'docs'
 
 
+def spaced(text):
+    """A claim's text after 建議: a space before a leading digit or Latin letter, as between CJK and Latin elsewhere."""
+    return (' ' + text) if re.match(r'[0-9A-Za-z]', text) else text
+
 def load(rel):
     return json.loads((RECORDS / rel).read_text(encoding='utf-8'))
 
@@ -365,7 +369,7 @@ def housing_page(srcs, claims, facilities, kibo_name):
                       key=lambda c: (keys.index(c.get('facility') or c['topic']), c.get('at', 0)))
         if mine:
             body += [f'## {heading}', '']
-            body += [f"- {fac(c['facility']) if c.get('facility') else c['topic']}：{cite(by_id[c['source']], c)}建議{c['text']}。" for c in mine]
+            body += [f"- {fac(c['facility']) if c.get('facility') else c['topic']}：{cite(by_id[c['source']], c)}建議{spaced(c['text'])}。" for c in mine]
             body.append('')
     stray = [c for c in advice if (c.get('facility') or c['topic']) not in [*order, *RUNNING]]
     if stray:
@@ -401,7 +405,7 @@ def builds_page(srcs, claims, chars, name):
                 body.append(f"- {cite(s, x)}推薦抽的定弦：{'、'.join(str(n) for n in x['picks'])}。")
         for x in sorted((x for x in mine if x['kind'] == 'play'), key=lambda x: (PLAY.index(x['topic']), list(by_id).index(x['source']), x.get('at', float('inf')))):
             team = f"（{chars[x['team_of']]['name_tw']}的隊伍）" if x.get('team_of') else ''
-            body.append(f"- {x['topic']}{team}：{cite(by_id[x['source']], x)}建議{x['text']}。")
+            body.append(f"- {x['topic']}{team}：{cite(by_id[x['source']], x)}建議{spaced(x['text'])}。")
         body.append('')
     body += ['## 來源的條件', '', table(['創作者', '條件'], [[f"[{s['creator']}]({s['url']})", s['conditions']] for s in srcs])]
     head = front('角色養成', f"《藍色星原：旅謠》公測 1.0 的玩家養成攻略：{creators(srcs)}為角色選的裝備、靈子、奇波、定弦與操作循環。",
