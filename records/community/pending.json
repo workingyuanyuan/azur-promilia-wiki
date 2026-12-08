@@ -1,0 +1,705 @@
+{
+ "_about": "Records of the community section that were read and checked (2026-12-09, reviews/work-log.md) but are not built yet: with them, the description of community/builds or community/teams names more creators than its 70-character limit allows, which needs a change to pipeline/build_community.py. pipeline/build_community.py does not read this file; the session that changes the script moves these records into sources.json and claims.json and runs pnpm scout release for BV1TvkCz4EBB and BV1Et1Kz7Esr.",
+ "sources": [
+  {
+   "id": "weilai-2026-11-28-abyy",
+   "creator": "未來可惜r",
+   "platform": "Bilibili",
+   "title": "[蓝色星原]深渊低配二队推荐，阿比直伤体系，无需五星专武，无需练常驻主c！",
+   "url": "https://www.bilibili.com/video/BV1Et1Kz7Esr/",
+   "published": "2026-11-28",
+   "read": "2026-12-09",
+   "version": "公測 1.0",
+   "conditions": "深淵二隊的低配隊伍：假設資源有限，阿比 1 定弦，不用五星專武也不練常駐主 C，裝備為 30 級紫色品質，艾妮絲 1 定弦",
+   "scale": [],
+   "focus": "深淵二隊的阿比直傷隊"
+  },
+  {
+   "id": "wenhao-2026-12-03-metsa",
+   "creator": "問號七月三",
+   "platform": "Bilibili",
+   "title": "【蓝色星原】米砂全方位角色攻略",
+   "url": "https://www.bilibili.com/video/BV1TvkCz4EBB/",
+   "published": "2026-12-03",
+   "read": "2026-12-09",
+   "version": "公測 1.0",
+   "conditions": "米砂一人的攻略：技能、循環、配隊、靈子、裝備與奇波，實戰示範的角色 70 級；作者說開服時沒有打木屬性傷害的主 C，所以米砂主要搭配塗山小玉",
+   "scale": [],
+   "focus": "米砂的養成與配隊"
+  }
+ ],
+ "claims": [
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "team",
+   "subject": "abyy",
+   "second": [
+    "luruka"
+   ],
+   "third": [
+    "anais"
+   ],
+   "label": "低配二隊",
+   "member_kibo": [
+    [
+     "luoguanlinghu"
+    ],
+    [
+     "sencailingdie"
+    ]
+   ],
+   "at": 226
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "gear",
+   "subject": "abyy",
+   "stage": "推薦",
+   "set": "昂揚巡禮",
+   "at": 23,
+   "pieces": {}
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "gear",
+   "subject": "luruka",
+   "stage": "推薦",
+   "set": "摧鋒",
+   "at": 115,
+   "pieces": {}
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "gear",
+   "subject": "anais",
+   "stage": "推薦",
+   "set": "行旅磨鋒",
+   "at": 180,
+   "pieces": {}
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "奇波",
+   "text": "開局自選奇波選了蘿冠靈狐的話就帶它，因為這隊打直傷",
+   "at": 13
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "奇波",
+   "text": "也可改帶輸出型奇波；影片用蘿冠靈狐只是因為手邊現成",
+   "reply": 325361213824
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "靈子",
+   "text": "直接帶三星的夜鴞圖騰並疊滿，因為破壞職業沒有特別好用的專武",
+   "at": 44
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "靈子",
+   "text": "之後抽到主 C 專武時，把夜鴞圖騰餵給五星靈子即可，不會浪費",
+   "at": 60
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "靈子",
+   "text": "阿比當主 C 時不帶她自己的專武，因為專武加的是擊破",
+   "reply": 325361613360
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "抽取",
+   "text": "不必追 1 定弦，因為它不提升傷害，只加一點破壞效率",
+   "at": 75
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "靈子",
+   "text": "這隊不用任何五星專武",
+   "at": 192
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "操作",
+   "text": "放完奇波技能後，在普攻第三段接長按噴水蓄力輸出",
+   "at": 280
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "循環",
+   "text": "出場順序為璐璐卡、艾妮絲、阿比：璐璐卡放技能與大招後長按重擊，艾妮絲放一次技能後切阿比，阿比放奇波主動技能、大招等技能後普攻，在第三段接噴水",
+   "at": 300
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "隊伍",
+   "text": "用這隊主打單體：作者說它打群怪較吃力，因為噴水範圍小、也不能像水龍王那樣轉向，對單體則非常好用",
+   "at": 348
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "操作",
+   "text": "有等級壓制時要控制站位，別把小怪打散，否則容易漏怪超時",
+   "at": 361
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "隊伍",
+   "text": "用這隊省下一個主 C 的資源，因為阿比與璐璐卡本來就要練，第三位不用練靈階、可隨意替換",
+   "at": 378
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "裝備",
+   "text": "盡量把暴擊堆高，因為前期暴擊率太低",
+   "at": 425
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "裝備",
+   "text": "把阿比等級升上去並強化裝備，打深淵傷害就足夠",
+   "at": 435
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "抽取",
+   "text": "不必練常駐輸出，因為常駐輸出之後估計會被限定取代，而阿比反正之後也要練",
+   "at": 448
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "裝備",
+   "text": "之後換 40 級金色裝備提高傷害，因為紫色裝備沒有副詞條",
+   "at": 469
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "裝備",
+   "text": "之後有限定主 C 時，把入場加攻那套裝備直接拿給主 C，因為裝備不綁角色、不會浪費",
+   "at": 476
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "隊伍",
+   "text": "讓阿比當二隊主輸出，因為前期的資源與體力不夠練兩隊",
+   "at": 512
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "抽取",
+   "text": "已有阿比與璐璐卡時自選不一定要夏兒，阿比加了倍率可直接當主 C 練，等限定主 C 出來再拿走裝備讓阿比回到破壞位",
+   "reply": 325359100464
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "隊伍",
+   "text": "第二位選璐璐卡，因為她和阿比是綁定的搭檔",
+   "team_of": "abyy",
+   "at": 83
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "抽取",
+   "text": "最好常駐抽到一隻、再自選一隻，阿比與璐璐卡就能打通深淵",
+   "team_of": "abyy",
+   "at": 92
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "靈子",
+   "text": "帶米砂的專武新生",
+   "team_of": "abyy",
+   "at": 107
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "奇波",
+   "text": "配一隻產風印記的主控奇波，因為璐璐卡帶新生",
+   "team_of": "abyy",
+   "at": 105
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "抽取",
+   "text": "常駐已有阿比時，自選選璐璐卡，靈子可以先留著",
+   "reply": 325644611600
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "anais",
+   "topic": "隊伍",
+   "text": "第三位選艾妮絲，因為她的攻擊力加成與重擊加成都是阿比需要的",
+   "team_of": "abyy",
+   "at": 129
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "anais",
+   "topic": "隊伍",
+   "text": "不必升艾妮絲的靈階，因為靈階只提升技能等級、不提升加攻數值，只要拉角色等級與專武等級",
+   "team_of": "abyy",
+   "at": 145
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "anais",
+   "topic": "靈子",
+   "text": "帶她自己的專武（治療時加攻擊）",
+   "team_of": "abyy",
+   "at": 160
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "anais",
+   "topic": "抽取",
+   "text": "用艾妮絲就要 1 定弦，沒有 1 定弦雖然也能用但不推薦",
+   "team_of": "abyy",
+   "at": 169
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "anais",
+   "topic": "循環",
+   "text": "上場只需放一次星鳴技，然後直接切阿比",
+   "team_of": "abyy",
+   "at": 185
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "隊伍",
+   "text": "不打算抽源千代的話，二隊用夏兒完全沒問題，打起來更輕鬆",
+   "reply": 325359576560
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "隊伍",
+   "text": "阿比、夏兒、璐璐卡同隊時由夏兒當主 C",
+   "reply": 325598478784
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "直傷輸出（如紅寶石）基本都可以搭阿比＋璐璐卡",
+   "reply": 325359603712
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "team",
+   "subject": "tushan-xiaoyu",
+   "second": [
+    "maple",
+    "starborn"
+   ],
+   "third": [
+    "metsa"
+   ],
+   "at": 449
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "gear",
+   "subject": "metsa",
+   "stage": "畢業",
+   "set": "愈傷的慈悲",
+   "pieces": {},
+   "at": 607
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "gear",
+   "subject": "metsa",
+   "stage": "過渡",
+   "set": "行旅磨鋒",
+   "quality": "紫色品質",
+   "pieces": {},
+   "at": 619
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "隊伍",
+   "text": "主 C 打風屬性或木屬性傷害時搭配米砂，因為米砂給他們的提升很大",
+   "at": 72
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "隊伍",
+   "text": "最好的隊伍是塗山小玉隊，2 號位選楓糖或星臨者，因為米砂能補上塗山小玉產得少的風印記",
+   "at": 440
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "隊伍",
+   "text": "塗山小玉隊裡用米砂而不用星臨者，因為米砂給的增益比星臨者高，又沒有其他好隊伍可進；星臨者留給其他隊伍",
+   "reply": 322096373249
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "隊伍",
+   "text": "也可讓米砂進忒拉拉的隊伍（畫面上與寒悠悠同隊），因為忒拉拉傷害最高的星決技要同時消耗兩枚火印記和兩枚風印記，米砂正好提供兩枚風印記",
+   "at": 459
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "隊伍",
+   "text": "在需要聚怪的戰鬥中，於忒拉拉進場前切米砂放一次重擊聚怪；作者認為這時米砂比艾妮絲好得多",
+   "at": 479
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "操作",
+   "text": "長按普攻放重擊，不打整套普攻：重擊直接給目標掛上減防，還能把小怪和地上的球一起拉過來吃掉",
+   "at": 124
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "循環",
+   "text": "進場先放星決技取得增傷，再放星鳴技，最後長按普攻放重擊把球拉回來吃掉並掛上減防，然後切人",
+   "at": 408
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "循環",
+   "text": "沒有星決技的輪次只放星鳴技和重擊，拉回四個球吃滿被動後切人",
+   "at": 430
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "靈子",
+   "text": "首選專武新生，但米砂是常駐角色，前期不必優先抽專武",
+   "at": 503
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "靈子",
+   "text": "沒有專武時帶大月卡的林間舞會，因為持續 24 秒、觸發條件簡單；暗中觀察的攻擊力提升只持續 8 秒，米砂難以一直維持，一點都不痛要星決技觸發，開荒期難以每輪都有星決技",
+   "at": 515
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "裝備",
+   "text": "不要花體力或家園材料刻意刷紫色裝備，用大世界首領、家園商店等處拿到的紫色裝備過渡，等級上去後直接做金色品質的裝備",
+   "at": 621
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "奇波",
+   "text": "帶音霸蛙，因為米砂最好的隊伍是塗山小玉隊：它的主動技能給風屬性角色回復星決技能量並給一枚風印記，先天技能提高全隊超限強度和超限會心率",
+   "at": 646
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "奇波",
+   "text": "看到異色或閃光的小音浮、樂樂蛙也要抓，養大就是音霸蛙",
+   "at": 672
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "team",
+   "subject": "tushan-xiaoyu",
+   "second": [
+    "starborn"
+   ],
+   "third": [
+    "lily"
+   ],
+   "member_kibo": [
+    [
+     "sencailingdie"
+    ],
+    [
+     "tuotuolong"
+    ],
+    [
+     "yinbawa"
+    ]
+   ],
+   "at": 597
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "team",
+   "subject": "tushan-xiaoyu",
+   "second": [
+    "metsa"
+   ],
+   "third": [
+    "starborn"
+   ],
+   "member_kibo": [
+    [
+     "sencailingdie"
+    ],
+    [
+     "yinbawa"
+    ],
+    [
+     "tuotuolong"
+    ]
+   ],
+   "at": 603
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "team",
+   "subject": "tushan-xiaoyu",
+   "second": [
+    "lily"
+   ],
+   "third": [
+    "maple"
+   ],
+   "member_kibo": [
+    [
+     "sencailingdie"
+    ],
+    [
+     "yinbawa"
+    ],
+    [
+     "yinbawa",
+     "fenglingou"
+    ]
+   ],
+   "at": 610
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "team",
+   "subject": "morwyn-halkon",
+   "second": [
+    "starborn"
+   ],
+   "third": [
+    "mitty"
+   ],
+   "member_kibo": [
+    [
+     "dianjutang"
+    ],
+    [
+     "yinbawa"
+    ],
+    [
+     "kukuerke",
+     "tiezongbazhu"
+    ]
+   ],
+   "at": 614
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "team",
+   "subject": "shalle",
+   "second": [
+    "abyy"
+   ],
+   "third": [
+    "luruka"
+   ],
+   "member_kibo": [
+    [
+     "huangyuaerbi"
+    ],
+    [
+     "biyulinglong"
+    ],
+    [
+     "amaerdiya"
+    ]
+   ],
+   "at": 623
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "faridah",
+    "cathbelle"
+   ],
+   "third": [
+    "mitty"
+   ],
+   "member_kibo": [
+    [
+     "liaoyanchilong"
+    ],
+    [
+     "menghuajiuwei"
+    ],
+    [
+     "heibaiwuan"
+    ]
+   ],
+   "at": 631
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "team",
+   "subject": "pei-pei",
+   "second": [
+    "nono",
+    "kataru"
+   ],
+   "third": [
+    "pengpeng"
+   ],
+   "member_kibo": [
+    [
+     "keruixia"
+    ],
+    [
+     "luoguanlinghu"
+    ],
+    [
+     "heibaiwuan"
+    ]
+   ],
+   "at": 646
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "team",
+   "subject": "terara",
+   "second": [
+    "starborn"
+   ],
+   "third": [
+    "han-youyou"
+   ],
+   "member_kibo": [
+    [
+     "liaoyanchilong"
+    ],
+    [
+     "yinbawa"
+    ],
+    [
+     "menghuajiuwei"
+    ]
+   ],
+   "at": 653
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "team",
+   "subject": "symphoria-tarandelion",
+   "second": [
+    "starborn"
+   ],
+   "third": [
+    "lily"
+   ],
+   "member_kibo": [
+    [
+     "sencailingdie"
+    ],
+    [
+     "luoguanlinghu"
+    ],
+    [
+     "yinbawa"
+    ]
+   ],
+   "at": 662
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "team",
+   "subject": "pei-pei",
+   "second": [
+    "abyy"
+   ],
+   "third": [
+    "luruka"
+   ],
+   "reply": 321954866241
+  }
+ ]
+}

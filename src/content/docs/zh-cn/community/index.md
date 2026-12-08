@@ -1,9 +1,9 @@
 ---
 title: "社群攻略"
-description: "《蓝色星原：旅谣》公测 1.0 攻略：强度榜、配队、伤害计算、家园配置与角色养成，出自 7 位 Bilibili、YouTube 创作者。"
-appliesTo: "公测 1.0；12 部 Bilibili 视频、1 部 YouTube 视频（2026-11-26 至 2026-11-30 发布，2026-11-27、2026-11-28、2026-11-30、2026-12-01、2026-12-02 读取）"
+description: "《蓝色星原：旅谣》公测 1.0 攻略：强度榜、配队、伤害计算、家园配置与角色养成，出自 8 位 Bilibili、YouTube 创作者。"
+appliesTo: "公测 1.0；14 部 Bilibili 视频、1 部 YouTube 视频（2026-11-26 至 2026-12-05 发布，2026-11-27、2026-11-28、2026-11-30、2026-12-01、2026-12-02、2026-12-09 读取）"
 caveat: "每项评价都是具名创作者的看法，各有自己的梯度与评估条件，不是游戏资料。"
-lastVerified: 2026-12-02
+lastVerified: 2026-12-09
 aliases:
   - "攻略"
   - "Azur Promilia guides"
@@ -34,17 +34,21 @@ sources:
     url: https://www.bilibili.com/video/BV1Tg1SzUEq6/
   - title: "【蓝色星原】远程炮狙？混伤天王？红宝石火系混伤队毕业攻略！技能+装备+武器+奇波+定弦+配队！『疾雷的赤色炎光』，参上！（Bilibili，树池来了，2026-11-29）"
     url: https://www.bilibili.com/video/BV1YG1GzQEHc/
+  - title: "【蓝色星原】破坏王朝了！轮椅+强度 红宝石攻略：机制/灵子/奇波/装备/配队/循环（Bilibili，牢林丶，2026-12-05）"
+    url: https://www.bilibili.com/video/BV15Rk8zKEi4/
+  - title: "【蓝色星原】公测版本角色强度榜一周实战验证+开荒配队组合推荐（Bilibili，带侠虎，2026-12-02）"
+    url: https://www.bilibili.com/video/BV13216zAEq2/
 ---
 
 ## 主题
 
 | 主题 | 内容 |
 | --- | --- |
-| [强度榜](/zh-cn/community/tier-list/) | 叫我棉被、春风满马、丸子的 3 份公测 1.0 强度榜，22 名角色在各榜的梯度 |
+| [强度榜](/zh-cn/community/tier-list/) | 叫我棉被、春风满马、丸子、带侠虎的 4 份公测 1.0 强度榜，22 名角色在各榜的梯度 |
 | [配队](/zh-cn/community/teams/) | 叫我棉被、春风满马、泷泷泷ii、打游戏的老二、牢林丶、树池来了为 7 名主力排的三人队伍 |
 | [伤害计算](/zh-cn/community/damage/) | 泷泷泷ii、叫我棉被为 3 名主力的队伍算出的总伤害、DPS 与灵子差距 |
 | [家园配置](/zh-cn/community/housing/) | 春风满马、打游戏的老二的家园设施建设先后、各工作推荐的奇波与经营建议 |
-| [角色养成](/zh-cn/community/builds/) | 叫我棉被、牢林丶、泷泷泷ii、树池来了为角色选的装备、灵子、奇波、定弦与操作循环 |
+| [角色养成](/zh-cn/community/builds/) | 叫我棉被、牢林丶、泷泷泷ii、树池来了、带侠虎为角色选的装备、灵子、奇波、定弦与操作循环 |
 
 ## 来源
 
@@ -63,3 +67,5 @@ sources:
 | 树池来了 | Bilibili | [【蓝色星原】近战之神？对单尖刃？末音雷系超限队毕业攻略！技能+装备+武器+奇波+定弦+配队！聆听剑锋划过的声音！](https://www.bilibili.com/video/BV1hz1szQEc2/) | 2026-11-27 | 公测 1.0 |
 | 树池来了 | Bilibili | [【蓝色星原】龙王归来？激突猛进？夏儿水光系直伤队毕业攻略！技能+装备+武器+奇波+定弦+配队！我也不想但是她要成为我的力量耶！](https://www.bilibili.com/video/BV1Tg1SzUEq6/) | 2026-11-30 | 公测 1.0 |
 | 树池来了 | Bilibili | [【蓝色星原】远程炮狙？混伤天王？红宝石火系混伤队毕业攻略！技能+装备+武器+奇波+定弦+配队！『疾雷的赤色炎光』，参上！](https://www.bilibili.com/video/BV1YG1GzQEHc/) | 2026-11-29 | 公测 1.0 |
+| 牢林丶 | Bilibili | [【蓝色星原】破坏王朝了！轮椅+强度 红宝石攻略：机制/灵子/奇波/装备/配队/循环](https://www.bilibili.com/video/BV15Rk8zKEi4/) | 2026-12-05 | 公测 1.0 |
+| 带侠虎 | Bilibili | [【蓝色星原】公测版本角色强度榜一周实战验证+开荒配队组合推荐](https://www.bilibili.com/video/BV13216zAEq2/) | 2026-12-02 | 公测 1.0 |

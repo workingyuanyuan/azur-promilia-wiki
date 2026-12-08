@@ -3213,6 +3213,493 @@
    "text": "帶暗中觀察或一點都不痛",
    "team_of": "ruby",
    "at": 264
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "faridah"
+   ],
+   "third": [
+    "starborn"
+   ],
+   "label": "",
+   "member_kibo": [
+    [
+     "liaoyanchilong",
+     "heibaiwuan"
+    ],
+    [
+     "menghuajiuwei",
+     "liuguangjinmiexingmiao"
+    ],
+    [
+     "tingyushou",
+     "dianyinhua"
+    ]
+   ],
+   "at": 33
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "gear",
+   "subject": "ruby",
+   "stage": "推薦",
+   "set": "藏鋒破勢",
+   "quality": "金色品質",
+   "pieces": {
+    "武器": "曠野烈陽"
+   },
+   "at": 153
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "隊伍要帶一個破壞位，因為破盾後的易傷對爆發型直傷角色是質變的提升",
+   "at": 18
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "破壞位選姬瑟貝露或法蘭塔都可以，作者自己用法蘭塔",
+   "at": 29
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "操作",
+   "text": "入場技動畫期間長按普攻，白拿一枚火印記，動畫結束後繼續按普攻接強化普攻，跳過一般重擊的上彈動畫",
+   "at": 97
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "操作",
+   "text": "強化普攻期間記得移動閃避敵人的技能，因為紅寶石沒有霸體，而移動和閃避不會打斷連段",
+   "at": 66
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "靈子",
+   "text": "首選專武月下秘儀，因為暴傷加成高；次選 4 星惡作劇前奏",
+   "at": 114
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "靈子",
+   "text": "不帶其他靈子，因為猛攻靈子大多加超限強度，而紅寶石是直傷主 C，收益很低",
+   "at": 119
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "奇波",
+   "text": "首選燎焰熾龍，因為牠本身傷害高、奇波特技也給雙暴加成",
+   "at": 129
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "奇波",
+   "text": "燎焰熾龍的潛能只升攻擊與暴擊，奇波因子首選提高牠傷害的詞條",
+   "at": 138
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "奇波",
+   "text": "前期沒有燎焰熾龍可先用黑白無安過渡",
+   "at": 147
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "裝備",
+   "text": "把金色裝備練到一定程度，紅寶石才能發力",
+   "at": 159
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "循環",
+   "text": "開場依序上星臨者、法蘭塔，各放奇波特技、星決技與星鳴技，法蘭塔用特殊追擊掛層數，到四層時按 F 觸發奇波合擊並立刻切紅寶石輸出；法蘭塔技能快轉好時再切回補層數讓敵人破盾，紅寶石在破盾時放星決技與奇波特技",
+   "at": 343
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "循環",
+   "text": "裝備練度不夠、一輪打不死時，照同樣的法蘭塔、星臨者、紅寶石順序再轉一輪，在 BOSS 起身後重新破盾",
+   "at": 413
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "faridah",
+   "topic": "操作",
+   "text": "到委託介面的入門訓練照官方教學練習特殊追擊",
+   "team_of": "ruby",
+   "at": 194
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "faridah",
+   "topic": "操作",
+   "text": "不要連續點左鍵，要看到紫色閃光再按來觸發特殊追擊",
+   "team_of": "ruby",
+   "at": 220
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "faridah",
+   "topic": "靈子",
+   "text": "帶 4 星歸來，性價比最高；要換 5 星就帶專武碧空之下提高隊伍上限",
+   "team_of": "ruby",
+   "at": 238
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "faridah",
+   "topic": "奇波",
+   "text": "可帶夢華九尾，奇波因子要給牠疊超限強度來提高奇波特技收益",
+   "team_of": "ruby",
+   "at": 245
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "faridah",
+   "topic": "奇波",
+   "text": "也可帶紅寶石 6 級好感度送的流光燼滅星喵",
+   "team_of": "ruby",
+   "at": 260
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "faridah",
+   "topic": "奇波",
+   "text": "夢華九尾與流光燼滅星喵擇一即可：作者實測兩者差距不大，前者要養奇波因子，後者拿到就能直接用",
+   "team_of": "ruby",
+   "at": 279
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "faridah",
+   "topic": "裝備",
+   "text": "武器帶任意有能量回復詞條的就行，4 件套選摧鋒",
+   "team_of": "ruby",
+   "at": 285
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "faridah",
+   "topic": "裝備",
+   "text": "疊破韌值以提高破盾效率，靠靈子等級與首飾等級的破韌值加成取得",
+   "team_of": "ruby",
+   "at": 291
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "faridah",
+   "topic": "裝備",
+   "text": "角色與靈子等級拉到 60 或 70 增加容錯，因為法蘭塔需要持續站場",
+   "team_of": "ruby",
+   "at": 302
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "faridah",
+   "topic": "循環",
+   "text": "法蘭塔破韌值較高時，循環中可不打奇波合擊，以免提前破盾對不上紅寶石的輸出軸，可自行微調",
+   "team_of": "ruby",
+   "at": 433
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "starborn",
+   "topic": "靈子",
+   "text": "帶今日風平浪靜",
+   "team_of": "ruby",
+   "at": 312
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "starborn",
+   "topic": "裝備",
+   "text": "武器帶任意有能量回復詞條的就行；4 件套三選一：行旅磨鋒提高全隊傷害、隙間銳影提高全隊破盾效率、復奏之章提高全隊星決技充能",
+   "team_of": "ruby",
+   "at": 317
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "starborn",
+   "topic": "裝備",
+   "text": "以深淵的難度，帶 4 件行旅磨鋒就夠用",
+   "team_of": "ruby",
+   "at": 331
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "starborn",
+   "topic": "奇波",
+   "text": "帶霆羽獸，因為紅寶石和法蘭塔都需要消耗雷印記；過渡可帶電音花",
+   "team_of": "ruby",
+   "at": 337
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "tushan-xiaoyu",
+   "value": "T0",
+   "at": 105
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "starborn",
+   "value": "T0.5",
+   "at": 140
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "metsa",
+   "value": "T0.5",
+   "at": 140
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "lan-xiangzi",
+   "value": "T0.5",
+   "at": 140
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "cathbelle",
+   "value": "T0.5",
+   "at": 140
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "ruby",
+   "value": "T1",
+   "at": 220
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "faridah",
+   "value": "T1",
+   "at": 220
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "mitty",
+   "value": "T1",
+   "at": 220
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "shalle",
+   "value": "T1",
+   "at": 280
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "abyy",
+   "value": "T1",
+   "at": 280
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "luruka",
+   "value": "T1",
+   "at": 280
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "morwyn-halkon",
+   "value": "T1",
+   "at": 320
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "pei-pei",
+   "value": "T1",
+   "at": 355
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "lily",
+   "value": "T1.5",
+   "at": 390
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "maple",
+   "value": "T1.5",
+   "at": 390
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "anais",
+   "value": "T1.5",
+   "at": 390
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "kataru",
+   "value": "T1.5",
+   "at": 390
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "han-youyou",
+   "value": "T1.5",
+   "at": 390
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "pengpeng",
+   "value": "T1.5",
+   "at": 390
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "terara",
+   "value": "T2",
+   "at": 490
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "symphoria-tarandelion",
+   "value": "T2",
+   "at": 490
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "nono",
+   "value": "T2",
+   "at": 490
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "play",
+   "subject": "starborn",
+   "topic": "隊伍",
+   "text": "最萬金油的輔助，不限元素，可以加入任何隊伍",
+   "at": 159
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "play",
+   "subject": "lily",
+   "topic": "隊伍",
+   "text": "放完星鳴技就能直接切走、不用站場，所以特別適合塗山小玉",
+   "at": 431
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "play",
+   "subject": "terara",
+   "topic": "抽取",
+   "text": "公測深淵只要兩隊，一隊塗山小玉、一隊常駐五星時，忒拉拉的優先級就不高",
+   "at": 539
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "play",
+   "subject": "symphoria-tarandelion",
+   "topic": "隊伍",
+   "text": "平民玩家抽到塗山小玉前，可用西芙莉雅搭星臨者與莉莉過渡開荒大世界；打深淵則不如五星角色優先",
+   "at": 556
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "後期畢業時自帶九成多暴擊率，所以帶璐璐卡的玩法不是畢業配法",
+   "at": 637
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "打 BOSS 帶破壞角色更強，打群怪可以不帶破壞",
+   "reply": 321957583793
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "沒有破壞角色時，2 號位也可以帶蘭香子或璐璐卡，因為深淵難度不高",
+   "reply": 321954866241
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "play",
+   "subject": "faridah",
+   "topic": "抽取",
+   "text": "紅寶石隊在法蘭塔與姬瑟貝露間二選一時，純看強度選法蘭塔，但追擊時機需要熟練；姬瑟貝露強度稍低、操作簡單，之後也能搭源千代",
+   "reply": 321957366065
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "奇波",
+   "text": "帶森彩靈蝶，因為公測大幅削弱了獅鷲、加強了蝴蝶",
+   "reply": 321954866241
   }
  ]
 }
