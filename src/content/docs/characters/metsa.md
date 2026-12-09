@@ -3,7 +3,7 @@ title: "米砂"
 description: "米砂是五星角色，木、風雙屬性，職業為賦予，使用鐮刀，以種子治療隊友並降低敵方防禦力。"
 appliesTo: "公測 1.0 的遊戲資料：國服 PC 客戶端 1.0.0.30（資源 3217420），技能文字為台服客戶端（資源 3221745）的原文，由星原檔案室解出，2026-12-08 讀取；戰鬥定位、日文配音與加入版本為 BWIKI 整理的資料；類型依官方機率公告的卡池名單"
 caveat: "「蝶生之種」與「靈木之種」要拾取才生效，場上各最多 6 個，星決技生成的不計入；技能說明寫的是技能等級 1 的倍率。"
-lastVerified: 2026-12-08
+lastVerified: 2026-12-09
 aliases:
   - "Metsa"
   - "METSA"
@@ -16,8 +16,8 @@ art:
 sources:
   - title: "星原檔案室：米砂（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）"
     url: https://promilia.wiki/zh-Hant/hero/107002
-  - title: "BWIKI：米砂（修訂 24289，2026-11-21）"
-    url: https://wiki.biligame.com/ap/index.php?title=%E7%B1%B3%E7%A0%82&oldid=24289
+  - title: "BWIKI：米砂（修訂 24972，2026-11-29）"
+    url: https://wiki.biligame.com/ap/index.php?title=%E7%B1%B3%E7%A0%82&oldid=24972
   - title: "《藍色星原：旅謠》「恆常觀測」玩法機率公告（台港澳官方網站，2026-11-26）：常駐角色"
     url: https://azurpromilia.jimi-global.com/home/news/detail/898706509226184704
   - title: "アズールプロミリア有志Wiki：メーツァ（日服名稱，2026-11-25 讀取）"

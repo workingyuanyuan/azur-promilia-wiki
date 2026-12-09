@@ -3,7 +3,7 @@ title: "寒悠悠"
 description: "寒悠悠是四星角色，火、木双属性，职业为增幅，使用火枪，靠引爆「焰火」提高全队超限强度。"
 appliesTo: "公测 1.0 的游戏资料：国服 PC 客户端 1.0.0.30（资源 3217420），技能文字为台服客户端（资源 3221745）的原文，由星原档案室解出，2026-12-08 读取；战斗定位、日文配音与加入版本为 BWIKI 整理的资料；类型依官方机率公告的卡池名单"
 caveat: "重击只有打中带「焰火」的敌方才会引爆，「焰火」要先用星鸣技挂上；「灼灼」最多 2 层，每层让全队超限强度 +8%。"
-lastVerified: 2026-12-08
+lastVerified: 2026-12-09
 aliases:
   - "Han Youyou"
   - "HAN YOUYOU"
@@ -15,8 +15,8 @@ art:
 sources:
   - title: "星原档案室：寒悠悠（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）"
     url: https://promilia.wiki/zh-Hant/hero/101003
-  - title: "BWIKI：寒悠悠（修订 24278，2026-11-21）"
-    url: https://wiki.biligame.com/ap/index.php?title=%E5%AF%92%E6%82%A0%E6%82%A0&oldid=24278
+  - title: "BWIKI：寒悠悠（修订 24964，2026-11-29）"
+    url: https://wiki.biligame.com/ap/index.php?title=%E5%AF%92%E6%82%A0%E6%82%A0&oldid=24964
   - title: "《蓝色星原：旅谣》「恒常观测」玩法机率公告（港澳台官方网站，2026-11-26）：常驻角色"
     url: https://azurpromilia.jimi-global.com/home/news/detail/898706509226184704
   - title: "アズールプロミリア有志Wiki：寒悠悠（日服名称，2026-11-25 读取）"

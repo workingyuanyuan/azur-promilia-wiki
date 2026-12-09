@@ -81,7 +81,20 @@ def load(category):
     return json.loads(file.read_text(encoding='utf-8')) if file.exists() else {}
 
 
+def former(rec, romaji):
+    """The romanizations a character's record had before `romaji`, oldest first."""
+    if not rec:
+        return []
+    names = rec.get('romaji_former', []) + [rec.get('romaji')]
+    return [n for n in dict.fromkeys(names) if n and n != romaji]
+
+
 def characters(names_tw):
+    # A published page keeps its address: a record already written keeps its slug when BWIKI
+    # changes the English name it was made from (卡塔露, 末音, 西芙莉雅 on 2026-11-29), and the
+    # names it had before stay in romaji_former, which the page carries as aliases.
+    prev = RECORDS / 'characters.json'
+    prev = {c['id']: c for c in json.loads(prev.read_text(encoding='utf-8'))} if prev.exists() else {}
     out = []
     for title, page in load('角色').items():
         f = template(page['wikitext'], '角色图鉴')
@@ -110,12 +123,13 @@ def characters(names_tw):
             })
         out.append({
             'id': f.get('id'),
-            'slug': slug_latin(romaji) if romaji else slug_pinyin(cn),
+            'slug': prev.get(f.get('id'), {}).get('slug') or (slug_latin(romaji) if romaji else slug_pinyin(cn)),
             'name_cn': cn,
             'name_tw': (official or {}).get('name') or s2tw.convert(cn),
             'name_tw_source': 'official-tw' if official else 'converted',
             'romaji': romaji,
             'romaji_source': 'official-tw' if official else 'bwiki-english',
+            'romaji_former': former(prev.get(f.get('id')), romaji),
             'rarity': f.get('稀有度'),
             'class': s2tw.convert(f.get('职业', '')),
             'element': elements(f.get('元素')),

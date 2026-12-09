@@ -3,7 +3,7 @@ title: "诺诺"
 description: "诺诺是四星地属性角色，职业为破坏，使用长柄武器，以三段蓄力重击破坏架势。"
 appliesTo: "公测 1.0 的游戏资料：国服 PC 客户端 1.0.0.30（资源 3217420），技能文字为台服客户端（资源 3221745）的原文，由星原档案室解出，2026-12-08 读取；战斗定位、日文配音与加入版本为 BWIKI 整理的资料；类型依官方机率公告的卡池名单"
 caveat: "全队攻击力提高 15% 只在重击第三段蓄力攻击命中敌方时触发，持续 24 秒。"
-lastVerified: 2026-12-08
+lastVerified: 2026-12-09
 aliases:
   - "諾諾"
   - "Nono"
@@ -17,8 +17,8 @@ art:
 sources:
   - title: "星原档案室：诺诺（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）"
     url: https://promilia.wiki/zh-Hant/hero/199003
-  - title: "BWIKI：诺诺（修订 24296，2026-11-21）"
-    url: https://wiki.biligame.com/ap/index.php?title=%E8%AF%BA%E8%AF%BA&oldid=24296
+  - title: "BWIKI：诺诺（修订 25005，2026-11-29）"
+    url: https://wiki.biligame.com/ap/index.php?title=%E8%AF%BA%E8%AF%BA&oldid=25005
   - title: "《蓝色星原：旅谣》「恒常观测」玩法机率公告（港澳台官方网站，2026-11-26）：常驻角色"
     url: https://azurpromilia.jimi-global.com/home/news/detail/898706509226184704
   - title: "アズールプロミリア有志Wiki：ノノ（日服名称，2026-11-25 读取）"

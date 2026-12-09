@@ -3,7 +3,7 @@ title: "璐璐卡"
 description: "璐璐卡是五星角色，水、冰雙屬性，職業為賦予，使用鐮刀，召喚祖靈削弱敵人並支援全隊。"
 appliesTo: "公測 1.0 的遊戲資料：國服 PC 客戶端 1.0.0.30（資源 3217420），技能文字為台服客戶端（資源 3221745）的原文，由星原檔案室解出，2026-12-08 讀取；戰鬥定位、日文配音與加入版本為 BWIKI 整理的資料；類型依官方機率公告的卡池名單"
 caveat: "「智慧之靈」場上同時最多 2 隻，所給的全隊暴擊率提高隨璐璐卡的基礎生命值上限增加，上限 20%；技能說明寫的是技能等級 1 的倍率。"
-lastVerified: 2026-12-08
+lastVerified: 2026-12-09
 aliases:
   - "Luruka"
   - "LURUKA"
@@ -16,8 +16,8 @@ art:
 sources:
   - title: "星原檔案室：璐璐卡（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）"
     url: https://promilia.wiki/zh-Hant/hero/108002
-  - title: "BWIKI：璐璐卡（修訂 24288，2026-11-21）"
-    url: https://wiki.biligame.com/ap/index.php?title=%E7%92%90%E7%92%90%E5%8D%A1&oldid=24288
+  - title: "BWIKI：璐璐卡（修訂 24975，2026-11-29）"
+    url: https://wiki.biligame.com/ap/index.php?title=%E7%92%90%E7%92%90%E5%8D%A1&oldid=24975
   - title: "《藍色星原：旅謠》「恆常觀測」玩法機率公告（台港澳官方網站，2026-11-26）：常駐角色"
     url: https://azurpromilia.jimi-global.com/home/news/detail/898706509226184704
   - title: "アズールプロミリア有志Wiki：ルルカ（日服名稱，2026-11-25 讀取）"

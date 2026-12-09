@@ -3,7 +3,7 @@ title: "涂山小玉"
 description: "涂山小玉是五星限定角色，风、光双属性，职业为猛攻，使用双刀，靠重击累积缘结值强化自身。"
 appliesTo: "公测 1.0 的游戏资料：国服 PC 客户端 1.0.0.30（资源 3217420），技能文字为台服客户端（资源 3221745）的原文，由星原档案室解出，2026-12-08 读取；战斗定位、日文配音与加入版本为 BWIKI 整理的资料；类型依官方机率公告的卡池名单"
 caveat: "「与君结缘」持续 10 秒，要靠重击、特殊重击、极限反击与完美招架把缘结值累积到 100 点，或施放星决技立即进入；技能说明写的是技能等级 1 的倍率。"
-lastVerified: 2026-12-08
+lastVerified: 2026-12-09
 aliases:
   - "塗山小玉"
   - "Tushan Xiaoyu"
@@ -16,8 +16,8 @@ art:
 sources:
   - title: "星原档案室：涂山小玉（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）"
     url: https://promilia.wiki/zh-Hant/hero/101010
-  - title: "BWIKI：涂山小玉（修订 24928，2026-11-28）"
-    url: https://wiki.biligame.com/ap/index.php?title=%E6%B6%82%E5%B1%B1%E5%B0%8F%E7%8E%89&oldid=24928
+  - title: "BWIKI：涂山小玉（修订 24996，2026-11-29）"
+    url: https://wiki.biligame.com/ap/index.php?title=%E6%B6%82%E5%B1%B1%E5%B0%8F%E7%8E%89&oldid=24996
   - title: "《蓝色星原：旅谣》「弦定观测」玩法机率公告（港澳台官方网站，2026-11-26）：限定角色"
     url: https://azurpromilia.jimi-global.com/home/news/detail/841385703681167360
   - title: "アズールプロミリア有志Wiki：涂山小玉（日服名称，2026-11-25 读取）"

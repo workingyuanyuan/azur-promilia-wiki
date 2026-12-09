@@ -30,6 +30,9 @@ ROOT = Path(__file__).resolve().parent.parent
 RECORDS = ROOT / 'records'
 DOCS = ROOT / 'src' / 'content' / 'docs'
 TODAY = '2026-11-22'
+# The character pages and their index were last read against the newest BWIKI revision of each
+# character and the launch data on this date.
+CHARS_READ = '2026-12-09'
 BWIKI = 'https://wiki.biligame.com/ap/'
 TW_SITE = 'https://azurpromilia.com/zh-tw/home/'
 ART = json.loads((ROOT / 'records' / 'art.json').read_text(encoding='utf-8'))
@@ -266,8 +269,8 @@ def character_page(c, text, kibo_by_cn):
     if c['name_tw_source'] == 'official-tw':
         sources.append({'title': '藍色星原：旅謠 台港澳官方網站（角色）', 'url': TW_SITE})
     head = front(c['name_tw'], text['description'], applies, text['caveat'], sources,
-                 aliases=[c['name_cn'], c.get('romaji'), c.get('name_en'), ja and ja['name_ja']],
-                 art=credits, verified=LSRC['read'] if L else None)
+                 aliases=[c['name_cn'], *c.get('romaji_former', []), c.get('romaji'), c.get('name_en'), ja and ja['name_ja']],
+                 art=credits, verified=CHARS_READ)
     return head + '\n' + '\n'.join(body).replace('\n\n\n', '\n\n')
 
 
@@ -294,7 +297,7 @@ def characters_index(chars, written):
                  [{'title': f"星原檔案室：角色（國服公測 {LSRC['client']}，資源 {LSRC['package']}；{LSRC['read']} 讀取）",
                    'url': 'https://promilia.wiki/zh-Hant/hero'}, *POOL_SOURCES,
                   *[bwiki_source(c) for c in old], {'title': '藍色星原：旅謠 台港澳官方網站', 'url': TW_SITE}],
-                 aliases=['角色一覽', '角色图鉴', 'Azur Promilia characters'], verified=LSRC['read'])
+                 aliases=['角色一覽', '角色图鉴', 'Azur Promilia characters'], verified=CHARS_READ)
     lead = f"其餘 {len(chars) - n5} 名是四星；名單含玩家操作的主角「星臨者」。"
     return head + '\n## 角色\n\n' + lead + '\n\n' + table(['名稱', '簡體', '英文名', '稀有度', '屬性', '職業', '武器', '類型'], rows)
 

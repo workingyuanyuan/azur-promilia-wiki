@@ -3,7 +3,7 @@ title: "法兰塔"
 description: "法兰塔是五星角色，风、雷双属性，职业为破坏，使用长柄武器，以追击连段削减敌方架势。"
 appliesTo: "公测 1.0 的游戏资料：国服 PC 客户端 1.0.0.30（资源 3217420），技能文字为台服客户端（资源 3221745）的原文，由星原档案室解出，2026-12-08 读取；战斗定位、日文配音与加入版本为 BWIKI 整理的资料；类型依官方机率公告的卡池名单"
 caveat: "「烙印」要等敌方架势被破坏，才让其受到的伤害 +15%（15 秒）；技能说明写的是技能等级 1 的倍率。"
-lastVerified: 2026-12-08
+lastVerified: 2026-12-09
 aliases:
   - "法蘭塔"
   - "Faridah"
@@ -17,8 +17,8 @@ art:
 sources:
   - title: "星原档案室：法兰塔（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）"
     url: https://promilia.wiki/zh-Hant/hero/111001
-  - title: "BWIKI：法兰塔（修订 24284，2026-11-21）"
-    url: https://wiki.biligame.com/ap/index.php?title=%E6%B3%95%E5%85%B0%E5%A1%94&oldid=24284
+  - title: "BWIKI：法兰塔（修订 24992，2026-11-29）"
+    url: https://wiki.biligame.com/ap/index.php?title=%E6%B3%95%E5%85%B0%E5%A1%94&oldid=24992
   - title: "《蓝色星原：旅谣》「恒常观测」玩法机率公告（港澳台官方网站，2026-11-26）：常驻角色"
     url: https://azurpromilia.jimi-global.com/home/news/detail/898706509226184704
   - title: "アズールプロミリア有志Wiki：ファランタ（日服名称，2026-11-25 读取）"

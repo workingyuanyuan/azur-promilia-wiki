@@ -3,7 +3,7 @@ title: "米蒂"
 description: "米蒂是四星雷屬性角色，職業為增幅，使用弓，以蓄力重擊、閃電球與「蓄電」作戰。"
 appliesTo: "公測 1.0 的遊戲資料：國服 PC 客戶端 1.0.0.30（資源 3217420），技能文字為台服客戶端（資源 3221745）的原文，由星原檔案室解出，2026-12-08 讀取；戰鬥定位、日文配音與加入版本為 BWIKI 整理的資料；類型依官方機率公告的卡池名單"
 caveat: "「蓄電」持續 24 秒，施放一次滿蓄力重擊就會移除；額外的 2 支直線箭只出現在有「蓄電」時的滿蓄力重擊。"
-lastVerified: 2026-12-08
+lastVerified: 2026-12-09
 aliases:
   - "Mitty"
   - "MITTY"
@@ -16,8 +16,8 @@ art:
 sources:
   - title: "星原檔案室：米蒂（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）"
     url: https://promilia.wiki/zh-Hant/hero/108003
-  - title: "BWIKI：米蒂（修訂 24290，2026-11-21）"
-    url: https://wiki.biligame.com/ap/index.php?title=%E7%B1%B3%E8%92%82&oldid=24290
+  - title: "BWIKI：米蒂（修訂 24976，2026-11-29）"
+    url: https://wiki.biligame.com/ap/index.php?title=%E7%B1%B3%E8%92%82&oldid=24976
   - title: "《藍色星原：旅謠》「恆常觀測」玩法機率公告（台港澳官方網站，2026-11-26）：常駐角色"
     url: https://azurpromilia.jimi-global.com/home/news/detail/898706509226184704
   - title: "アズールプロミリア有志Wiki：ミィティ（日服名稱，2026-11-25 讀取）"

@@ -3,7 +3,7 @@ title: "阿比"
 description: "阿比是五星角色，水、木雙屬性，職業為破壞，以派生重擊削減敵方架勢。"
 appliesTo: "公測 1.0 的遊戲資料：國服 PC 客戶端 1.0.0.30（資源 3217420），技能文字為台服客戶端（資源 3221745）的原文，由星原檔案室解出，2026-12-08 讀取；戰鬥定位、日文配音與加入版本為 BWIKI 整理的資料；類型依官方機率公告的卡池名單"
 caveat: "普攻第二段後長按攻擊鍵接重擊第二型，第三或第四段後接第三型；星鳴技後的重擊也是第二型，星攜技與完美招架後接特殊重擊第三型；技能說明寫的是技能等級 1 的倍率。"
-lastVerified: 2026-12-08
+lastVerified: 2026-12-09
 aliases:
   - "Abyy"
   - "ABBY"
@@ -16,8 +16,8 @@ art:
 sources:
   - title: "星原檔案室：阿比（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）"
     url: https://promilia.wiki/zh-Hant/hero/107003
-  - title: "BWIKI：阿比（修訂 24303，2026-11-21）"
-    url: https://wiki.biligame.com/ap/index.php?title=%E9%98%BF%E6%AF%94&oldid=24303
+  - title: "BWIKI：阿比（修訂 24973，2026-11-29）"
+    url: https://wiki.biligame.com/ap/index.php?title=%E9%98%BF%E6%AF%94&oldid=24973
   - title: "《藍色星原：旅謠》「恆常觀測」玩法機率公告（台港澳官方網站，2026-11-26）：常駐角色"
     url: https://azurpromilia.jimi-global.com/home/news/detail/898706509226184704
   - title: "アズールプロミリア有志Wiki：アビィ（日服名稱，2026-11-25 讀取）"

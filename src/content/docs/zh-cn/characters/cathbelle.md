@@ -3,7 +3,7 @@ title: "姬瑟贝露"
 description: "姬瑟贝露是五星角色，雷、暗双属性，职业为破坏，使用火枪，靠普攻派生的蓄力重击破坏架势。"
 appliesTo: "公测 1.0 的游戏资料：国服 PC 客户端 1.0.0.30（资源 3217420），技能文字为台服客户端（资源 3221745）的原文，由星原档案室解出，2026-12-08 读取；战斗定位、日文配音与加入版本为 BWIKI 整理的资料；类型依官方机率公告的卡池名单"
 caveat: "一般重击不能蓄力；普攻第二、三段派生重击第二型，第四、五段派生第三型；星鸣技、星携技与极限反击后也接第二型，星决技与完美招架后接第三型。技能说明写的是技能等级 1 的倍率。"
-lastVerified: 2026-12-08
+lastVerified: 2026-12-09
 aliases:
   - "姬瑟貝露"
   - "Cathbelle"
@@ -17,8 +17,8 @@ art:
 sources:
   - title: "星原档案室：姬瑟贝露（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）"
     url: https://promilia.wiki/zh-Hant/hero/112001
-  - title: "BWIKI：姬瑟贝露（修订 24279，2026-11-21）"
-    url: https://wiki.biligame.com/ap/index.php?title=%E5%A7%AC%E7%91%9F%E8%B4%9D%E9%9C%B2&oldid=24279
+  - title: "BWIKI：姬瑟贝露（修订 25003，2026-11-29）"
+    url: https://wiki.biligame.com/ap/index.php?title=%E5%A7%AC%E7%91%9F%E8%B4%9D%E9%9C%B2&oldid=25003
   - title: "《蓝色星原：旅谣》「恒常观测」玩法机率公告（港澳台官方网站，2026-11-26）：常驻角色"
     url: https://azurpromilia.jimi-global.com/home/news/detail/898706509226184704
   - title: "アズールプロミリア有志Wiki：キャスベル（日服名称，2026-11-25 读取）"
