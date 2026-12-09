@@ -28,6 +28,10 @@ Fourth pass: a character's 稀有度, 職業 and 英文名 and a Kibo's 圖鑑�
 
 BWIKI's character pages, read again 2026-12-09 (23 pages, revisions of 2026-11-28 and 2026-11-29): the fields the pages take from BWIKI (戰鬥定位, 日文配音, 加入版本, and all of 源千代 but her letters and stories, which no page shows) are unchanged. What changed now agrees with the launch data: 兰香子 冰、暗, 芃芃 and 佩佩 辰王朝-鏡花洲, 塗山小玉 狐人族, and the English names Katalua, Morwyn and Symphoria. `build_records.py` keeps a written record's slug and keeps its earlier romanizations in `romaji_former`, so the three pages keep their addresses and their old names as aliases.
 
+## Look from the game (2026-12-09)
+
+The skin took traits from the game's interface in play, studied in frames of launch-build (1.0) videos of the Japanese service on YouTube (`bRgYH3oZqUs`, `Y_INNj5FjeI`) and the launch PV (`MaY7SKDIacw`): the loading screen, chapter title, tutorial card, Kibo result, upgrade and shop screens. Colours were sampled from those frames; descriptions by Gemini (`yt-video`) were used only to find screens and were checked against the frames. The owner approved the result after before-and-after screenshots (dark 1920 and 2560, light 1440, phone, Simplified Chinese) and a 30 fps motion demo; the square table frame replaces the earlier soft corners. No frame is kept in the repository.
+
 ## Community section
 
 2026-11-30, `community/housing`: 20 advice records from 打遊戲的老二's YouTube guide (`DEt7rLYrUHc`), written by Claude Opus from local speech recognition and a Gemini 3.8 Flash list of the advice, each checked against the frames and burned-in subtitles at its second; how in `SOURCES.md`. The prose reader (Gemini via agy) passed the 26 new units.
