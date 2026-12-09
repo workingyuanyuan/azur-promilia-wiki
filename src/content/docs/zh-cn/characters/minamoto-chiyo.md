@@ -3,7 +3,7 @@ title: "源千代"
 description: "源千代是五星限定暗属性角色，职业为爆发，使用单手武器，靠「鬼火」与失序印记加重伤害。"
 appliesTo: "公测前测试版的游戏资料；源千代于公测 1.0 加入"
 caveat: "技能说明写的是技能等级 1 的倍率，例如普攻合计 1139%，等级 12 为 3252%；敌人身上的「鬼火」最多 3 层，留到被消耗为止。"
-lastVerified: 2026-11-22
+lastVerified: 2026-12-09
 aliases:
   - "Minamoto Chiyo"
 art:
@@ -12,8 +12,8 @@ art:
   - title: "源千代立绘原图（去背前）"
     url: https://webstatic.jimi-global.com/web/static/azurpromilia.jimi-global.com/home/assets/background-DHu48Cek.png
 sources:
-  - title: "BWIKI：源千代（修订 24301，2026-11-21）"
-    url: https://wiki.biligame.com/ap/index.php?title=%E6%BA%90%E5%8D%83%E4%BB%A3&oldid=24301
+  - title: "BWIKI：源千代（修订 24989，2026-11-29）"
+    url: https://wiki.biligame.com/ap/index.php?title=%E6%BA%90%E5%8D%83%E4%BB%A3&oldid=24989
   - title: "アズールプロミリア有志Wiki：源千代（日服名称，2026-11-25 读取）"
     url: https://azurpromilia.wikiru.jp/?%E6%BA%90%E5%8D%83%E4%BB%A3
   - title: "蓝色星原：旅谣 港澳台官方网站（角色）"

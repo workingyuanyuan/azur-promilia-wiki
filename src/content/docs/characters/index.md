@@ -3,7 +3,7 @@ title: "角色列表"
 description: "《藍色星原：旅謠》的 23 名可用角色，其中 12 名是 5 星。"
 appliesTo: "公測 1.0 的遊戲資料：國服 PC 客戶端 1.0.0.30（資源 3217420），角色名稱為台服客戶端（資源 3221745）的原文，由星原檔案室解出，2026-12-08 讀取；類型依官方機率公告的卡池名單；源千代為 BWIKI 整理的公測前測試版資料"
 caveat: "限定角色只在限定卡池（弦定觀測）抽得到；主角星臨者不在任何卡池。"
-lastVerified: 2026-12-08
+lastVerified: 2026-12-09
 aliases:
   - "角色一覽"
   - "角色图鉴"
@@ -15,8 +15,8 @@ sources:
     url: https://azurpromilia.jimi-global.com/home/news/detail/898706509226184704
   - title: "《藍色星原：旅謠》「弦定觀測」玩法機率公告（台港澳官方網站，2026-11-26）：限定角色"
     url: https://azurpromilia.jimi-global.com/home/news/detail/841385703681167360
-  - title: "BWIKI：源千代（修訂 24301，2026-11-21）"
-    url: https://wiki.biligame.com/ap/index.php?title=%E6%BA%90%E5%8D%83%E4%BB%A3&oldid=24301
+  - title: "BWIKI：源千代（修訂 24989，2026-11-29）"
+    url: https://wiki.biligame.com/ap/index.php?title=%E6%BA%90%E5%8D%83%E4%BB%A3&oldid=24989
   - title: "藍色星原：旅謠 台港澳官方網站"
     url: https://azurpromilia.com/zh-tw/home/
 ---

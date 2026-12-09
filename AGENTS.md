@@ -21,8 +21,8 @@ By the owner unless marked `agent`; the owner may change an agent's default.
 - Agent's defaults (2026-11-22): no BWIKI wikitext is committed, the game text of the records apart; an independent reader checks claims about spending and accounts.
 - Next-version content stays out: characters that the game data dates after 1.0 with no date (`1.x`, `2027年xx月`) have no page.
 - Player-made tools (language patches, mods, launchers) are not a subject of the site (2026-11-28).
-- Look (agent; approved 2026-11-22): taken from the Taiwan official site: night-blue ground, pale lavender text, star gold as the mark colour only, periwinkle links, soft corners and pill buttons, serif titles. Favicon: a gold four-pointed star and two small pale-blue stars on night blue.
-- Motion (2026-11-22), from the official site's own motion. Once: entrances of the header links, title, first blocks and each section when first scrolled into view (its star twinkling), a twinkle of the star before the site name, a star-gold glint along the foot of the header, page cross-fades while header and sidebar stay still. Keeps going: a starfield of two blurred layers that drifts and twinkles; a mask keeps it out of the text column only, so it shows behind both sidebars and the table of contents (2026-11-25) and outside the centred frame, from 72rem. Character art does not move.
+- Look (agent; approved 2026-11-22, 2026-12-09): from the Taiwan official site, night-blue ground, pale lavender text, star gold as the mark colour only, periwinkle links, pill buttons, serif titles; from the game's UI in play, constellation hairlines ending in dots, square panels with corner ticks, wide-tracked titles, an ivory light theme, mint for the active item. Favicon: a gold four-point star, two pale-blue stars, night blue.
+- Motion (2026-11-22), from the official site's own motion. Once: entrances of the header links, title, first blocks and each section when first scrolled into view (its star twinkling; tables and page notes blur in, 2026-12-09), a twinkle of the star before the site name, a star-gold glint along the foot of the header, page cross-fades while header and sidebar stay still. Keeps going: a starfield of two blurred layers that drifts and twinkles; a mask keeps it out of the text column only, so it shows behind both sidebars and the table of contents (2026-11-25) and outside the centred frame, from 72rem. Character art does not move.
 - Home page key visual: the poster of the Taiwan official site's home page (`poster-*.jpg`, no lettering).
 - Agent's defaults: the owner confirms every change before it goes live; `pnpm upstream` runs every day in a workflow that keeps one issue (2026-11-25).
 
@@ -59,11 +59,9 @@ Fetching, building the records and writing the pages: the commands and their ord
 - Every rating and team links its video at the second it is shown (`?t=`) or the creator's comment (`#reply<id>`); `checkCommunity` in `scripts/check-page-text.mjs` fails a table row (or its header), list item or paragraph of the section without a link to its source. Fact pages, the character pages included, never link the section.
 - `pipeline/check_prose.py` runs first in `pnpm verify`.
 
-## Skin rules
+## Skin
 
-- The skin is `src/styles/promilia.css`; fonts: Noto Serif TC / SC (Fontsource, SIL OFL, weight 700) for titles, headings, the site name and the sidebar groups.
-- The four-point star (U+2726) before the site name and each h2 is drawn with CSS; check 5 of `scripts/check-dist.mjs` fails when it reaches page text.
-- Full-page screenshots need a scroll through the page first, or the sections below the first screen stay hidden. With reduced motion the stars stand still.
+Read the head of `src/styles/promilia.css` before changing the skin: the traits it takes from the game, its fonts, the marks a check guards, how to take screenshots.
 
 ## Where things are
 

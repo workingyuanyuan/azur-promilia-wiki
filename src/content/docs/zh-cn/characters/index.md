@@ -3,7 +3,7 @@ title: "角色列表"
 description: "《蓝色星原：旅谣》的 23 名可用角色，其中 12 名是 5 星。"
 appliesTo: "公测 1.0 的游戏资料：国服 PC 客户端 1.0.0.30（资源 3217420），角色名称为台服客户端（资源 3221745）的原文，由星原档案室解出，2026-12-08 读取；类型依官方机率公告的卡池名单；源千代为 BWIKI 整理的公测前测试版资料"
 caveat: "限定角色只在限定卡池（弦定观测）抽得到；主角星临者不在任何卡池。"
-lastVerified: 2026-12-08
+lastVerified: 2026-12-09
 aliases:
   - "角色一覽"
   - "角色图鉴"
@@ -15,8 +15,8 @@ sources:
     url: https://azurpromilia.jimi-global.com/home/news/detail/898706509226184704
   - title: "《蓝色星原：旅谣》「弦定观测」玩法机率公告（港澳台官方网站，2026-11-26）：限定角色"
     url: https://azurpromilia.jimi-global.com/home/news/detail/841385703681167360
-  - title: "BWIKI：源千代（修订 24301，2026-11-21）"
-    url: https://wiki.biligame.com/ap/index.php?title=%E6%BA%90%E5%8D%83%E4%BB%A3&oldid=24301
+  - title: "BWIKI：源千代（修订 24989，2026-11-29）"
+    url: https://wiki.biligame.com/ap/index.php?title=%E6%BA%90%E5%8D%83%E4%BB%A3&oldid=24989
   - title: "蓝色星原：旅谣 港澳台官方网站"
     url: https://azurpromilia.com/zh-tw/home/
 ---

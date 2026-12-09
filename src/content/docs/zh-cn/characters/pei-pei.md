@@ -3,7 +3,7 @@ title: "佩佩"
 description: "佩佩是五星角色，地、光双属性，职业为爆发，靠「阴阳聚气」施放强化重击。"
 appliesTo: "公测 1.0 的游戏资料：国服 PC 客户端 1.0.0.30（资源 3217420），技能文字为台服客户端（资源 3221745）的原文，由星原档案室解出，2026-12-08 读取；战斗定位、日文配音与加入版本为 BWIKI 整理的资料；类型依官方机率公告的卡池名单"
 caveat: "强化重击要先有「阴阳聚气」（星鸣技或星决技后 15 秒），并长按攻击键到出现闪光才放开；技能说明写的是技能等级 1 的倍率。"
-lastVerified: 2026-12-08
+lastVerified: 2026-12-09
 aliases:
   - "Pei Pei"
   - "PEIPEI"
@@ -16,8 +16,8 @@ art:
 sources:
   - title: "星原档案室：佩佩（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）"
     url: https://promilia.wiki/zh-Hant/hero/101008
-  - title: "BWIKI：佩佩（修订 24274，2026-11-21）"
-    url: https://wiki.biligame.com/ap/index.php?title=%E4%BD%A9%E4%BD%A9&oldid=24274
+  - title: "BWIKI：佩佩（修订 24995，2026-11-29）"
+    url: https://wiki.biligame.com/ap/index.php?title=%E4%BD%A9%E4%BD%A9&oldid=24995
   - title: "《蓝色星原：旅谣》「恒常观测」玩法机率公告（港澳台官方网站，2026-11-26）：常驻角色"
     url: https://azurpromilia.jimi-global.com/home/news/detail/898706509226184704
   - title: "アズールプロミリア有志Wiki：ペイペイ（日服名称，2026-11-25 读取）"

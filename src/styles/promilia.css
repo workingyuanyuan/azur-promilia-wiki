@@ -1,10 +1,21 @@
-/* Skin for the Azur Promilia wiki. It borrows the look of the game's Taiwan official site
-   (azurpromilia.com/zh-tw/, seen 2026-11-22): a night-blue ground, pale lavender text, a
-   serif display face for names, rounded pill buttons and a four-point star as the mark.
-   The light theme turns it into pale paper with night-blue ink. No wordmark, image or font
-   of the publisher is used. Motion is at the end of this file.
+/* Skin for the Azur Promilia wiki. From the game's Taiwan official site (azurpromilia.com/zh-tw/,
+   seen 2026-11-22): a night-blue ground, pale lavender text, a serif display face for names,
+   pill buttons and a four-point star as the mark.
+   From the game's own interface in play (launch build 1.0, studied 2026-12-09), the traits
+   that make the skin read as the game: constellation hairlines that end in dots, with a small diamond on the
+   rule under a title (loading screen, chapter title, tutorial cards); panels framed by a
+   hairline with brighter corner ticks (tutorial card, stat card); serif titles with wide
+   tracking; ivory and gold for the light screens (shop, outfits, observation list); mint as
+   the colour of the active item (Kibo stat bar, action ring); panels that come in with a
+   blur and a slight scale-up, as the game's cards do.
+   No wordmark, image or font of the publisher is used. Motion is at the end of this file.
+   Fonts: Noto Serif TC / SC (Fontsource, SIL OFL, weight 700) for titles, headings, the site
+   name and the sidebar groups.
    Rule: every mark here is drawn with CSS and is never written into the page text, so the
-   text an agent extracts from a page stays clean (scripts/check-dist.mjs, check 5). */
+   text an agent extracts from a page stays clean: check 5 of scripts/check-dist.mjs fails
+   when the four-point star (U+2726) before the site name or an h2 reaches page text.
+   Screenshots: scroll through the page before a full-page shot, or the sections below the
+   first screen stay hidden until their entrance; with reduced motion the stars stand still. */
 
 :root,
 ::backdrop {
@@ -18,6 +29,10 @@
 	/* Star gold: the sparkle of the official site's buttons. A mark colour, never text on white. */
 	--ap-star: #f0d58c;
 	--ap-link: #b7c6ff;
+	/* Mint: the game's colour for the active item. */
+	--ap-mint: #7fd6b8;
+	--ap-rule-dot: #f0d58c;
+	--ap-frame: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Cpath d='M.5 0V24M23.5 0V24M0 .5H24M0 23.5H24' stroke='%232c3768' fill='none'/%3E%3Cpath d='M.75 9V.75H9M15 .75H23.25V9M23.25 15V23.25H15M9 23.25H.75V15' stroke='%23c9d3ff' stroke-width='1.5' fill='none'/%3E%3C/svg%3E");
 	/* Serif for names and headings, as the official site sets its titles: Noto Serif TC / SC
 	   (SIL OFL 1.1, from Fontsource, weight 700, loaded per Unicode range). */
 	--ap-serif: 'Noto Serif TC', 'Source Han Serif TC', 'Songti TC', 'PMingLiU', 'MingLiU', serif;
@@ -52,31 +67,35 @@
 
 :root[data-theme='light'],
 [data-theme='light'] ::backdrop {
-	--ap-night: #f6f5fb;
-	--ap-panel: #eceaf6;
-	--ap-line: #d5d3e6;
-	--ap-muted: #5f6488;
-	--ap-row: rgb(29 37 80 / 0.035);
-	--ap-head-bg: #1d2550;
-	--ap-head-text: #ffffff;
-	--ap-star: #c9962a;
+	/* Ivory and gold, as the game's light screens (shop, outfits, observation list). */
+	--ap-night: #f8f4ec;
+	--ap-panel: #f1e9da;
+	--ap-line: #ddd0b8;
+	--ap-muted: #6c624f;
+	--ap-row: rgb(150 110 40 / 0.05);
+	--ap-head-bg: #eee2c8;
+	--ap-head-text: #3b3022;
+	--ap-star: #b8892e;
 	--ap-link: #2c46a8;
+	--ap-mint: #1f7a63;
+	--ap-rule-dot: #b8892e;
+	--ap-frame: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Cpath d='M.5 0V24M23.5 0V24M0 .5H24M0 23.5H24' stroke='%23ddd0b8' fill='none'/%3E%3Cpath d='M.75 9V.75H9M15 .75H23.25V9M23.25 15V23.25H15M9 23.25H.75V15' stroke='%23b8892e' stroke-width='1.5' fill='none'/%3E%3C/svg%3E");
 
-	--sl-color-accent-low: #dfe4fb;
+	--sl-color-accent-low: #efe4cd;
 	--sl-color-accent: #2c46a8;
 	--sl-color-accent-high: #1d2550;
-	--sl-color-white: #141a3a;
-	--sl-color-gray-1: #1d2550;
-	--sl-color-gray-2: #2f3765;
-	--sl-color-gray-3: #555b82;
-	--sl-color-gray-4: #7b80a3;
-	--sl-color-gray-5: #b6b9d2;
-	--sl-color-gray-6: #e4e3f1;
-	--sl-color-gray-7: #f1f0f8;
-	--sl-color-black: #fbfaff;
+	--sl-color-white: #1d1f33;
+	--sl-color-gray-1: #262a40;
+	--sl-color-gray-2: #3a3c52;
+	--sl-color-gray-3: #5c5a68;
+	--sl-color-gray-4: #847d74;
+	--sl-color-gray-5: #c9bda6;
+	--sl-color-gray-6: #ebe2d1;
+	--sl-color-gray-7: #f3ede1;
+	--sl-color-black: #fbf8f2;
 
-	--sl-color-bg-nav: #fbfaff;
-	--sl-color-bg-sidebar: #f1f0f8;
+	--sl-color-bg-nav: #fbf8f2;
+	--sl-color-bg-sidebar: #f3ede1;
 }
 
 body {
@@ -243,7 +262,7 @@ starlight-toc a {
 	border-inline-start: 2px solid transparent;
 }
 starlight-toc a[aria-current='true'] {
-	border-inline-start-color: var(--sl-color-accent);
+	border-inline-start-color: var(--ap-mint);
 }
 @media (forced-colors: active) {
 	starlight-toc a:not([aria-current='true']) {
@@ -454,7 +473,7 @@ site-search button[data-open-modal] {
 	font-family: var(--ap-serif);
 	font-weight: 700;
 	line-height: 1.2;
-	letter-spacing: 0.02em;
+	letter-spacing: 0.08em;
 }
 .content-panel + .content-panel {
 	border-top: 0;
@@ -463,7 +482,25 @@ site-search button[data-open-modal] {
 /* The rule under the title spans the text column, not the space between the sidebars. */
 .content-panel + .content-panel > .sl-container {
 	padding-top: 1.5rem;
-	border-top: 1px solid var(--ap-line);
+	border-top: 0;
+	background:
+		radial-gradient(circle, var(--ap-rule-dot) 0 1.6px, transparent 2.2px) left 0 top 0 / 6px 6px no-repeat,
+		radial-gradient(circle, var(--ap-rule-dot) 0 1.6px, transparent 2.2px) right 0 top 0 / 6px 6px no-repeat,
+		linear-gradient(var(--ap-line), var(--ap-line)) center top 2.5px / calc(100% - 8px) 1px no-repeat;
+}
+/* The diamond at the centre of the title rule: a square turned by a clip. */
+.content-panel + .content-panel > .sl-container {
+	position: relative;
+}
+.content-panel + .content-panel > .sl-container::before {
+	content: '';
+	position: absolute;
+	top: -1px;
+	left: calc(50% - 4px);
+	width: 8px;
+	height: 8px;
+	background: var(--ap-rule-dot);
+	clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
 }
 
 /* The one-sentence answer under the title: a star-gold rule beside it. */
@@ -477,13 +514,18 @@ site-search button[data-open-modal] {
 .sl-markdown-content .sl-heading-wrapper.level-h2 {
 	margin-top: 2.75rem;
 	padding-top: 1.1rem;
-	border-top: 1px solid var(--ap-line);
+	border-top: 0;
+	/* A constellation line: a gold dot, a hairline that fades out, and one node along it. */
+	background:
+		radial-gradient(circle, var(--ap-rule-dot) 0 1.6px, transparent 2.2px) left 0 top 0 / 6px 6px no-repeat,
+		radial-gradient(circle, var(--ap-line) 0 1.6px, transparent 2.2px) left 62% top 0 / 6px 6px no-repeat,
+		linear-gradient(90deg, var(--ap-line) 70%, transparent) left 6px top 2.5px / calc(100% - 6px) 1px no-repeat;
 }
 .sl-markdown-content :is(h2, h3) {
 	font-family: var(--ap-serif);
 	font-weight: 700;
 	line-height: 1.35;
-	letter-spacing: 0.02em;
+	letter-spacing: 0.06em;
 }
 .sl-markdown-content h2::before {
 	content: '\2726';
@@ -506,7 +548,7 @@ site-search button[data-open-modal] {
 	text-decoration-color: var(--ap-star);
 }
 
-/* Tables: a night-blue header row, hairlines between rows, soft corners on the frame.
+/* Tables: a header row in the panel colour, hairlines between rows, a square frame with corner ticks.
    A wide table scrolls inside itself, so the page never scrolls sideways. */
 .sl-markdown-content table:not(:where(.not-content *)) {
 	display: block;
@@ -516,7 +558,8 @@ site-search button[data-open-modal] {
 	border-collapse: separate;
 	border-spacing: 0;
 	border: 1px solid var(--ap-line);
-	border-radius: 0.6rem;
+	border-image: var(--ap-frame) 9 / 9px / 0 stretch;
+	border-radius: 0;
 	font-size: var(--sl-text-sm);
 	line-height: 1.6;
 }
@@ -570,7 +613,7 @@ site-search button[data-open-modal] {
 	margin-inline: auto;
 }
 /* The key visual on the home page: the official illustration as it is, the full width of the
-   column, with the soft corners of the site's panels. */
+   column, with soft corners. */
 .sl-markdown-content img[src*='/art/key-visual.'] {
 	width: 100%;
 	height: auto;
@@ -615,13 +658,15 @@ site-search button[data-open-modal] {
 	margin-top: 1.5rem;
 	padding-top: 0;
 	border-top: 0;
+	background: none;
 }
 
-/* Page notes after the body: a panel with soft corners. */
+/* Page notes after the body: a panel in the same frame as the tables. */
 .sl-markdown-content .facts {
 	clear: both;
 	border: 1px solid var(--ap-line);
-	border-radius: 0.75rem;
+	border-image: var(--ap-frame) 9 / 9px / 0 stretch;
+	border-radius: 0;
 	background: var(--ap-panel);
 }
 .sl-markdown-content .facts dt {
@@ -643,6 +688,7 @@ site-search button[data-open-modal] {
 	font-family: var(--ap-serif);
 	font-size: 0.95rem;
 	font-weight: 700;
+	letter-spacing: 0.06em;
 	color: var(--sl-color-gray-2);
 }
 .sidebar-content a {
@@ -676,7 +722,7 @@ starlight-toc a[aria-current='true'] {
    light sweeps once across a panel; the pointer gets an answer in 0.2 to 0.33 s. Here the
    title rises in, a glint runs once along the foot of the header, the star of each section
    heading twinkles once as the section first comes into view, tables and the page notes
-   rise in, and the page changes with a short cross-fade while the header and sidebar stay
+   come in with a blur and a scale-up from 0.96 (the game's cards), and the page changes with a short cross-fade while the header and sidebar stay
    still; those play once. The starfield keeps moving: the far layer drifts up one tile in
    240 s, the near one in 300 s, and the near stars brighten and dim over 7 s. Images do
    not move. All of it sits inside
@@ -704,6 +750,10 @@ starlight-toc a[aria-current='true'] {
 @keyframes ap-sky-twinkle {
 	from { opacity: calc(var(--ap-sky-opacity) * 0.35); }
 	to { opacity: var(--ap-sky-opacity); }
+}
+@keyframes ap-panel-in {
+	from { opacity: 0; transform: scale(0.96); filter: blur(6px); }
+	to { opacity: 1; transform: none; filter: none; }
 }
 @keyframes ap-star-in {
 	0% { opacity: 0; transform: scale(0.2) rotate(-90deg); }
@@ -786,8 +836,12 @@ starlight-toc a[aria-current='true'] {
 		}
 	}
 	/* A section rises in and the star before its heading twinkles once. */
-	.sl-markdown-content > :is(.sl-heading-wrapper.level-h2, table, .facts).ap-in {
+	.sl-markdown-content > .sl-heading-wrapper.level-h2.ap-in {
 		animation: ap-rise 0.8s var(--ap-ease) var(--ap-delay, 0s) both;
+	}
+	/* Tables and the page notes: a blur and a slight scale-up, as the game's cards come in. */
+	.sl-markdown-content > :is(table, .facts).ap-in {
+		animation: ap-panel-in 0.45s cubic-bezier(0.2, 0.7, 0.2, 1) var(--ap-delay, 0s) both;
 	}
 	.sl-markdown-content .sl-heading-wrapper.level-h2 h2::before {
 		display: inline-block;
@@ -816,7 +870,8 @@ starlight-toc a[aria-current='true'] {
 	box-shadow: inset 3px 0 0 color-mix(in srgb, var(--ap-star) 60%, transparent);
 }
 .sl-markdown-content tbody tr:hover:not(:where(.not-content *)) {
-	background: var(--sl-color-accent-low);
+	background: color-mix(in srgb, var(--ap-mint) 14%, transparent);
+	box-shadow: inset 2px 0 0 var(--ap-mint);
 }
 
 /* Footnotes (a fact from one secondary source): the brackets around the mark and the glyph of

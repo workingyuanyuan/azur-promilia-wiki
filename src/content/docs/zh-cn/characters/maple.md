@@ -3,7 +3,7 @@ title: "枫糖"
 description: "枫糖是四星角色，光、木双属性，职业为增幅，使用法杖，以「喵喵连击」强化星鸣技与全队增益。"
 appliesTo: "公测 1.0 的游戏资料：国服 PC 客户端 1.0.0.30（资源 3217420），技能文字为台服客户端（资源 3221745）的原文，由星原档案室解出，2026-12-08 读取；战斗定位、日文配音与加入版本为 BWIKI 整理的资料；类型依官方机率公告的卡池名单"
 caveat: "星鸣技的第二段攻击与全队伤害提高 5%，只有在「喵喵连击」期间施放星鸣技才会出现，且要在 10 秒内接上。"
-lastVerified: 2026-12-08
+lastVerified: 2026-12-09
 aliases:
   - "楓糖"
   - "Maple"
@@ -17,8 +17,8 @@ art:
 sources:
   - title: "星原档案室：枫糖（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）"
     url: https://promilia.wiki/zh-Hant/hero/199008
-  - title: "BWIKI：枫糖（修订 24283，2026-11-21）"
-    url: https://wiki.biligame.com/ap/index.php?title=%E6%9E%AB%E7%B3%96&oldid=24283
+  - title: "BWIKI：枫糖（修订 24985，2026-11-29）"
+    url: https://wiki.biligame.com/ap/index.php?title=%E6%9E%AB%E7%B3%96&oldid=24985
   - title: "《蓝色星原：旅谣》「恒常观测」玩法机率公告（港澳台官方网站，2026-11-26）：常驻角色"
     url: https://azurpromilia.jimi-global.com/home/news/detail/898706509226184704
   - title: "アズールプロミリア有志Wiki：メイプル（日服名称，2026-11-25 读取）"

@@ -3,7 +3,7 @@ title: "星臨者"
 description: "星臨者是四星無屬性角色，職業為增幅，使用單手武器，以重複取得印記與全隊增益支援隊友。"
 appliesTo: "公測 1.0 的遊戲資料：國服 PC 客戶端 1.0.0.30（資源 3217420），技能文字為台服客戶端（資源 3221745）的原文，由星原檔案室解出，2026-12-08 讀取；戰鬥定位、日文配音與加入版本為 BWIKI 整理的資料"
 caveat: "星臨者重新給的是全隊上一次得到的那種印記；那種屬性的印記已滿時，改給隨機另一種屬性。"
-lastVerified: 2026-12-08
+lastVerified: 2026-12-09
 aliases:
   - "星临者"
   - "Starborn"
@@ -16,8 +16,8 @@ art:
 sources:
   - title: "星原檔案室：星臨者（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）"
     url: https://promilia.wiki/zh-Hant/hero/199001
-  - title: "BWIKI：星临者（修訂 24281，2026-11-21）"
-    url: https://wiki.biligame.com/ap/index.php?title=%E6%98%9F%E4%B8%B4%E8%80%85&oldid=24281
+  - title: "BWIKI：星临者（修訂 24983，2026-11-29）"
+    url: https://wiki.biligame.com/ap/index.php?title=%E6%98%9F%E4%B8%B4%E8%80%85&oldid=24983
   - title: "アズールプロミリア有志Wiki：星臨者（日服名稱，2026-11-25 讀取）"
     url: https://azurpromilia.wikiru.jp/?%E6%98%9F%E8%87%A8%E8%80%85
 ---
