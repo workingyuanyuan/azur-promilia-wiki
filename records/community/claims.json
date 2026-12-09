@@ -3700,6 +3700,455 @@
    "topic": "奇波",
    "text": "帶森彩靈蝶，因為公測大幅削弱了獅鷲、加強了蝴蝶",
    "reply": 321954866241
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "faridah",
+   "value": "拉完了",
+   "at": 29
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "nono",
+   "value": "拉完了",
+   "at": 40
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "symphoria-tarandelion",
+   "value": "拉完了",
+   "at": 45
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "pengpeng",
+   "value": "拉完了",
+   "at": 56
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "lily",
+   "value": "NPC",
+   "at": 106
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "abyy",
+   "value": "NPC",
+   "at": 118
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "luruka",
+   "value": "NPC",
+   "at": 136
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "cathbelle",
+   "value": "NPC",
+   "at": 153
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "maple",
+   "value": "NPC",
+   "at": 167
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "metsa",
+   "value": "NPC",
+   "at": 185
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "pei-pei",
+   "value": "NPC",
+   "at": 207
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "anais",
+   "value": "人上人",
+   "at": 229
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "shalle",
+   "value": "人上人",
+   "at": 245
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "lan-xiangzi",
+   "value": "人上人",
+   "at": 261
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "terara",
+   "value": "人上人",
+   "at": 279
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "ruby",
+   "value": "人上人",
+   "at": 292
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "han-youyou",
+   "value": "頂級",
+   "at": 319
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "mitty",
+   "value": "頂級",
+   "at": 334
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "morwyn-halkon",
+   "value": "頂級",
+   "at": 352
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "tushan-xiaoyu",
+   "value": "夯",
+   "at": 374
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "starborn",
+   "value": "夯",
+   "at": 389
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "kataru",
+   "value": "夯",
+   "at": 411
+  },
+  {
+   "source": "daixiahu-2026-12-04-lingzi",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "靈子",
+   "text": "沒有 5 星靈子時用大月卡的碧水激浪代替，因為它是爆發型直傷角色的萬用卡，沒有其他條件；效果不及 5 星靈子",
+   "at": 42
+  },
+  {
+   "source": "daixiahu-2026-12-04-lingzi",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "靈子",
+   "text": "沒有 5 星靈子時用大月卡的林間舞會代替，因為補師都能用它",
+   "at": 105
+  },
+  {
+   "source": "daixiahu-2026-12-04-lingzi",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "靈子",
+   "text": "沒有 5 星靈子時用大月卡的林間舞會代替，因為補師都能用它",
+   "at": 105
+  },
+  {
+   "source": "daixiahu-2026-12-04-lingzi",
+   "kind": "play",
+   "subject": "lily",
+   "topic": "靈子",
+   "text": "不要把大月卡的夜棲鴞語給莉莉用，雖然卡上畫的是她，要給星臨者用",
+   "at": 174
+  },
+  {
+   "source": "daixiahu-2026-12-04-lingzi",
+   "kind": "play",
+   "subject": "starborn",
+   "topic": "靈子",
+   "text": "帶大月卡的夜棲鴞語，因為星臨者一套連招能疊 3 層直覺，到有星決技的輪次就能疊滿 5 層，適合塗山小玉、末音這類超限隊",
+   "at": 178
+  },
+  {
+   "source": "daixiahu-2026-12-04-lingzi",
+   "kind": "play",
+   "subject": "maple",
+   "topic": "靈子",
+   "text": "楓糖也帶大月卡的夜棲鴞語，因為她的技能、星決技和奇波都會加印記",
+   "at": 210
+  },
+  {
+   "source": "daixiahu-2026-12-04-lingzi",
+   "kind": "play",
+   "subject": "mitty",
+   "topic": "靈子",
+   "text": "米蒂也帶大月卡的夜棲鴞語，因為她的奇波、星決技和技能都會加印記",
+   "at": 221
+  },
+  {
+   "source": "daixiahu-2026-12-04-lingzi",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "靈子",
+   "text": "不要帶大月卡的猛攻對決，因為紅寶石要堆暴擊率與暴擊傷害，一輪只消耗 2 到 3 枚印記，超限強度對她沒用",
+   "at": 240
+  },
+  {
+   "source": "daixiahu-2026-12-04-lingzi",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "靈子",
+   "text": "把大月卡的猛攻對決給末音用，因為它在有 3 枚以上印記時提高超限強度",
+   "at": 260
+  },
+  {
+   "source": "daixiahu-2026-12-04-lingzi",
+   "kind": "play",
+   "subject": "starborn",
+   "topic": "靈子",
+   "text": "不缺替代靈子時，大月卡首選夜棲鴞語，因為疊滿後加的超限會心率很少有別的取得方式",
+   "at": 268
+  },
+  {
+   "source": "daixiahu-2026-12-07-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "靈子",
+   "text": "沒有專武月下秘儀時，不要用大月卡的碧水激浪代替，因為它只對爆發職業生效，紅寶石是猛攻職業，帶上只吃得到暴擊傷害；這收回了他先前的建議",
+   "at": 16
+  },
+  {
+   "source": "daixiahu-2026-12-07-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "靈子",
+   "text": "也不要用免費送的修行中代替月下秘儀，因為它同樣只對爆發職業生效",
+   "at": 95
+  },
+  {
+   "source": "daixiahu-2026-12-07-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "靈子",
+   "text": "一定要用專武月下秘儀，因為換其他靈子差距非常大，打不出影片中的效果",
+   "at": 136
+  },
+  {
+   "source": "daixiahu-2026-12-07-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "抽取",
+   "text": "沒有月下秘儀就不要練紅寶石，先攢抽數拿到月下秘儀再練",
+   "at": 181
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "topic": "加工設施",
+   "text": "除鍛造鋪外，加工設施都不派奇波，省下飽食度，多出的金麥拿去做金麥腿扒千層賣家園幣",
+   "reply": 321965007521
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "topic": "加工設施",
+   "text": "不必派加工奇波，因為製造能力有餘：不派奇波也做得完每天的原料，而每加工一件都消耗飽食度，派得越多虧得越多",
+   "at": 157
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "topic": "加工設施",
+   "text": "製造金色商品、磨坊做 4、5 星材料、熔爐煉空鐵礦時可以派奇波增產（置頂留言寫作熔爐熔煉鏡鐵礦）",
+   "at": 32
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "topic": "採集設施",
+   "text": "生產設施全都要派奇波，而且要用精確派駐，否則奇波可能亂跑，生產效率大打折扣",
+   "reply": 321965007521
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "topic": "採集設施",
+   "text": "生產奇波除了評分也要看天賦：選「XX先鋒」或「XX直覺」類，同品質同評分時先鋒優先",
+   "reply": 321965007521
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "facility": "kuangchang",
+   "text": "礦場派雷冠犛或藍晶刺，圖上的派駐數量是 5",
+   "reply": 321965007521
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "facility": "kuangchang",
+   "text": "礦場中空鐵礦場與鏡鐵礦場最重要，派評分與天賦都最好的奇波",
+   "at": 57
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "facility": "linguoyuan",
+   "text": "林果園派 1 隻雷冠犛或磐甲獸",
+   "reply": 321965007521
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "facility": "toushidian",
+   "text": "投食點派 1 隻落星貓",
+   "reply": 321965007521
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "facility": "nongchang",
+   "text": "耕作派 2 隻粒粒大王、絨絨雲或森浮浮，播種的奇波優先選 3 級種植先鋒；澆水派 1 隻水岩衛",
+   "reply": 321965007521
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "facility": "nongchang",
+   "text": "耕作小屋的種子按金麥 > 新月薯、派派 > 紅茄、狼椒 > 玉米、包菜的順序輪種，因為做金麥腿扒千層時總是金麥不夠",
+   "reply": 321965007521
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "facility": "yuansujitan",
+   "text": "元素祭壇派 1 隻水岩衛或利牙虎，天賦選元素能手",
+   "reply": 321965007521
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "facility": "yuansujitan",
+   "text": "配置時注意元素先鋒、提煉天性是製造天賦，對生產設施無效",
+   "at": 78
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "facility": "duanzaopu",
+   "text": "鍛造鋪派 1 隻笑面蝠",
+   "reply": 321965007521
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "facility": "duanzaopu",
+   "text": "鍛造鋪派評分 50 以上的奇波，因為作者測試認為鍛造鋪有隱藏機制，這樣才有機會做出傳奇裝備",
+   "at": 38
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "facility": "fuhuazhuang",
+   "text": "孵化樁依自己的奇波蛋數量派駐，也可以不放",
+   "reply": 321965007521
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "facility": "muchang",
+   "text": "牧場派 1 隻落星貓；牧場的 9 種奇波（菇嚕嚕、汐靈偶、菜雞、炎晶甲、葉冠駝、加杜、蔓音花、星鰩、秋日守望者）各放一樣多，優先選最高階段的個體，產出效率略高",
+   "reply": 321965007521
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "facility": "muchang",
+   "text": "牧場剩下不足 9 格的空位都放加杜，牠產的獸靈之角可做靈角擺飾、醇厚的奶可做珍珠薯泥；葉冠駝與炎晶甲不建議換掉，前者也產醇厚的奶，後者產焰光石原石",
+   "reply": 321965007521
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "facility": "pengrenguo",
+   "text": "部分 1 星金麥做小份波波餅當奇波食物；狼椒做跑得快或夏露露風味烤串補飽食度；其餘作物做金麥腿扒千層或暖洋洋燉菜；醇厚的奶做珍珠薯泥；牧場其他素材有什麼就做什麼金色、紫色商品",
+   "reply": 321965007521
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "facility": "pengrenguo",
+   "text": "做料理的材料星級不要差太多，把高星材料放在一起用，因為依作者的說法，料理的星級是材料星級之和除以材料種類數，有小數時有機率升星",
+   "reply": 321965007521
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "topic": "奇波派駐",
+   "text": "不要在家園掛機或在家園下線，否則牧場和耕地的奇波可能罷工減產；盡量用家園中樞",
+   "at": 105
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "topic": "貨品出售",
+   "text": "產品每天收菜後就開始做，等價格上漲再賣",
+   "reply": 321965007521
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "topic": "閃亮奇珍",
+   "text": "閃亮奇珍每週最先換幻彩的星結卡，其次是原初水滴（體力藥），再來是定向製造裝備的織造圖譜與潛能訓練補給，這兩樣用量大，月底前換完即可",
+   "at": 224
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "topic": "閃亮奇珍",
+   "text": "接著把裝備升級材料、角色與靈子經驗、奇波經驗果中性價比高的永久限購換完；最後換追憶的絲緒，它是不靠抽卡取得靈子的重要途徑；奇波蛋、高級星結卡、好感度禮物依需要換",
+   "at": 245
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "topic": "閃亮奇珍",
+   "text": "商店的 10 種圖騰買來擺在家園即可，不要升級：升到 10 級只多 2% 增傷，卻要上百萬家園幣",
+   "at": 266
+  },
+  {
+   "source": "daixiahu-2026-12-07-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "靈子",
+   "text": "也不要用 4 星的惡作劇前奏代替月下秘儀，因為它加的火屬性傷害會被裝備與奇波已有的火傷稀釋，實際效果可能和佩佩的修行中差不多，與專武差距很大",
+   "reply": 322481956193
   }
  ]
 }

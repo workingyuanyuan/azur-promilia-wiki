@@ -258,6 +258,14 @@
    "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略，公測後已有同類攻略"
   },
   {
+   "id": "BV1YS1czoEJJ",
+   "published": "2026-11-24",
+   "decided": "2026-12-10 04:37",
+   "creator": "牢林丶",
+   "title": "核心玩法家园攻略+毕业工种奇波推荐",
+   "reason": "公測（2026-11-26）前發布，寫的是測試版本，早於社群攻略的公測 1.0"
+  },
+  {
    "id": "BV1qryfzsEFM",
    "published": "2026-11-24",
    "decided": "2026-12-02 11:11",
@@ -402,6 +410,15 @@
    "reason": "不是攻略：心得、評論或雜談"
   },
   {
+   "id": "BV13c17zvEoZ",
+   "published": "2026-11-26",
+   "decided": "2026-12-10 04:37",
+   "creator": "牢林丶",
+   "title": "公测开荒必抓神级跑图奇波：森彩灵蝶",
+   "reason": "奇波的抓取、選蛋與養成攻略：社群攻略沒有奇波的頁面，要先在 pipeline/build_community.py 加頁",
+   "held": true
+  },
+  {
    "id": "BV15AymzQEaa",
    "published": "2026-11-26",
    "decided": "2026-12-02 11:11",
@@ -418,12 +435,39 @@
    "reason": "玩家做的工具與注入：不是本站的主題"
   },
   {
+   "id": "BV1BGy2zdEaw",
+   "published": "2026-11-26",
+   "decided": "2026-12-10 04:37",
+   "creator": "阿酷Cool",
+   "title": "涂山小玉最强阵容与实战手法攻略",
+   "reason": "角色攻略：加入後 community/builds 或 teams 的 description 列出的創作者超過 70 字，要先改 pipeline/build_community.py（同 BV1TvkCz4EBB）",
+   "held": true
+  },
+  {
    "id": "BV1CKyUzBEpu",
    "published": "2026-11-26",
    "decided": "2026-12-02 11:11",
    "creator": "猫姐姐nya",
    "title": "蓝色星原一条龙全收集 新芽山谷",
    "reason": "不是玩法攻略：地圖收集、跟跑路線"
+  },
+  {
+   "id": "BV1EBymzZEEu",
+   "published": "2026-11-26",
+   "decided": "2026-12-10 04:37",
+   "creator": "大宅鱼儿",
+   "title": "公测必练T0配队推荐！四种配队一图流",
+   "reason": "角色攻略：加入後 community/builds 或 teams 的 description 列出的創作者超過 70 字，要先改 pipeline/build_community.py（同 BV1TvkCz4EBB）",
+   "held": true
+  },
+  {
+   "id": "BV1Gc17zvEDQ",
+   "published": "2026-11-26",
+   "decided": "2026-12-10 04:37",
+   "creator": "带侠虎",
+   "title": "公测新手开荒避坑+必注意优先事项攻略",
+   "reason": "新手開荒流程、資源規劃與問答：社群攻略沒有開荒流程的頁面，要先在 pipeline/build_community.py 加頁",
+   "held": true
   },
   {
    "id": "BV1LFymz9ENn",
@@ -440,6 +484,15 @@
    "creator": "苦雪的清心花凉糕Suki",
    "title": "公测1.0全资源+奇波图鉴一条龙全收集攻略",
    "reason": "不是玩法攻略：地圖收集、跟跑路線"
+  },
+  {
+   "id": "BV1V2ymzpEXZ",
+   "published": "2026-11-26",
+   "decided": "2026-12-10 04:37",
+   "creator": "老袜不是老袜",
+   "title": "自选10选1怎么选？",
+   "reason": "抽取與自選的規劃：社群攻略沒有抽取規劃的頁面，要先在 pipeline/build_community.py 加頁",
+   "held": true
   },
   {
    "id": "BV1W2yUz3E1G",
@@ -475,6 +528,15 @@
    "reason": "不是玩法攻略：任務全收集"
   },
   {
+   "id": "BV1dEy2zQEFZ",
+   "published": "2026-11-26",
+   "decided": "2026-12-10 04:37",
+   "creator": "棉花大哥哥",
+   "title": "涂山小玉攻略！操作简单 伤害爆炸",
+   "reason": "角色攻略：加入後 community/builds 或 teams 的 description 列出的創作者超過 70 字，要先改 pipeline/build_community.py（同 BV1TvkCz4EBB）",
+   "held": true
+  },
+  {
    "id": "BV1ij1EzVE9D",
    "published": "2026-11-26",
    "decided": "2026-12-02 11:11",
@@ -492,12 +554,30 @@
    "reason": "開服當天的家園簡介；同一作者 11-29 較完整的家園攻略（YouTube DEt7rLYrUHc）已是來源 laoer-2026-11-29-home"
   },
   {
+   "id": "BV1oi1JzEEsY",
+   "published": "2026-11-26",
+   "decided": "2026-12-10 04:37",
+   "creator": "黑礼服え",
+   "title": "涂山小玉全面评测",
+   "reason": "角色攻略：加入後 community/builds 或 teams 的 description 列出的創作者超過 70 字，要先改 pipeline/build_community.py（同 BV1TvkCz4EBB）",
+   "held": true
+  },
+  {
    "id": "BV1rr1jzEEDj",
    "published": "2026-11-26",
    "decided": "2026-12-02 11:11",
    "creator": "午觉已到",
    "title": "萌新入坑攻略！奇波全养成避坑指南",
    "reason": "奇波的抓取、選蛋與養成攻略：社群攻略沒有奇波的頁面，待決定是否收、收在哪一頁",
+   "held": true
+  },
+  {
+   "id": "BV1s717z9ErD",
+   "published": "2026-11-26",
+   "decided": "2026-12-10 04:37",
+   "creator": "梦轩dada",
+   "title": "自选别乱用！0氪怎么抽最划算？270抽卡池规划",
+   "reason": "抽取與自選的規劃：社群攻略沒有抽取規劃的頁面，要先在 pipeline/build_community.py 加頁",
    "held": true
   },
   {
@@ -611,6 +691,33 @@
    "held": true
   },
   {
+   "id": "BV1dm1Wz4E63",
+   "published": "2026-11-27",
+   "decided": "2026-12-10 04:37",
+   "creator": "鳥獸喜樂",
+   "title": "平民战神末音攻略",
+   "reason": "角色攻略：加入後 community/builds 或 teams 的 description 列出的創作者超過 70 字，要先改 pipeline/build_community.py（同 BV1TvkCz4EBB）",
+   "held": true
+  },
+  {
+   "id": "BV1gE1Wz7E6S",
+   "published": "2026-11-27",
+   "decided": "2026-12-10 04:37",
+   "creator": "爱打游戏的小珂",
+   "title": "蓝色星原开服50抽自选千万别踩坑",
+   "reason": "抽取與自選的規劃：社群攻略沒有抽取規劃的頁面，要先在 pipeline/build_community.py 加頁",
+   "held": true
+  },
+  {
+   "id": "BV1kN1nzbEyQ",
+   "published": "2026-11-27",
+   "decided": "2026-12-10 04:37",
+   "creator": "阿酷Cool",
+   "title": "公测伤害天花板！小玉/夏儿/红宝石/末音强势阵容推荐",
+   "reason": "角色攻略：加入後 community/builds 或 teams 的 description 列出的創作者超過 70 字，要先改 pipeline/build_community.py（同 BV1TvkCz4EBB）",
+   "held": true
+  },
+  {
    "id": "BV1mM14zDEx9",
    "published": "2026-11-27",
    "decided": "2026-12-02 11:11",
@@ -636,6 +743,24 @@
    "reason": "不是玩法攻略：地圖收集、跟跑路線"
   },
   {
+   "id": "BV1vf1EzyEAE",
+   "published": "2026-11-27",
+   "decided": "2026-12-10 04:37",
+   "creator": "小琨爱小蛊",
+   "title": "涂山小玉0~6命保姆级评测",
+   "reason": "角色攻略：加入後 community/builds 或 teams 的 description 列出的創作者超過 70 字，要先改 pipeline/build_community.py（同 BV1TvkCz4EBB）",
+   "held": true
+  },
+  {
+   "id": "BV1w61tzUE6g",
+   "published": "2026-11-27",
+   "decided": "2026-12-10 04:37",
+   "creator": "老顾不烦",
+   "title": "开荒谁最强？老顾觉得是夏儿",
+   "reason": "角色攻略：加入後 community/builds 或 teams 的 description 列出的創作者超過 70 字，要先改 pipeline/build_community.py（同 BV1TvkCz4EBB）",
+   "held": true
+  },
+  {
    "id": "BV1wh1HzhEk9",
    "published": "2026-11-27",
    "decided": "2026-12-02 11:11",
@@ -651,6 +776,15 @@
    "creator": "卡比恶灵",
    "title": "从夯到拉锐评蓝原全角色的星能力",
    "reason": "角色星能力（探索能力）的排名：社群攻略沒有探索的頁面，待決定是否收",
+   "held": true
+  },
+  {
+   "id": "BV1zx14zuEeM",
+   "published": "2026-11-27",
+   "decided": "2026-12-10 04:37",
+   "creator": "忍也酱",
+   "title": "公测版本全主流阵容配队 配装 奇波选择攻略",
+   "reason": "角色攻略：加入後 community/builds 或 teams 的 description 列出的創作者超過 70 字，要先改 pipeline/build_community.py（同 BV1TvkCz4EBB）",
    "held": true
   },
   {
@@ -677,6 +811,24 @@
    "creator": "未来可惜r",
    "title": "[蓝色星原]深渊低配二队推荐，阿比直伤体系，无需五星专武，无需练常驻主c！",
    "reason": "已讀並核對（紀錄在 records/community/pending.json）；加入後 community/builds 與 teams 的 description 超過 70 字，要先改 pipeline/build_community.py",
+   "held": true
+  },
+  {
+   "id": "BV1NQ1szyEjH",
+   "published": "2026-11-28",
+   "decided": "2026-12-10 04:37",
+   "creator": "树池来了",
+   "title": "新手50抽自选怎么选收益最高？",
+   "reason": "抽取與自選的規劃：社群攻略沒有抽取規劃的頁面，要先在 pipeline/build_community.py 加頁",
+   "held": true
+  },
+  {
+   "id": "BV1YB14zcEh9",
+   "published": "2026-11-28",
+   "decided": "2026-12-10 04:37",
+   "creator": "Unifate丶Y",
+   "title": "红宝石强度及配队输出手法攻略",
+   "reason": "角色攻略：加入後 community/builds 或 teams 的 description 列出的創作者超過 70 字，要先改 pipeline/build_community.py（同 BV1TvkCz4EBB）",
    "held": true
   },
   {
@@ -729,6 +881,15 @@
    "creator": "忍也酱",
    "title": "公测首周必看",
    "reason": "公測首週的資源與商店建議（有時限的內容）"
+  },
+  {
+   "id": "BV1x91Kz8EU8",
+   "published": "2026-11-28",
+   "decided": "2026-12-10 04:37",
+   "creator": "春风满马",
+   "title": "涂山小玉技能解析&养成作业一图流",
+   "reason": "角色攻略：加入後 community/builds 或 teams 的 description 列出的創作者超過 70 字，要先改 pipeline/build_community.py（同 BV1TvkCz4EBB）",
+   "held": true
   },
   {
    "id": "BV1zX1uzoEpU",
@@ -799,6 +960,15 @@
    "reason": "商店限購道具的購買建議，以期限為主（有時限的內容）"
   },
   {
+   "id": "BV1a31GzpEBd",
+   "published": "2026-11-29",
+   "decided": "2026-12-10 04:37",
+   "creator": "老顾不烦",
+   "title": "抽到末音要不要练？",
+   "reason": "角色攻略：加入後 community/builds 或 teams 的 description 列出的創作者超過 70 字，要先改 pipeline/build_community.py（同 BV1TvkCz4EBB）",
+   "held": true
+  },
+  {
    "id": "BV1nb1MzsEoc",
    "published": "2026-11-29",
    "decided": "2026-12-02 11:11",
@@ -859,6 +1029,15 @@
    "reason": "不是玩法攻略：電腦效能設定"
   },
   {
+   "id": "BV1aM19ziEMk",
+   "published": "2026-11-30",
+   "decided": "2026-12-10 04:37",
+   "creator": "未来可惜r",
+   "title": "从零教你毕业涂山小玉的3s星闪森彩灵蝶",
+   "reason": "奇波的抓取、選蛋與養成攻略：社群攻略沒有奇波的頁面，要先在 pipeline/build_community.py 加頁",
+   "held": true
+  },
+  {
    "id": "BV1ch19zDEWe",
    "published": "2026-11-30",
    "decided": "2026-12-02 11:11",
@@ -868,12 +1047,38 @@
    "held": true
   },
   {
+   "id": "BV1eK1dz1EoH",
+   "published": "2026-11-30",
+   "decided": "2026-12-10 04:37",
+   "creator": "风火连魂",
+   "title": "PVP轮椅攻略-双龙伊欧",
+   "reason": "奇波 PVP 的隊伍攻略：社群攻略沒有 PVP 的頁面，要先在 pipeline/build_community.py 加頁",
+   "held": true
+  },
+  {
+   "id": "BV1kP1XzJEiX",
+   "published": "2026-11-30",
+   "decided": "2026-12-10 04:37",
+   "creator": "牢林丶",
+   "title": "涂山小玉+莉莉+枫糖，奇波/灵子/装备/队伍循环轴攻略",
+   "reason": "置頂留言說是 BV1oY1Qz6Emz 的省流版，那部影片已是來源"
+  },
+  {
    "id": "BV1qM1UzcE25",
    "published": "2026-11-30",
    "decided": "2026-12-02 11:11",
    "creator": "漆黑ら",
    "title": "50级装备掉落",
    "reason": "裝備掉落是遊戲資料，不是玩家的玩法建議；是 systems/gear 的線索"
+  },
+  {
+   "id": "BV1rR11zwEXR",
+   "published": "2026-11-30",
+   "decided": "2026-12-10 04:37",
+   "creator": "白星去尘",
+   "title": "0+1小玉和红宝石满星深渊，手法解析+具体配装",
+   "reason": "角色攻略：加入後 community/builds 或 teams 的 description 列出的創作者超過 70 字，要先改 pipeline/build_community.py（同 BV1TvkCz4EBB）",
+   "held": true
   },
   {
    "id": "BV1541ezQE73",
@@ -919,6 +1124,15 @@
    "held": true
   },
   {
+   "id": "BV1Qj1vz7EVr",
+   "published": "2026-12-01",
+   "decided": "2026-12-10 04:37",
+   "creator": "赫箩的苹果",
+   "title": "涂山小玉测评攻略",
+   "reason": "角色攻略：加入後 community/builds 或 teams 的 description 列出的創作者超過 70 字，要先改 pipeline/build_community.py（同 BV1TvkCz4EBB）",
+   "held": true
+  },
+  {
    "id": "BV1V81ezSEYi",
    "published": "2026-12-01",
    "decided": "2026-12-09 05:10",
@@ -937,12 +1151,30 @@
    "held": true
   },
   {
+   "id": "BV1o619zCEc1",
+   "published": "2026-12-01",
+   "decided": "2026-12-10 04:37",
+   "creator": "佳佳与提伯斯",
+   "title": "蓝色星原红宝石配队教学攻略",
+   "reason": "角色攻略：加入後 community/builds 或 teams 的 description 列出的創作者超過 70 字，要先改 pipeline/build_community.py（同 BV1TvkCz4EBB）",
+   "held": true
+  },
+  {
    "id": "BV1zn1ezdEVn",
    "published": "2026-12-01",
    "decided": "2026-12-09 05:10",
    "creator": "慢慢等-_-_",
    "title": "【蓝色星原】异色、星彩、闪光有什么区别？奇波特殊形态概率、保底与刷新机制全解",
    "reason": "異色、星彩、閃光的區別、機率與保底：遊戲機制是 systems/kibo 與奇波頁「星彩（異色）」一列的線索，不是社群攻略的內容"
+  },
+  {
+   "id": "BV19y1kzGEBF",
+   "published": "2026-12-02",
+   "decided": "2026-12-10 04:37",
+   "creator": "未来可惜r",
+   "title": "宠物直伤队推荐",
+   "reason": "角色攻略：加入後 community/builds 或 teams 的 description 列出的創作者超過 70 字，要先改 pipeline/build_community.py（同 BV1TvkCz4EBB）；未來可惜r 的前一部也在 pending.json",
+   "held": true
   },
   {
    "id": "BV1AbkvzbENg",
@@ -961,12 +1193,39 @@
    "reason": "奇波蛋的種類、保底與潛能機制：遊戲機制是 systems/kibo 的線索，不是社群攻略的內容"
   },
   {
+   "id": "BV1qzkvzQEMF",
+   "published": "2026-12-02",
+   "decided": "2026-12-10 04:37",
+   "creator": "黑礼服え",
+   "title": "涂山小玉队友推荐 养成作业 手法循环&奇波补充",
+   "reason": "角色攻略：加入後 community/builds 或 teams 的 description 列出的創作者超過 70 字，要先改 pipeline/build_community.py（同 BV1TvkCz4EBB）",
+   "held": true
+  },
+  {
    "id": "BV1E9kezpEDZ",
    "published": "2026-12-03",
    "decided": "2026-12-09 05:10",
    "creator": "你的影月月",
    "title": "【蓝色星原一条龙全收集】弗利斯城邦/宝箱/奇波解密/探索挑战…",
    "reason": "不是玩法攻略：地圖收集、跟跑路線"
+  },
+  {
+   "id": "BV1KikCzdEjR",
+   "published": "2026-12-03",
+   "decided": "2026-12-10 04:37",
+   "creator": "Aion2龙猫",
+   "title": "被市面上装备系统的毒攻略毒害过深后我被迫自强",
+   "reason": "角色攻略：加入後 community/builds 或 teams 的 description 列出的創作者超過 70 字，要先改 pipeline/build_community.py（同 BV1TvkCz4EBB）",
+   "held": true
+  },
+  {
+   "id": "BV1QwkkzFEZe",
+   "published": "2026-12-03",
+   "decided": "2026-12-10 04:37",
+   "creator": "喵夏夏夏夏夏",
+   "title": "涂山小玉手法教学，配队思路，奇波选择及装备获取",
+   "reason": "角色攻略：加入後 community/builds 或 teams 的 description 列出的創作者超過 70 字，要先改 pipeline/build_community.py（同 BV1TvkCz4EBB）",
+   "held": true
   },
   {
    "id": "BV1TvkCz4EBB",
@@ -978,12 +1237,30 @@
    "held": true
   },
   {
+   "id": "BV1j1kqzxEmd",
+   "published": "2026-12-03",
+   "decided": "2026-12-10 04:37",
+   "creator": "花舞组Official",
+   "title": "公测输出角色配队配装一图流攻略",
+   "reason": "角色攻略：加入後 community/builds 或 teams 的 description 列出的創作者超過 70 字，要先改 pipeline/build_community.py（同 BV1TvkCz4EBB）",
+   "held": true
+  },
+  {
    "id": "BV1pBkrz2EYP",
    "published": "2026-12-03",
    "decided": "2026-12-09 05:09",
    "creator": "白星去尘",
    "title": "【蓝色星原】神人策划做的雷霆任务",
    "reason": "不是玩法攻略：任務的流程與評論"
+  },
+  {
+   "id": "BV121k4zyEnP",
+   "published": "2026-12-04",
+   "decided": "2026-12-10 04:37",
+   "creator": "云雾郁",
+   "title": "单boss红宝石女仆队",
+   "reason": "角色攻略：加入後 community/builds 或 teams 的 description 列出的創作者超過 70 字，要先改 pipeline/build_community.py（同 BV1TvkCz4EBB）",
+   "held": true
   },
   {
    "id": "BV1AKkszeEBg",
@@ -1027,12 +1304,83 @@
    "reason": "源千代上線前的資源規劃與對其他攻略的評論；社群攻略收作者實際玩過的攻略"
   },
   {
+   "id": "BV1DSkYzTELE",
+   "published": "2026-12-05",
+   "decided": "2026-12-10 04:37",
+   "creator": "未来可惜r",
+   "title": "从0教你毕业角斗蜥",
+   "reason": "奇波的抓取、選蛋與養成攻略：社群攻略沒有奇波的頁面，要先在 pipeline/build_community.py 加頁",
+   "held": true
+  },
+  {
    "id": "BV1Q7CwzDEHA",
    "published": "2026-12-05",
    "decided": "2026-12-09 05:09",
    "creator": "川咲櫻_Offical",
    "title": "【蓝色星原】源千代前瞻，带你解析具体机制与数值、配装与配队",
    "reason": "源千代上線前依前瞻資料做的分析、抽卡規劃與推測；社群攻略收作者實際玩過的攻略"
+  },
+  {
+   "id": "BV1VckhzwEYJ",
+   "published": "2026-12-05",
+   "decided": "2026-12-10 04:37",
+   "creator": "打游戏的老二",
+   "title": "【蓝色星原1.0】涂山小玉详细攻略",
+   "reason": "角色攻略：加入後 community/builds 或 teams 的 description 列出的創作者超過 70 字，要先改 pipeline/build_community.py（同 BV1TvkCz4EBB）",
+   "held": true
+  },
+  {
+   "id": "BV1sHkYzxEp5",
+   "published": "2026-12-05",
+   "decided": "2026-12-10 04:37",
+   "creator": "橡果栗攻略队",
+   "title": "末音保姆级轮椅攻略",
+   "reason": "角色攻略：加入後 community/builds 或 teams 的 description 列出的創作者超過 70 字，要先改 pipeline/build_community.py（同 BV1TvkCz4EBB）",
+   "held": true
+  },
+  {
+   "id": "BV1tNCAzUERS",
+   "published": "2026-12-05",
+   "decided": "2026-12-10 04:37",
+   "creator": "黑礼服え",
+   "title": "红宝石角色评测 配装/配队/奇波推荐",
+   "reason": "角色攻略：加入後 community/builds 或 teams 的 description 列出的創作者超過 70 字，要先改 pipeline/build_community.py（同 BV1TvkCz4EBB）",
+   "held": true
+  },
+  {
+   "id": "BV1z1CwzaEYP",
+   "published": "2026-12-05",
+   "decided": "2026-12-10 04:37",
+   "creator": "带侠虎",
+   "title": "BOSS杀手常驻最强C红宝石详细配队教学攻略",
+   "reason": "角色攻略：加入後 community/builds 或 teams 的 description 列出的創作者超過 70 字，要先改 pipeline/build_community.py（同 BV1TvkCz4EBB）；帶俠虎的配隊列也在 pending.json 等這項修改",
+   "held": true
+  },
+  {
+   "id": "yt:nyIZAPIOMOk",
+   "published": "2026-12-05",
+   "decided": "2026-12-10 04:37",
+   "creator": "打遊戲的老二",
+   "title": "【蓝色星原1.0】涂山小玉详细攻略（YouTube 上傳）",
+   "reason": "角色攻略：加入後 community/builds 或 teams 的 description 列出的創作者超過 70 字，要先改 pipeline/build_community.py（同 BV1TvkCz4EBB）；與 BV1VckhzwEYJ 同一部影片",
+   "held": true
+  },
+  {
+   "id": "BV11DCczuErZ",
+   "published": "2026-12-06",
+   "decided": "2026-12-10 04:37",
+   "creator": "慢慢等-_-_",
+   "title": "家园三大果树机制详解！种下锁天赋必重种？",
+   "reason": "家園果樹機制的講解：遊戲機制是事實頁的線索，不是社群攻略的內容"
+  },
+  {
+   "id": "BV16fCgzREcu",
+   "published": "2026-12-06",
+   "decided": "2026-12-10 04:37",
+   "creator": "带侠虎",
+   "title": "红宝石配队误区答疑：为什么最佳配队是法兰塔+米蒂",
+   "reason": "角色攻略：加入後 community/builds 或 teams 的 description 列出的創作者超過 70 字，要先改 pipeline/build_community.py（同 BV1TvkCz4EBB）；帶俠虎的配隊列也在 pending.json 等這項修改",
+   "held": true
   },
   {
    "id": "BV1BmCwzcEmh",
@@ -1051,6 +1399,15 @@
    "reason": "講裝備系統的規則（強化、熔煉、掉落）：遊戲機制是 systems/gear 的線索，不是社群攻略的內容"
   },
   {
+   "id": "BV1iJCMzCE2A",
+   "published": "2026-12-06",
+   "decided": "2026-12-10 04:37",
+   "creator": "暴风魚",
+   "title": "配队推荐丨常驻自选推荐",
+   "reason": "角色攻略：加入後 community/builds 或 teams 的 description 列出的創作者超過 70 字，要先改 pipeline/build_community.py（同 BV1TvkCz4EBB）",
+   "held": true
+  },
+  {
    "id": "yt:OKBB858IxME",
    "published": "2026-12-06",
    "decided": "2026-12-09 05:09",
@@ -1065,6 +1422,24 @@
    "creator": "黑礼服え",
    "title": "【蓝色星原】源·千代抽卡规划 前瞻分析，角色机制拆解，养成配队奇波推测",
    "reason": "源千代上線前依前瞻資料做的分析、抽卡規劃與推測；社群攻略收作者實際玩過的攻略"
+  },
+  {
+   "id": "BV142kSzVEHV",
+   "published": "2026-12-07",
+   "decided": "2026-12-10 04:37",
+   "creator": "未来可惜r",
+   "title": "宠物直伤队2.0",
+   "reason": "角色攻略：加入後 community/builds 或 teams 的 description 列出的創作者超過 70 字，要先改 pipeline/build_community.py（同 BV1TvkCz4EBB）；未來可惜r 的前一部也在 pending.json",
+   "held": true
+  },
+  {
+   "id": "BV1CVCGzPENu",
+   "published": "2026-12-07",
+   "decided": "2026-12-10 04:37",
+   "creator": "独角兽II型",
+   "title": "装备刷取最优解！避坑指南+五位主C毕业副本一图流",
+   "reason": "角色攻略：加入後 community/builds 或 teams 的 description 列出的創作者超過 70 字，要先改 pipeline/build_community.py（同 BV1TvkCz4EBB）",
+   "held": true
   },
   {
    "id": "BV1EVkRz3EiH",
@@ -1083,12 +1458,30 @@
    "reason": "奇波技能等級效果的實測：遊戲機制是事實頁的線索，不是社群攻略的內容"
   },
   {
+   "id": "BV1jhkQzwE1w",
+   "published": "2026-12-07",
+   "decided": "2026-12-10 04:37",
+   "creator": "打游戏的老二",
+   "title": "涂山小玉难点解析，手法修正",
+   "reason": "角色攻略：加入後 community/builds 或 teams 的 description 列出的創作者超過 70 字，要先改 pipeline/build_community.py（同 BV1TvkCz4EBB）",
+   "held": true
+  },
+  {
    "id": "BV1oukDz4EqS",
    "published": "2026-12-07",
    "decided": "2026-12-09 05:09",
    "creator": "冬兔冬兔",
    "title": "【蓝色星原】库库尔克解锁无限聚怪！突发奇想或许是上限最高的因子",
    "reason": "奇波因子效果的發現：遊戲機制是事實頁的線索，不是社群攻略的內容"
+  },
+  {
+   "id": "yt:qc-GN9GaUU8",
+   "published": "2026-12-07",
+   "decided": "2026-12-10 04:37",
+   "creator": "打遊戲的老二",
+   "title": "涂山小玉难点解析，手法修正（YouTube 上傳）",
+   "reason": "角色攻略：加入後 community/builds 或 teams 的 description 列出的創作者超過 70 字，要先改 pipeline/build_community.py（同 BV1TvkCz4EBB）；與 BV1jhkQzwE1w 同一部影片",
+   "held": true
   }
  ]
 }

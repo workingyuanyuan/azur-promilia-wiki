@@ -224,6 +224,64 @@
     "T2"
    ],
    "focus": "開荒到打滿深淵"
+  },
+  {
+   "id": "shuchi-2026-11-26",
+   "creator": "樹池來了",
+   "platform": "Bilibili",
+   "title": "【蓝色星原】公测开荒全角色从夯到拉排行榜！哪些角色推荐培养？哪些强度太低需要避坑？一个视频给你讲清楚",
+   "url": "https://www.bilibili.com/video/BV1BgyyzJEmC/",
+   "published": "2026-11-26",
+   "read": "2026-12-10",
+   "version": "公測 1.0",
+   "conditions": "開荒期的全角色排行，結合二測、三測的經驗與收集到的公測改動排定；作者說部分角色改動太大，還沒能實測；畫面部分取自恆序測試",
+   "scale": [
+    "夯",
+    "頂級",
+    "人上人",
+    "NPC",
+    "拉完了"
+   ],
+   "focus": "開荒期"
+  },
+  {
+   "id": "daixiahu-2026-12-04-lingzi",
+   "creator": "帶俠虎",
+   "platform": "Bilibili",
+   "title": "【蓝色星原】大月卡灵子攻略-每张可以给谁用，推荐选哪张",
+   "url": "https://www.bilibili.com/video/BV1w3kszcEy8/",
+   "published": "2026-12-04",
+   "read": "2026-12-10",
+   "version": "公測 1.0",
+   "conditions": "大月卡可選的 5 張 4 星靈子（碧水激浪、林間舞會、破壞大王、夜棲鴞語、猛攻對決）各適合誰；作者在 2026-12-07 的影片收回本片拿碧水激浪替代紅寶石專武的建議",
+   "scale": [],
+   "focus": "大月卡的靈子"
+  },
+  {
+   "id": "daixiahu-2026-12-07-ruby",
+   "creator": "帶俠虎",
+   "platform": "Bilibili",
+   "title": "【蓝色星原】对不起，红宝石灵子没有下位替代",
+   "url": "https://www.bilibili.com/video/BV1hBkSzUEyB/",
+   "published": "2026-12-07",
+   "read": "2026-12-10",
+   "version": "公測 1.0",
+   "conditions": "更正作者先前的紅寶石靈子建議：沒有專武月下秘儀時不用替代靈子",
+   "scale": [],
+   "focus": "紅寶石的靈子"
+  },
+  {
+   "id": "wanzi-2026-12-02-home",
+   "creator": "丸子",
+   "platform": "Bilibili",
+   "title": "最新蓝色星原家园焚决！一键搞定饱食度、家园币、奇波罢工等问题，全阶段均可抄！含商店兑换优先级推荐",
+   "url": "https://www.bilibili.com/video/BV1yq1zzJED4/",
+   "published": "2026-12-02",
+   "read": "2026-12-10",
+   "version": "公測 1.0",
+   "conditions": "以賺家園幣為目標的家園配置，作者說各階段都適用；原理是製造能力有餘，不派加工奇波也做得完每天的原料，省下的飽食度轉成家園幣；圖表與補充說明在置頂留言",
+   "scale": [],
+   "focus": "家園幣收益"
   }
  ]
 }
