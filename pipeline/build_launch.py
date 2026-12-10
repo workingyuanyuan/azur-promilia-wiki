@@ -434,6 +434,26 @@ def gear():
     and effects are the mainland text converted (status converted). Main stats are the stored
     values before the quality (品級) multiplier; `quality` gives the multipliers."""
     items, sets, quality = {}, {}, None
+    # Enhancement costs: summed over every level from 0 to the cap; names are the Taiwan client's
+    # through the item id (the catalog id is the cost's href), else the mainland name converted.
+    tw_items = load(TW / 'catalogs' / 'items.json')['items']
+    cn_items = {x['id']: x['title'] for x in load(CACHE / 'catalogs' / 'items.json')['items']}
+
+    def upgrade(d, n):
+        costs = {}
+        if [lv['level'] for lv in n['levels'] if lv.get('upgradeCost')] != list(range(n['maxLevel'])):
+            sys.exit(f"gear {d['id']}: enhancement costs not for every level below {n['maxLevel']}")
+        for lv in n['levels']:
+            for c in lv.get('upgradeCost', []):
+                iid = c['href'].removeprefix('/items/')
+                if cn_items.get(iid) != c['name']:
+                    sys.exit(f"gear {d['id']}: cost {c['name']} is item {iid} {cn_items.get(iid)}")
+                if iid not in costs:
+                    f = tw_items.get(iid, {}).get('title')
+                    name = f['value'] if f and f.get('status') == 'official' else s2tw.convert(c['name'])
+                    costs[iid] = {'name': name, 'name_cn': c['name'], 'quantity': 0}
+                costs[iid]['quantity'] += c['quantity']
+        return list(costs.values())
     for it in load(CACHE / 'catalogs' / 'equipment.json')['items']:
         d = load(CACHE / 'details' / 'equipment' / f"{it['id']}.json")
         a = {x['label']: x['value'] for x in d['attributes']}
@@ -463,7 +483,7 @@ def gear():
             'name': s2tw.convert(d['title']), 'name_cn': d['title'], 'slot': s2tw.convert(a['类型']),
             'rarity': a['稀有度'], 'set': s2tw.convert(s['name']) if s else '', 'max_level': n['maxLevel'],
             'max_star': n['maxStar'], 'copies': [u['copies'] for u in n['upgrades']],
-            'main': main, 'entries': entries,
+            'main': main, 'entries': entries, 'upgrade': upgrade(d, n),
             'obtain': [s2tw.convert(r['target']) for r in d['relations'] if r['relation'] == '获取方式'],
             'status': 'converted'}
     return {'items': items, 'sets': list(sets.values()),
