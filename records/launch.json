@@ -60828,6 +60828,875 @@
      }
     ]
    }
-  ]
+  ],
+  "totems": [
+   {
+    "id": "facility-140001",
+    "name": "熾烈圖騰",
+    "name_cn": "炽烈图腾",
+    "effect": "火屬性傷害增幅",
+    "effect_cn": "火属性伤害增幅",
+    "ratio": true,
+    "levels": [
+     {
+      "level": 1,
+      "value": 0.2,
+      "to_next": 10000
+     },
+     {
+      "level": 2,
+      "value": 0.4,
+      "to_next": 20000
+     },
+     {
+      "level": 3,
+      "value": 0.6,
+      "to_next": 160000
+     },
+     {
+      "level": 4,
+      "value": 0.8,
+      "to_next": 160000
+     },
+     {
+      "level": 5,
+      "value": 1,
+      "to_next": 180000
+     },
+     {
+      "level": 6,
+      "value": 1.2,
+      "to_next": 180000
+     },
+     {
+      "level": 7,
+      "value": 1.4,
+      "to_next": 200000
+     },
+     {
+      "level": 8,
+      "value": 1.6,
+      "to_next": 200000
+     },
+     {
+      "level": 9,
+      "value": 1.8,
+      "to_next": 1400000
+     },
+     {
+      "level": 10,
+      "value": 2,
+      "to_next": 1400000
+     },
+     {
+      "level": 11,
+      "value": 2.2,
+      "to_next": 1400000
+     },
+     {
+      "level": 12,
+      "value": 2.4,
+      "to_next": 1400000
+     },
+     {
+      "level": 13,
+      "value": 2.6,
+      "to_next": 1540000
+     },
+     {
+      "level": 14,
+      "value": 2.8,
+      "to_next": 1540000
+     },
+     {
+      "level": 15,
+      "value": 3,
+      "to_next": null
+     }
+    ]
+   },
+   {
+    "id": "facility-140002",
+    "name": "風語圖騰",
+    "name_cn": "风语图腾",
+    "effect": "風屬性傷害增幅",
+    "effect_cn": "风属性伤害增幅",
+    "ratio": true,
+    "levels": [
+     {
+      "level": 1,
+      "value": 0.2,
+      "to_next": 10000
+     },
+     {
+      "level": 2,
+      "value": 0.4,
+      "to_next": 20000
+     },
+     {
+      "level": 3,
+      "value": 0.6,
+      "to_next": 160000
+     },
+     {
+      "level": 4,
+      "value": 0.8,
+      "to_next": 160000
+     },
+     {
+      "level": 5,
+      "value": 1,
+      "to_next": 180000
+     },
+     {
+      "level": 6,
+      "value": 1.2,
+      "to_next": 180000
+     },
+     {
+      "level": 7,
+      "value": 1.4,
+      "to_next": 200000
+     },
+     {
+      "level": 8,
+      "value": 1.6,
+      "to_next": 200000
+     },
+     {
+      "level": 9,
+      "value": 1.8,
+      "to_next": 1400000
+     },
+     {
+      "level": 10,
+      "value": 2,
+      "to_next": 1400000
+     },
+     {
+      "level": 11,
+      "value": 2.2,
+      "to_next": 1400000
+     },
+     {
+      "level": 12,
+      "value": 2.4,
+      "to_next": 1400000
+     },
+     {
+      "level": 13,
+      "value": 2.6,
+      "to_next": 1540000
+     },
+     {
+      "level": 14,
+      "value": 2.8,
+      "to_next": 1540000
+     },
+     {
+      "level": 15,
+      "value": 3,
+      "to_next": null
+     }
+    ]
+   },
+   {
+    "id": "facility-140003",
+    "name": "磐巖圖騰",
+    "name_cn": "磐岩图腾",
+    "effect": "地屬性傷害增幅",
+    "effect_cn": "地属性伤害增幅",
+    "ratio": true,
+    "levels": [
+     {
+      "level": 1,
+      "value": 0.2,
+      "to_next": 10000
+     },
+     {
+      "level": 2,
+      "value": 0.4,
+      "to_next": 20000
+     },
+     {
+      "level": 3,
+      "value": 0.6,
+      "to_next": 160000
+     },
+     {
+      "level": 4,
+      "value": 0.8,
+      "to_next": 160000
+     },
+     {
+      "level": 5,
+      "value": 1,
+      "to_next": 180000
+     },
+     {
+      "level": 6,
+      "value": 1.2,
+      "to_next": 180000
+     },
+     {
+      "level": 7,
+      "value": 1.4,
+      "to_next": 200000
+     },
+     {
+      "level": 8,
+      "value": 1.6,
+      "to_next": 200000
+     },
+     {
+      "level": 9,
+      "value": 1.8,
+      "to_next": 1400000
+     },
+     {
+      "level": 10,
+      "value": 2,
+      "to_next": 1400000
+     },
+     {
+      "level": 11,
+      "value": 2.2,
+      "to_next": 1400000
+     },
+     {
+      "level": 12,
+      "value": 2.4,
+      "to_next": 1400000
+     },
+     {
+      "level": 13,
+      "value": 2.6,
+      "to_next": 1540000
+     },
+     {
+      "level": 14,
+      "value": 2.8,
+      "to_next": 1540000
+     },
+     {
+      "level": 15,
+      "value": 3,
+      "to_next": null
+     }
+    ]
+   },
+   {
+    "id": "facility-140004",
+    "name": "翠生圖騰",
+    "name_cn": "翠生图腾",
+    "effect": "木屬性傷害增幅",
+    "effect_cn": "木属性伤害增幅",
+    "ratio": true,
+    "levels": [
+     {
+      "level": 1,
+      "value": 0.2,
+      "to_next": 10000
+     },
+     {
+      "level": 2,
+      "value": 0.4,
+      "to_next": 20000
+     },
+     {
+      "level": 3,
+      "value": 0.6,
+      "to_next": 160000
+     },
+     {
+      "level": 4,
+      "value": 0.8,
+      "to_next": 160000
+     },
+     {
+      "level": 5,
+      "value": 1,
+      "to_next": 180000
+     },
+     {
+      "level": 6,
+      "value": 1.2,
+      "to_next": 180000
+     },
+     {
+      "level": 7,
+      "value": 1.4,
+      "to_next": 200000
+     },
+     {
+      "level": 8,
+      "value": 1.6,
+      "to_next": 200000
+     },
+     {
+      "level": 9,
+      "value": 1.8,
+      "to_next": 1400000
+     },
+     {
+      "level": 10,
+      "value": 2,
+      "to_next": 1400000
+     },
+     {
+      "level": 11,
+      "value": 2.2,
+      "to_next": 1400000
+     },
+     {
+      "level": 12,
+      "value": 2.4,
+      "to_next": 1400000
+     },
+     {
+      "level": 13,
+      "value": 2.6,
+      "to_next": 1540000
+     },
+     {
+      "level": 14,
+      "value": 2.8,
+      "to_next": 1540000
+     },
+     {
+      "level": 15,
+      "value": 3,
+      "to_next": null
+     }
+    ]
+   },
+   {
+    "id": "facility-140005",
+    "name": "霜凍圖騰",
+    "name_cn": "霜冻图腾",
+    "effect": "冰屬性傷害增幅",
+    "effect_cn": "冰属性伤害增幅",
+    "ratio": true,
+    "levels": [
+     {
+      "level": 1,
+      "value": 0.2,
+      "to_next": 10000
+     },
+     {
+      "level": 2,
+      "value": 0.4,
+      "to_next": 20000
+     },
+     {
+      "level": 3,
+      "value": 0.6,
+      "to_next": 160000
+     },
+     {
+      "level": 4,
+      "value": 0.8,
+      "to_next": 160000
+     },
+     {
+      "level": 5,
+      "value": 1,
+      "to_next": 180000
+     },
+     {
+      "level": 6,
+      "value": 1.2,
+      "to_next": 180000
+     },
+     {
+      "level": 7,
+      "value": 1.4,
+      "to_next": 200000
+     },
+     {
+      "level": 8,
+      "value": 1.6,
+      "to_next": 200000
+     },
+     {
+      "level": 9,
+      "value": 1.8,
+      "to_next": 1400000
+     },
+     {
+      "level": 10,
+      "value": 2,
+      "to_next": 1400000
+     },
+     {
+      "level": 11,
+      "value": 2.2,
+      "to_next": 1400000
+     },
+     {
+      "level": 12,
+      "value": 2.4,
+      "to_next": 1400000
+     },
+     {
+      "level": 13,
+      "value": 2.6,
+      "to_next": 1540000
+     },
+     {
+      "level": 14,
+      "value": 2.8,
+      "to_next": 1540000
+     },
+     {
+      "level": 15,
+      "value": 3,
+      "to_next": null
+     }
+    ]
+   },
+   {
+    "id": "facility-140006",
+    "name": "浮波圖騰",
+    "name_cn": "浮波图腾",
+    "effect": "水屬性傷害增幅",
+    "effect_cn": "水属性伤害增幅",
+    "ratio": true,
+    "levels": [
+     {
+      "level": 1,
+      "value": 0.2,
+      "to_next": 10000
+     },
+     {
+      "level": 2,
+      "value": 0.4,
+      "to_next": 20000
+     },
+     {
+      "level": 3,
+      "value": 0.6,
+      "to_next": 160000
+     },
+     {
+      "level": 4,
+      "value": 0.8,
+      "to_next": 160000
+     },
+     {
+      "level": 5,
+      "value": 1,
+      "to_next": 180000
+     },
+     {
+      "level": 6,
+      "value": 1.2,
+      "to_next": 180000
+     },
+     {
+      "level": 7,
+      "value": 1.4,
+      "to_next": 200000
+     },
+     {
+      "level": 8,
+      "value": 1.6,
+      "to_next": 200000
+     },
+     {
+      "level": 9,
+      "value": 1.8,
+      "to_next": 1400000
+     },
+     {
+      "level": 10,
+      "value": 2,
+      "to_next": 1400000
+     },
+     {
+      "level": 11,
+      "value": 2.2,
+      "to_next": 1400000
+     },
+     {
+      "level": 12,
+      "value": 2.4,
+      "to_next": 1400000
+     },
+     {
+      "level": 13,
+      "value": 2.6,
+      "to_next": 1540000
+     },
+     {
+      "level": 14,
+      "value": 2.8,
+      "to_next": 1540000
+     },
+     {
+      "level": 15,
+      "value": 3,
+      "to_next": null
+     }
+    ]
+   },
+   {
+    "id": "facility-140007",
+    "name": "驚霆圖騰",
+    "name_cn": "惊霆图腾",
+    "effect": "雷屬性傷害增幅",
+    "effect_cn": "雷属性伤害增幅",
+    "ratio": true,
+    "levels": [
+     {
+      "level": 1,
+      "value": 0.2,
+      "to_next": 10000
+     },
+     {
+      "level": 2,
+      "value": 0.4,
+      "to_next": 20000
+     },
+     {
+      "level": 3,
+      "value": 0.6,
+      "to_next": 160000
+     },
+     {
+      "level": 4,
+      "value": 0.8,
+      "to_next": 160000
+     },
+     {
+      "level": 5,
+      "value": 1,
+      "to_next": 180000
+     },
+     {
+      "level": 6,
+      "value": 1.2,
+      "to_next": 180000
+     },
+     {
+      "level": 7,
+      "value": 1.4,
+      "to_next": 200000
+     },
+     {
+      "level": 8,
+      "value": 1.6,
+      "to_next": 200000
+     },
+     {
+      "level": 9,
+      "value": 1.8,
+      "to_next": 1400000
+     },
+     {
+      "level": 10,
+      "value": 2,
+      "to_next": 1400000
+     },
+     {
+      "level": 11,
+      "value": 2.2,
+      "to_next": 1400000
+     },
+     {
+      "level": 12,
+      "value": 2.4,
+      "to_next": 1400000
+     },
+     {
+      "level": 13,
+      "value": 2.6,
+      "to_next": 1540000
+     },
+     {
+      "level": 14,
+      "value": 2.8,
+      "to_next": 1540000
+     },
+     {
+      "level": 15,
+      "value": 3,
+      "to_next": null
+     }
+    ]
+   },
+   {
+    "id": "facility-140008",
+    "name": "流光圖騰",
+    "name_cn": "流光图腾",
+    "effect": "光屬性傷害增幅",
+    "effect_cn": "光属性伤害增幅",
+    "ratio": true,
+    "levels": [
+     {
+      "level": 1,
+      "value": 0.2,
+      "to_next": 10000
+     },
+     {
+      "level": 2,
+      "value": 0.4,
+      "to_next": 20000
+     },
+     {
+      "level": 3,
+      "value": 0.6,
+      "to_next": 160000
+     },
+     {
+      "level": 4,
+      "value": 0.8,
+      "to_next": 160000
+     },
+     {
+      "level": 5,
+      "value": 1,
+      "to_next": 180000
+     },
+     {
+      "level": 6,
+      "value": 1.2,
+      "to_next": 180000
+     },
+     {
+      "level": 7,
+      "value": 1.4,
+      "to_next": 200000
+     },
+     {
+      "level": 8,
+      "value": 1.6,
+      "to_next": 200000
+     },
+     {
+      "level": 9,
+      "value": 1.8,
+      "to_next": 1400000
+     },
+     {
+      "level": 10,
+      "value": 2,
+      "to_next": 1400000
+     },
+     {
+      "level": 11,
+      "value": 2.2,
+      "to_next": 1400000
+     },
+     {
+      "level": 12,
+      "value": 2.4,
+      "to_next": 1400000
+     },
+     {
+      "level": 13,
+      "value": 2.6,
+      "to_next": 1540000
+     },
+     {
+      "level": 14,
+      "value": 2.8,
+      "to_next": 1540000
+     },
+     {
+      "level": 15,
+      "value": 3,
+      "to_next": null
+     }
+    ]
+   },
+   {
+    "id": "facility-140009",
+    "name": "幽邃圖騰",
+    "name_cn": "幽邃图腾",
+    "effect": "暗屬性傷害增幅",
+    "effect_cn": "暗属性伤害增幅",
+    "ratio": true,
+    "levels": [
+     {
+      "level": 1,
+      "value": 0.2,
+      "to_next": 10000
+     },
+     {
+      "level": 2,
+      "value": 0.4,
+      "to_next": 20000
+     },
+     {
+      "level": 3,
+      "value": 0.6,
+      "to_next": 160000
+     },
+     {
+      "level": 4,
+      "value": 0.8,
+      "to_next": 160000
+     },
+     {
+      "level": 5,
+      "value": 1,
+      "to_next": 180000
+     },
+     {
+      "level": 6,
+      "value": 1.2,
+      "to_next": 180000
+     },
+     {
+      "level": 7,
+      "value": 1.4,
+      "to_next": 200000
+     },
+     {
+      "level": 8,
+      "value": 1.6,
+      "to_next": 200000
+     },
+     {
+      "level": 9,
+      "value": 1.8,
+      "to_next": 1400000
+     },
+     {
+      "level": 10,
+      "value": 2,
+      "to_next": 1400000
+     },
+     {
+      "level": 11,
+      "value": 2.2,
+      "to_next": 1400000
+     },
+     {
+      "level": 12,
+      "value": 2.4,
+      "to_next": 1400000
+     },
+     {
+      "level": 13,
+      "value": 2.6,
+      "to_next": 1540000
+     },
+     {
+      "level": 14,
+      "value": 2.8,
+      "to_next": 1540000
+     },
+     {
+      "level": 15,
+      "value": 3,
+      "to_next": null
+     }
+    ]
+   },
+   {
+    "id": "facility-140010",
+    "name": "活力圖騰",
+    "name_cn": "活力图腾",
+    "effect": "最大生命值提升",
+    "effect_cn": "最大生命值提升",
+    "ratio": false,
+    "levels": [
+     {
+      "level": 1,
+      "value": 80,
+      "to_next": 10000
+     },
+     {
+      "level": 2,
+      "value": 110,
+      "to_next": 20000
+     },
+     {
+      "level": 3,
+      "value": 140,
+      "to_next": 160000
+     },
+     {
+      "level": 4,
+      "value": 170,
+      "to_next": 160000
+     },
+     {
+      "level": 5,
+      "value": 200,
+      "to_next": 180000
+     },
+     {
+      "level": 6,
+      "value": 230,
+      "to_next": 180000
+     },
+     {
+      "level": 7,
+      "value": 260,
+      "to_next": 200000
+     },
+     {
+      "level": 8,
+      "value": 290,
+      "to_next": 200000
+     },
+     {
+      "level": 9,
+      "value": 320,
+      "to_next": 1400000
+     },
+     {
+      "level": 10,
+      "value": 350,
+      "to_next": 1400000
+     },
+     {
+      "level": 11,
+      "value": 380,
+      "to_next": 1400000
+     },
+     {
+      "level": 12,
+      "value": 410,
+      "to_next": 1400000
+     },
+     {
+      "level": 13,
+      "value": 440,
+      "to_next": 1540000
+     },
+     {
+      "level": 14,
+      "value": 470,
+      "to_next": 1540000
+     },
+     {
+      "level": 15,
+      "value": 500,
+      "to_next": null
+     }
+    ]
+   }
+  ],
+  "element_storage": {
+   "id": "facility-80011",
+   "name": "元素星楔",
+   "name_cn": "元素星楔",
+   "per_element": 1000
+  },
+  "permit": {
+   "id": "shop-2080301",
+   "name": "家園擴建許可",
+   "name_cn": "家园扩建许可",
+   "shop": "珍品道具",
+   "shop_cn": "珍品道具",
+   "price": 100000,
+   "currency": "閃亮的硬幣",
+   "currency_cn": "闪亮的硬币",
+   "unlock_level": 25
+  }
  }
 }

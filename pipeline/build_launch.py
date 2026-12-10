@@ -30,7 +30,9 @@ Only these fields are read, and the script stops when one of them is not what it
               records/kibo.json by id: its slug is kept; a Kibo only in the launch data gets the slug
               rule of build_records.py (English name of records/kibo_en.json, else pinyin).
   家園        the home catalog's gathering facilities (采集建筑, collection-*): their one plan's
-              products (dropType 1 = occasional).
+              products (dropType 1 = occasional); the facilities (家园设施): each totem's
+              effect and levels, the element storage's amount from its text; the shop entry of
+              家园扩建许可 (店铺, 标价, 解锁条件, materials, rewards).
 Unnamed entries (`被动技能N`) are internal copies of the talent and are left out.
 The Taiwan text and the mainland text of one string must carry the same numbers; a string where
 they differ stops the script, because the two languages of a page must state the same facts.
@@ -426,7 +428,81 @@ def home():
             name = f['value'] if f and f.get('status') == 'official' else s2tw.convert(x['name'])
             products.append({'name': name, 'name_cn': x['name'], 'rare': x['dropType'] == 1})
         out.append({'id': it['id'], 'name': s2tw.convert(d['title']), 'name_cn': d['title'], 'products': products})
-    return {'gathering': out}
+    return {'gathering': out, 'totems': totems(), 'element_storage': element_storage(), 'permit': permit()}
+
+
+def home_details(category, title=None):
+    for it in load(CACHE / 'catalogs' / 'home.json')['items']:
+        if it['category'] == category and title in (None, it['title']):
+            yield it, load(CACHE / 'details' / 'home' / f"{it['id']}.json")
+
+
+def totems():
+    """The totems (家园设施 with a `totem` table): the effect their text names (提供全队「…」), and
+    per level the value and the 闪亮的硬币 to the next level. Names: the mainland name converted
+    (the Taiwan text has no home table)."""
+    out = []
+    for it, d in home_details('家园设施'):
+        t = d.get('totem')
+        if not t:
+            continue
+        m = re.fullmatch(r'一座图腾柱，可以放置在家园中合适的区域，提供全队「([^」]+)」。', d['body'].split('\n')[0])
+        if not m:
+            sys.exit(f"home {it['id']}: totem text {d['body'][:60]}")
+        effect = m.group(1)
+        ratio = t['unit'] == '%'
+        if effect != t['attribute'] and (effect, t['attribute']) != ('最大生命值提升', '生命'):
+            sys.exit(f"home {it['id']}: totem effect {effect} against {t['attribute']}")
+        if [lv['level'] for lv in t['levels']] != list(range(1, t['maxLevel'] + 1)) or t['currencyName'] != '闪亮的硬币':
+            sys.exit(f"home {it['id']}: totem levels or currency")
+        levels = []
+        for lv in t['levels']:
+            last = lv['level'] == t['maxLevel']
+            if lv['isRatio'] != ratio or (lv['upgradeCost'] is None) != last or (
+                    not last and lv['currency']['name'] != '闪亮的硬币'):
+                sys.exit(f"home {it['id']}: totem level {lv['level']}")
+            levels.append({'level': lv['level'], 'value': lv['value'], 'to_next': lv['upgradeCost']})
+        if sum(lv['to_next'] or 0 for lv in levels) != t['totalUpgradeCost']:
+            sys.exit(f"home {it['id']}: totem costs do not add up")
+        out.append({'id': it['id'], 'name': s2tw.convert(d['title']), 'name_cn': d['title'],
+                    'effect': s2tw.convert(effect), 'effect_cn': effect, 'ratio': ratio, 'levels': levels})
+    return out
+
+
+def element_storage():
+    """The facility of type 元素仓库: how much it raises the storage of each element particle, read
+    from its text (增加1000各元素微粒存储上限)."""
+    found = [(it, d) for it, d in home_details('家园设施') if d['facility']['typeName'] == '元素仓库']
+    if len(found) != 1:
+        sys.exit(f"home: {len(found)} facilities of type 元素仓库")
+    it, d = found[0]
+    m = re.search(r'可以增加(\d+)各元素微粒存储上限', d['body'])
+    if not m:
+        sys.exit(f"home {it['id']}: element storage text")
+    return {'id': it['id'], 'name': s2tw.convert(d['title']), 'name_cn': d['title'], 'per_element': int(m.group(1))}
+
+
+def permit():
+    """The shop entry of 家园扩建许可: its shop, price and unlock condition (星识等级N级解锁)."""
+    tw_items = load(TW / 'catalogs' / 'items.json')['items']
+    found = list(home_details('家园商店', '家园扩建许可'))
+    if len(found) != 1:
+        sys.exit(f"home: {len(found)} shop entries of 家园扩建许可")
+    it, d = found[0]
+    a = {x['label']: x['value'] for x in d['attributes']}
+    m = re.fullmatch(r'星识等级(\d+)级解锁', a.get('解锁条件', ''))
+    mats, rewards = d['materials'], d['rewards']
+    if not m or len(mats) != 1 or mats[0]['name'] != '闪亮的硬币' or a.get('标价') != f"闪亮的硬币 ×{mats[0]['quantity']}" \
+            or len(rewards) != 1 or rewards[0]['quantity'] != 1:
+        sys.exit(f"home {it['id']}: permit entry {a}")
+    iid = rewards[0]['href'].removeprefix('/items/')
+    f = tw_items.get(iid, {}).get('title')
+    coin = tw_items.get('103', {}).get('title')
+    if not (f and f['status'] == 'official' and coin and coin['status'] == 'official'):
+        sys.exit(f"home {it['id']}: permit or coin without a Taiwan name")
+    return {'id': it['id'], 'name': f['value'], 'name_cn': d['title'], 'shop': s2tw.convert(a['店铺']),
+            'shop_cn': a['店铺'], 'price': mats[0]['quantity'], 'currency': coin['value'],
+            'currency_cn': mats[0]['name'], 'unlock_level': int(m.group(1))}
 
 
 def gear():

@@ -605,9 +605,25 @@ def housing_page(kibo):
                 other.setdefault((x['name'], x['count'], x['minutes']), []).append(k)
     every = lambda m: f'每 {m // 60} 小時' if m % 60 == 0 else f'每 {m} 分鐘'
     other_rows = [[n, c, every(m), '、'.join(kibo_link(k) for k in ks)] for (n, c, m), ks in other.items()]
+    # The totems: every element totem has one table of levels, the 活力 totem another value column;
+    # stop when a totem differs from that shape.
+    tot = LAUNCH_DATA['home']['totems']
+    pct = [t for t in tot if t['ratio']]
+    hp = [t for t in tot if not t['ratio']]
+    if len(hp) != 1 or len(pct) != 9 or any(
+            [(x['level'], x['to_next']) for x in t['levels']] != [(x['level'], x['to_next']) for x in tot[0]['levels']]
+            or (t['ratio'] and t['levels'] != pct[0]['levels']) for t in tot):
+        sys.exit('home: the totems no longer share one table of levels')
+    num = lambda v: f'{v:g}'
+    totem_rows = [[t['name'], t['effect']] for t in tot]
+    level_rows = [[a['level'], f"{num(a['value'])}%", num(b['value']), a['to_next'] or '—']
+                  for a, b in zip(pct[0]['levels'], hp[0]['levels'])]
+    coins = sum(x['to_next'] or 0 for x in tot[0]['levels'])
+    store, permit = LAUNCH_DATA['home']['element_storage'], LAUNCH_DATA['home']['permit']
     body = [
         '## 採集設施', '', table(['設施', '奇波的工作', '產出'], gather),
         '- 採集設施只在派駐做該工作的奇波時產出。',
+        f"- {store['name']}放在家園後，各屬性元素微粒的儲存上限各提高 {store['per_element']}。",
         '- 春風滿馬的影片說投食點也產蛋與奶，且要先在牧場配置奇波才會產出；公測的遊戲資料把新鮮的蛋與醇厚的奶列為部分奇波的牧場產物。', '',
         '## 加工設施', '', table(['設施', '奇波的工作', '產出[^2]'], process),
         '- 加工設施有較大的版本：熔煉鋪、製革鋪、紡織鋪、工作室與料理鋪，各只能建一座，做比熔爐、製革台、紡車、工作台與烹飪鍋更高級的產物。',
@@ -627,8 +643,16 @@ def housing_page(kibo):
         '- 一開始只有旱田；家園等級提高後有良田，產量較高，可種特殊果樹。',
         '- 因子果樹的種子要手動種植，耕作小屋不會自動播種。',
         '- 作物有做料理的麥子，以及加工成布料的月麻、棉花。', '',
+        '## 圖騰', '',
+        '- 圖騰放在家園後，全隊獲得它的效果：', '',
+        table(['圖騰', '全隊效果'], totem_rows),
+        f"- 每座圖騰都是 1 到 {len(tot[0]['levels'])} 級，用{permit['currency']}升級；九座屬性圖騰的數值相同：", '',
+        table(['等級', '屬性傷害增幅', '最大生命值（活力圖騰）', f"升到下一級的{permit['currency']}"], level_rows),
+        f"- 一座圖騰從 1 級升到 {len(tot[0]['levels'])} 級共 {coins} {permit['currency']}。", '',
         '## 家園等級', '',
-        '- 家園等級提高後，作物的品質、可派駐奇波的數量上限、田地數量上限與奇波餐桌的食物上限都隨之提高。', '',
+        '- 家園等級提高後，作物的品質、可派駐奇波的數量上限、田地數量上限與奇波餐桌的食物上限都隨之提高。',
+        f"- 擴建家園要把{permit['name']}交給栗栗花；{permit['name']}在「{permit['shop']}」以 {permit['price']} {permit['currency']}購買，"
+        f"星識等級 {permit['unlock_level']} 級起可買。", '',
         '## 大地圖的設施', '',
         '- 在大地圖上解鎖的設施永久提高家園對應原料的產能，不必派駐奇波。', '',
         # Facts from one player's guide alone carry a footnote that links it (../AGENTS.md, Visible page).
@@ -646,7 +670,8 @@ def housing_page(kibo):
                    'url': 'https://www.youtube.com/watch?v=1mlQZJMWxOo&t=1840s'},
                   NGA_HOME, VIDEO_HOME, {'title': '春風滿馬置頂的家園設施與奇波圖（Bilibili，2026-11-26）',
                                          'url': 'https://www.bilibili.com/video/BV1yky2zKEAu/#reply325160025184'}, LETTER],
-                 aliases=['家园', '家園系統', '家园系统', '家園設施', '家园设施', '蓝原家园', '奇波 牧場 產出', '家園 礦場'],
+                 aliases=['家园', '家園系統', '家园系统', '家園設施', '家园设施', '蓝原家园', '奇波 牧場 產出', '家園 礦場',
+                          '家園 圖騰', '家园 图腾', '圖騰 升級', '家園擴建許可', '家园扩建许可', '元素微粒 儲存上限'],
                  verified=LSRC['read'])
     return head + '\n' + '\n'.join(body)
 
