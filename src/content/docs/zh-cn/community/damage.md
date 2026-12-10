@@ -1,8 +1,8 @@
 ---
 title: "伤害计算"
 description: "《蓝色星原：旅谣》公测 1.0 的玩家伤害计算：泷泷泷ii、叫我棉被、黑礼服え为 4 名主力算的队伍伤害与灵子、队友、奇波、定弦的伤害比。"
-appliesTo: "公测 1.0；4 部 Bilibili 视频（2026-11-27 至 2026-12-05 发布，2026-11-27、2026-11-28、2026-12-02、2026-12-10 读取）"
-caveat: "DPS 只在同一来源的条件内可比：泷泷泷ii算的是毕业练度的热启动伤害，敌人为 Lv100 首领、防御 1000，不含先天因子特性；叫我棉被算的是开荒期的涂山小玉，灵子以花之舞 1 阶为 100%，满阶与 1 阶并列；泷泷泷ii算的是毕业练度的末音合轴，末音 0 定弦带厨房的秘密 1 阶、辅助 6 定弦，含奇波先天因子增益；黑礼服え算的是红宝石的直伤配置，伤害比以 30 秒爆发轴计算，破韧队友一轮破韧一次。"
+appliesTo: "公测 1.0；5 部 Bilibili 视频（2026-11-26 至 2026-12-05 发布，2026-11-27、2026-11-28、2026-12-02、2026-12-10 读取）"
+caveat: "DPS 只在同一来源的条件内可比：泷泷泷ii算的是毕业练度的热启动伤害，敌人为 Lv100 首领、防御 1000，不含先天因子特性；叫我棉被算的是开荒期的涂山小玉，灵子以花之舞 1 阶为 100%，满阶与 1 阶并列；泷泷泷ii算的是毕业练度的末音合轴，末音 0 定弦带厨房的秘密 1 阶、辅助 6 定弦，含奇波先天因子增益；黑礼服え算的是红宝石的直伤配置，伤害比以 30 秒爆发轴计算，破韧队友一轮破韧一次；黑礼服え算的是公测的涂山小玉，灵子与定弦以 25 秒首轮的小玉个人期望伤害计算。"
 lastVerified: 2026-12-10
 aliases:
   - "傷害計算"
@@ -20,6 +20,8 @@ sources:
     url: https://www.bilibili.com/video/BV1gd1yzkEUy/
   - title: "【蓝色星原】红宝石竟是常驻最大赢家？！红宝石角色评测 配装/配队/奇波推荐（Bilibili，黑礼服え，2026-12-05）"
     url: https://www.bilibili.com/video/BV1tNCAzUERS/
+  - title: "【蓝色星原】公测版 暴力的清图机器！涂山小玉全面评测 技能/配装/配队/手法循环全解析！（Bilibili，黑礼服え，2026-11-26）"
+    url: https://www.bilibili.com/video/BV1oi1JzEEsY/
 ---
 
 ## 队伍伤害
@@ -31,6 +33,7 @@ sources:
 | [涂山小玉](/zh-cn/characters/tushan-xiaoyu/)（[森彩灵蝶](/zh-cn/kibo/sencailingdie/)）、[莉莉](/zh-cn/characters/lily/)（[音霸蛙](/zh-cn/kibo/yinbawa/)）、[星临者](/zh-cn/characters/starborn/)（[驮驮龙](/zh-cn/kibo/tuotuolong/)） | 28.53 | 240.7万 | 84,351 | 泷泷泷ii |
 | [涂山小玉](/zh-cn/characters/tushan-xiaoyu/)（[森彩灵蝶](/zh-cn/kibo/sencailingdie/)）、[枫糖](/zh-cn/characters/maple/)（[摩空球](/zh-cn/kibo/mokongqiu/)）、[米砂](/zh-cn/characters/metsa/)（[音霸蛙](/zh-cn/kibo/yinbawa/)） | 32.85 | 267.3万 | 81,368 | 泷泷泷ii |
 | [涂山小玉](/zh-cn/characters/tushan-xiaoyu/)、[莉莉](/zh-cn/characters/lily/)、[枫糖](/zh-cn/characters/maple/) | 约27 | 298万 | 约10.9万 | 泷泷泷ii（含先天因子特性；不含时约 280 万） |
+| [涂山小玉](/zh-cn/characters/tushan-xiaoyu/)、[枫糖](/zh-cn/characters/maple/)、[米砂](/zh-cn/characters/metsa/) | — | — | 约 14.4 万 | [黑礼服え](https://www.bilibili.com/video/BV1oi1JzEEsY/#reply325221186544)（小玉 0 定弦带花之舞与长空协奏，枫糖满定弦，米砂 0 定弦） |
 | [末音](/zh-cn/characters/morwyn-halkon/)（[电锯螳](/zh-cn/kibo/dianjutang/)）、[米蒂](/zh-cn/characters/mitty/)（[霆羽兽](/zh-cn/kibo/tingyushou/)）、[星临者](/zh-cn/characters/starborn/)（[音霸蛙](/zh-cn/kibo/yinbawa/)） | 23.67 | 198.6万 | 83,896 | 泷泷泷ii |
 | [末音](/zh-cn/characters/morwyn-halkon/)（[电锯螳](/zh-cn/kibo/dianjutang/)）、[米蒂](/zh-cn/characters/mitty/)（[铁鬃霸主](/zh-cn/kibo/tiezongbazhu/)）、[星临者](/zh-cn/characters/starborn/)（[音霸蛙](/zh-cn/kibo/yinbawa/)） | 23.83 | 291.7万 | 122,376 | [泷泷泷ii](https://www.bilibili.com/video/BV1gd1yzkEUy/#reply321694689713) |
 | [忒拉拉](/zh-cn/characters/terara/)（[炎晶甲](/zh-cn/kibo/yanjingjia/)）、[寒悠悠](/zh-cn/characters/han-youyou/)（[摩空球](/zh-cn/kibo/mokongqiu/)）、[星临者](/zh-cn/characters/starborn/)（[音霸蛙](/zh-cn/kibo/yinbawa/)） | 21.60 | 161.9万 | 74,951 | 泷泷泷ii |
@@ -60,6 +63,56 @@ sources:
 | 迫不及待 | SSR | 1 | 82% |
 | 折纸寄情 | SR | 满 | 80.6% |
 | 折纸寄情 | SR | 1 | 76.6% |
+
+- [黑礼服え](https://www.bilibili.com/video/BV1oi1JzEEsY/)比较涂山小玉带各灵子的伤害，以花之舞 1 阶为 100%。
+
+| 灵子 | 稀有度 | 阶 | 伤害比（黑礼服え） |
+| --- | --- | --- | --- |
+| 花之舞 | SSR | 1 | 100% |
+| 猛攻对决 | SSR | 5 | 94.11% |
+| 猛攻对决 | SSR | 1 | 87.28% |
+| 风语之愿 | SR | 5 | 80.55% |
+| 折纸寄情 | SR | 5 | 78.13% |
+
+## 涂山小玉的队友
+
+- [黑礼服え](https://www.bilibili.com/video/BV1oi1JzEEsY/)比较涂山小玉、枫糖与各三号位队友的首轮总伤，以[枫糖](/zh-cn/characters/maple/)、[米砂](/zh-cn/characters/metsa/)的队伍为 100%。
+
+| 分组 | 队友 | 伤害比（黑礼服え） |
+| --- | --- | --- |
+| — | [枫糖](/zh-cn/characters/maple/)、[米砂](/zh-cn/characters/metsa/) | 100%（0 定弦，6 风 4 光） |
+| — | [枫糖](/zh-cn/characters/maple/)、[星临者](/zh-cn/characters/starborn/) | 87.93%（2 定弦，6 风 4 光） |
+| — | [枫糖](/zh-cn/characters/maple/)、[莉莉](/zh-cn/characters/lily/) | 79.95%（6 定弦，6 风 4 光） |
+| — | [枫糖](/zh-cn/characters/maple/)、[卡塔露](/zh-cn/characters/kataru/) | 74.20%（6 定弦，4 风 4 光） |
+| — | [枫糖](/zh-cn/characters/maple/)、[兰香子](/zh-cn/characters/lan-xiangzi/) | 73.49%（0 定弦，4 风 4 光） |
+| — | [枫糖](/zh-cn/characters/maple/)、[璐璐卡](/zh-cn/characters/luruka/) | 68.47%（0 定弦，4 风 4 光） |
+| — | [枫糖](/zh-cn/characters/maple/)、[艾妮丝](/zh-cn/characters/anais/) | 64.94%（6 定弦，4 风 4 光） |
+| — | [枫糖](/zh-cn/characters/maple/)、[星临者](/zh-cn/characters/starborn/) | 99.84%（6 定弦，参考） |
+
+## 涂山小玉的奇波
+
+- [黑礼服え](https://www.bilibili.com/video/BV1oi1JzEEsY/#reply325221186544)比较涂山小玉自己带各奇波的伤害，以 1 号位带[森彩灵蝶](/zh-cn/kibo/sencailingdie/)为 100%。
+
+| 1 号位的奇波 | 伤害比（黑礼服え） | 个人伤害 |
+| --- | --- | --- |
+| [森彩灵蝶](/zh-cn/kibo/sencailingdie/) | 100% | — |
+| [摩空球](/zh-cn/kibo/mokongqiu/) | 96.28% | — |
+| [岚音花](/zh-cn/kibo/lanyinhua/) | 96.99% | — |
+| [焰哞哞](/zh-cn/kibo/yanmoumou/) | 91.61%（公测削弱） | — |
+
+## 涂山小玉的定弦
+
+- [黑礼服え](https://www.bilibili.com/video/BV1oi1JzEEsY/)比较涂山小玉各定弦的首轮个人伤害，以 0 定弦为 100%。
+
+| 定弦 | 伤害比（黑礼服え） | 较前一定弦 |
+| --- | --- | --- |
+| 0 | 100% | — |
+| 1 | 107.69% | +7.69% |
+| 2 | 123.71% | +14.87% |
+| 3 | 130.60% | +5.57% |
+| 4 | 130.60% | +0.00% |
+| 5 | 139.12% | +6.53% |
+| 6 | 183.66% | +32.01% |
 
 ## 末音的灵子
 
@@ -164,3 +217,4 @@ sources:
 | [叫我棉被](https://www.bilibili.com/video/BV1VQ1WzRER9/) | 涂山小玉一人的攻略：开荒期的操作、灵子、装备、奇波与配队；部分画面取自第三次测试（视频简介） |
 | [泷泷泷ii](https://www.bilibili.com/video/BV1gd1yzkEUy/) | 末音一人的进阶合轴与配装，数据出自作者留言的一图流：Lv100 毕业练度、两金配置（末音 0 定弦带厨房的秘密 1 阶），米蒂与星临者 6 定弦，毕业金装 4 件套，含奇波先天因子增益；公测安装版 1.0.0.30 |
 | [黑礼服え](https://www.bilibili.com/video/BV1tNCAzUERS/) | 红宝石一人的评测：灵子、装备、定弦、配队、破韧队友的养成与奇波，一图流也贴在置顶留言；伤害比都以 30 秒的爆发轴计算，配队的比较用深渊的爆发轴，破韧队友一轮破韧一次；灵子以月下秘仪 1 阶为 100%，队伍以姬瑟贝露与璐璐卡的队伍为 100%，奇波以 2 号位带梦华九尾为 100%（1 号位燎焰炽龙、3 号位霆羽兽不变），定弦以 0 定弦为 100% |
+| [黑礼服え](https://www.bilibili.com/video/BV1oi1JzEEsY/) | 涂山小玉一人的评测：灵子、装备、定弦、配队、奇波，一图流也贴在置顶留言；灵子与定弦的比较以 25 秒首轮的小玉个人期望伤害计算，灵子以 0 定弦小玉带花之舞 1 阶为 100%，定弦以 0 定弦为 100%（花之舞 1 阶、星月齐音、6 定弦枫糖与 2 定弦星临者）；三号位比的是与枫糖同队的首轮总伤，以米砂为 100%；奇波以森彩灵蝶为 100%；DPS 约 14.4 万是轮椅轴的初步估算 |

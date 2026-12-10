@@ -1,8 +1,8 @@
 ---
 title: "配队"
 description: "《蓝色星原：旅谣》公测 1.0 的玩家配队：7 位创作者为 7 名主力排的三人队伍。"
-appliesTo: "公测 1.0；11 部 Bilibili 视频（2026-11-26 至 2026-12-05 发布，2026-11-27、2026-11-28、2026-12-01、2026-12-02、2026-12-10 读取）"
-caveat: "一列的 3 号队友是择一，不是同时上场；各来源的条件不同：叫我棉被看开荒期，春风满马看高难深渊，泷泷泷ii看毕业练度的热启动伤害，叫我棉被看开荒期的涂山小玉，打游戏的老二看新手开荒，牢林丶看公测深渊的涂山小玉，泷泷泷ii看毕业练度的末音合轴，树池来了看末音的养成与配队，树池来了看夏儿的养成与配队，树池来了看前期超限的红宝石，黑礼服え看红宝石的直伤配置。"
+appliesTo: "公测 1.0；12 部 Bilibili 视频（2026-11-26 至 2026-12-05 发布，2026-11-27、2026-11-28、2026-12-01、2026-12-02、2026-12-10 读取）"
+caveat: "一列的 3 号队友是择一，不是同时上场；各来源的条件不同：叫我棉被看开荒期，春风满马看高难深渊，泷泷泷ii看毕业练度的热启动伤害，叫我棉被看开荒期的涂山小玉，打游戏的老二看新手开荒，牢林丶看公测深渊的涂山小玉，泷泷泷ii看毕业练度的末音合轴，树池来了看末音的养成与配队，树池来了看夏儿的养成与配队，树池来了看前期超限的红宝石，黑礼服え看红宝石的直伤配置，黑礼服え看公测的涂山小玉。"
 lastVerified: 2026-12-10
 aliases:
   - "配隊"
@@ -33,6 +33,8 @@ sources:
     url: https://www.bilibili.com/video/BV1YG1GzQEHc/
   - title: "【蓝色星原】红宝石竟是常驻最大赢家？！红宝石角色评测 配装/配队/奇波推荐（Bilibili，黑礼服え，2026-12-05）"
     url: https://www.bilibili.com/video/BV1tNCAzUERS/
+  - title: "【蓝色星原】公测版 暴力的清图机器！涂山小玉全面评测 技能/配装/配队/手法循环全解析！（Bilibili，黑礼服え，2026-11-26）"
+    url: https://www.bilibili.com/video/BV1oi1JzEEsY/
 ---
 
 ## 两份以上都列出的队伍
@@ -40,10 +42,10 @@ sources:
 | 主力 | 队友 | 列出的创作者 |
 | --- | --- | --- |
 | [佩佩](/zh-cn/characters/pei-pei/) | [诺诺](/zh-cn/characters/nono/)、[芃芃](/zh-cn/characters/pengpeng/) | [叫我棉被](https://www.bilibili.com/video/BV1A4ymzKEmY/)、[春风满马](https://www.bilibili.com/video/BV11R17ztEXK/) |
-| [涂山小玉](/zh-cn/characters/tushan-xiaoyu/) | [枫糖](/zh-cn/characters/maple/)、[星临者](/zh-cn/characters/starborn/) | 叫我棉被、春风满马、[泷泷泷ii](https://www.bilibili.com/video/BV1KH1HzqECe/) |
+| [涂山小玉](/zh-cn/characters/tushan-xiaoyu/) | [枫糖](/zh-cn/characters/maple/)、[星临者](/zh-cn/characters/starborn/) | 叫我棉被、春风满马、[泷泷泷ii](https://www.bilibili.com/video/BV1KH1HzqECe/)、[黑礼服え](https://www.bilibili.com/video/BV1oi1JzEEsY/) |
 | [涂山小玉](/zh-cn/characters/tushan-xiaoyu/) | [星临者](/zh-cn/characters/starborn/)、[米砂](/zh-cn/characters/metsa/) | [叫我棉被](https://www.bilibili.com/video/BV1VQ1WzRER9/)、[打游戏的老二](https://www.bilibili.com/video/BV1Wey6z7E8p/) |
-| [涂山小玉](/zh-cn/characters/tushan-xiaoyu/) | [枫糖](/zh-cn/characters/maple/)、[米砂](/zh-cn/characters/metsa/) | 叫我棉被、泷泷泷ii、打游戏的老二 |
-| [涂山小玉](/zh-cn/characters/tushan-xiaoyu/) | [枫糖](/zh-cn/characters/maple/)、[莉莉](/zh-cn/characters/lily/) | 叫我棉被、春风满马、泷泷泷ii、[牢林丶](https://www.bilibili.com/video/BV1oY1Qz6Emz/) |
+| [涂山小玉](/zh-cn/characters/tushan-xiaoyu/) | [枫糖](/zh-cn/characters/maple/)、[米砂](/zh-cn/characters/metsa/) | 叫我棉被、泷泷泷ii、打游戏的老二、黑礼服え |
+| [涂山小玉](/zh-cn/characters/tushan-xiaoyu/) | [枫糖](/zh-cn/characters/maple/)、[莉莉](/zh-cn/characters/lily/) | 叫我棉被、春风满马、泷泷泷ii、[牢林丶](https://www.bilibili.com/video/BV1oY1Qz6Emz/)、黑礼服え |
 | [夏儿](/zh-cn/characters/shalle/) | [阿比](/zh-cn/characters/abyy/)、[璐璐卡](/zh-cn/characters/luruka/) | 叫我棉被、春风满马、[树池来了](https://www.bilibili.com/video/BV1Tg1SzUEq6/) |
 | [末音](/zh-cn/characters/morwyn-halkon/) | [米蒂](/zh-cn/characters/mitty/)、[卡塔露](/zh-cn/characters/kataru/) | 叫我棉被、[树池来了](https://www.bilibili.com/video/BV1hz1szQEc2/) |
 | [末音](/zh-cn/characters/morwyn-halkon/) | [米蒂](/zh-cn/characters/mitty/)、[星临者](/zh-cn/characters/starborn/) | 叫我棉被、春风满马、泷泷泷ii、树池来了 |
@@ -85,6 +87,10 @@ sources:
 | [打游戏的老二](https://www.bilibili.com/video/BV1Wey6z7E8p/) | [枫糖](/zh-cn/characters/maple/) | [米砂](/zh-cn/characters/metsa/) | [森彩灵蝶](/zh-cn/kibo/sencailingdie/)；[音霸蛙](/zh-cn/kibo/yinbawa/)；[音霸蛙](/zh-cn/kibo/yinbawa/) |
 | 打游戏的老二 | [星临者](/zh-cn/characters/starborn/) | [米砂](/zh-cn/characters/metsa/) | [森彩灵蝶](/zh-cn/kibo/sencailingdie/)；[绒心布里尼](/zh-cn/kibo/rongxinbulini/)；[音霸蛙](/zh-cn/kibo/yinbawa/) |
 | [牢林丶](https://www.bilibili.com/video/BV1oY1Qz6Emz/) | [莉莉](/zh-cn/characters/lily/) | [枫糖](/zh-cn/characters/maple/) | [森彩灵蝶](/zh-cn/kibo/sencailingdie/)；[音霸蛙](/zh-cn/kibo/yinbawa/)；[音霸蛙](/zh-cn/kibo/yinbawa/) |
+| [黑礼服え](https://www.bilibili.com/video/BV1oi1JzEEsY/)（最优） | [枫糖](/zh-cn/characters/maple/) | [米砂](/zh-cn/characters/metsa/) | — |
+| 黑礼服え（下位） | [枫糖](/zh-cn/characters/maple/) | [星临者](/zh-cn/characters/starborn/)、[莉莉](/zh-cn/characters/lily/) | — |
+| 黑礼服え（下位） | [枫糖](/zh-cn/characters/maple/) | [兰香子](/zh-cn/characters/lan-xiangzi/)、[璐璐卡](/zh-cn/characters/luruka/) | — |
+| 黑礼服え（下位） | [枫糖](/zh-cn/characters/maple/) | [卡塔露](/zh-cn/characters/kataru/)、[艾妮丝](/zh-cn/characters/anais/) | — |
 
 ## 夏儿
 
@@ -159,3 +165,4 @@ sources:
 | [树池来了](https://www.bilibili.com/video/BV1Tg1SzUEq6/) | 夏儿一人的攻略：灵子、装备、武器、奇波、定弦与配队；作者在留言说画面上的灵子数值取自官网图，是内测的数值，并更正羽夜的思念在公测改为加暴击率与暴击伤害 |
 | [树池来了](https://www.bilibili.com/video/BV1YG1GzQEHc/) | 红宝石一人的攻略：灵子、装备、武器、奇波、定弦与配队，循环以深渊实战示范；只讲前期走超限的配置，作者说后期要转直伤，直伤的配置留待之后 |
 | [黑礼服え](https://www.bilibili.com/video/BV1tNCAzUERS/) | 红宝石一人的评测：灵子、装备、定弦、配队、破韧队友的养成与奇波，一图流也贴在置顶留言；伤害比都以 30 秒的爆发轴计算，配队的比较用深渊的爆发轴，破韧队友一轮破韧一次；灵子以月下秘仪 1 阶为 100%，队伍以姬瑟贝露与璐璐卡的队伍为 100%，奇波以 2 号位带梦华九尾为 100%（1 号位燎焰炽龙、3 号位霆羽兽不变），定弦以 0 定弦为 100% |
+| [黑礼服え](https://www.bilibili.com/video/BV1oi1JzEEsY/) | 涂山小玉一人的评测：灵子、装备、定弦、配队、奇波，一图流也贴在置顶留言；灵子与定弦的比较以 25 秒首轮的小玉个人期望伤害计算，灵子以 0 定弦小玉带花之舞 1 阶为 100%，定弦以 0 定弦为 100%（花之舞 1 阶、星月齐音、6 定弦枫糖与 2 定弦星临者）；三号位比的是与枫糖同队的首轮总伤，以米砂为 100%；奇波以森彩灵蝶为 100%；DPS 约 14.4 万是轮椅轴的初步估算 |

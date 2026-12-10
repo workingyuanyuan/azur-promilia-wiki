@@ -1,7 +1,7 @@
 ---
 title: "社群攻略"
 description: "《藍色星原：旅謠》公測 1.0 攻略：強度榜、配隊、傷害計算、家園配置與角色養成，出自 8 位 Bilibili、YouTube 創作者。"
-appliesTo: "公測 1.0；13 部 Bilibili 影片、1 部 YouTube 影片（2026-11-26 至 2026-12-05 發布，2026-11-27、2026-11-28、2026-11-30、2026-12-01、2026-12-02、2026-12-10 讀取）"
+appliesTo: "公測 1.0；18 部 Bilibili 影片、1 部 YouTube 影片（2026-11-26 至 2026-12-05 發布，2026-11-27、2026-11-28、2026-11-30、2026-12-01、2026-12-02、2026-12-10 讀取）"
 caveat: "每項評價都是具名創作者的看法，各有自己的梯度與評估條件，不是遊戲資料。"
 lastVerified: 2026-12-10
 aliases:
@@ -36,6 +36,16 @@ sources:
     url: https://www.bilibili.com/video/BV1YG1GzQEHc/
   - title: "【蓝色星原】红宝石竟是常驻最大赢家？！红宝石角色评测 配装/配队/奇波推荐（Bilibili，黑禮服え，2026-12-05）"
     url: https://www.bilibili.com/video/BV1tNCAzUERS/
+  - title: "【蓝色星原】公测版 暴力的清图机器！涂山小玉全面评测 技能/配装/配队/手法循环全解析！（Bilibili，黑禮服え，2026-11-26）"
+    url: https://www.bilibili.com/video/BV1oi1JzEEsY/
+  - title: "【蓝色星原】涂山小玉队友推荐 养成作业 手法循环&奇波补充（Bilibili，黑禮服え，2026-12-02）"
+    url: https://www.bilibili.com/video/BV1qzkvzQEMF/
+  - title: "【蓝色星原】公测版！开荒家园毕业奇波一图流！新芽山谷 30级前家园毕业攻略！①（Bilibili，黑禮服え，2026-11-26）"
+    url: https://www.bilibili.com/video/BV1Q4y2zjEjA/
+  - title: "【蓝色星原】1.0全家园毕业奇波一图流！含家园毕业奇波点位 轻松家园收益最大化！（Bilibili，黑禮服え，2026-11-29）"
+    url: https://www.bilibili.com/video/BV12n1yziEXe/
+  - title: "【蓝色星原】家园农&牧场双毕业の究极焚绝，一图流轻松带你完全毕业1.0家园（Bilibili，黑禮服え，2026-12-03）"
+    url: https://www.bilibili.com/video/BV15QkzzFEUf/
 ---
 
 ## 主題
@@ -45,7 +55,7 @@ sources:
 | [強度榜](/community/tier-list/) | 叫我棉被、春風滿馬、丸子的 3 份公測 1.0 強度榜，22 名角色在各榜的梯度 |
 | [配隊](/community/teams/) | 叫我棉被、春風滿馬、瀧瀧瀧ii、打遊戲的老二、牢林丶、樹池來了、黑禮服え為 7 名主力排的三人隊伍 |
 | [傷害計算](/community/damage/) | 瀧瀧瀧ii、叫我棉被、黑禮服え為 4 名主力算出的隊伍傷害，與靈子、隊友、奇波、定弦的傷害比 |
-| [家園配置](/community/housing/) | 春風滿馬、打遊戲的老二的家園設施建設先後、各工作推薦的奇波與經營建議 |
+| [家園配置](/community/housing/) | 春風滿馬、打遊戲的老二、黑禮服え的家園設施建設先後、各工作與設施的奇波、經營建議 |
 | [角色養成](/community/builds/) | 叫我棉被、牢林丶、瀧瀧瀧ii、樹池來了、黑禮服え為角色選的裝備、靈子、奇波、定弦與操作循環 |
 
 ## 來源
@@ -66,3 +76,8 @@ sources:
 | 樹池來了 | Bilibili | [【蓝色星原】龙王归来？激突猛进？夏儿水光系直伤队毕业攻略！技能+装备+武器+奇波+定弦+配队！我也不想但是她要成为我的力量耶！](https://www.bilibili.com/video/BV1Tg1SzUEq6/) | 2026-11-30 | 公測 1.0 |
 | 樹池來了 | Bilibili | [【蓝色星原】远程炮狙？混伤天王？红宝石火系混伤队毕业攻略！技能+装备+武器+奇波+定弦+配队！『疾雷的赤色炎光』，参上！](https://www.bilibili.com/video/BV1YG1GzQEHc/) | 2026-11-29 | 公測 1.0 |
 | 黑禮服え | Bilibili | [【蓝色星原】红宝石竟是常驻最大赢家？！红宝石角色评测 配装/配队/奇波推荐](https://www.bilibili.com/video/BV1tNCAzUERS/) | 2026-12-05 | 公測 1.0 |
+| 黑禮服え | Bilibili | [【蓝色星原】公测版 暴力的清图机器！涂山小玉全面评测 技能/配装/配队/手法循环全解析！](https://www.bilibili.com/video/BV1oi1JzEEsY/) | 2026-11-26 | 公測 1.0 |
+| 黑禮服え | Bilibili | [【蓝色星原】涂山小玉队友推荐 养成作业 手法循环&奇波补充](https://www.bilibili.com/video/BV1qzkvzQEMF/) | 2026-12-02 | 公測 1.0 |
+| 黑禮服え | Bilibili | [【蓝色星原】公测版！开荒家园毕业奇波一图流！新芽山谷 30级前家园毕业攻略！①](https://www.bilibili.com/video/BV1Q4y2zjEjA/) | 2026-11-26 | 公測 1.0 |
+| 黑禮服え | Bilibili | [【蓝色星原】1.0全家园毕业奇波一图流！含家园毕业奇波点位 轻松家园收益最大化！](https://www.bilibili.com/video/BV12n1yziEXe/) | 2026-11-29 | 公測 1.0 |
+| 黑禮服え | Bilibili | [【蓝色星原】家园农&牧场双毕业の究极焚绝，一图流轻松带你完全毕业1.0家园](https://www.bilibili.com/video/BV15QkzzFEUf/) | 2026-12-03 | 公測 1.0 |

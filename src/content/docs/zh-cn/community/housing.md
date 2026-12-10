@@ -1,9 +1,9 @@
 ---
 title: "家园配置"
-description: "《蓝色星原：旅谣》公测 1.0 的玩家家园攻略：设施建设先后、各工作推荐的奇波与经营建议。"
-appliesTo: "公测 1.0；1 部 Bilibili 视频、1 部 YouTube 视频（2026-11-26 至 2026-11-29 发布，2026-11-27、2026-11-30 读取）"
-caveat: "设施的 T0 到 T2 是建设先后，不是重要程度；奇波推荐比的是效率，不是工种评分。"
-lastVerified: 2026-11-30
+description: "《蓝色星原：旅谣》公测 1.0 的玩家家园攻略：设施建设先后、各工作与设施的奇波、经营建议。"
+appliesTo: "公测 1.0；4 部 Bilibili 视频、1 部 YouTube 视频（2026-11-26 至 2026-12-03 发布，2026-11-27、2026-11-30、2026-12-10 读取）"
+caveat: "设施的 T0 到 T2 是建设先后，不是重要程度；奇波推荐只看家园工作的评分与效率，与战斗强度无关。"
+lastVerified: 2026-12-10
 aliases:
   - "家園配置"
   - "家園攻略"
@@ -17,6 +17,12 @@ sources:
     url: https://www.bilibili.com/video/BV1yky2zKEAu/
   - title: "【蓝色星原】家园系统详细攻略（YouTube，打游戏的老二，2026-11-29）"
     url: https://youtu.be/DEt7rLYrUHc
+  - title: "【蓝色星原】公测版！开荒家园毕业奇波一图流！新芽山谷 30级前家园毕业攻略！①（Bilibili，黑礼服え，2026-11-26）"
+    url: https://www.bilibili.com/video/BV1Q4y2zjEjA/
+  - title: "【蓝色星原】1.0全家园毕业奇波一图流！含家园毕业奇波点位 轻松家园收益最大化！（Bilibili，黑礼服え，2026-11-29）"
+    url: https://www.bilibili.com/video/BV12n1yziEXe/
+  - title: "【蓝色星原】家园农&牧场双毕业の究极焚绝，一图流轻松带你完全毕业1.0家园（Bilibili，黑礼服え，2026-12-03）"
+    url: https://www.bilibili.com/video/BV15QkzzFEUf/
 ---
 
 ## 设施的建设先后
@@ -60,13 +66,76 @@ sources:
 | [耕作](/zh-cn/kibo/work/#耕作) | [驮驮龙](/zh-cn/kibo/tuotuolong/) | [宝蓝雏龙](/zh-cn/kibo/baolanchulong/)及其进化型 |
 | [锻造](/zh-cn/kibo/work/#锻造) | [森彩灵蝶](/zh-cn/kibo/sencailingdie/) | [竖耳蝠](/zh-cn/kibo/shuerfu/)及其进化型 |
 
+- [黑礼服え](https://www.bilibili.com/video/BV1Q4y2zjEjA/#reply325167765536)的首图一图流列 30 级前第一张地图新芽山谷各工作的主推奇波。
+
+| 工作 | 前期（黑礼服え） |
+| --- | --- |
+| [伐木](/zh-cn/kibo/work/#伐木) | [普隆](/zh-cn/kibo/pulong/)、[磐甲兽](/zh-cn/kibo/panjiashou/) |
+| [采矿](/zh-cn/kibo/work/#采矿) | [岩甲蜥](/zh-cn/kibo/yanjiaxi/)、[穿甲蜥](/zh-cn/kibo/chuanjiaxi/)、[钻山蜥](/zh-cn/kibo/zuanshanxi/) |
+| [元素](/zh-cn/kibo/work/#元素) | [火岩灵](/zh-cn/kibo/huoyanling/)、[火岩卫](/zh-cn/kibo/huoyanwei/)、[噼啪丁](/zh-cn/kibo/pipading/)、[雷雷云](/zh-cn/kibo/leileiyun/) |
+| [照料](/zh-cn/kibo/work/#照料) | [风灵苞](/zh-cn/kibo/fenglingbao/)、[风灵朵](/zh-cn/kibo/fenglingduo/)、[岚音花](/zh-cn/kibo/lanyinhua/) |
+| [燃火](/zh-cn/kibo/work/#燃火) | [火岩灵](/zh-cn/kibo/huoyanling/)、[火岩卫](/zh-cn/kibo/huoyanwei/) |
+| [手工](/zh-cn/kibo/work/#手工) | [风灵苞](/zh-cn/kibo/fenglingbao/)、[风灵朵](/zh-cn/kibo/fenglingduo/)、[岚音花](/zh-cn/kibo/lanyinhua/) |
+| [浇水](/zh-cn/kibo/work/#浇水) | [噼啪丁](/zh-cn/kibo/pipading/)、[雷雷云](/zh-cn/kibo/leileiyun/) |
+| [耕作](/zh-cn/kibo/work/#耕作) | [驮驮龙](/zh-cn/kibo/tuotuolong/) |
+| [锻造](/zh-cn/kibo/work/#锻造) | [库库](/zh-cn/kibo/kuku/)、[库库尔](/zh-cn/kibo/kukuer/)、[库库尔克](/zh-cn/kibo/kukuerke/) |
+
+- [黑礼服え](https://www.bilibili.com/video/BV12n1yziEXe/)的家园毕业奇波列的是各工作评分上限最高的奇波；前期是第一张地图新芽山谷抓得到的，后期指到第二张地图弗利斯之后。
+
+| 工作 | 前期（黑礼服え） | 后期 |
+| --- | --- | --- |
+| [伐木](/zh-cn/kibo/work/#伐木) | [普隆](/zh-cn/kibo/pulong/) | [导电螳](/zh-cn/kibo/daodiantang/)、[电锯螳](/zh-cn/kibo/dianjutang/)、[雷冠牦](/zh-cn/kibo/leiguanmao/)、[雷咚咚](/zh-cn/kibo/leidongdong/) |
+| [采矿](/zh-cn/kibo/work/#采矿) | [岩甲蜥](/zh-cn/kibo/yanjiaxi/) | [幼雷爪翼](/zh-cn/kibo/youleizhaoyi/)、[炽龙仔](/zh-cn/kibo/chilongzai/)、[蓝宝刺](/zh-cn/kibo/lanbaoci/)、[蓝角刺](/zh-cn/kibo/lanjiaoci/)、[蓝晶刺](/zh-cn/kibo/lanjingci/)、[雷冠牦](/zh-cn/kibo/leiguanmao/)、[雷咚咚](/zh-cn/kibo/leidongdong/)、[霆羽兽](/zh-cn/kibo/tingyushou/)、[炽煌龙](/zh-cn/kibo/chihuanglong/)、[燎焰炽龙](/zh-cn/kibo/liaoyanchilong/) |
+| [元素](/zh-cn/kibo/work/#元素) | [火岩灵](/zh-cn/kibo/huoyanling/)、[噼啪丁](/zh-cn/kibo/pipading/) | [水岩灵](/zh-cn/kibo/shuiyanling/)、[水岩卫](/zh-cn/kibo/shuiyanwei/)、[稚牙虎](/zh-cn/kibo/zhiyahu/)、[尖牙虎](/zh-cn/kibo/jianyahu/)、[利牙虎](/zh-cn/kibo/liyahu/)、[导电螳](/zh-cn/kibo/daodiantang/)、[电锯螳](/zh-cn/kibo/dianjutang/)、[幼雷爪翼](/zh-cn/kibo/youleizhaoyi/)、[霆羽兽](/zh-cn/kibo/tingyushou/)、[雪球](/zh-cn/kibo/xueqiu/)、[绒耳](/zh-cn/kibo/ronger/)、[碎冰兔](/zh-cn/kibo/suibingtu/)、[玉鳞玄龙](/zh-cn/kibo/yulinxuanlong/)、[笑般若](/zh-cn/kibo/xiaobore/)、[嗔怨坊](/zh-cn/kibo/chenyuanfang/)、[狱鬼面](/zh-cn/kibo/yuguimian/) |
+| [照料](/zh-cn/kibo/work/#照料) | [风灵苞](/zh-cn/kibo/fenglingbao/)、[柔风鹰](/zh-cn/kibo/roufengying/) | [小星喵](/zh-cn/kibo/xiaoxingmiao/)、[落星猫](/zh-cn/kibo/luoxingmao/)、[鹰嘴兽](/zh-cn/kibo/yingzuishou/)、[小狮鹫](/zh-cn/kibo/xiaoshijiu/)、[风翼狮鹫](/zh-cn/kibo/fengyishijiu/)、[摩空球](/zh-cn/kibo/mokongqiu/) |
+| [燃火](/zh-cn/kibo/work/#燃火) | [火岩灵](/zh-cn/kibo/huoyanling/) | [炎鬃霸主](/zh-cn/kibo/yanzongbazhu/)、[猪勇力](/zh-cn/kibo/zhuyongli/)、[灼加野猪](/zh-cn/kibo/zhuojiayezhu/)、[燃喵](/zh-cn/kibo/ranmiao/)、[炎豹](/zh-cn/kibo/yanbao/)、[烈豹](/zh-cn/kibo/liebao/)、[青华幼狐](/zh-cn/kibo/qinghuayouhu/)、[绮华灵狐](/zh-cn/kibo/qihualinghu/)、[梦华九尾](/zh-cn/kibo/menghuajiuwei/) |
+| [手工](/zh-cn/kibo/work/#手工) | [风灵苞](/zh-cn/kibo/fenglingbao/) | [呼姆猴](/zh-cn/kibo/humuhou/)、[环尾猴](/zh-cn/kibo/huanweihou/)、[环影猴](/zh-cn/kibo/huanyinghou/)、[茸茸鼠](/zh-cn/kibo/rongrongshu/)、[球飞鼠](/zh-cn/kibo/qiufeishu/)、[绒翼鼠](/zh-cn/kibo/rongyishu/)、[竖耳蝠](/zh-cn/kibo/shuerfu/)、[嘻哈蝠](/zh-cn/kibo/xihafu/)、[笑面蝠](/zh-cn/kibo/xiaomianfu/)、[绒耳](/zh-cn/kibo/ronger/)、[碎冰兔](/zh-cn/kibo/suibingtu/) |
+| [浇水](/zh-cn/kibo/work/#浇水) | — | [水岩灵](/zh-cn/kibo/shuiyanling/)、[水岩卫](/zh-cn/kibo/shuiyanwei/)、[爆爆鲨](/zh-cn/kibo/baobaosha/)、[布鲁达](/zh-cn/kibo/buluda/)、[玉鳞玄龙](/zh-cn/kibo/yulinxuanlong/)、[宝蓝雏龙](/zh-cn/kibo/baolanchulong/)、[碧空幼龙](/zh-cn/kibo/bikongyoulong/)、[碧羽灵龙](/zh-cn/kibo/biyulinglong/) |
+| [耕作](/zh-cn/kibo/work/#耕作) | [驮驮龙](/zh-cn/kibo/tuotuolong/) | [宝蓝雏龙](/zh-cn/kibo/baolanchulong/)、[碧空幼龙](/zh-cn/kibo/bikongyoulong/)、[碧羽灵龙](/zh-cn/kibo/biyulinglong/)、[木兜兜](/zh-cn/kibo/mudoudou/)、[林蓬蓬](/zh-cn/kibo/linpengpeng/)、[森浮浮](/zh-cn/kibo/senfufu/)、[阿玛尔蒂亚](/zh-cn/kibo/amaerdiya/) |
+| [锻造](/zh-cn/kibo/work/#锻造) | [库库](/zh-cn/kibo/kuku/) | [竖耳蝠](/zh-cn/kibo/shuerfu/)、[嘻哈蝠](/zh-cn/kibo/xihafu/)、[笑面蝠](/zh-cn/kibo/xiaomianfu/)、[炽龙仔](/zh-cn/kibo/chilongzai/)、[炽煌龙](/zh-cn/kibo/chihuanglong/)、[燎焰炽龙](/zh-cn/kibo/liaoyanchilong/)、[笑般若](/zh-cn/kibo/xiaobore/)、[嗔怨坊](/zh-cn/kibo/chenyuanfang/)、[狱鬼面](/zh-cn/kibo/yuguimian/) |
+
+## 各设施派驻的奇波
+
+- [黑礼服え](https://www.bilibili.com/video/BV15QkzzFEUf/#reply325877920544)的家园满岗配表以星识 45、家园 40 估算：采集、农田与照料 11 岗常驻，其余按需派驻；摆满 32 岗时先留空 3 座孵化桩。
+
+| 类别 | 设施 | 主推奇波（黑礼服え） | 平替 |
+| --- | --- | --- | --- |
+| 采集、农田与照料 | [林果园](/zh-cn/systems/housing/#采集设施) | [雷冠牦](/zh-cn/kibo/leiguanmao/) ×1 | [普隆](/zh-cn/kibo/pulong/)、[雷咚咚](/zh-cn/kibo/leidongdong/) |
+| 采集、农田与照料 | [五座矿场，各 1 座](/zh-cn/systems/housing/#采集设施) | [蓝宝刺](/zh-cn/kibo/lanbaoci/) ×5 | [蓝角刺](/zh-cn/kibo/lanjiaoci/)、[蓝晶刺](/zh-cn/kibo/lanjingci/) |
+| 采集、农田与照料 | [元素祭坛](/zh-cn/systems/housing/#采集设施) | [水岩卫](/zh-cn/kibo/shuiyanwei/) ×1 | [水岩灵](/zh-cn/kibo/shuiyanling/) |
+| 采集、农田与照料 | [农场・播种](/zh-cn/systems/housing/#农场) | [木兜兜](/zh-cn/kibo/mudoudou/) ×1 | [啵啵丁](/zh-cn/kibo/boboding/)、[粒粒蜥](/zh-cn/kibo/lilixi/) |
+| 采集、农田与照料 | [农场・浇水](/zh-cn/systems/housing/#农场) | [水岩灵](/zh-cn/kibo/shuiyanling/) ×1 | [水岩卫](/zh-cn/kibo/shuiyanwei/) |
+| 采集、农田与照料 | [农场・收获](/zh-cn/systems/housing/#农场) | [木兜兜](/zh-cn/kibo/mudoudou/) ×1 | [小岩蹄](/zh-cn/kibo/xiaoyanti/)、[咩嗷仔](/zh-cn/kibo/mieaozai/) |
+| 采集、农田与照料 | [牧场・照料](/zh-cn/systems/housing/#牧场) | [小星喵](/zh-cn/kibo/xiaoxingmiao/) ×1 | [落星猫](/zh-cn/kibo/luoxingmao/) |
+| 燃火、手工与制品 | [熔炉 ×2](/zh-cn/systems/housing/#加工设施) | [猪勇力](/zh-cn/kibo/zhuyongli/) ×2 | [燃喵](/zh-cn/kibo/ranmiao/)、[焰哞哞](/zh-cn/kibo/yanmoumou/) |
+| 燃火、手工与制品 | [烹饪锅 ×2](/zh-cn/systems/housing/#加工设施) | [燃喵](/zh-cn/kibo/ranmiao/) ×2 | [猪勇力](/zh-cn/kibo/zhuyongli/)、[焰哞哞](/zh-cn/kibo/yanmoumou/) |
+| 燃火、手工与制品 | [熔炼铺](/zh-cn/systems/housing/#加工设施) | [炎鬃霸主](/zh-cn/kibo/yanzongbazhu/) ×1 | [猪勇力](/zh-cn/kibo/zhuyongli/)、[燃喵](/zh-cn/kibo/ranmiao/) |
+| 燃火、手工与制品 | [料理铺](/zh-cn/systems/housing/#加工设施) | [炎鬃霸主](/zh-cn/kibo/yanzongbazhu/) ×1 | [猪勇力](/zh-cn/kibo/zhuyongli/)、[燃喵](/zh-cn/kibo/ranmiao/) |
+| 燃火、手工与制品 | [工作台 ×2 与工作室](/zh-cn/systems/housing/#加工设施) | [呼姆猴](/zh-cn/kibo/humuhou/) ×3 | [茸茸鼠](/zh-cn/kibo/rongrongshu/) |
+| 燃火、手工与制品 | [制革台 ×2 与制革铺](/zh-cn/systems/housing/#加工设施) | [呼姆猴](/zh-cn/kibo/humuhou/) ×3 | [茸茸鼠](/zh-cn/kibo/rongrongshu/) |
+| 燃火、手工与制品 | [纺车 ×2 与纺织铺](/zh-cn/systems/housing/#加工设施) | [茸茸鼠](/zh-cn/kibo/rongrongshu/) ×3 | [呼姆猴](/zh-cn/kibo/humuhou/) |
+| 加工、投食与孵化 | [磨坊](/zh-cn/systems/housing/#加工设施) | [茸茸鼠](/zh-cn/kibo/rongrongshu/) ×1 | [呼姆猴](/zh-cn/kibo/humuhou/) |
+| 加工、投食与孵化 | [元素石炉](/zh-cn/systems/housing/#加工设施) | [水岩灵](/zh-cn/kibo/shuiyanling/) ×1 | [水岩卫](/zh-cn/kibo/shuiyanwei/) |
+| 加工、投食与孵化 | [炼金台](/zh-cn/systems/housing/#加工设施) | [水岩卫](/zh-cn/kibo/shuiyanwei/) ×1 | [水岩灵](/zh-cn/kibo/shuiyanling/) |
+| 加工、投食与孵化 | [共鸣石台](/zh-cn/systems/housing/#加工设施) | [水岩灵](/zh-cn/kibo/shuiyanling/) ×1 | [水岩卫](/zh-cn/kibo/shuiyanwei/) |
+| 加工、投食与孵化 | [锻造铺](/zh-cn/systems/housing/#加工设施) | [竖耳蝠](/zh-cn/kibo/shuerfu/) ×1 | [笑面蝠](/zh-cn/kibo/xiaomianfu/) |
+| 加工、投食与孵化 | [投食点](/zh-cn/systems/housing/#采集设施) | [落星猫](/zh-cn/kibo/luoxingmao/) ×1 | [小星喵](/zh-cn/kibo/xiaoxingmiao/)、[摩空球](/zh-cn/kibo/mokongqiu/) |
+| 加工、投食与孵化 | [孵化桩 ×3](/zh-cn/systems/housing/#加工设施) | [小星喵](/zh-cn/kibo/xiaoxingmiao/) ×3 | [落星猫](/zh-cn/kibo/luoxingmao/)、[摩空球](/zh-cn/kibo/mokongqiu/) |
+
 ## 各设施的建议
 
 - 采集设施：[春风满马](https://www.bilibili.com/video/BV1yky2zKEAu/)建议天赋词条在同质量、同数值时，间隔时间 −10% 不低于 10% 机率双倍，两者都优于效率 +10%。
 - 采集设施：[打游戏的老二](https://youtu.be/DEt7rLYrUHc)建议家园引导用工作台建造的设施每种至少建一座。
+- [元素祭坛](/zh-cn/systems/housing/#采集设施)：[黑礼服え](https://www.bilibili.com/video/BV15QkzzFEUf/)建议 70 分的水岩灵可以常驻；换非水系奇波要 52 分以上并带对口的元素能手 III，风、光、木、地微粒仍先留水岩灵。
+- [牧场](/zh-cn/systems/housing/#牧场)：黑礼服え建议先各放一只叶冠驼、加杜、风剪鹰、穿甲蜥、赤晶甲、火灵偶、木灵朵，就能产出所有金装的牧场强化料；要更快就多放几组。
+- [牧场](/zh-cn/systems/housing/#牧场)：黑礼服え建议别为装备材料放菇噜噜和秋日守望者：作者说它们产的苔覆土壤、磨损零件、空脉叶片与恒定核心，没有一件装备用得到。
+- [牧场](/zh-cn/systems/housing/#牧场)：黑礼服え建议产装备料的奇波放几只就好，其余位置放产可卖家园币的商品或合成材料的奇波，作者说装备强化真正卡的是元素微粒。
+- [牧场](/zh-cn/systems/housing/#牧场)：黑礼服え建议金装备齐后的 27 格牧场放 23 只加杜赚毛与角、3 只菜鸡补蛋、1 只木灵朵或浮蝶补蜜。
 - [牧场](/zh-cn/systems/housing/#牧场)：春风满马建议尽量放有三种产物的奇波；先看要升级的装备用哪些材料，再放产出它们的奇波，没有想法就每种都放。
 - [牧场](/zh-cn/systems/housing/#牧场)：打游戏的老二建议集中培养一名角色时，放产出该角色装备强化材料的奇波；还没决定培养谁，就让每种产物各有一两只。
 - [农场](/zh-cn/systems/housing/#农场)：春风满马建议天赋词条选成熟时间减少，远优于效率评分。
+- [农场](/zh-cn/systems/housing/#农场)：黑礼服え建议收菜时把当天或明天涨价的作物种子排在最前面。
+- [农场](/zh-cn/systems/housing/#农场)：黑礼服え建议种子可以买满，作者说全买约一万家园币，但别囤太多。
 - [农场](/zh-cn/systems/housing/#农场)：打游戏的老二建议因子果树、源脉果树、星语果树的种子都买，果实之后养成奇波要用。
 - [农场](/zh-cn/systems/housing/#农场)：春风满马建议种子先把月麻、棉花买到上限，再买一些麦子。
 - [农场](/zh-cn/systems/housing/#农场)：春风满马建议种子仓库里把高质量的种子和棉花排在前面。
@@ -82,6 +151,7 @@ sources:
 - [元素石炉](/zh-cn/systems/housing/#加工设施)：打游戏的老二建议用元素石炉把用不到的元素微粒转成不够的那种。
 - [共鸣石台](/zh-cn/systems/housing/#加工设施)：春风满马建议高质量的星结卡也要做一些，不必为了省材料只做低质量的。
 - [共鸣石台](/zh-cn/systems/housing/#加工设施)：春风满马建议定期到家园商店兑换做未开封的记忆要用的追忆的思绪，等能做出金色质量时再大量使用。
+- [烹饪锅](/zh-cn/systems/housing/#加工设施)：黑礼服え建议料理从收益高的往低做，先做珍珠薯泥。
 - [锻造铺](/zh-cn/systems/housing/#加工设施)：打游戏的老二建议不要用月麻布做紫色装备，三十多级用紫色装备过渡就好，40 级后用云棉布做金色装备。
 - 大地图的设施：打游戏的老二建议跑图时在地图上看到上锁的增效设施就去建造；各区域的探索度可查还有哪些没解锁。
 - 大地图的设施：春风满马建议先解锁增加采矿、伐木与元素祭坛产能的设施。
@@ -90,9 +160,17 @@ sources:
 
 - 心得：[打游戏的老二](https://youtu.be/DEt7rLYrUHc)建议心得点在工业、农牧、冒险三个板块平均升级。
 - 设施摆放：打游戏的老二建议每天要用的订单看板、耕作小屋、做料理的设施与奇波餐桌放在传送进家园的位置附近，少跑路；派了奇波、不必互动的矿场与林果园放远处。
+- 奇波派驻：[黑礼服え](https://www.bilibili.com/video/BV1Q4y2zjEjA/)建议第一张地图不必多折腾，抓一只两用又好抓的：风灵苞兼手工与照料，火岩灵兼燃火与元素。
+- 奇波派驻：[黑礼服え](https://www.bilibili.com/video/BV12n1yziEXe/)建议先集中抓两种工作都毕业的奇波，例如元素与浇水都到 70 分的水岩灵、伐木与采矿都到 65 分的雷冠牦。
+- 奇波派驻：黑礼服え建议第一张地图的高评级奇波要孵稀有蛋或打奇波对决才拿得到，量少事多，不必追。
+- 奇波派驻：黑礼服え建议孵蛋才有、评分下限只有 10 分的奇波（幼雷爪翼、炽龙仔、宝蓝雏龙等）很难毕业，不追极限就选好抓的备选，例如伐木的导电螳难孵就选雷冠牦，再退一步选雷咚咚或普隆。
+- 奇波派驻：黑礼服え建议 30 级前先抓普通奇波过渡，30 级进第二张地图再直接抓高评分的毕业奇波。
+- 奇波派驻：[黑礼服え](https://www.bilibili.com/video/BV15QkzzFEUf/)建议家园基础生产至少要 11 只奇波，评分与天赋尽量拉满。
+- 奇波派驻：黑礼服え建议工作台、熔炉等加工设施不必常驻，大批量造物时再逐一派驻，免得食物一早就被吃光，影响重要设施的产量。
 - 奇波派驻：打游戏的老二建议不要一次把奇波全招进家园，不工作的奇波也吃波波饼；改从每个岗位的派驻条件筛出该工作的奇波，选评分高、天赋合用的，再精准派驻。
 - 订单看板：打游戏的老二建议订单要的数量太多或材料太贵时，点材料右上角的箭头换一个。
 - 订单看板：打游戏的老二建议订单缺蛋时到牧场前的呱呱小铺买。
+- 货品出售：黑礼服え建议照工作台与熔炉标出的涨价箭头倒着造，把材料合成到最高级再卖。
 - 货品出售：打游戏的老二建议开启按涨幅进行排序，卖掉当天涨价的物品；有用的材料不卖。
 - 货品出售：打游戏的老二建议看行商手记的明日行情，提前备好材料。
 - 闪亮奇珍：打游戏的老二建议钱多了再慢慢升级图腾，因为往后升级较贵。
@@ -103,3 +181,6 @@ sources:
 | --- | --- |
 | [春风满马](https://www.bilibili.com/video/BV1yky2zKEAu/) | 公测首日的家园攻略，部分画面取自第三次测试（视频简介）；设施分 T0 到 T2 是建设的先后，不是重要程度，所有设施最后都要建；奇波推荐只看数值，比的是效率，不是工种评分，前期指 25 级前、后期指开全图后；词条推荐是同质量、同数值下的比较，词条的影响远大于数值评分 |
 | [打游戏的老二](https://youtu.be/DEt7rLYrUHc) | 家园经营的全流程讲解，以电脑版操作示范，示范时家园 35 级；置顶留言更正视频的果树种植：视频说因子果树种子要 45 级解锁的 2×2 良田，留言说用 4 块良田就能种 |
+| [黑礼服え](https://www.bilibili.com/video/BV1Q4y2zjEjA/) | 只含 30 级前第一张地图新芽山谷的家园奇波，一图流贴在置顶留言；作者说这些奇波的评分普遍低于第二张地图弗利斯的，只建议过渡 |
+| [黑礼服え](https://www.bilibili.com/video/BV12n1yziEXe/) | 依公测内容整理各工作评分上限最高的奇波，全图与四张分图；评分是物种的初始评分区间，首图指新芽山谷，二图指弗利斯；置顶留言补充：有玩家回报奇波评分超过图上的上限，作者估计多在 +5 以内，不影响捕捉 |
+| [黑礼服え](https://www.bilibili.com/video/BV15QkzzFEUf/) | 家园的牧场、派驻与出售；满岗配表与基础采集一图流也贴在置顶留言；人数以星识 45、家园 40 且相关设施都已建好估算 |

@@ -74,7 +74,7 @@ def cite(s, claim, text=None):
 
 ELEMENTS = ['火', '水', '風', '雷', '冰', '木', '地', '光', '暗', '無']
 # Claims about the home (家園) and the works of its Kibo, in the order of the source's chart.
-HOME = ('facility', 'job', 'advice')
+HOME = ('facility', 'job', 'post', 'advice')
 # Claims about how a character is built: gear, the order of raising its slots, 定弦 to pull for.
 BUILD = ('gear', 'gear_order', 'dingxian', 'play')
 # Claims of the damage page: whole teams, and a main's damage compared by 靈子, teammates, Kibo or 定弦.
@@ -123,7 +123,7 @@ def main():
             raise SystemExit(f"records/community/claims.json: unknown home facility {c['facility']}")
         if c.get('job') and c['job'] not in JOBS:
             raise SystemExit(f"records/community/claims.json: unknown work {c['job']}")
-        for slug in [*c.get('kibo', []), *c.get('early', []), *c.get('late', []), *(k for ks in c.get('member_kibo', []) for k in ks)]:
+        for slug in [*c.get('kibo', []), *c.get('alt', []), *c.get('early', []), *c.get('late', []), *(k for ks in c.get('member_kibo', []) for k in ks)]:
             if slug not in kibo:
                 raise SystemExit(f'records/community/claims.json: unknown Kibo {slug}')
         for slot, piece in c.get('pieces', {}).items():
@@ -383,25 +383,36 @@ def housing_page(srcs, claims, facilities, kibo_name):
     def kibos(c, when):
         return '、'.join(kibo_name(k) + ('及其進化型' if k in c.get('evolutions', []) else '') for k in c[when])
 
-    def fac(fid):
+    def fac(fid, text=None):
         f = facilities[fid]
-        return f"[{f['name_tw']}](/systems/housing/#{section.get(fid) or f['group'] + '設施'})"
+        return f"[{text or f['name_tw']}](/systems/housing/#{section.get(fid) or f['group'] + '設施'})"
     body = []
     for s in srcs:
         mine = [c for c in ours if c['source'] == s['id']]
         tiers = [c for c in mine if c['kind'] == 'facility']
-        jobs = [c for c in mine if c['kind'] == 'job']
         if tiers:
             body += ['## 設施的建設先後', '',
                      f"- {cite(s, tiers[0])}把家園設施分 {len(s['scale'])} 級（{'、'.join(s['scale'])}），排的是建設先後，不是重要程度。", '',
                      table(['類別', '設施', f"建設先後（{cite(s, tiers[0])}）", '圖上的建議'],
                            [[c['group'], fac(c['facility']), c['tier'], c.get('note', '—')] for c in tiers])]
-        if jobs:
-            body += ['## 各工作的奇波', '',
-                     f"- {cite(s, jobs[0])}的奇波推薦只看數值，比的是效率，不是工種評分；前期指 25 級前，後期指開全圖後。", '',
-                     table(['工作', f"前期（{cite(s, jobs[0])}）", '後期'],
-                           [[f"[{c['job']}](/kibo/work/#{c['job']})", kibos(c, 'early'), kibos(c, 'late')]
-                            for c in sorted(jobs, key=lambda c: JOBS.index(c['job']))])]
+    # Each source's Kibo for each work, under one heading: the source's own note says what its early and late mean.
+    for kind, heading in (('job', '各工作的奇波'), ('post', '各設施派駐的奇波')):
+        if any(c['kind'] == kind for c in ours):
+            body += [f'## {heading}', '']
+        for s in srcs:
+            mine = [c for c in ours if c['source'] == s['id'] and c['kind'] == kind]
+            if not mine:
+                continue
+            body += [f"- {cite(s, mine[0])}的{s[kind + '_note']}。", '']
+            if kind == 'job':
+                late = any(c['late'] for c in mine)  # a source on the early game alone has no late column
+                body.append(table(['工作', f"前期（{s['creator']}）", *(['後期'] if late else [])],
+                                  [[f"[{c['job']}](/kibo/work/#{c['job']})", kibos(c, 'early') or '—', *([kibos(c, 'late')] if late else [])]
+                                   for c in sorted(mine, key=lambda c: JOBS.index(c['job']))]))
+            else:
+                body.append(table(['類別', '設施', f"主推奇波（{s['creator']}）", '平替'],
+                                  [[c['group'], fac(c['facility'], c.get('label')), f"{kibo_name(c['kibo'][0])} ×{c['count']}",
+                                    '、'.join(kibo_name(k) for k in c.get('alt', [])) or '—'] for c in mine]))
     advice = [c for c in ours if c['kind'] == 'advice']
     for heading, keys in (('各設施的建議', order), ('經營的建議', RUNNING)):
         mine = sorted((c for c in advice if (c.get('facility') or c['topic']) in keys),
@@ -414,9 +425,9 @@ def housing_page(srcs, claims, facilities, kibo_name):
     if stray:
         raise SystemExit(f'records/community/claims.json: advice on an unknown topic: {stray[0]}')
     body += ['## 來源的條件', '', table(['創作者', '條件'], [[f"[{s['creator']}]({s['url']})", s['conditions']] for s in srcs])]
-    head = front('家園配置', f"《藍色星原：旅謠》公測 1.0 的玩家家園攻略：設施建設先後、各工作推薦的奇波與經營建議。",
+    head = front('家園配置', "《藍色星原：旅謠》公測 1.0 的玩家家園攻略：設施建設先後、各工作與設施的奇波、經營建議。",
                  applies(srcs),
-                 '設施的 T0 到 T2 是建設先後，不是重要程度；奇波推薦比的是效率，不是工種評分。',
+                 '設施的 T0 到 T2 是建設先後，不是重要程度；奇波推薦只看家園工作的評分與效率，與戰鬥強度無關。',
                  srcs, ['家园配置', '家園攻略', '家园攻略', '家園 優先級', '家园设施优先级', '家園 奇波推薦', '家园奇波推荐'])
     return head + '\n' + '\n'.join(body)
 
@@ -463,7 +474,7 @@ def index_page(sources, tier_sources, team_sources, damage_sources, home_sources
         ['[強度榜](/community/tier-list/)', f"{creators(tier_sources)}的 {len(tier_sources)} 份公測 1.0 強度榜，{n_tier} 名角色在各榜的梯度"],
         ['[配隊](/community/teams/)', f"{creators(team_sources)}為 {n_team} 名主力排的三人隊伍"],
         ['[傷害計算](/community/damage/)', f"{creators(damage_sources)}為 {n_damage} 名主力算出的隊伍傷害，與靈子、隊友、奇波、定弦的傷害比"],
-        ['[家園配置](/community/housing/)', f"{creators(home_sources)}的家園設施建設先後、各工作推薦的奇波與經營建議"],
+        ['[家園配置](/community/housing/)', f"{creators(home_sources)}的家園設施建設先後、各工作與設施的奇波、經營建議"],
         ['[角色養成](/community/builds/)', f"{creators(build_sources)}為角色選的裝備、靈子、奇波、定弦與操作循環"],
     ])
     rows = [[s['creator'], s['platform'], f"[{s['title']}]({s['url']})", s['published'], s['version']] for s in srcs]

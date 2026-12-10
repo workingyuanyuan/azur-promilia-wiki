@@ -1,8 +1,8 @@
 ---
 title: "傷害計算"
 description: "《藍色星原：旅謠》公測 1.0 的玩家傷害計算：瀧瀧瀧ii、叫我棉被、黑禮服え為 4 名主力算的隊伍傷害與靈子、隊友、奇波、定弦的傷害比。"
-appliesTo: "公測 1.0；4 部 Bilibili 影片（2026-11-27 至 2026-12-05 發布，2026-11-27、2026-11-28、2026-12-02、2026-12-10 讀取）"
-caveat: "DPS 只在同一來源的條件內可比：瀧瀧瀧ii算的是畢業練度的熱啟動傷害，敵人為 Lv100 首領、防禦 1000，不含先天因子特性；叫我棉被算的是開荒期的塗山小玉，靈子以花之舞 1 階為 100%，滿階與 1 階並列；瀧瀧瀧ii算的是畢業練度的末音合軸，末音 0 定弦帶廚房的秘密 1 階、輔助 6 定弦，含奇波先天因子增益；黑禮服え算的是紅寶石的直傷配置，傷害比以 30 秒爆發軸計算，破韌隊友一輪破韌一次。"
+appliesTo: "公測 1.0；5 部 Bilibili 影片（2026-11-26 至 2026-12-05 發布，2026-11-27、2026-11-28、2026-12-02、2026-12-10 讀取）"
+caveat: "DPS 只在同一來源的條件內可比：瀧瀧瀧ii算的是畢業練度的熱啟動傷害，敵人為 Lv100 首領、防禦 1000，不含先天因子特性；叫我棉被算的是開荒期的塗山小玉，靈子以花之舞 1 階為 100%，滿階與 1 階並列；瀧瀧瀧ii算的是畢業練度的末音合軸，末音 0 定弦帶廚房的秘密 1 階、輔助 6 定弦，含奇波先天因子增益；黑禮服え算的是紅寶石的直傷配置，傷害比以 30 秒爆發軸計算，破韌隊友一輪破韌一次；黑禮服え算的是公測的塗山小玉，靈子與定弦以 25 秒首輪的小玉個人期望傷害計算。"
 lastVerified: 2026-12-10
 aliases:
   - "伤害计算"
@@ -20,6 +20,8 @@ sources:
     url: https://www.bilibili.com/video/BV1gd1yzkEUy/
   - title: "【蓝色星原】红宝石竟是常驻最大赢家？！红宝石角色评测 配装/配队/奇波推荐（Bilibili，黑禮服え，2026-12-05）"
     url: https://www.bilibili.com/video/BV1tNCAzUERS/
+  - title: "【蓝色星原】公测版 暴力的清图机器！涂山小玉全面评测 技能/配装/配队/手法循环全解析！（Bilibili，黑禮服え，2026-11-26）"
+    url: https://www.bilibili.com/video/BV1oi1JzEEsY/
 ---
 
 ## 隊伍傷害
@@ -31,6 +33,7 @@ sources:
 | [塗山小玉](/characters/tushan-xiaoyu/)（[森彩靈蝶](/kibo/sencailingdie/)）、[莉莉](/characters/lily/)（[音霸蛙](/kibo/yinbawa/)）、[星臨者](/characters/starborn/)（[馱馱龍](/kibo/tuotuolong/)） | 28.53 | 240.7萬 | 84,351 | 瀧瀧瀧ii |
 | [塗山小玉](/characters/tushan-xiaoyu/)（[森彩靈蝶](/kibo/sencailingdie/)）、[楓糖](/characters/maple/)（[摩空球](/kibo/mokongqiu/)）、[米砂](/characters/metsa/)（[音霸蛙](/kibo/yinbawa/)） | 32.85 | 267.3萬 | 81,368 | 瀧瀧瀧ii |
 | [塗山小玉](/characters/tushan-xiaoyu/)、[莉莉](/characters/lily/)、[楓糖](/characters/maple/) | 約27 | 298萬 | 約10.9萬 | 瀧瀧瀧ii（含先天因子特性；不含時約 280 萬） |
+| [塗山小玉](/characters/tushan-xiaoyu/)、[楓糖](/characters/maple/)、[米砂](/characters/metsa/) | — | — | 約 14.4 萬 | [黑禮服え](https://www.bilibili.com/video/BV1oi1JzEEsY/#reply325221186544)（小玉 0 定弦帶花之舞與長空協奏，楓糖滿定弦，米砂 0 定弦） |
 | [末音](/characters/morwyn-halkon/)（[電鋸螳](/kibo/dianjutang/)）、[米蒂](/characters/mitty/)（[霆羽獸](/kibo/tingyushou/)）、[星臨者](/characters/starborn/)（[音霸蛙](/kibo/yinbawa/)） | 23.67 | 198.6萬 | 83,896 | 瀧瀧瀧ii |
 | [末音](/characters/morwyn-halkon/)（[電鋸螳](/kibo/dianjutang/)）、[米蒂](/characters/mitty/)（[鐵鬃霸主](/kibo/tiezongbazhu/)）、[星臨者](/characters/starborn/)（[音霸蛙](/kibo/yinbawa/)） | 23.83 | 291.7萬 | 122,376 | [瀧瀧瀧ii](https://www.bilibili.com/video/BV1gd1yzkEUy/#reply321694689713) |
 | [忒拉拉](/characters/terara/)（[炎晶甲](/kibo/yanjingjia/)）、[寒悠悠](/characters/han-youyou/)（[摩空球](/kibo/mokongqiu/)）、[星臨者](/characters/starborn/)（[音霸蛙](/kibo/yinbawa/)） | 21.60 | 161.9萬 | 74,951 | 瀧瀧瀧ii |
@@ -60,6 +63,56 @@ sources:
 | 迫不及待 | SSR | 1 | 82% |
 | 摺紙寄情 | SR | 滿 | 80.6% |
 | 摺紙寄情 | SR | 1 | 76.6% |
+
+- [黑禮服え](https://www.bilibili.com/video/BV1oi1JzEEsY/)比較塗山小玉帶各靈子的傷害，以花之舞 1 階為 100%。
+
+| 靈子 | 稀有度 | 階 | 傷害比（黑禮服え） |
+| --- | --- | --- | --- |
+| 花之舞 | SSR | 1 | 100% |
+| 猛攻對決 | SSR | 5 | 94.11% |
+| 猛攻對決 | SSR | 1 | 87.28% |
+| 風語之願 | SR | 5 | 80.55% |
+| 摺紙寄情 | SR | 5 | 78.13% |
+
+## 塗山小玉的隊友
+
+- [黑禮服え](https://www.bilibili.com/video/BV1oi1JzEEsY/)比較塗山小玉、楓糖與各三號位隊友的首輪總傷，以[楓糖](/characters/maple/)、[米砂](/characters/metsa/)的隊伍為 100%。
+
+| 分組 | 隊友 | 傷害比（黑禮服え） |
+| --- | --- | --- |
+| — | [楓糖](/characters/maple/)、[米砂](/characters/metsa/) | 100%（0 定弦，6 風 4 光） |
+| — | [楓糖](/characters/maple/)、[星臨者](/characters/starborn/) | 87.93%（2 定弦，6 風 4 光） |
+| — | [楓糖](/characters/maple/)、[莉莉](/characters/lily/) | 79.95%（6 定弦，6 風 4 光） |
+| — | [楓糖](/characters/maple/)、[卡塔露](/characters/kataru/) | 74.20%（6 定弦，4 風 4 光） |
+| — | [楓糖](/characters/maple/)、[蘭香子](/characters/lan-xiangzi/) | 73.49%（0 定弦，4 風 4 光） |
+| — | [楓糖](/characters/maple/)、[璐璐卡](/characters/luruka/) | 68.47%（0 定弦，4 風 4 光） |
+| — | [楓糖](/characters/maple/)、[艾妮絲](/characters/anais/) | 64.94%（6 定弦，4 風 4 光） |
+| — | [楓糖](/characters/maple/)、[星臨者](/characters/starborn/) | 99.84%（6 定弦，參考） |
+
+## 塗山小玉的奇波
+
+- [黑禮服え](https://www.bilibili.com/video/BV1oi1JzEEsY/#reply325221186544)比較塗山小玉自己帶各奇波的傷害，以 1 號位帶[森彩靈蝶](/kibo/sencailingdie/)為 100%。
+
+| 1 號位的奇波 | 傷害比（黑禮服え） | 個人傷害 |
+| --- | --- | --- |
+| [森彩靈蝶](/kibo/sencailingdie/) | 100% | — |
+| [摩空球](/kibo/mokongqiu/) | 96.28% | — |
+| [嵐音花](/kibo/lanyinhua/) | 96.99% | — |
+| [焰哞哞](/kibo/yanmoumou/) | 91.61%（公測削弱） | — |
+
+## 塗山小玉的定弦
+
+- [黑禮服え](https://www.bilibili.com/video/BV1oi1JzEEsY/)比較塗山小玉各定弦的首輪個人傷害，以 0 定弦為 100%。
+
+| 定弦 | 傷害比（黑禮服え） | 較前一定弦 |
+| --- | --- | --- |
+| 0 | 100% | — |
+| 1 | 107.69% | +7.69% |
+| 2 | 123.71% | +14.87% |
+| 3 | 130.60% | +5.57% |
+| 4 | 130.60% | +0.00% |
+| 5 | 139.12% | +6.53% |
+| 6 | 183.66% | +32.01% |
 
 ## 末音的靈子
 
@@ -164,3 +217,4 @@ sources:
 | [叫我棉被](https://www.bilibili.com/video/BV1VQ1WzRER9/) | 塗山小玉一人的攻略：開荒期的操作、靈子、裝備、奇波與配隊；部分畫面取自第三次測試（影片簡介） |
 | [瀧瀧瀧ii](https://www.bilibili.com/video/BV1gd1yzkEUy/) | 末音一人的進階合軸與配裝，數據出自作者留言的一圖流：Lv100 畢業練度、兩金配置（末音 0 定弦帶廚房的秘密 1 階），米蒂與星臨者 6 定弦，畢業金裝 4 件套，含奇波先天因子增益；公測安裝版 1.0.0.30 |
 | [黑禮服え](https://www.bilibili.com/video/BV1tNCAzUERS/) | 紅寶石一人的評測：靈子、裝備、定弦、配隊、破韌隊友的養成與奇波，一圖流也貼在置頂留言；傷害比都以 30 秒的爆發軸計算，配隊的比較用深淵的爆發軸，破韌隊友一輪破韌一次；靈子以月下秘儀 1 階為 100%，隊伍以姬瑟貝露與璐璐卡的隊伍為 100%，奇波以 2 號位帶夢華九尾為 100%（1 號位燎焰熾龍、3 號位霆羽獸不變），定弦以 0 定弦為 100% |
+| [黑禮服え](https://www.bilibili.com/video/BV1oi1JzEEsY/) | 塗山小玉一人的評測：靈子、裝備、定弦、配隊、奇波，一圖流也貼在置頂留言；靈子與定弦的比較以 25 秒首輪的小玉個人期望傷害計算，靈子以 0 定弦小玉帶花之舞 1 階為 100%，定弦以 0 定弦為 100%（花之舞 1 階、星月齊音、6 定弦楓糖與 2 定弦星臨者）；三號位比的是與楓糖同隊的首輪總傷，以米砂為 100%；奇波以森彩靈蝶為 100%；DPS 約 14.4 萬是輪椅軸的初步估算 |
