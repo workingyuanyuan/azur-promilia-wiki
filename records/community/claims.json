@@ -1,5 +1,5 @@
 {
- "_about": "One record per claim of the community section: a source (records/community/sources.json), where in it the claim is shown (`at`: the second in the video; `reply`: the id of the creator's comment under the video, whose pictures or text carry the claim), the character it is about and the value in the source's own terms. `tier`: the tier on the source's list. `team`: one row of the source's team chart for a main damage dealer (`subject`): the second teammate and the third, any one of those listed; `label` is the source's own mark of the row (主推, 備選); `member_kibo`: the Kibo the source gives each member, main first, any one of those listed. `damage`: a whole team (`team`, main first), the Kibo each member carries (`kibo`, same order; empty where the source names none), the rotation in seconds, the total damage and the damage per second, as the source writes them. `lingzi`: the main's 靈子 compared: the 靈子, its 階 (滿 where the source writes 滿階), the damage against the source's base (`ratio`, 100% for the base), and where the source gives them the team (`team`) and its DPS. `kibo`: a Kibo the source names for the main beyond the one in its team row (`note`: when). Read from the charts on screen and the creator's comments. `facility`: a home facility (records/housing.json) on the source's build-order chart: its group on the chart, the tier, and the chart's own advice beside it (`note`). `job`: the Kibo the source recommends for one work, early and late; `evolutions`: those the source marks 及其进化体 (and its evolved forms). `advice`: one piece of the source's advice about a facility (`facility`) or another part of the home (`topic`), restated. `gear`: the gear the source puts on a main (`subject`): the set, the pieces by slot and the weapon (`pieces`, names as records/gear.json writes them), `stage` as the source says it (首選, 後期, 過渡), `quality` the gear quality where the source names it. `gear_order`: the order in which the source raises the slots (`order`: groups of slots that rank equal), with the source's own slot words (`words`). `dingxian`: the 定弦 the source recommends pulling for (`picks`). `play`: one piece of the source's advice on how to play or build a character (`subject`), under a `topic` (操作, 循環, 抽取, 靈子, 奇波, 裝備, 隊伍), restated; `team_of`: the main damage dealer whose team the advice is for, where it is for a teammate.",
+ "_about": "One record per claim of the community section: a source (records/community/sources.json), where in it the claim is shown (`at`: the second in the video; `reply`: the id of the creator's comment under the video, whose pictures or text carry the claim), the character it is about and the value in the source's own terms. `tier`: the tier on the source's list. `team`: one row of the source's team chart for a main damage dealer (`subject`): the second teammate and the third, any one of those listed; `label` is the source's own mark of the row (主推, 備選); `member_kibo`: the Kibo the source gives each member, main first, any one of those listed. `damage`: a whole team (`team`, main first), the Kibo each member carries (`kibo`, same order; empty where the source names none), the rotation in seconds, the total damage and the damage per second, as the source writes them. `lingzi`: the main's 靈子 compared: the 靈子, its 階 (滿 where the source writes 滿階), the damage against the source's base (`ratio`, 100% for the base), and where the source gives them the team (`team`) and its DPS. `note`: a condition the source writes beside one row. `compare`: the main's damage compared by one thing (`what`: 隊友, 奇波, 定弦), one record per row of the source's chart, as a share of its base (`ratio`, 100% for the base, which carries `measure`, what the chart measures): the whole team (`team`, main first) and its `group` on the chart; the Kibo (`kibo`) in one slot (`slot`) and the main's damage beside it (`personal`); or the 定弦 (`dingxian`) and the gain over the one before (`gain`). `kibo`: a Kibo the source names for the main beyond the one in its team row (`note`: when). Read from the charts on screen and the creator's comments. `facility`: a home facility (records/housing.json) on the source's build-order chart: its group on the chart, the tier, and the chart's own advice beside it (`note`). `job`: the Kibo the source recommends for one work, early and late; `evolutions`: those the source marks 及其进化体 (and its evolved forms). `post`: one row of the source's staffing chart: the facility (`facility`), the chart's own row (`label`), its group on the chart, the Kibo it puts there first (`kibo`) and how many (`count`), and the ones it gives in its place (`alt`). `advice`: one piece of the source's advice about a facility (`facility`) or another part of the home (`topic`), restated. `gear`: the gear the source puts on a main (`subject`): the set, the pieces by slot and the weapon (`pieces`, names as records/gear.json writes them), `stage` as the source says it (首選, 後期, 過渡), `quality` the gear quality where the source names it. `gear_order`: the order in which the source raises the slots (`order`: groups of slots that rank equal), with the source's own slot words (`words`). `dingxian`: the 定弦 the source recommends pulling for (`picks`). `play`: one piece of the source's advice on how to play or build a character (`subject`), under a `topic` (操作, 循環, 抽取, 靈子, 奇波, 裝備, 隊伍), restated; `team_of`: the main damage dealer whose team the advice is for, where it is for a teammate.",
  "claims": [
   {
    "source": "mianbei-2026-11-26",
@@ -3215,6 +3215,1984 @@
    "at": 264
   },
   {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 330,
+   "kind": "lingzi",
+   "subject": "ruby",
+   "lingzi": "yuexiamiyi",
+   "step": 1,
+   "ratio": "100.00%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 330,
+   "kind": "lingzi",
+   "subject": "ruby",
+   "lingzi": "yuexiamiyi",
+   "step": 5,
+   "ratio": "105.47%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 330,
+   "kind": "lingzi",
+   "subject": "ruby",
+   "lingzi": "chufangdemimi",
+   "step": 1,
+   "ratio": "90.40%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 330,
+   "kind": "lingzi",
+   "subject": "ruby",
+   "lingzi": "chufangdemimi",
+   "step": 5,
+   "ratio": "92.02%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 330,
+   "kind": "lingzi",
+   "subject": "ruby",
+   "lingzi": "menggongduijue",
+   "step": 1,
+   "ratio": "88.90%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 330,
+   "kind": "lingzi",
+   "subject": "ruby",
+   "lingzi": "menggongduijue",
+   "step": 5,
+   "ratio": "91.28%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 330,
+   "kind": "lingzi",
+   "subject": "ruby",
+   "lingzi": "shouliezitai",
+   "step": 5,
+   "ratio": "88.09%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 330,
+   "kind": "lingzi",
+   "subject": "ruby",
+   "lingzi": "ezuojuqianzou",
+   "step": 5,
+   "ratio": "87.22%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 330,
+   "kind": "lingzi",
+   "subject": "ruby",
+   "lingzi": "diandijilei",
+   "step": 1,
+   "ratio": "98.48%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 330,
+   "kind": "lingzi",
+   "subject": "ruby",
+   "lingzi": "diandijilei",
+   "step": 5,
+   "ratio": "109.69%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 330,
+   "kind": "lingzi",
+   "subject": "ruby",
+   "lingzi": "buzhuo「shanliang」",
+   "step": 1,
+   "ratio": "98.48%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 330,
+   "kind": "lingzi",
+   "subject": "ruby",
+   "lingzi": "buzhuo「shanliang」",
+   "step": 5,
+   "ratio": "109.69%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 330,
+   "kind": "lingzi",
+   "subject": "ruby",
+   "lingzi": "laju！zhan！",
+   "step": 5,
+   "ratio": "93.59%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 330,
+   "kind": "lingzi",
+   "subject": "ruby",
+   "lingzi": "lijianfengmang",
+   "step": 5,
+   "ratio": "89.06%",
+   "note": "本軸無重擊"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 490,
+   "kind": "compare",
+   "what": "隊友",
+   "subject": "ruby",
+   "team": [
+    "ruby",
+    "cathbelle",
+    "luruka"
+   ],
+   "group": "帶破韌",
+   "ratio": "100.00%",
+   "measure": "紅寶石在各隊伍的首輪個人傷害"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 490,
+   "kind": "compare",
+   "what": "隊友",
+   "subject": "ruby",
+   "team": [
+    "ruby",
+    "cathbelle",
+    "starborn"
+   ],
+   "group": "帶破韌",
+   "ratio": "95.58%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 490,
+   "kind": "compare",
+   "what": "隊友",
+   "subject": "ruby",
+   "team": [
+    "ruby",
+    "faridah",
+    "starborn"
+   ],
+   "group": "帶破韌",
+   "ratio": "92.75%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 490,
+   "kind": "compare",
+   "what": "隊友",
+   "subject": "ruby",
+   "team": [
+    "ruby",
+    "abyy",
+    "starborn"
+   ],
+   "group": "帶破韌",
+   "ratio": "72.81%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 490,
+   "kind": "compare",
+   "what": "隊友",
+   "subject": "ruby",
+   "team": [
+    "ruby",
+    "cathbelle",
+    "anais"
+   ],
+   "group": "帶破韌",
+   "ratio": "67.92%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 490,
+   "kind": "compare",
+   "what": "隊友",
+   "subject": "ruby",
+   "team": [
+    "ruby",
+    "starborn",
+    "luruka"
+   ],
+   "group": "雙輔助",
+   "ratio": "68.71%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 490,
+   "kind": "compare",
+   "what": "隊友",
+   "subject": "ruby",
+   "team": [
+    "ruby",
+    "lan-xiangzi",
+    "starborn"
+   ],
+   "group": "雙輔助",
+   "ratio": "63.73%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 490,
+   "kind": "compare",
+   "what": "隊友",
+   "subject": "ruby",
+   "team": [
+    "ruby",
+    "pengpeng",
+    "starborn"
+   ],
+   "group": "雙輔助",
+   "ratio": "54.86%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 490,
+   "kind": "compare",
+   "what": "隊友",
+   "subject": "ruby",
+   "team": [
+    "ruby",
+    "han-youyou",
+    "mitty"
+   ],
+   "group": "超限拐",
+   "ratio": "39.04%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 564,
+   "kind": "compare",
+   "what": "奇波",
+   "subject": "ruby",
+   "kibo": [
+    "menghuajiuwei"
+   ],
+   "slot": "2 號位",
+   "ratio": "100.00%",
+   "personal": "8.86 萬",
+   "measure": "紅寶石的個人傷害，1 號位燎焰熾龍與 3 號位霆羽獸不變，只換 2 號位的奇波"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 564,
+   "kind": "compare",
+   "what": "奇波",
+   "subject": "ruby",
+   "kibo": [
+    "yanjingjia"
+   ],
+   "slot": "2 號位",
+   "ratio": "88.39%",
+   "personal": "7.83 萬"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 564,
+   "kind": "compare",
+   "what": "奇波",
+   "subject": "ruby",
+   "kibo": [
+    "liuguangjinmiexingmiao"
+   ],
+   "slot": "2 號位",
+   "ratio": "86.37%",
+   "personal": "7.65 萬"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 740,
+   "kind": "compare",
+   "what": "定弦",
+   "subject": "ruby",
+   "dingxian": 0,
+   "ratio": "100.00%",
+   "measure": "紅寶石各定弦的傷害，固定打 12 槍，打完第 12 段回到第 7 段"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 740,
+   "kind": "compare",
+   "what": "定弦",
+   "subject": "ruby",
+   "dingxian": 1,
+   "ratio": "116.46%",
+   "gain": "+16.46%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 740,
+   "kind": "compare",
+   "what": "定弦",
+   "subject": "ruby",
+   "dingxian": 2,
+   "ratio": "120.46%",
+   "gain": "+3.43%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 740,
+   "kind": "compare",
+   "what": "定弦",
+   "subject": "ruby",
+   "dingxian": 3,
+   "ratio": "129.57%",
+   "gain": "+7.57%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 740,
+   "kind": "compare",
+   "what": "定弦",
+   "subject": "ruby",
+   "dingxian": 4,
+   "ratio": "163.14%",
+   "gain": "+25.91%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 740,
+   "kind": "compare",
+   "what": "定弦",
+   "subject": "ruby",
+   "dingxian": 5,
+   "ratio": "173.62%",
+   "gain": "+6.42%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 740,
+   "kind": "compare",
+   "what": "定弦",
+   "subject": "ruby",
+   "dingxian": 6,
+   "ratio": "187.30%",
+   "gain": "+7.88%",
+   "note": "首輪從 0 層防穿疊起；預先疊滿 50 層時較 5 定弦 +27.49%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "reply": 326133720384,
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "cathbelle",
+    "faridah",
+    "abyy"
+   ],
+   "third": [
+    "luruka"
+   ],
+   "member_kibo": [
+    [
+     "liaoyanchilong"
+    ],
+    [
+     "menghuajiuwei",
+     "yanjingjia",
+     "liuguangjinmiexingmiao"
+    ],
+    [
+     "tingyushou",
+     "dianyinhua"
+    ]
+   ]
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "reply": 326133720384,
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "cathbelle",
+    "faridah",
+    "abyy"
+   ],
+   "third": [
+    "starborn",
+    "lan-xiangzi",
+    "pengpeng"
+   ],
+   "label": "下位",
+   "member_kibo": [
+    [
+     "liaoyanchilong"
+    ],
+    [
+     "menghuajiuwei",
+     "yanjingjia",
+     "liuguangjinmiexingmiao"
+    ],
+    [
+     "tingyushou",
+     "dianyinhua"
+    ]
+   ]
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 380,
+   "kind": "gear",
+   "subject": "ruby",
+   "stage": "推薦",
+   "set": "藏鋒破勢",
+   "pieces": {
+    "上裝": "勇者的銳意",
+    "下裝": "勇者的篇章",
+    "耳環": "耀陽的征途",
+    "戒指": "灼熱的長路",
+    "武器": "曠野烈陽"
+   }
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "操作",
+   "text": "破韌隊伍中等首領倒地或將要倒地時再開星決技，讓星決技與強化普攻吃到倒地的易傷",
+   "at": 235
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "抽取",
+   "text": "定弦抽到哪用到哪，因為常駐角色不能硬抽",
+   "at": 776
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "靈子",
+   "text": "首選專武月下秘儀；沒有時依序帶末音的專武廚房的秘密、大月卡的猛攻對決，再來是四星的狩獵姿態或惡作劇前奏",
+   "at": 356
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "靈子",
+   "text": "沒有專武又開到家園隨機的點滴積累或捕捉「閃亮」時可以帶；作者說這兩張 5 階的理論傷害比專武高 9.69%，但受擊會掉增益、要疊層，又極難開到，所以不列入考慮",
+   "at": 336
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "奇波",
+   "text": "1 號位帶燎焰熾龍，作者說它給紅寶石暴擊 +16%、暴傷 +30%，自己也有傷害",
+   "at": 565
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "奇波",
+   "text": "2 號位帶夢華九尾，作者說它多給紅寶石一枚火印記並提高火屬性傷害",
+   "at": 587
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "奇波",
+   "text": "3 號位帶霆羽獸，作者說它補上星決技要的雷印記並給 4% 易傷；沒有時用電音花過渡，它也能產雷印記",
+   "at": 607
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "裝備",
+   "text": "詞條刷暴擊與暴傷",
+   "at": 373
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "隊友選能加直傷、暴擊暴傷或泛用增益的角色，不選寒悠悠、米蒂這類超限輔助，因為在璐璐卡與星臨者的隊伍中、紅寶石自己穿暴擊套時，紅寶石的傷害 95% 是直傷，超限只佔 5%",
+   "at": 43
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "不必為印記帶輔助：星決技只要一枚火印記與一枚雷印記，火印記紅寶石自己的重擊就能產出，雷印記可靠奇波補",
+   "at": 252
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "2 號位優先帶破韌副 C（姬瑟貝露、法蘭塔、阿比），因為首領倒地的易傷、破韌角色的易傷與增益，紅寶石開星決技後都吃得到",
+   "at": 441
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "3 號位帶璐璐卡，作者說她的重擊給敵人減防 21%、星鳴技與星決技給全隊暴擊、天賦給暴傷；沒有時用星臨者、蘭香子或芃芃",
+   "at": 534
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "cathbelle",
+   "topic": "靈子",
+   "text": "有專武帶專武徹底清理！，沒有時依序帶大月卡的破壞大王、四星的女僕的療養日",
+   "team_of": "ruby",
+   "at": 385
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "faridah",
+   "topic": "靈子",
+   "text": "有專武帶專武碧空之下，沒有時依序帶大月卡的破壞大王、四星的歸來",
+   "team_of": "ruby",
+   "at": 397
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "cathbelle",
+   "topic": "裝備",
+   "text": "帶摧鋒 4 件，給全隊傷害 +15%；不刷隙間銳影，因為它只提高破韌速度，作者說破韌的壓力不大",
+   "team_of": "ruby",
+   "at": 403
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "cathbelle",
+   "topic": "裝備",
+   "text": "武器隨便帶一把充能的，不卡星決技的能量就行",
+   "team_of": "ruby",
+   "at": 417
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "faridah",
+   "topic": "裝備",
+   "text": "帶摧鋒 4 件，給全隊傷害 +15%；不刷隙間銳影，因為它只提高破韌速度，作者說破韌的壓力不大",
+   "team_of": "ruby",
+   "at": 403
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "faridah",
+   "topic": "裝備",
+   "text": "武器隨便帶一把充能的，不卡星決技的能量就行",
+   "team_of": "ruby",
+   "at": 417
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "循環",
+   "text": "以紅寶石、法蘭塔、星臨者為例：法蘭塔星鳴技起手取得兩枚風印記；切星臨者先放奇波特技再放星鳴技；切法蘭塔複製出三枚雷印記，放星決技消耗兩枚風印記；切紅寶石登場消耗一枚雷印記，普攻兩下；切回法蘭塔打出一層破韌，再普攻幾下，免得紅寶石之後卡在破韌，星鳴技冷卻好就放，連點普攻打出追擊；切星臨者放星決技、奇波特技與星鳴技；紅寶石登場放奇波特技，普攻接重擊取得火印記，卡在首領倒地時開星決技，之後一直按住普攻，直到子彈打空或首領倒地恢復，再進下一輪",
+   "at": 634
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "循環",
+   "text": "想疊滿 6 層趁勝追擊，就在法蘭塔連攜登場後打一套追擊；作者示範的循環省去這套追擊，只有 4 層，因為追擊要看角色身上閃藍光時打普攻，實戰不一定打得出",
+   "at": 680
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "循環",
+   "text": "換 2 號位時照該破韌角色的破韌循環打，用姬瑟貝露更好，破韌更快；有璐璐卡時換掉星臨者，在循環中插入一輪璐璐卡的重擊掛上降防",
+   "at": 708
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "at": 540,
+   "kind": "lingzi",
+   "subject": "tushan-xiaoyu",
+   "lingzi": "huazhiwu",
+   "step": 1,
+   "ratio": "100%"
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "at": 540,
+   "kind": "lingzi",
+   "subject": "tushan-xiaoyu",
+   "lingzi": "menggongduijue",
+   "step": 5,
+   "ratio": "94.11%"
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "at": 540,
+   "kind": "lingzi",
+   "subject": "tushan-xiaoyu",
+   "lingzi": "menggongduijue",
+   "step": 1,
+   "ratio": "87.28%"
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "at": 540,
+   "kind": "lingzi",
+   "subject": "tushan-xiaoyu",
+   "lingzi": "fengyuzhiyuan",
+   "step": 5,
+   "ratio": "80.55%"
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "at": 540,
+   "kind": "lingzi",
+   "subject": "tushan-xiaoyu",
+   "lingzi": "zhezhijiqing",
+   "step": 5,
+   "ratio": "78.13%"
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "reply": 325221186544,
+   "kind": "damage",
+   "subject": "tushan-xiaoyu",
+   "team": [
+    "tushan-xiaoyu",
+    "maple",
+    "metsa"
+   ],
+   "kibo": [],
+   "seconds": "—",
+   "total": "—",
+   "dps": "約 14.4 萬",
+   "note": "小玉 0 定弦帶花之舞與長空協奏，楓糖滿定弦，米砂 0 定弦"
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "at": 764,
+   "kind": "compare",
+   "what": "隊友",
+   "subject": "tushan-xiaoyu",
+   "team": [
+    "tushan-xiaoyu",
+    "maple",
+    "metsa"
+   ],
+   "ratio": "100%",
+   "note": "0 定弦，6 風 4 光",
+   "measure": "塗山小玉、楓糖與各三號位隊友的首輪總傷"
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "at": 764,
+   "kind": "compare",
+   "what": "隊友",
+   "subject": "tushan-xiaoyu",
+   "team": [
+    "tushan-xiaoyu",
+    "maple",
+    "starborn"
+   ],
+   "ratio": "87.93%",
+   "note": "2 定弦，6 風 4 光"
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "at": 764,
+   "kind": "compare",
+   "what": "隊友",
+   "subject": "tushan-xiaoyu",
+   "team": [
+    "tushan-xiaoyu",
+    "maple",
+    "lily"
+   ],
+   "ratio": "79.95%",
+   "note": "6 定弦，6 風 4 光"
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "at": 764,
+   "kind": "compare",
+   "what": "隊友",
+   "subject": "tushan-xiaoyu",
+   "team": [
+    "tushan-xiaoyu",
+    "maple",
+    "kataru"
+   ],
+   "ratio": "74.20%",
+   "note": "6 定弦，4 風 4 光"
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "at": 764,
+   "kind": "compare",
+   "what": "隊友",
+   "subject": "tushan-xiaoyu",
+   "team": [
+    "tushan-xiaoyu",
+    "maple",
+    "lan-xiangzi"
+   ],
+   "ratio": "73.49%",
+   "note": "0 定弦，4 風 4 光"
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "at": 764,
+   "kind": "compare",
+   "what": "隊友",
+   "subject": "tushan-xiaoyu",
+   "team": [
+    "tushan-xiaoyu",
+    "maple",
+    "luruka"
+   ],
+   "ratio": "68.47%",
+   "note": "0 定弦，4 風 4 光"
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "at": 764,
+   "kind": "compare",
+   "what": "隊友",
+   "subject": "tushan-xiaoyu",
+   "team": [
+    "tushan-xiaoyu",
+    "maple",
+    "anais"
+   ],
+   "ratio": "64.94%",
+   "note": "6 定弦，4 風 4 光"
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "at": 764,
+   "kind": "compare",
+   "what": "隊友",
+   "subject": "tushan-xiaoyu",
+   "team": [
+    "tushan-xiaoyu",
+    "maple",
+    "starborn"
+   ],
+   "ratio": "99.84%",
+   "note": "6 定弦，參考"
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "reply": 325221186544,
+   "kind": "compare",
+   "what": "奇波",
+   "subject": "tushan-xiaoyu",
+   "kibo": [
+    "sencailingdie"
+   ],
+   "slot": "1 號位",
+   "ratio": "100%",
+   "measure": "塗山小玉自己帶各奇波的傷害"
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "reply": 325221186544,
+   "kind": "compare",
+   "what": "奇波",
+   "subject": "tushan-xiaoyu",
+   "kibo": [
+    "mokongqiu"
+   ],
+   "slot": "1 號位",
+   "ratio": "96.28%"
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "reply": 325221186544,
+   "kind": "compare",
+   "what": "奇波",
+   "subject": "tushan-xiaoyu",
+   "kibo": [
+    "lanyinhua"
+   ],
+   "slot": "1 號位",
+   "ratio": "96.99%"
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "reply": 325221186544,
+   "kind": "compare",
+   "what": "奇波",
+   "subject": "tushan-xiaoyu",
+   "kibo": [
+    "yanmoumou"
+   ],
+   "slot": "1 號位",
+   "ratio": "91.61%",
+   "note": "公測削弱"
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "at": 1079,
+   "kind": "compare",
+   "what": "定弦",
+   "subject": "tushan-xiaoyu",
+   "dingxian": 0,
+   "ratio": "100%",
+   "measure": "塗山小玉各定弦的首輪個人傷害"
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "at": 1079,
+   "kind": "compare",
+   "what": "定弦",
+   "subject": "tushan-xiaoyu",
+   "dingxian": 1,
+   "ratio": "107.69%",
+   "gain": "+7.69%"
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "at": 1079,
+   "kind": "compare",
+   "what": "定弦",
+   "subject": "tushan-xiaoyu",
+   "dingxian": 2,
+   "ratio": "123.71%",
+   "gain": "+14.87%"
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "at": 1079,
+   "kind": "compare",
+   "what": "定弦",
+   "subject": "tushan-xiaoyu",
+   "dingxian": 3,
+   "ratio": "130.60%",
+   "gain": "+5.57%"
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "at": 1079,
+   "kind": "compare",
+   "what": "定弦",
+   "subject": "tushan-xiaoyu",
+   "dingxian": 4,
+   "ratio": "130.60%",
+   "gain": "+0.00%"
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "at": 1079,
+   "kind": "compare",
+   "what": "定弦",
+   "subject": "tushan-xiaoyu",
+   "dingxian": 5,
+   "ratio": "139.12%",
+   "gain": "+6.53%"
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "at": 1079,
+   "kind": "compare",
+   "what": "定弦",
+   "subject": "tushan-xiaoyu",
+   "dingxian": 6,
+   "ratio": "183.66%",
+   "gain": "+32.01%"
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "at": 656,
+   "kind": "gear",
+   "subject": "tushan-xiaoyu",
+   "stage": "首選",
+   "set": "長空協奏",
+   "pieces": {}
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "at": 652,
+   "kind": "gear",
+   "subject": "tushan-xiaoyu",
+   "stage": "過渡",
+   "quality": "紫",
+   "set": "長空協奏",
+   "pieces": {
+    "武器": "逐風驚嵐"
+   }
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "at": 700,
+   "kind": "team",
+   "subject": "tushan-xiaoyu",
+   "second": [
+    "maple"
+   ],
+   "third": [
+    "metsa"
+   ],
+   "label": "最優"
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "at": 700,
+   "kind": "team",
+   "subject": "tushan-xiaoyu",
+   "second": [
+    "maple"
+   ],
+   "third": [
+    "starborn",
+    "lily"
+   ],
+   "label": "下位"
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "at": 700,
+   "kind": "team",
+   "subject": "tushan-xiaoyu",
+   "second": [
+    "maple"
+   ],
+   "third": [
+    "lan-xiangzi",
+    "luruka"
+   ],
+   "label": "下位"
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "at": 700,
+   "kind": "team",
+   "subject": "tushan-xiaoyu",
+   "second": [
+    "maple"
+   ],
+   "third": [
+    "kataru",
+    "anais"
+   ],
+   "label": "下位"
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "抽取",
+   "text": "抽 0 定弦本體起玩，帶不帶專武都可以",
+   "at": 118
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "靈子",
+   "text": "不抽專武就自選大月卡的猛攻對決，但先確定不抽專武再選，因為大月卡靈子一個版本只拿得到一張，星臨者的可選靈子夜棲鴞語也在大月卡裡",
+   "at": 553
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "靈子",
+   "text": "多餘的資源先給定弦，不給靈子精煉，作者說靈子精煉的收益低",
+   "at": 590
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "隊伍",
+   "text": "楓糖鎖死 2 號位：作者說她一輪循環給 5 枚光印記，補上小玉所有光印記的缺口",
+   "at": 712
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "奇波",
+   "text": "自己帶森彩靈蝶；作者說摩空球與它差距不大還能治療，嵐音花再其次",
+   "at": 864
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "kind": "play",
+   "subject": "maple",
+   "topic": "奇波",
+   "text": "帶摩空球，作者說它的技能增益給全隊",
+   "team_of": "tushan-xiaoyu",
+   "at": 905
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "kind": "play",
+   "subject": "starborn",
+   "topic": "奇波",
+   "text": "帶音霸蛙，方便星臨者複製印記",
+   "team_of": "tushan-xiaoyu",
+   "at": 910
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "kind": "play",
+   "subject": "starborn",
+   "topic": "靈子",
+   "text": "最優帶夜棲鴞語，作者說它提升全隊超限會心率；下位帶今日風平浪靜",
+   "team_of": "tushan-xiaoyu",
+   "at": 600
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "kind": "play",
+   "subject": "maple",
+   "topic": "靈子",
+   "text": "帶四星的未來之星，作者說它提高全隊攻擊",
+   "team_of": "tushan-xiaoyu",
+   "at": 605
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "循環",
+   "text": "用三次重擊開扇，嫌重擊手感差就用重擊接兩段普攻再重擊；開扇後用技能接重擊打出派生重擊",
+   "at": 955
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "循環",
+   "text": "帶星臨者的隊伍由楓糖重擊起手、兩次 E、開大再放摩空球的奇波技；切星臨者先放音霸蛙的奇波技，再放 E 接大招複製風印記；切小玉時場上應有 5 光 4 風",
+   "at": 995
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "循環",
+   "text": "小玉連攜入場（消耗 1 風）後接兩到三段重擊開扇，開 E 接派生重擊，再開大消耗 3 光 3 風，最後以派生重擊收尾；剩 1 顆光球是正常溢出",
+   "at": 1020
+  },
+  {
+   "source": "heilifu-2026-11-26-xiaoyu",
+   "reply": 325230913264,
+   "kind": "play",
+   "subject": "maple",
+   "topic": "隊伍",
+   "team_of": "tushan-xiaoyu",
+   "text": "即使有米砂，也別把楓糖換成星臨者，作者說換了傷害會大降"
+  },
+  {
+   "source": "heilifu-2026-12-02-xiaoyu-team",
+   "kind": "play",
+   "subject": "maple",
+   "topic": "隊伍",
+   "text": "不要用星臨者帶絨心布里尼頂替楓糖：作者算出這樣的隊伍傷害比原配置低 27.68%",
+   "team_of": "tushan-xiaoyu",
+   "at": 50
+  },
+  {
+   "source": "heilifu-2026-12-02-xiaoyu-team",
+   "kind": "play",
+   "subject": "maple",
+   "topic": "隊伍",
+   "text": "楓糖值得練：作者算出滿定弦楓糖帶滿精未來之星，理論上提高小玉約 44% 傷害",
+   "team_of": "tushan-xiaoyu",
+   "at": 100
+  },
+  {
+   "source": "heilifu-2026-12-02-xiaoyu-team",
+   "kind": "play",
+   "subject": "lily",
+   "topic": "隊伍",
+   "text": "莉莉放 3 號位，不是頂替楓糖；作者估她給小玉的傷害提升：格擋成功且易傷是獨立乘區 36.38%，非獨立乘區 27.6%，沒觸發格擋約 11.87%，格擋易傷是否獨立乘區還沒實測",
+   "team_of": "tushan-xiaoyu",
+   "at": 140
+  },
+  {
+   "source": "heilifu-2026-12-02-xiaoyu-team",
+   "kind": "play",
+   "subject": "starborn",
+   "topic": "隊伍",
+   "text": "抽不到楓糖時，讓星臨者到 2 號位帶絨心布里尼複製光印記，莉莉放 3 號位",
+   "team_of": "tushan-xiaoyu",
+   "at": 160
+  },
+  {
+   "source": "heilifu-2026-12-02-xiaoyu-team",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "隊伍",
+   "text": "3 號位選米砂、星臨者或莉莉，其中米砂最優；作者說其他輔助會因缺風印記打不滿傷害",
+   "at": 180
+  },
+  {
+   "source": "heilifu-2026-12-02-xiaoyu-team",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "奇波",
+   "text": "自己無腦帶森彩靈蝶，作者說它多產 1 枚風印記，實戰多一發帶風球的重擊就多十幾萬傷害",
+   "at": 330
+  },
+  {
+   "source": "heilifu-2026-12-02-xiaoyu-team",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "奇波",
+   "text": "隊伍缺風印記時，2 號位與 3 號位都帶音霸蛙；確定不缺時 2 號位帶摩空球，作者說它上限給隊伍超限強度 +7.5% 還能治療",
+   "at": 362
+  },
+  {
+   "source": "heilifu-2026-12-02-xiaoyu-team",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "奇波",
+   "text": "米砂入隊即使帶音霸蛙也只產 3 風，比星臨者少 2 顆，所以小玉仍可能缺風球",
+   "team_of": "tushan-xiaoyu",
+   "at": 220
+  },
+  {
+   "source": "heilifu-2026-12-02-xiaoyu-team",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "循環",
+   "text": "米砂隊由楓糖起手開大、放音霸蛙、二段 E 後連攜切走；攢夠 5 光切米砂開大、放音霸蛙再接 E，最後打一發重擊給敵人掛減防；4 風 5 光時切小玉",
+   "at": 248
+  },
+  {
+   "source": "heilifu-2026-12-02-xiaoyu-team",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "循環",
+   "text": "米砂隊的小玉連攜入場後打一發重擊、放奇波技，4 風 5 光直接開大，大招後接重擊打出特殊重擊，再開 E 接重擊，最後三段普攻接重擊打空風球",
+   "at": 266
+  },
+  {
+   "source": "heilifu-2026-12-02-xiaoyu-team",
+   "at": 384,
+   "kind": "gear",
+   "subject": "tushan-xiaoyu",
+   "stage": "後期",
+   "quality": "傳奇",
+   "set": "長空協奏",
+   "pieces": {}
+  },
+  {
+   "source": "heilifu-2026-12-02-xiaoyu-team",
+   "at": 392,
+   "kind": "gear",
+   "subject": "maple",
+   "stage": "塗山小玉隊",
+   "set": "陷陣勇志",
+   "pieces": {}
+  },
+  {
+   "source": "heilifu-2026-12-02-xiaoyu-team",
+   "at": 400,
+   "kind": "gear",
+   "subject": "starborn",
+   "stage": "塗山小玉隊",
+   "set": "行旅磨鋒",
+   "pieces": {}
+  },
+  {
+   "source": "heilifu-2026-12-02-xiaoyu-team",
+   "at": 405,
+   "kind": "gear",
+   "subject": "starborn",
+   "stage": "缺大招充能時",
+   "set": "復奏之章",
+   "pieces": {}
+  },
+  {
+   "source": "heilifu-2026-12-02-xiaoyu-team",
+   "at": 420,
+   "kind": "gear",
+   "subject": "metsa",
+   "stage": "塗山小玉隊",
+   "set": "愈傷的慈悲",
+   "pieces": {}
+  },
+  {
+   "source": "heilifu-2026-12-02-xiaoyu-team",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "裝備",
+   "text": "先穿活動免費送的長空協奏直接養，後期再刷傳奇長空協奏繼承",
+   "at": 376
+  },
+  {
+   "source": "heilifu-2026-12-02-xiaoyu-team",
+   "kind": "play",
+   "subject": "starborn",
+   "topic": "裝備",
+   "text": "帶行旅磨鋒，作者說它給隊伍屬性傷害 +25%；缺大招充能、卡手時可換復奏之章，但約弱 10%",
+   "team_of": "tushan-xiaoyu",
+   "at": 400
+  },
+  {
+   "source": "heilifu-2026-12-02-xiaoyu-team",
+   "kind": "play",
+   "subject": "lily",
+   "topic": "靈子",
+   "text": "帶專武甜點時光，裝備與星臨者相同；其他泛用輔助也照星臨者的穿法",
+   "team_of": "tushan-xiaoyu",
+   "at": 410
+  },
+  {
+   "source": "heilifu-2026-12-02-xiaoyu-team",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "靈子",
+   "text": "專武新生優於林間舞會",
+   "team_of": "tushan-xiaoyu",
+   "at": 416
+  },
+  {
+   "source": "heilifu-2026-11-26-home-first",
+   "kind": "advice",
+   "topic": "奇波派駐",
+   "text": "30 級前先抓普通奇波過渡，30 級進第二張地圖再直接抓高評分的畢業奇波",
+   "at": 85
+  },
+  {
+   "source": "heilifu-2026-11-26-home-first",
+   "kind": "advice",
+   "topic": "奇波派駐",
+   "text": "第一張地圖不必多折騰，抓一隻兩用又好抓的：風靈苞兼手工與照料，火岩靈兼燃火與元素",
+   "at": 48
+  },
+  {
+   "source": "heilifu-2026-11-26-home-first",
+   "kind": "advice",
+   "topic": "奇波派駐",
+   "text": "第一張地圖的高評級奇波要孵稀有蛋或打奇波對決才拿得到，量少事多，不必追",
+   "at": 72
+  },
+  {
+   "source": "heilifu-2026-11-29-home-kibo",
+   "at": 18,
+   "kind": "job",
+   "job": "燃火",
+   "early": [
+    "huoyanling"
+   ],
+   "late": [
+    "yanzongbazhu",
+    "zhuyongli",
+    "zhuojiayezhu",
+    "ranmiao",
+    "yanbao",
+    "liebao",
+    "qinghuayouhu",
+    "qihualinghu",
+    "menghuajiuwei"
+   ]
+  },
+  {
+   "source": "heilifu-2026-11-29-home-kibo",
+   "at": 18,
+   "kind": "job",
+   "job": "手工",
+   "early": [
+    "fenglingbao"
+   ],
+   "late": [
+    "humuhou",
+    "huanweihou",
+    "huanyinghou",
+    "rongrongshu",
+    "qiufeishu",
+    "rongyishu",
+    "shuerfu",
+    "xihafu",
+    "xiaomianfu",
+    "ronger",
+    "suibingtu"
+   ]
+  },
+  {
+   "source": "heilifu-2026-11-29-home-kibo",
+   "at": 24,
+   "kind": "job",
+   "job": "伐木",
+   "early": [
+    "pulong"
+   ],
+   "late": [
+    "daodiantang",
+    "dianjutang",
+    "leiguanmao",
+    "leidongdong"
+   ]
+  },
+  {
+   "source": "heilifu-2026-11-29-home-kibo",
+   "at": 24,
+   "kind": "job",
+   "job": "採礦",
+   "early": [
+    "yanjiaxi"
+   ],
+   "late": [
+    "youleizhaoyi",
+    "chilongzai",
+    "lanbaoci",
+    "lanjiaoci",
+    "lanjingci",
+    "leiguanmao",
+    "leidongdong",
+    "tingyushou",
+    "chihuanglong",
+    "liaoyanchilong"
+   ]
+  },
+  {
+   "source": "heilifu-2026-11-29-home-kibo",
+   "at": 24,
+   "kind": "job",
+   "job": "鍛造",
+   "early": [
+    "kuku"
+   ],
+   "late": [
+    "shuerfu",
+    "xihafu",
+    "xiaomianfu",
+    "chilongzai",
+    "chihuanglong",
+    "liaoyanchilong",
+    "xiaobore",
+    "chenyuanfang",
+    "yuguimian"
+   ]
+  },
+  {
+   "source": "heilifu-2026-11-29-home-kibo",
+   "at": 24,
+   "kind": "job",
+   "job": "耕作",
+   "early": [
+    "tuotuolong"
+   ],
+   "late": [
+    "baolanchulong",
+    "bikongyoulong",
+    "biyulinglong",
+    "mudoudou",
+    "linpengpeng",
+    "senfufu",
+    "amaerdiya"
+   ]
+  },
+  {
+   "source": "heilifu-2026-11-29-home-kibo",
+   "at": 61,
+   "kind": "job",
+   "job": "元素",
+   "early": [
+    "huoyanling",
+    "pipading"
+   ],
+   "late": [
+    "shuiyanling",
+    "shuiyanwei",
+    "zhiyahu",
+    "jianyahu",
+    "liyahu",
+    "daodiantang",
+    "dianjutang",
+    "youleizhaoyi",
+    "tingyushou",
+    "xueqiu",
+    "ronger",
+    "suibingtu",
+    "yulinxuanlong",
+    "xiaobore",
+    "chenyuanfang",
+    "yuguimian"
+   ]
+  },
+  {
+   "source": "heilifu-2026-11-29-home-kibo",
+   "at": 61,
+   "kind": "job",
+   "job": "澆水",
+   "early": [],
+   "late": [
+    "shuiyanling",
+    "shuiyanwei",
+    "baobaosha",
+    "buluda",
+    "yulinxuanlong",
+    "baolanchulong",
+    "bikongyoulong",
+    "biyulinglong"
+   ]
+  },
+  {
+   "source": "heilifu-2026-11-29-home-kibo",
+   "at": 61,
+   "kind": "job",
+   "job": "照料",
+   "early": [
+    "fenglingbao",
+    "roufengying"
+   ],
+   "late": [
+    "xiaoxingmiao",
+    "luoxingmao",
+    "yingzuishou",
+    "xiaoshijiu",
+    "fengyishijiu",
+    "mokongqiu"
+   ]
+  },
+  {
+   "source": "heilifu-2026-11-29-home-kibo",
+   "kind": "advice",
+   "topic": "奇波派駐",
+   "text": "先集中抓兩種工作都畢業的奇波，例如元素與澆水都到 70 分的水岩靈、伐木與採礦都到 65 分的雷冠犛",
+   "at": 60
+  },
+  {
+   "source": "heilifu-2026-11-29-home-kibo",
+   "kind": "advice",
+   "topic": "奇波派駐",
+   "text": "孵蛋才有、評分下限只有 10 分的奇波（幼雷爪翼、熾龍仔、寶藍雛龍等）很難畢業，不追極限就選好抓的備選，例如伐木的導電螳難孵就選雷冠犛，再退一步選雷咚咚或普隆",
+   "at": 75
+  },
+  {
+   "source": "heilifu-2026-12-03-home",
+   "reply": 325877920544,
+   "kind": "post",
+   "group": "採集、農田與照料",
+   "facility": "linguoyuan",
+   "label": "林果園",
+   "kibo": [
+    "leiguanmao"
+   ],
+   "count": 1,
+   "alt": [
+    "pulong",
+    "leidongdong"
+   ]
+  },
+  {
+   "source": "heilifu-2026-12-03-home",
+   "reply": 325877920544,
+   "kind": "post",
+   "group": "採集、農田與照料",
+   "facility": "kuangchang",
+   "label": "五座礦場，各 1 座",
+   "kibo": [
+    "lanbaoci"
+   ],
+   "count": 5,
+   "alt": [
+    "lanjiaoci",
+    "lanjingci"
+   ]
+  },
+  {
+   "source": "heilifu-2026-12-03-home",
+   "reply": 325877920544,
+   "kind": "post",
+   "group": "採集、農田與照料",
+   "facility": "yuansujitan",
+   "label": "元素祭壇",
+   "kibo": [
+    "shuiyanwei"
+   ],
+   "count": 1,
+   "alt": [
+    "shuiyanling"
+   ]
+  },
+  {
+   "source": "heilifu-2026-12-03-home",
+   "reply": 325877920544,
+   "kind": "post",
+   "group": "採集、農田與照料",
+   "facility": "nongchang",
+   "label": "農場・播種",
+   "kibo": [
+    "mudoudou"
+   ],
+   "count": 1,
+   "alt": [
+    "boboding",
+    "lilixi"
+   ]
+  },
+  {
+   "source": "heilifu-2026-12-03-home",
+   "reply": 325877920544,
+   "kind": "post",
+   "group": "採集、農田與照料",
+   "facility": "nongchang",
+   "label": "農場・澆水",
+   "kibo": [
+    "shuiyanling"
+   ],
+   "count": 1,
+   "alt": [
+    "shuiyanwei"
+   ]
+  },
+  {
+   "source": "heilifu-2026-12-03-home",
+   "reply": 325877920544,
+   "kind": "post",
+   "group": "採集、農田與照料",
+   "facility": "nongchang",
+   "label": "農場・收穫",
+   "kibo": [
+    "mudoudou"
+   ],
+   "count": 1,
+   "alt": [
+    "xiaoyanti",
+    "mieaozai"
+   ]
+  },
+  {
+   "source": "heilifu-2026-12-03-home",
+   "reply": 325877920544,
+   "kind": "post",
+   "group": "採集、農田與照料",
+   "facility": "muchang",
+   "label": "牧場・照料",
+   "kibo": [
+    "xiaoxingmiao"
+   ],
+   "count": 1,
+   "alt": [
+    "luoxingmao"
+   ]
+  },
+  {
+   "source": "heilifu-2026-12-03-home",
+   "reply": 325877920544,
+   "kind": "post",
+   "group": "燃火、手工與製品",
+   "facility": "ronglu",
+   "label": "熔爐 ×2",
+   "kibo": [
+    "zhuyongli"
+   ],
+   "count": 2,
+   "alt": [
+    "ranmiao",
+    "yanmoumou"
+   ]
+  },
+  {
+   "source": "heilifu-2026-12-03-home",
+   "reply": 325877920544,
+   "kind": "post",
+   "group": "燃火、手工與製品",
+   "facility": "pengrenguo",
+   "label": "烹飪鍋 ×2",
+   "kibo": [
+    "ranmiao"
+   ],
+   "count": 2,
+   "alt": [
+    "zhuyongli",
+    "yanmoumou"
+   ]
+  },
+  {
+   "source": "heilifu-2026-12-03-home",
+   "reply": 325877920544,
+   "kind": "post",
+   "group": "燃火、手工與製品",
+   "facility": "ronglu",
+   "label": "熔煉鋪",
+   "kibo": [
+    "yanzongbazhu"
+   ],
+   "count": 1,
+   "alt": [
+    "zhuyongli",
+    "ranmiao"
+   ]
+  },
+  {
+   "source": "heilifu-2026-12-03-home",
+   "reply": 325877920544,
+   "kind": "post",
+   "group": "燃火、手工與製品",
+   "facility": "pengrenguo",
+   "label": "料理鋪",
+   "kibo": [
+    "yanzongbazhu"
+   ],
+   "count": 1,
+   "alt": [
+    "zhuyongli",
+    "ranmiao"
+   ]
+  },
+  {
+   "source": "heilifu-2026-12-03-home",
+   "reply": 325877920544,
+   "kind": "post",
+   "group": "燃火、手工與製品",
+   "facility": "gongzuotai",
+   "label": "工作台 ×2 與工作室",
+   "kibo": [
+    "humuhou"
+   ],
+   "count": 3,
+   "alt": [
+    "rongrongshu"
+   ]
+  },
+  {
+   "source": "heilifu-2026-12-03-home",
+   "reply": 325877920544,
+   "kind": "post",
+   "group": "燃火、手工與製品",
+   "facility": "zhigetai",
+   "label": "製革台 ×2 與製革鋪",
+   "kibo": [
+    "humuhou"
+   ],
+   "count": 3,
+   "alt": [
+    "rongrongshu"
+   ]
+  },
+  {
+   "source": "heilifu-2026-12-03-home",
+   "reply": 325877920544,
+   "kind": "post",
+   "group": "燃火、手工與製品",
+   "facility": "fangche",
+   "label": "紡車 ×2 與紡織鋪",
+   "kibo": [
+    "rongrongshu"
+   ],
+   "count": 3,
+   "alt": [
+    "humuhou"
+   ]
+  },
+  {
+   "source": "heilifu-2026-12-03-home",
+   "reply": 325877920544,
+   "kind": "post",
+   "group": "加工、投食與孵化",
+   "facility": "mofang",
+   "label": "磨坊",
+   "kibo": [
+    "rongrongshu"
+   ],
+   "count": 1,
+   "alt": [
+    "humuhou"
+   ]
+  },
+  {
+   "source": "heilifu-2026-12-03-home",
+   "reply": 325877920544,
+   "kind": "post",
+   "group": "加工、投食與孵化",
+   "facility": "yuansushilu",
+   "label": "元素石爐",
+   "kibo": [
+    "shuiyanling"
+   ],
+   "count": 1,
+   "alt": [
+    "shuiyanwei"
+   ]
+  },
+  {
+   "source": "heilifu-2026-12-03-home",
+   "reply": 325877920544,
+   "kind": "post",
+   "group": "加工、投食與孵化",
+   "facility": "lianjintai",
+   "label": "煉金台",
+   "kibo": [
+    "shuiyanwei"
+   ],
+   "count": 1,
+   "alt": [
+    "shuiyanling"
+   ]
+  },
+  {
+   "source": "heilifu-2026-12-03-home",
+   "reply": 325877920544,
+   "kind": "post",
+   "group": "加工、投食與孵化",
+   "facility": "gongmingshitai",
+   "label": "共鳴石台",
+   "kibo": [
+    "shuiyanling"
+   ],
+   "count": 1,
+   "alt": [
+    "shuiyanwei"
+   ]
+  },
+  {
+   "source": "heilifu-2026-12-03-home",
+   "reply": 325877920544,
+   "kind": "post",
+   "group": "加工、投食與孵化",
+   "facility": "duanzaopu",
+   "label": "鍛造鋪",
+   "kibo": [
+    "shuerfu"
+   ],
+   "count": 1,
+   "alt": [
+    "xiaomianfu"
+   ]
+  },
+  {
+   "source": "heilifu-2026-12-03-home",
+   "reply": 325877920544,
+   "kind": "post",
+   "group": "加工、投食與孵化",
+   "facility": "toushidian",
+   "label": "投食點",
+   "kibo": [
+    "luoxingmao"
+   ],
+   "count": 1,
+   "alt": [
+    "xiaoxingmiao",
+    "mokongqiu"
+   ]
+  },
+  {
+   "source": "heilifu-2026-12-03-home",
+   "reply": 325877920544,
+   "kind": "post",
+   "group": "加工、投食與孵化",
+   "facility": "fuhuazhuang",
+   "label": "孵化樁 ×3",
+   "kibo": [
+    "xiaoxingmiao"
+   ],
+   "count": 3,
+   "alt": [
+    "luoxingmao",
+    "mokongqiu"
+   ]
+  },
+  {
+   "source": "heilifu-2026-12-03-home",
+   "kind": "advice",
+   "text": "先各放一隻葉冠駝、加杜、風剪鷹、穿甲蜥、赤晶甲、火靈偶、木靈朵，就能產出所有金裝的牧場強化料；要更快就多放幾組",
+   "at": 40,
+   "facility": "muchang"
+  },
+  {
+   "source": "heilifu-2026-12-03-home",
+   "kind": "advice",
+   "text": "別為裝備材料放菇嚕嚕和秋日守望者：作者說它們產的苔覆土壤、磨損零件、空脈葉片與恆定核心，沒有一件裝備用得到",
+   "at": 55,
+   "facility": "muchang"
+  },
+  {
+   "source": "heilifu-2026-12-03-home",
+   "kind": "advice",
+   "text": "產裝備料的奇波放幾隻就好，其餘位置放產可賣家園幣的商品或合成材料的奇波，作者說裝備強化真正卡的是元素微粒",
+   "at": 115,
+   "facility": "muchang"
+  },
+  {
+   "source": "heilifu-2026-12-03-home",
+   "kind": "advice",
+   "text": "金裝備齊後的 27 格牧場放 23 隻加杜賺毛與角、3 隻菜雞補蛋、1 隻木靈朵或浮蝶補蜜",
+   "at": 145,
+   "facility": "muchang"
+  },
+  {
+   "source": "heilifu-2026-12-03-home",
+   "kind": "advice",
+   "text": "料理從收益高的往低做，先做珍珠薯泥",
+   "at": 175,
+   "facility": "pengrenguo"
+  },
+  {
+   "source": "heilifu-2026-12-03-home",
+   "kind": "advice",
+   "text": "70 分的水岩靈可以常駐；換非水系奇波要 52 分以上並帶對口的元素能手 III，風、光、木、地微粒仍先留水岩靈",
+   "at": 289,
+   "facility": "yuansujitan"
+  },
+  {
+   "source": "heilifu-2026-12-03-home",
+   "kind": "advice",
+   "topic": "奇波派駐",
+   "text": "家園基礎生產至少要 11 隻奇波，評分與天賦盡量拉滿",
+   "at": 220
+  },
+  {
+   "source": "heilifu-2026-12-03-home",
+   "kind": "advice",
+   "topic": "奇波派駐",
+   "text": "工作台、熔爐等加工設施不必常駐，大批量造物時再逐一派駐，免得食物一早就被吃光，影響重要設施的產量",
+   "at": 245
+  },
+  {
+   "source": "heilifu-2026-12-03-home",
+   "kind": "advice",
+   "topic": "貨品出售",
+   "text": "照工作台與熔爐標出的漲價箭頭倒著造，把材料合成到最高級再賣",
+   "at": 297
+  },
+  {
+   "source": "heilifu-2026-12-03-home",
+   "kind": "advice",
+   "text": "種子可以買滿，作者說全買約一萬家園幣，但別囤太多",
+   "at": 330,
+   "facility": "nongchang"
+  },
+  {
+   "source": "heilifu-2026-12-03-home",
+   "kind": "advice",
+   "text": "收菜時把當天或明天漲價的作物種子排在最前面",
+   "at": 213,
+   "facility": "nongchang"
+  },
+  {
+   "source": "heilifu-2026-11-26-home-first",
+   "reply": 325167765536,
+   "kind": "job",
+   "job": "燃火",
+   "early": [
+    "huoyanling",
+    "huoyanwei"
+   ],
+   "late": []
+  },
+  {
+   "source": "heilifu-2026-11-26-home-first",
+   "reply": 325167765536,
+   "kind": "job",
+   "job": "元素",
+   "early": [
+    "huoyanling",
+    "huoyanwei",
+    "pipading",
+    "leileiyun"
+   ],
+   "late": []
+  },
+  {
+   "source": "heilifu-2026-11-26-home-first",
+   "reply": 325167765536,
+   "kind": "job",
+   "job": "澆水",
+   "early": [
+    "pipading",
+    "leileiyun"
+   ],
+   "late": []
+  },
+  {
+   "source": "heilifu-2026-11-26-home-first",
+   "reply": 325167765536,
+   "kind": "job",
+   "job": "手工",
+   "early": [
+    "fenglingbao",
+    "fenglingduo",
+    "lanyinhua"
+   ],
+   "late": []
+  },
+  {
+   "source": "heilifu-2026-11-26-home-first",
+   "reply": 325167765536,
+   "kind": "job",
+   "job": "照料",
+   "early": [
+    "fenglingbao",
+    "fenglingduo",
+    "lanyinhua"
+   ],
+   "late": []
+  },
+  {
+   "source": "heilifu-2026-11-26-home-first",
+   "reply": 325167765536,
+   "kind": "job",
+   "job": "伐木",
+   "early": [
+    "pulong",
+    "panjiashou"
+   ],
+   "late": []
+  },
+  {
+   "source": "heilifu-2026-11-26-home-first",
+   "reply": 325167765536,
+   "kind": "job",
+   "job": "採礦",
+   "early": [
+    "yanjiaxi",
+    "chuanjiaxi",
+    "zuanshanxi"
+   ],
+   "late": []
+  },
+  {
+   "source": "heilifu-2026-11-26-home-first",
+   "reply": 325167765536,
+   "kind": "job",
+   "job": "鍛造",
+   "early": [
+    "kuku",
+    "kukuer",
+    "kukuerke"
+   ],
+   "late": []
+  },
+  {
+   "source": "heilifu-2026-11-26-home-first",
+   "reply": 325167765536,
+   "kind": "job",
+   "job": "耕作",
+   "early": [
+    "tuotuolong"
+   ],
+   "late": []
+  },
+  {
    "source": "laolin-2026-12-05-ruby",
    "kind": "team",
    "subject": "ruby",
@@ -4149,6 +6127,678 @@
    "topic": "靈子",
    "text": "也不要用 4 星的惡作劇前奏代替月下秘儀，因為它加的火屬性傷害會被裝備與奇波已有的火傷稀釋，實際效果可能和佩佩的修行中差不多，與專武差距很大",
    "reply": 322481956193
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "team",
+   "subject": "abyy",
+   "second": [
+    "luruka"
+   ],
+   "third": [
+    "anais"
+   ],
+   "label": "低配二隊",
+   "member_kibo": [
+    [
+     "luoguanlinghu"
+    ],
+    [
+     "sencailingdie"
+    ]
+   ],
+   "at": 226
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "gear",
+   "subject": "abyy",
+   "stage": "推薦",
+   "set": "昂揚巡禮",
+   "at": 23,
+   "pieces": {}
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "gear",
+   "subject": "luruka",
+   "stage": "推薦",
+   "set": "摧鋒",
+   "at": 115,
+   "pieces": {}
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "gear",
+   "subject": "anais",
+   "stage": "推薦",
+   "set": "行旅磨鋒",
+   "at": 180,
+   "pieces": {}
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "奇波",
+   "text": "開局自選奇波選了蘿冠靈狐的話就帶它，因為這隊打直傷",
+   "at": 13
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "奇波",
+   "text": "也可改帶輸出型奇波；影片用蘿冠靈狐只是因為手邊現成",
+   "reply": 325361213824
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "靈子",
+   "text": "直接帶三星的夜鴞圖騰並疊滿，因為破壞職業沒有特別好用的專武",
+   "at": 44
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "靈子",
+   "text": "之後抽到主 C 專武時，把夜鴞圖騰餵給五星靈子即可，不會浪費",
+   "at": 60
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "靈子",
+   "text": "阿比當主 C 時不帶她自己的專武，因為專武加的是擊破",
+   "reply": 325361613360
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "抽取",
+   "text": "不必追 1 定弦，因為它不提升傷害，只加一點破壞效率",
+   "at": 75
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "靈子",
+   "text": "這隊不用任何五星專武",
+   "at": 192
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "操作",
+   "text": "放完奇波技能後，在普攻第三段接長按噴水蓄力輸出",
+   "at": 280
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "循環",
+   "text": "出場順序為璐璐卡、艾妮絲、阿比：璐璐卡放技能與大招後長按重擊，艾妮絲放一次技能後切阿比，阿比放奇波主動技能、大招等技能後普攻，在第三段接噴水",
+   "at": 300
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "隊伍",
+   "text": "用這隊主打單體：作者說它打群怪較吃力，因為噴水範圍小、也不能像水龍王那樣轉向，對單體則非常好用",
+   "at": 348
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "操作",
+   "text": "有等級壓制時要控制站位，別把小怪打散，否則容易漏怪超時",
+   "at": 361
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "隊伍",
+   "text": "用這隊省下一個主 C 的資源，因為阿比與璐璐卡本來就要練，第三位不用練靈階、可隨意替換",
+   "at": 378
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "裝備",
+   "text": "盡量把暴擊堆高，因為前期暴擊率太低",
+   "at": 425
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "裝備",
+   "text": "把阿比等級升上去並強化裝備，打深淵傷害就足夠",
+   "at": 435
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "抽取",
+   "text": "不必練常駐輸出，因為常駐輸出之後估計會被限定取代，而阿比反正之後也要練",
+   "at": 448
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "裝備",
+   "text": "之後換 40 級金色裝備提高傷害，因為紫色裝備沒有副詞條",
+   "at": 469
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "裝備",
+   "text": "之後有限定主 C 時，把入場加攻那套裝備直接拿給主 C，因為裝備不綁角色、不會浪費",
+   "at": 476
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "隊伍",
+   "text": "讓阿比當二隊主輸出，因為前期的資源與體力不夠練兩隊",
+   "at": 512
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "抽取",
+   "text": "已有阿比與璐璐卡時自選不一定要夏兒，阿比加了倍率可直接當主 C 練，等限定主 C 出來再拿走裝備讓阿比回到破壞位",
+   "reply": 325359100464
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "隊伍",
+   "text": "第二位選璐璐卡，因為她和阿比是綁定的搭檔",
+   "team_of": "abyy",
+   "at": 83
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "抽取",
+   "text": "最好常駐抽到一隻、再自選一隻，阿比與璐璐卡就能打通深淵",
+   "team_of": "abyy",
+   "at": 92
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "靈子",
+   "text": "帶米砂的專武新生",
+   "team_of": "abyy",
+   "at": 107
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "奇波",
+   "text": "配一隻產風印記的主控奇波，因為璐璐卡帶新生",
+   "team_of": "abyy",
+   "at": 105
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "抽取",
+   "text": "常駐已有阿比時，自選選璐璐卡，靈子可以先留著",
+   "reply": 325644611600
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "anais",
+   "topic": "隊伍",
+   "text": "第三位選艾妮絲，因為她的攻擊力加成與重擊加成都是阿比需要的",
+   "team_of": "abyy",
+   "at": 129
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "anais",
+   "topic": "隊伍",
+   "text": "不必升艾妮絲的靈階，因為靈階只提升技能等級、不提升加攻數值，只要拉角色等級與專武等級",
+   "team_of": "abyy",
+   "at": 145
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "anais",
+   "topic": "靈子",
+   "text": "帶她自己的專武（治療時加攻擊）",
+   "team_of": "abyy",
+   "at": 160
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "anais",
+   "topic": "抽取",
+   "text": "用艾妮絲就要 1 定弦，沒有 1 定弦雖然也能用但不推薦",
+   "team_of": "abyy",
+   "at": 169
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "anais",
+   "topic": "循環",
+   "text": "上場只需放一次星鳴技，然後直接切阿比",
+   "team_of": "abyy",
+   "at": 185
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "隊伍",
+   "text": "不打算抽源千代的話，二隊用夏兒完全沒問題，打起來更輕鬆",
+   "reply": 325359576560
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "隊伍",
+   "text": "阿比、夏兒、璐璐卡同隊時由夏兒當主 C",
+   "reply": 325598478784
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "直傷輸出（如紅寶石）基本都可以搭阿比＋璐璐卡",
+   "reply": 325359603712
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "team",
+   "subject": "tushan-xiaoyu",
+   "second": [
+    "maple",
+    "starborn"
+   ],
+   "third": [
+    "metsa"
+   ],
+   "at": 449
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "gear",
+   "subject": "metsa",
+   "stage": "畢業",
+   "set": "愈傷的慈悲",
+   "pieces": {},
+   "at": 607
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "gear",
+   "subject": "metsa",
+   "stage": "過渡",
+   "set": "行旅磨鋒",
+   "quality": "紫色品質",
+   "pieces": {},
+   "at": 619
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "隊伍",
+   "text": "主 C 打風屬性或木屬性傷害時搭配米砂，因為米砂給他們的提升很大",
+   "at": 72
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "隊伍",
+   "text": "最好的隊伍是塗山小玉隊，2 號位選楓糖或星臨者，因為米砂能補上塗山小玉產得少的風印記",
+   "at": 440
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "隊伍",
+   "text": "塗山小玉隊裡用米砂而不用星臨者，因為米砂給的增益比星臨者高，又沒有其他好隊伍可進；星臨者留給其他隊伍",
+   "reply": 322096373249
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "隊伍",
+   "text": "也可讓米砂進忒拉拉的隊伍（畫面上與寒悠悠同隊），因為忒拉拉傷害最高的星決技要同時消耗兩枚火印記和兩枚風印記，米砂正好提供兩枚風印記",
+   "at": 459
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "隊伍",
+   "text": "在需要聚怪的戰鬥中，於忒拉拉進場前切米砂放一次重擊聚怪；作者認為這時米砂比艾妮絲好得多",
+   "at": 479
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "操作",
+   "text": "長按普攻放重擊，不打整套普攻：重擊直接給目標掛上減防，還能把小怪和地上的球一起拉過來吃掉",
+   "at": 124
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "循環",
+   "text": "進場先放星決技取得增傷，再放星鳴技，最後長按普攻放重擊把球拉回來吃掉並掛上減防，然後切人",
+   "at": 408
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "循環",
+   "text": "沒有星決技的輪次只放星鳴技和重擊，拉回四個球吃滿被動後切人",
+   "at": 430
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "靈子",
+   "text": "首選專武新生，但米砂是常駐角色，前期不必優先抽專武",
+   "at": 503
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "靈子",
+   "text": "沒有專武時帶大月卡的林間舞會，因為持續 24 秒、觸發條件簡單；暗中觀察的攻擊力提升只持續 8 秒，米砂難以一直維持，一點都不痛要星決技觸發，開荒期難以每輪都有星決技",
+   "at": 515
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "裝備",
+   "text": "不要花體力或家園材料刻意刷紫色裝備，用大世界首領、家園商店等處拿到的紫色裝備過渡，等級上去後直接做金色品質的裝備",
+   "at": 621
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "奇波",
+   "text": "帶音霸蛙，因為米砂最好的隊伍是塗山小玉隊：它的主動技能給風屬性角色回復星決技能量並給一枚風印記，先天技能提高全隊超限強度和超限會心率",
+   "at": 646
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "奇波",
+   "text": "看到異色或閃光的小音浮、樂樂蛙也要抓，養大就是音霸蛙",
+   "at": 672
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "team",
+   "subject": "tushan-xiaoyu",
+   "second": [
+    "starborn"
+   ],
+   "third": [
+    "lily"
+   ],
+   "member_kibo": [
+    [
+     "sencailingdie"
+    ],
+    [
+     "tuotuolong"
+    ],
+    [
+     "yinbawa"
+    ]
+   ],
+   "at": 597
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "team",
+   "subject": "tushan-xiaoyu",
+   "second": [
+    "metsa"
+   ],
+   "third": [
+    "starborn"
+   ],
+   "member_kibo": [
+    [
+     "sencailingdie"
+    ],
+    [
+     "yinbawa"
+    ],
+    [
+     "tuotuolong"
+    ]
+   ],
+   "at": 603
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "team",
+   "subject": "tushan-xiaoyu",
+   "second": [
+    "lily"
+   ],
+   "third": [
+    "maple"
+   ],
+   "member_kibo": [
+    [
+     "sencailingdie"
+    ],
+    [
+     "yinbawa"
+    ],
+    [
+     "yinbawa",
+     "fenglingou"
+    ]
+   ],
+   "at": 610
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "team",
+   "subject": "morwyn-halkon",
+   "second": [
+    "starborn"
+   ],
+   "third": [
+    "mitty"
+   ],
+   "member_kibo": [
+    [
+     "dianjutang"
+    ],
+    [
+     "yinbawa"
+    ],
+    [
+     "kukuerke",
+     "tiezongbazhu"
+    ]
+   ],
+   "at": 614
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "team",
+   "subject": "shalle",
+   "second": [
+    "abyy"
+   ],
+   "third": [
+    "luruka"
+   ],
+   "member_kibo": [
+    [
+     "huangyuaerbi"
+    ],
+    [
+     "biyulinglong"
+    ],
+    [
+     "amaerdiya"
+    ]
+   ],
+   "at": 623
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "faridah",
+    "cathbelle"
+   ],
+   "third": [
+    "mitty"
+   ],
+   "member_kibo": [
+    [
+     "liaoyanchilong"
+    ],
+    [
+     "menghuajiuwei"
+    ],
+    [
+     "heibaiwuan"
+    ]
+   ],
+   "at": 631
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "team",
+   "subject": "pei-pei",
+   "second": [
+    "nono",
+    "kataru"
+   ],
+   "third": [
+    "pengpeng"
+   ],
+   "member_kibo": [
+    [
+     "keruixia"
+    ],
+    [
+     "luoguanlinghu"
+    ],
+    [
+     "heibaiwuan"
+    ]
+   ],
+   "at": 646
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "team",
+   "subject": "terara",
+   "second": [
+    "starborn"
+   ],
+   "third": [
+    "han-youyou"
+   ],
+   "member_kibo": [
+    [
+     "liaoyanchilong"
+    ],
+    [
+     "yinbawa"
+    ],
+    [
+     "menghuajiuwei"
+    ]
+   ],
+   "at": 653
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "team",
+   "subject": "symphoria-tarandelion",
+   "second": [
+    "starborn"
+   ],
+   "third": [
+    "lily"
+   ],
+   "member_kibo": [
+    [
+     "sencailingdie"
+    ],
+    [
+     "luoguanlinghu"
+    ],
+    [
+     "yinbawa"
+    ]
+   ],
+   "at": 662
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "team",
+   "subject": "pei-pei",
+   "second": [
+    "abyy"
+   ],
+   "third": [
+    "luruka"
+   ],
+   "reply": 321954866241
   }
  ]
 }

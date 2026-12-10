@@ -1,5 +1,5 @@
 {
- "_about": "One record per source of the community section (社群攻略): a player's guide, as published. `conditions` restates what the source itself says its ratings assume; `scale` is the source's own tiers, highest first (empty for a source with no tier list). Read from the video and the charts it shows on screen; no transcript or frame is kept. `focus` names in a few words what the source rates by, for the notes of the pages that set sources side by side. `damage_note`: for a source of damage figures, the condition a reader of the figures most likely misses.",
+ "_about": "One record per source of the community section (社群攻略): a player's guide, as published. `conditions` restates what the source itself says its ratings assume; `scale` is the source's own tiers, highest first (empty for a source with no tier list). Read from the video and the charts it shows on screen; no transcript or frame is kept. `focus` names in a few words what the source rates by, for the notes of the pages that set sources side by side. `damage_note`: for a source of damage figures, the condition a reader of the figures most likely misses. `job_note`, `post_note`: for a source of Kibo by work or by facility, what its chart lists and assumes (what its early and late mean), said once above its table.",
  "sources": [
   {
    "id": "mianbei-2026-11-26",
@@ -85,7 +85,8 @@
     "T1",
     "T2"
    ],
-   "focus": "家園設施的建設先後與各工作的奇波"
+   "focus": "家園設施的建設先後與各工作的奇波",
+   "job_note": "奇波推薦只看數值，比的是效率，不是工種評分；前期指 25 級前，後期指開全圖後"
   },
   {
    "id": "mianbei-2026-11-27-xiaoyu",
@@ -194,6 +195,89 @@
    "focus": "前期超限的紅寶石"
   },
   {
+   "id": "heilifu-2026-12-05-ruby",
+   "creator": "黑禮服え",
+   "platform": "Bilibili",
+   "title": "【蓝色星原】红宝石竟是常驻最大赢家？！红宝石角色评测 配装/配队/奇波推荐",
+   "url": "https://www.bilibili.com/video/BV1tNCAzUERS/",
+   "published": "2026-12-05",
+   "read": "2026-12-10",
+   "version": "公測 1.0",
+   "conditions": "紅寶石一人的評測：靈子、裝備、定弦、配隊、破韌隊友的養成與奇波，一圖流也貼在置頂留言；傷害比都以 30 秒的爆發軸計算，配隊的比較用深淵的爆發軸，破韌隊友一輪破韌一次；靈子以月下秘儀 1 階為 100%，隊伍以姬瑟貝露與璐璐卡的隊伍為 100%，奇波以 2 號位帶夢華九尾為 100%（1 號位燎焰熾龍、3 號位霆羽獸不變），定弦以 0 定弦為 100%",
+   "scale": [],
+   "focus": "紅寶石的直傷配置",
+   "damage_note": "傷害比以 30 秒爆發軸計算，破韌隊友一輪破韌一次"
+  },
+  {
+   "id": "heilifu-2026-11-26-xiaoyu",
+   "creator": "黑禮服え",
+   "platform": "Bilibili",
+   "title": "【蓝色星原】公测版 暴力的清图机器！涂山小玉全面评测 技能/配装/配队/手法循环全解析！",
+   "url": "https://www.bilibili.com/video/BV1oi1JzEEsY/",
+   "published": "2026-11-26",
+   "read": "2026-12-10",
+   "version": "公測 1.0",
+   "conditions": "塗山小玉一人的評測：靈子、裝備、定弦、配隊、奇波，一圖流也貼在置頂留言；靈子與定弦的比較以 25 秒首輪的小玉個人期望傷害計算，靈子以 0 定弦小玉帶花之舞 1 階為 100%，定弦以 0 定弦為 100%（花之舞 1 階、星月齊音、6 定弦楓糖與 2 定弦星臨者）；三號位比的是與楓糖同隊的首輪總傷，以米砂為 100%；奇波以森彩靈蝶為 100%；DPS 約 14.4 萬是輪椅軸的初步估算",
+   "scale": [],
+   "focus": "公測的塗山小玉",
+   "damage_note": "靈子與定弦以 25 秒首輪的小玉個人期望傷害計算"
+  },
+  {
+   "id": "heilifu-2026-12-02-xiaoyu-team",
+   "creator": "黑禮服え",
+   "platform": "Bilibili",
+   "title": "【蓝色星原】涂山小玉队友推荐 养成作业 手法循环&奇波补充",
+   "url": "https://www.bilibili.com/video/BV1qzkvzQEMF/",
+   "published": "2026-12-02",
+   "read": "2026-12-10",
+   "version": "公測 1.0",
+   "conditions": "補充同一作者 2026-11-26 的塗山小玉評測：楓糖能否換掉、三號位隊友、各位置的奇波與隊友的裝備靈子，以及米砂隊的循環",
+   "scale": [],
+   "focus": "塗山小玉的隊友與奇波"
+  },
+  {
+   "id": "heilifu-2026-11-26-home-first",
+   "creator": "黑禮服え",
+   "platform": "Bilibili",
+   "title": "【蓝色星原】公测版！开荒家园毕业奇波一图流！新芽山谷 30级前家园毕业攻略！①",
+   "url": "https://www.bilibili.com/video/BV1Q4y2zjEjA/",
+   "published": "2026-11-26",
+   "read": "2026-12-10",
+   "version": "公測 1.0",
+   "conditions": "只含 30 級前第一張地圖新芽山谷的家園奇波，一圖流貼在置頂留言；作者說這些奇波的評分普遍低於第二張地圖弗利斯的，只建議過渡",
+   "scale": [],
+   "focus": "30 級前的家園奇波",
+   "job_note": "首圖一圖流列 30 級前第一張地圖新芽山谷各工作的主推奇波"
+  },
+  {
+   "id": "heilifu-2026-11-29-home-kibo",
+   "creator": "黑禮服え",
+   "platform": "Bilibili",
+   "title": "【蓝色星原】1.0全家园毕业奇波一图流！含家园毕业奇波点位 轻松家园收益最大化！",
+   "url": "https://www.bilibili.com/video/BV12n1yziEXe/",
+   "published": "2026-11-29",
+   "read": "2026-12-10",
+   "version": "公測 1.0",
+   "conditions": "依公測內容整理各工作評分上限最高的奇波，全圖與四張分圖；評分是物種的初始評分區間，首圖指新芽山谷，二圖指弗利斯；置頂留言補充：有玩家回報奇波評分超過圖上的上限，作者估計多在 +5 以內，不影響捕捉",
+   "scale": [],
+   "focus": "各工作的家園畢業奇波",
+   "job_note": "家園畢業奇波列的是各工作評分上限最高的奇波；前期是第一張地圖新芽山谷抓得到的，後期指到第二張地圖弗利斯之後"
+  },
+  {
+   "id": "heilifu-2026-12-03-home",
+   "creator": "黑禮服え",
+   "platform": "Bilibili",
+   "title": "【蓝色星原】家园农&牧场双毕业の究极焚绝，一图流轻松带你完全毕业1.0家园",
+   "url": "https://www.bilibili.com/video/BV15QkzzFEUf/",
+   "published": "2026-12-03",
+   "read": "2026-12-10",
+   "version": "公測 1.0",
+   "conditions": "家園的牧場、派駐與出售；滿崗配表與基礎採集一圖流也貼在置頂留言；人數以星識 45、家園 40 且相關設施都已建好估算",
+   "scale": [],
+   "focus": "家園的牧場與派駐",
+   "post_note": "家園滿崗配表以星識 45、家園 40 估算：採集、農田與照料 11 崗常駐，其餘按需派駐；擺滿 32 崗時先留空 3 座孵化樁"
+  },
+  {
    "id": "laolin-2026-12-05-ruby",
    "creator": "牢林丶",
    "platform": "Bilibili",
@@ -282,6 +366,32 @@
    "conditions": "以賺家園幣為目標的家園配置，作者說各階段都適用；原理是製造能力有餘，不派加工奇波也做得完每天的原料，省下的飽食度轉成家園幣；圖表與補充說明在置頂留言",
    "scale": [],
    "focus": "家園幣收益"
+  },
+  {
+   "id": "weilai-2026-11-28-abyy",
+   "creator": "未來可惜r",
+   "platform": "Bilibili",
+   "title": "[蓝色星原]深渊低配二队推荐，阿比直伤体系，无需五星专武，无需练常驻主c！",
+   "url": "https://www.bilibili.com/video/BV1Et1Kz7Esr/",
+   "published": "2026-11-28",
+   "read": "2026-12-09",
+   "version": "公測 1.0",
+   "conditions": "深淵二隊的低配隊伍：假設資源有限，阿比 1 定弦，不用五星專武也不練常駐主 C，裝備為 30 級紫色品質，艾妮絲 1 定弦",
+   "scale": [],
+   "focus": "深淵二隊的阿比直傷隊"
+  },
+  {
+   "id": "wenhao-2026-12-03-metsa",
+   "creator": "問號七月三",
+   "platform": "Bilibili",
+   "title": "【蓝色星原】米砂全方位角色攻略",
+   "url": "https://www.bilibili.com/video/BV1TvkCz4EBB/",
+   "published": "2026-12-03",
+   "read": "2026-12-09",
+   "version": "公測 1.0",
+   "conditions": "米砂一人的攻略：技能、循環、配隊、靈子、裝備與奇波，實戰示範的角色 70 級；作者說開服時沒有打木屬性傷害的主 C，所以米砂主要搭配塗山小玉",
+   "scale": [],
+   "focus": "米砂的養成與配隊"
   }
  ]
 }

@@ -43765,6 +43765,33 @@
       "text_cn": "防御力提高30点"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 6
+     },
+     {
+      "name": "星質原液",
+      "name_cn": "星质原液",
+      "quantity": 80
+     },
+     {
+      "name": "地元素微粒",
+      "name_cn": "地元素微粒",
+      "quantity": 700
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 8000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 3
+     }
+    ],
     "obtain": [
      "便攜手工"
     ],
@@ -43795,6 +43822,33 @@
       "level": 1,
       "text": "生命值提高300點",
       "text_cn": "生命值提高300点"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 6
+     },
+     {
+      "name": "細密軟絨",
+      "name_cn": "细密软绒",
+      "quantity": 80
+     },
+     {
+      "name": "水元素微粒",
+      "name_cn": "水元素微粒",
+      "quantity": 700
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 8000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 3
      }
     ],
     "obtain": [
@@ -43829,6 +43883,33 @@
       "text_cn": "攻击力提高3.5%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 6
+     },
+     {
+      "name": "斑斕飛羽",
+      "name_cn": "斑斓飞羽",
+      "quantity": 80
+     },
+     {
+      "name": "火元素微粒",
+      "name_cn": "火元素微粒",
+      "quantity": 700
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 8000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 3
+     }
+    ],
     "obtain": [
      "便攜手工"
     ],
@@ -43859,6 +43940,33 @@
       "level": 1,
       "text": "生命值提高300點",
       "text_cn": "生命值提高300点"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 6
+     },
+     {
+      "name": "幽光鱗片",
+      "name_cn": "幽光鳞片",
+      "quantity": 80
+     },
+     {
+      "name": "風元素微粒",
+      "name_cn": "风元素微粒",
+      "quantity": 700
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 8000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 3
      }
     ],
     "obtain": [
@@ -43893,6 +44001,33 @@
       "text_cn": "攻击力提高3.5%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 6
+     },
+     {
+      "name": "移形軟殼",
+      "name_cn": "移形软壳",
+      "quantity": 80
+     },
+     {
+      "name": "冰元素微粒",
+      "name_cn": "冰元素微粒",
+      "quantity": 700
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 8000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 3
+     }
+    ],
     "obtain": [
      "便攜手工"
     ],
@@ -43923,6 +44058,33 @@
       "level": 1,
       "text": "防禦力提高30點",
       "text_cn": "防御力提高30点"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "元素凝質",
+      "name_cn": "元素凝质",
+      "quantity": 80
+     },
+     {
+      "name": "雷元素微粒",
+      "name_cn": "雷元素微粒",
+      "quantity": 700
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 8000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 6
      }
     ],
     "obtain": [
@@ -43957,6 +44119,33 @@
       "text_cn": "防御力提高30点"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "密文輪盤",
+      "name_cn": "密文轮盘",
+      "quantity": 80
+     },
+     {
+      "name": "木元素微粒",
+      "name_cn": "木元素微粒",
+      "quantity": 700
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 8000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 6
+     }
+    ],
     "obtain": [
      "便攜手工"
     ],
@@ -43987,6 +44176,33 @@
       "level": 1,
       "text": "生命值提高300點",
       "text_cn": "生命值提高300点"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "星質原液",
+      "name_cn": "星质原液",
+      "quantity": 80
+     },
+     {
+      "name": "地元素微粒",
+      "name_cn": "地元素微粒",
+      "quantity": 700
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 8000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 6
      }
     ],
     "obtain": [
@@ -44021,6 +44237,33 @@
       "text_cn": "生命值提高300点"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "細密軟絨",
+      "name_cn": "细密软绒",
+      "quantity": 80
+     },
+     {
+      "name": "水元素微粒",
+      "name_cn": "水元素微粒",
+      "quantity": 700
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 8000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 6
+     }
+    ],
     "obtain": [
      "便攜手工"
     ],
@@ -44051,6 +44294,33 @@
       "level": 1,
       "text": "攻擊力提高3.5%",
       "text_cn": "攻击力提高3.5%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "斑斕飛羽",
+      "name_cn": "斑斓飞羽",
+      "quantity": 80
+     },
+     {
+      "name": "火元素微粒",
+      "name_cn": "火元素微粒",
+      "quantity": 700
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 8000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 6
      }
     ],
     "obtain": [
@@ -44085,6 +44355,33 @@
       "text_cn": "星决蓄能恢复速度提高3%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "幽光鱗片",
+      "name_cn": "幽光鳞片",
+      "quantity": 80
+     },
+     {
+      "name": "風元素微粒",
+      "name_cn": "风元素微粒",
+      "quantity": 700
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 8000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 6
+     }
+    ],
     "obtain": [
      "便攜手工"
     ],
@@ -44115,6 +44412,33 @@
       "level": 1,
       "text": "生命值提高300點",
       "text_cn": "生命值提高300点"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "移形軟殼",
+      "name_cn": "移形软壳",
+      "quantity": 80
+     },
+     {
+      "name": "冰元素微粒",
+      "name_cn": "冰元素微粒",
+      "quantity": 700
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 8000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 6
      }
     ],
     "obtain": [
@@ -44149,6 +44473,33 @@
       "text_cn": "生命值提高300点"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "元素凝質",
+      "name_cn": "元素凝质",
+      "quantity": 80
+     },
+     {
+      "name": "雷元素微粒",
+      "name_cn": "雷元素微粒",
+      "quantity": 700
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 8000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 6
+     }
+    ],
     "obtain": [
      "便攜手工"
     ],
@@ -44181,6 +44532,33 @@
       "text_cn": "攻击力提高3.5%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "密文輪盤",
+      "name_cn": "密文轮盘",
+      "quantity": 80
+     },
+     {
+      "name": "木元素微粒",
+      "name_cn": "木元素微粒",
+      "quantity": 700
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 8000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 6
+     }
+    ],
     "obtain": [
      "便攜手工"
     ],
@@ -44211,6 +44589,33 @@
       "level": 1,
       "text": "攻擊力提高3.5%",
       "text_cn": "攻击力提高3.5%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "星質原液",
+      "name_cn": "星质原液",
+      "quantity": 80
+     },
+     {
+      "name": "地元素微粒",
+      "name_cn": "地元素微粒",
+      "quantity": 700
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 8000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 6
      }
     ],
     "obtain": [
@@ -44251,6 +44656,38 @@
       "level": 2,
       "text": "防禦力提高40點",
       "text_cn": "防御力提高40点"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "細密軟絨",
+      "name_cn": "细密软绒",
+      "quantity": 140
+     },
+     {
+      "name": "水元素微粒",
+      "name_cn": "水元素微粒",
+      "quantity": 1300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 17000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 12
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 2
      }
     ],
     "obtain": [
@@ -44294,6 +44731,38 @@
       "text_cn": "防御力提高40点"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "斑斕飛羽",
+      "name_cn": "斑斓飞羽",
+      "quantity": 140
+     },
+     {
+      "name": "火元素微粒",
+      "name_cn": "火元素微粒",
+      "quantity": 1300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 17000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 12
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 2
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-烈炎之佑Ⅰ"
@@ -44333,6 +44802,38 @@
       "level": 2,
       "text": "生命值提高400點",
       "text_cn": "生命值提高400点"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "幽光鱗片",
+      "name_cn": "幽光鳞片",
+      "quantity": 140
+     },
+     {
+      "name": "風元素微粒",
+      "name_cn": "风元素微粒",
+      "quantity": 1300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 17000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 12
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 2
      }
     ],
     "obtain": [
@@ -44376,6 +44877,38 @@
       "text_cn": "生命值提高400点"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "移形軟殼",
+      "name_cn": "移形软壳",
+      "quantity": 140
+     },
+     {
+      "name": "冰元素微粒",
+      "name_cn": "冰元素微粒",
+      "quantity": 1300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 17000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 12
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 2
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-烈炎之佑Ⅰ"
@@ -44415,6 +44948,38 @@
       "level": 2,
       "text": "攻擊力提高4.5%",
       "text_cn": "攻击力提高4.5%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "元素凝質",
+      "name_cn": "元素凝质",
+      "quantity": 140
+     },
+     {
+      "name": "雷元素微粒",
+      "name_cn": "雷元素微粒",
+      "quantity": 1300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 17000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 12
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 2
      }
     ],
     "obtain": [
@@ -44458,6 +45023,38 @@
       "text_cn": "星决蓄能恢复速度提高4%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "密文輪盤",
+      "name_cn": "密文轮盘",
+      "quantity": 140
+     },
+     {
+      "name": "木元素微粒",
+      "name_cn": "木元素微粒",
+      "quantity": 1300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 17000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 12
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 2
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-烈炎之佑Ⅰ"
@@ -44497,6 +45094,38 @@
       "level": 2,
       "text": "生命值提高400點",
       "text_cn": "生命值提高400点"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "星質原液",
+      "name_cn": "星质原液",
+      "quantity": 140
+     },
+     {
+      "name": "地元素微粒",
+      "name_cn": "地元素微粒",
+      "quantity": 1300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 17000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 12
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 2
      }
     ],
     "obtain": [
@@ -44540,6 +45169,38 @@
       "text_cn": "生命值提高400点"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "細密軟絨",
+      "name_cn": "细密软绒",
+      "quantity": 140
+     },
+     {
+      "name": "水元素微粒",
+      "name_cn": "水元素微粒",
+      "quantity": 1300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 17000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 12
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 2
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-烈炎之佑Ⅰ"
@@ -44581,6 +45242,38 @@
       "text_cn": "攻击力提高4.5%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "斑斕飛羽",
+      "name_cn": "斑斓飞羽",
+      "quantity": 140
+     },
+     {
+      "name": "火元素微粒",
+      "name_cn": "火元素微粒",
+      "quantity": 1300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 17000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 12
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 2
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-蒼雷之衛Ⅰ"
@@ -44620,6 +45313,38 @@
       "level": 2,
       "text": "攻擊力提高4.5%",
       "text_cn": "攻击力提高4.5%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "幽光鱗片",
+      "name_cn": "幽光鳞片",
+      "quantity": 140
+     },
+     {
+      "name": "風元素微粒",
+      "name_cn": "风元素微粒",
+      "quantity": 1300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 17000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 12
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 2
      }
     ],
     "obtain": [
@@ -44671,6 +45396,48 @@
       "text_cn": "防御力提高9%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "移形軟殼",
+      "name_cn": "移形软壳",
+      "quantity": 216
+     },
+     {
+      "name": "冰元素微粒",
+      "name_cn": "冰元素微粒",
+      "quantity": 3900
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 57000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "遺落舊蛻",
+      "name_cn": "遗落旧蜕",
+      "quantity": 72
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-湍流之守Ⅲ",
@@ -44719,6 +45486,48 @@
       "level": 2,
       "text": "生命值提高400點",
       "text_cn": "生命值提高400点"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "元素凝質",
+      "name_cn": "元素凝质",
+      "quantity": 216
+     },
+     {
+      "name": "雷元素微粒",
+      "name_cn": "雷元素微粒",
+      "quantity": 3900
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 57000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "本質之砂",
+      "name_cn": "本质之砂",
+      "quantity": 72
      }
     ],
     "obtain": [
@@ -44776,6 +45585,48 @@
       "text_cn": "攻击力提高50点"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "密文輪盤",
+      "name_cn": "密文轮盘",
+      "quantity": 216
+     },
+     {
+      "name": "木元素微粒",
+      "name_cn": "木元素微粒",
+      "quantity": 3900
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 57000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "凝形晶核",
+      "name_cn": "凝形晶核",
+      "quantity": 72
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-烈炎之佑Ⅲ",
@@ -44831,6 +45682,48 @@
       "text_cn": "生命值提高400点"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "星質原液",
+      "name_cn": "星质原液",
+      "quantity": 216
+     },
+     {
+      "name": "地元素微粒",
+      "name_cn": "地元素微粒",
+      "quantity": 3900
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 57000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "順滑凝脂",
+      "name_cn": "顺滑凝脂",
+      "quantity": 72
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-湍流之守Ⅲ",
@@ -44881,6 +45774,48 @@
       "text_cn": "防御力提高9%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "細密軟絨",
+      "name_cn": "细密软绒",
+      "quantity": 216
+     },
+     {
+      "name": "水元素微粒",
+      "name_cn": "水元素微粒",
+      "quantity": 3900
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 57000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "獸靈之角",
+      "name_cn": "兽灵之角",
+      "quantity": 72
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-蒼雷之衛Ⅲ",
@@ -44929,6 +45864,48 @@
       "level": 2,
       "text": "生命值提高4.5%",
       "text_cn": "生命值提高4.5%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "斑斕飛羽",
+      "name_cn": "斑斓飞羽",
+      "quantity": 216
+     },
+     {
+      "name": "火元素微粒",
+      "name_cn": "火元素微粒",
+      "quantity": 3900
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 57000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "鋒銳利喙",
+      "name_cn": "锋锐利喙",
+      "quantity": 72
      }
     ],
     "obtain": [
@@ -44986,6 +45963,48 @@
       "text_cn": "生命值提高4.5%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "幽光鱗片",
+      "name_cn": "幽光鳞片",
+      "quantity": 216
+     },
+     {
+      "name": "風元素微粒",
+      "name_cn": "风元素微粒",
+      "quantity": 3900
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 57000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "鱗光薄膜",
+      "name_cn": "鳞光薄膜",
+      "quantity": 72
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-常青之庇Ⅲ",
@@ -45041,6 +46060,48 @@
       "text_cn": "防御力提高9%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "移形軟殼",
+      "name_cn": "移形软壳",
+      "quantity": 216
+     },
+     {
+      "name": "冰元素微粒",
+      "name_cn": "冰元素微粒",
+      "quantity": 3900
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 57000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "遺落舊蛻",
+      "name_cn": "遗落旧蜕",
+      "quantity": 72
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-蒼雷之衛Ⅲ",
@@ -45091,6 +46152,48 @@
       "text_cn": "生命值提高400点"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "元素凝質",
+      "name_cn": "元素凝质",
+      "quantity": 216
+     },
+     {
+      "name": "雷元素微粒",
+      "name_cn": "雷元素微粒",
+      "quantity": 3900
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 57000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "本質之砂",
+      "name_cn": "本质之砂",
+      "quantity": 72
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-常青之庇Ⅲ",
@@ -45139,6 +46242,48 @@
       "level": 2,
       "text": "生命值提高4.5%",
       "text_cn": "生命值提高4.5%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "密文輪盤",
+      "name_cn": "密文轮盘",
+      "quantity": 216
+     },
+     {
+      "name": "木元素微粒",
+      "name_cn": "木元素微粒",
+      "quantity": 3900
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 57000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "凝形晶核",
+      "name_cn": "凝形晶核",
+      "quantity": 72
      }
     ],
     "obtain": [
@@ -45196,6 +46341,48 @@
       "text_cn": "攻击力提高50点"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "星質原液",
+      "name_cn": "星质原液",
+      "quantity": 216
+     },
+     {
+      "name": "地元素微粒",
+      "name_cn": "地元素微粒",
+      "quantity": 3900
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 57000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "順滑凝脂",
+      "name_cn": "顺滑凝脂",
+      "quantity": 72
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-蒼雷之衛Ⅲ",
@@ -45251,6 +46438,48 @@
       "text_cn": "防御力提高40点"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "細密軟絨",
+      "name_cn": "细密软绒",
+      "quantity": 216
+     },
+     {
+      "name": "水元素微粒",
+      "name_cn": "水元素微粒",
+      "quantity": 3900
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 57000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "獸靈之角",
+      "name_cn": "兽灵之角",
+      "quantity": 72
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-常青之庇Ⅲ",
@@ -45301,6 +46530,48 @@
       "text_cn": "防御力提高40点"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "斑斕飛羽",
+      "name_cn": "斑斓飞羽",
+      "quantity": 216
+     },
+     {
+      "name": "火元素微粒",
+      "name_cn": "火元素微粒",
+      "quantity": 3900
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 57000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "鋒銳利喙",
+      "name_cn": "锋锐利喙",
+      "quantity": 72
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-烈炎之佑Ⅲ",
@@ -45349,6 +46620,48 @@
       "level": 2,
       "text": "防禦力提高9%",
       "text_cn": "防御力提高9%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "幽光鱗片",
+      "name_cn": "幽光鳞片",
+      "quantity": 216
+     },
+     {
+      "name": "風元素微粒",
+      "name_cn": "风元素微粒",
+      "quantity": 3900
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 57000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "鱗光薄膜",
+      "name_cn": "鳞光薄膜",
+      "quantity": 72
      }
     ],
     "obtain": [
@@ -45406,6 +46719,48 @@
       "text_cn": "攻击力提高4.5%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "移形軟殼",
+      "name_cn": "移形软壳",
+      "quantity": 216
+     },
+     {
+      "name": "冰元素微粒",
+      "name_cn": "冰元素微粒",
+      "quantity": 3900
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 57000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "遺落舊蛻",
+      "name_cn": "遗落旧蜕",
+      "quantity": 72
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-丘藪之陲Ⅲ",
@@ -45461,6 +46816,48 @@
       "text_cn": "攻击力提高50点"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "元素凝質",
+      "name_cn": "元素凝质",
+      "quantity": 216
+     },
+     {
+      "name": "雷元素微粒",
+      "name_cn": "雷元素微粒",
+      "quantity": 3900
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 57000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "本質之砂",
+      "name_cn": "本质之砂",
+      "quantity": 72
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-烈炎之佑Ⅲ",
@@ -45511,6 +46908,48 @@
       "text_cn": "防御力提高40点"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "密文輪盤",
+      "name_cn": "密文轮盘",
+      "quantity": 216
+     },
+     {
+      "name": "木元素微粒",
+      "name_cn": "木元素微粒",
+      "quantity": 3900
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 57000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "凝形晶核",
+      "name_cn": "凝形晶核",
+      "quantity": 72
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-丘藪之陲Ⅲ",
@@ -45559,6 +46998,48 @@
       "level": 2,
       "text": "防禦力提高9%",
       "text_cn": "防御力提高9%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "星質原液",
+      "name_cn": "星质原液",
+      "quantity": 216
+     },
+     {
+      "name": "地元素微粒",
+      "name_cn": "地元素微粒",
+      "quantity": 3900
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 57000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "順滑凝脂",
+      "name_cn": "顺滑凝脂",
+      "quantity": 72
      }
     ],
     "obtain": [
@@ -45616,6 +47097,48 @@
       "text_cn": "星决蓄能恢复速度提高4%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "細密軟絨",
+      "name_cn": "细密软绒",
+      "quantity": 216
+     },
+     {
+      "name": "水元素微粒",
+      "name_cn": "水元素微粒",
+      "quantity": 3900
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 57000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "獸靈之角",
+      "name_cn": "兽灵之角",
+      "quantity": 72
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-湍流之守Ⅲ",
@@ -45669,6 +47192,48 @@
       "level": 2,
       "text": "攻擊力提高50點",
       "text_cn": "攻击力提高50点"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "斑斕飛羽",
+      "name_cn": "斑斓飞羽",
+      "quantity": 216
+     },
+     {
+      "name": "火元素微粒",
+      "name_cn": "火元素微粒",
+      "quantity": 3900
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 57000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "鋒銳利喙",
+      "name_cn": "锋锐利喙",
+      "quantity": 72
      }
     ],
     "obtain": [
@@ -45726,6 +47291,48 @@
       "text_cn": "暴击率提高2.5%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "幽光鱗片",
+      "name_cn": "幽光鳞片",
+      "quantity": 216
+     },
+     {
+      "name": "風元素微粒",
+      "name_cn": "风元素微粒",
+      "quantity": 3900
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 57000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "鱗光薄膜",
+      "name_cn": "鳞光薄膜",
+      "quantity": 72
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-常青之庇Ⅲ",
@@ -45781,6 +47388,48 @@
       "text_cn": "暴击率提高2.5%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "移形軟殼",
+      "name_cn": "移形软壳",
+      "quantity": 216
+     },
+     {
+      "name": "冰元素微粒",
+      "name_cn": "冰元素微粒",
+      "quantity": 3900
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 57000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "遺落舊蛻",
+      "name_cn": "遗落旧蜕",
+      "quantity": 72
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-常青之庇Ⅲ",
@@ -45834,6 +47483,48 @@
       "level": 2,
       "text": "超限強度提高35點",
       "text_cn": "超限强度提高35点"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "元素凝質",
+      "name_cn": "元素凝质",
+      "quantity": 216
+     },
+     {
+      "name": "雷元素微粒",
+      "name_cn": "雷元素微粒",
+      "quantity": 3900
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 57000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "本質之砂",
+      "name_cn": "本质之砂",
+      "quantity": 72
      }
     ],
     "obtain": [
@@ -45893,6 +47584,48 @@
       "text_cn": "攻击力提高50点"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "密文輪盤",
+      "name_cn": "密文轮盘",
+      "quantity": 216
+     },
+     {
+      "name": "木元素微粒",
+      "name_cn": "木元素微粒",
+      "quantity": 3900
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 57000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "凝形晶核",
+      "name_cn": "凝形晶核",
+      "quantity": 72
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-蒼雷之衛Ⅲ",
@@ -45950,6 +47683,48 @@
       "text_cn": "星决蓄能恢复速度提高4%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "星質原液",
+      "name_cn": "星质原液",
+      "quantity": 216
+     },
+     {
+      "name": "地元素微粒",
+      "name_cn": "地元素微粒",
+      "quantity": 3900
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 57000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "順滑凝脂",
+      "name_cn": "顺滑凝脂",
+      "quantity": 72
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-烈炎之佑Ⅲ",
@@ -46005,6 +47780,48 @@
       "level": 2,
       "text": "攻擊力提高4.5%",
       "text_cn": "攻击力提高4.5%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "細密軟絨",
+      "name_cn": "细密软绒",
+      "quantity": 216
+     },
+     {
+      "name": "水元素微粒",
+      "name_cn": "水元素微粒",
+      "quantity": 3900
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 57000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "獸靈之角",
+      "name_cn": "兽灵之角",
+      "quantity": 72
      }
     ],
     "obtain": [
@@ -46090,6 +47907,53 @@
       "text_cn": "超限强度提高70点"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "斑斕飛羽",
+      "name_cn": "斑斓飞羽",
+      "quantity": 216
+     },
+     {
+      "name": "火元素微粒",
+      "name_cn": "火元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "鋒銳利喙",
+      "name_cn": "锋锐利喙",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-厚巖之盾Ⅴ",
@@ -46169,6 +48033,53 @@
       "level": 4,
       "text": "星鳴技與星決技傷害提高8%",
       "text_cn": "星鸣技与星决技伤害提高8%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "幽光鱗片",
+      "name_cn": "幽光鳞片",
+      "quantity": 216
+     },
+     {
+      "name": "風元素微粒",
+      "name_cn": "风元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "鱗光薄膜",
+      "name_cn": "鳞光薄膜",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
      }
     ],
     "obtain": [
@@ -46257,6 +48168,53 @@
       "text_cn": "星决蓄能恢复速度提高4%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "移形軟殼",
+      "name_cn": "移形软壳",
+      "quantity": 216
+     },
+     {
+      "name": "雷元素微粒",
+      "name_cn": "雷元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "遺落舊蛻",
+      "name_cn": "遗落旧蜕",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-急熾之御Ⅴ",
@@ -46341,6 +48299,53 @@
       "level": 2,
       "text": "星鳴技與星決技傷害提高4.5%",
       "text_cn": "星鸣技与星决技伤害提高4.5%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "元素凝質",
+      "name_cn": "元素凝质",
+      "quantity": 216
+     },
+     {
+      "name": "火元素微粒",
+      "name_cn": "火元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "本質之砂",
+      "name_cn": "本质之砂",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
      }
     ],
     "obtain": [
@@ -46429,6 +48434,53 @@
       "text_cn": "普攻与重击伤害提高4.5%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "密文輪盤",
+      "name_cn": "密文轮盘",
+      "quantity": 216
+     },
+     {
+      "name": "風元素微粒",
+      "name_cn": "风元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "凝形晶核",
+      "name_cn": "凝形晶核",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-烈炎之佑Ⅴ",
@@ -46513,6 +48565,53 @@
       "level": 4,
       "text": "星決蓄能恢復速度提高7%",
       "text_cn": "星决蓄能恢复速度提高7%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "星質原液",
+      "name_cn": "星质原液",
+      "quantity": 216
+     },
+     {
+      "name": "雷元素微粒",
+      "name_cn": "雷元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "順滑凝脂",
+      "name_cn": "顺滑凝脂",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
      }
     ],
     "obtain": [
@@ -46601,6 +48700,53 @@
       "text_cn": "携带者触发完美闪避时，自身攻击力提高5.5%，持续15秒，可叠加3层。"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "細密軟絨",
+      "name_cn": "细密软绒",
+      "quantity": 216
+     },
+     {
+      "name": "火元素微粒",
+      "name_cn": "火元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "獸靈之角",
+      "name_cn": "兽灵之角",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-厚巖之盾Ⅴ",
@@ -46687,6 +48833,53 @@
       "text_cn": "携带者施放重击时，自身超限强度提高36点，持续15秒，可叠加4层；满层时，自身超限会心率提高6%。"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "斑斕飛羽",
+      "name_cn": "斑斓飞羽",
+      "quantity": 216
+     },
+     {
+      "name": "風元素微粒",
+      "name_cn": "风元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "鋒銳利喙",
+      "name_cn": "锋锐利喙",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-厚巖之盾Ⅴ",
@@ -46768,6 +48961,53 @@
       "text_cn": "超限强度提高50点"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "幽光鱗片",
+      "name_cn": "幽光鳞片",
+      "quantity": 216
+     },
+     {
+      "name": "冰元素微粒",
+      "name_cn": "冰元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "鱗光薄膜",
+      "name_cn": "鳞光薄膜",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-湍流之守Ⅴ",
@@ -46847,6 +49087,53 @@
       "level": 2,
       "text": "星鳴技冷卻時間減少2%",
       "text_cn": "星鸣技冷却时间减少2%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "移形軟殼",
+      "name_cn": "移形软壳",
+      "quantity": 216
+     },
+     {
+      "name": "雷元素微粒",
+      "name_cn": "雷元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "遺落舊蛻",
+      "name_cn": "遗落旧蜕",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
      }
     ],
     "obtain": [
@@ -46935,6 +49222,53 @@
       "text_cn": "携带者入场时，自身超限强度提高85点，超限会心率提高4%，持续15秒。"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "元素凝質",
+      "name_cn": "元素凝质",
+      "quantity": 216
+     },
+     {
+      "name": "雷元素微粒",
+      "name_cn": "雷元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "本質之砂",
+      "name_cn": "本质之砂",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-嚴寒之屏Ⅴ",
@@ -47019,6 +49353,53 @@
       "level": 2,
       "text": "星鳴技冷卻時間減少2%",
       "text_cn": "星鸣技冷却时间减少2%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "密文輪盤",
+      "name_cn": "密文轮盘",
+      "quantity": 216
+     },
+     {
+      "name": "冰元素微粒",
+      "name_cn": "冰元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "凝形晶核",
+      "name_cn": "凝形晶核",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
      }
     ],
     "obtain": [
@@ -47107,6 +49488,53 @@
       "text_cn": "星鸣技与星决技伤害提高4.5%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "星質原液",
+      "name_cn": "星质原液",
+      "quantity": 216
+     },
+     {
+      "name": "風元素微粒",
+      "name_cn": "风元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "順滑凝脂",
+      "name_cn": "顺滑凝脂",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-嚴寒之屏Ⅴ",
@@ -47191,6 +49619,53 @@
       "level": 2,
       "text": "攜帶者入場時，自身超限強度提高85點，超限會心率提高4%，持續15秒。",
       "text_cn": "携带者入场时，自身超限强度提高85点，超限会心率提高4%，持续15秒。"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "細密軟絨",
+      "name_cn": "细密软绒",
+      "quantity": 216
+     },
+     {
+      "name": "雷元素微粒",
+      "name_cn": "雷元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "獸靈之角",
+      "name_cn": "兽灵之角",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
      }
     ],
     "obtain": [
@@ -47279,6 +49754,53 @@
       "text_cn": "携带者触发完美闪避时，自身攻击力提高5.5%，持续15秒，可叠加3层。"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "斑斕飛羽",
+      "name_cn": "斑斓飞羽",
+      "quantity": 216
+     },
+     {
+      "name": "冰元素微粒",
+      "name_cn": "冰元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "鋒銳利喙",
+      "name_cn": "锋锐利喙",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-湍流之守Ⅴ",
@@ -47365,6 +49887,53 @@
       "text_cn": "普攻与重击伤害提高4.5%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "幽光鱗片",
+      "name_cn": "幽光鳞片",
+      "quantity": 216
+     },
+     {
+      "name": "風元素微粒",
+      "name_cn": "风元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "鱗光薄膜",
+      "name_cn": "鳞光薄膜",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-湍流之守Ⅴ",
@@ -47446,6 +50015,53 @@
       "text_cn": "防御力提高10点，暴击伤害提高9.5%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "移形軟殼",
+      "name_cn": "移形软壳",
+      "quantity": 216
+     },
+     {
+      "name": "木元素微粒",
+      "name_cn": "木元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "遺落舊蛻",
+      "name_cn": "遗落旧蜕",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-蒼雷之衛Ⅴ",
@@ -47525,6 +50141,53 @@
       "level": 3,
       "text": "防禦力提高10點，暴擊傷害提高9.5%",
       "text_cn": "防御力提高10点，暴击伤害提高9.5%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "元素凝質",
+      "name_cn": "元素凝质",
+      "quantity": 216
+     },
+     {
+      "name": "地元素微粒",
+      "name_cn": "地元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "本質之砂",
+      "name_cn": "本质之砂",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
      }
     ],
     "obtain": [
@@ -47613,6 +50276,53 @@
       "text_cn": "暴击伤害提高20%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "密文輪盤",
+      "name_cn": "密文轮盘",
+      "quantity": 216
+     },
+     {
+      "name": "光元素微粒",
+      "name_cn": "光元素微粒",
+      "quantity": 2430
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "凝形晶核",
+      "name_cn": "凝形晶核",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-常青之庇Ⅴ",
@@ -47697,6 +50407,53 @@
       "level": 6,
       "text": "暴擊傷害提高20%",
       "text_cn": "暴击伤害提高20%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "星質原液",
+      "name_cn": "星质原液",
+      "quantity": 216
+     },
+     {
+      "name": "暗元素微粒",
+      "name_cn": "暗元素微粒",
+      "quantity": 2430
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "順滑凝脂",
+      "name_cn": "顺滑凝脂",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
      }
     ],
     "obtain": [
@@ -47785,6 +50542,53 @@
       "text_cn": "暴击伤害提高20%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "細密軟絨",
+      "name_cn": "细密软绒",
+      "quantity": 216
+     },
+     {
+      "name": "火元素微粒",
+      "name_cn": "火元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "獸靈之角",
+      "name_cn": "兽灵之角",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-常青之庇Ⅴ",
@@ -47869,6 +50673,53 @@
       "level": 3,
       "text": "攜帶者入場時，自身暴擊率提高7%，暴擊傷害提高14%，持續15秒。",
       "text_cn": "携带者入场时，自身暴击率提高7%，暴击伤害提高14%，持续15秒。"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "斑斕飛羽",
+      "name_cn": "斑斓飞羽",
+      "quantity": 216
+     },
+     {
+      "name": "光元素微粒",
+      "name_cn": "光元素微粒",
+      "quantity": 2430
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "鋒銳利喙",
+      "name_cn": "锋锐利喙",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
      }
     ],
     "obtain": [
@@ -47957,6 +50808,53 @@
       "text_cn": "暴击率提高10%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "幽光鱗片",
+      "name_cn": "幽光鳞片",
+      "quantity": 216
+     },
+     {
+      "name": "暗元素微粒",
+      "name_cn": "暗元素微粒",
+      "quantity": 2430
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "鱗光薄膜",
+      "name_cn": "鳞光薄膜",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-蒼雷之衛Ⅴ",
@@ -48043,6 +50941,53 @@
       "text_cn": "暴击率提高10%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "移形軟殼",
+      "name_cn": "移形软壳",
+      "quantity": 216
+     },
+     {
+      "name": "火元素微粒",
+      "name_cn": "火元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "遺落舊蛻",
+      "name_cn": "遗落旧蜕",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-蒼雷之衛Ⅴ",
@@ -48124,6 +51069,53 @@
       "text_cn": "防御力降低2%，暴击率提高4%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "元素凝質",
+      "name_cn": "元素凝质",
+      "quantity": 216
+     },
+     {
+      "name": "水元素微粒",
+      "name_cn": "水元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "本質之砂",
+      "name_cn": "本质之砂",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-長風之護Ⅴ",
@@ -48203,6 +51195,53 @@
       "level": 3,
       "text": "防禦力降低2%，暴擊率提高4%",
       "text_cn": "防御力降低2%，暴击率提高4%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "密文輪盤",
+      "name_cn": "密文轮盘",
+      "quantity": 216
+     },
+     {
+      "name": "火元素微粒",
+      "name_cn": "火元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "凝形晶核",
+      "name_cn": "凝形晶核",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
      }
     ],
     "obtain": [
@@ -48291,6 +51330,53 @@
       "text_cn": "暴击伤害提高15%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "星質原液",
+      "name_cn": "星质原液",
+      "quantity": 216
+     },
+     {
+      "name": "地元素微粒",
+      "name_cn": "地元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "順滑凝脂",
+      "name_cn": "顺滑凝脂",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-日月之捍Ⅴ",
@@ -48375,6 +51461,53 @@
       "level": 3,
       "text": "普攻與重擊傷害提高6%",
       "text_cn": "普攻与重击伤害提高6%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "細密軟絨",
+      "name_cn": "细密软绒",
+      "quantity": 216
+     },
+     {
+      "name": "暗元素微粒",
+      "name_cn": "暗元素微粒",
+      "quantity": 2430
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "獸靈之角",
+      "name_cn": "兽灵之角",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
      }
     ],
     "obtain": [
@@ -48463,6 +51596,53 @@
       "text_cn": "暴击伤害提高15%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "斑斕飛羽",
+      "name_cn": "斑斓飞羽",
+      "quantity": 216
+     },
+     {
+      "name": "雷元素微粒",
+      "name_cn": "雷元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "鋒銳利喙",
+      "name_cn": "锋锐利喙",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-日月之捍Ⅴ",
@@ -48547,6 +51727,53 @@
       "level": 5,
       "text": "暴擊傷害提高15%",
       "text_cn": "暴击伤害提高15%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "幽光鱗片",
+      "name_cn": "幽光鳞片",
+      "quantity": 216
+     },
+     {
+      "name": "地元素微粒",
+      "name_cn": "地元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "鱗光薄膜",
+      "name_cn": "鳞光薄膜",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
      }
     ],
     "obtain": [
@@ -48635,6 +51862,53 @@
       "text_cn": "普攻与重击伤害提高6%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "移形軟殼",
+      "name_cn": "移形软壳",
+      "quantity": 216
+     },
+     {
+      "name": "暗元素微粒",
+      "name_cn": "暗元素微粒",
+      "quantity": 2430
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "遺落舊蛻",
+      "name_cn": "遗落旧蜕",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-長風之護Ⅴ",
@@ -48721,6 +51995,53 @@
       "text_cn": "暴击伤害提高15%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "元素凝質",
+      "name_cn": "元素凝质",
+      "quantity": 216
+     },
+     {
+      "name": "雷元素微粒",
+      "name_cn": "雷元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "本質之砂",
+      "name_cn": "本质之砂",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-長風之護Ⅴ",
@@ -48802,6 +52123,53 @@
       "text_cn": "攻击力提高70点"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "密文輪盤",
+      "name_cn": "密文轮盘",
+      "quantity": 216
+     },
+     {
+      "name": "風元素微粒",
+      "name_cn": "风元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "凝形晶核",
+      "name_cn": "凝形晶核",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-常青之庇Ⅴ",
@@ -48881,6 +52249,53 @@
       "level": 3,
       "text": "暴擊率提高3.5%",
       "text_cn": "暴击率提高3.5%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "星質原液",
+      "name_cn": "星质原液",
+      "quantity": 216
+     },
+     {
+      "name": "冰元素微粒",
+      "name_cn": "冰元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "順滑凝脂",
+      "name_cn": "顺滑凝脂",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
      }
     ],
     "obtain": [
@@ -48969,6 +52384,53 @@
       "text_cn": "攻击力提高70点"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "細密軟絨",
+      "name_cn": "细密软绒",
+      "quantity": 216
+     },
+     {
+      "name": "風元素微粒",
+      "name_cn": "风元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "獸靈之角",
+      "name_cn": "兽灵之角",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-蒼雷之衛Ⅴ",
@@ -49053,6 +52515,53 @@
       "level": 2,
       "text": "星鳴技與星決技傷害提高4.5%",
       "text_cn": "星鸣技与星决技伤害提高4.5%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "斑斕飛羽",
+      "name_cn": "斑斓飞羽",
+      "quantity": 216
+     },
+     {
+      "name": "暗元素微粒",
+      "name_cn": "暗元素微粒",
+      "quantity": 2430
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "鋒銳利喙",
+      "name_cn": "锋锐利喙",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
      }
     ],
     "obtain": [
@@ -49141,6 +52650,53 @@
       "text_cn": "生命值提高7%，攻击力提高13.5%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "幽光鱗片",
+      "name_cn": "幽光鳞片",
+      "quantity": 216
+     },
+     {
+      "name": "雷元素微粒",
+      "name_cn": "雷元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "鱗光薄膜",
+      "name_cn": "鳞光薄膜",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-蒼雷之衛Ⅴ",
@@ -49225,6 +52781,53 @@
       "level": 4,
       "text": "普攻與重擊傷害提高8%",
       "text_cn": "普攻与重击伤害提高8%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "移形軟殼",
+      "name_cn": "移形软壳",
+      "quantity": 216
+     },
+     {
+      "name": "風元素微粒",
+      "name_cn": "风元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "遺落舊蛻",
+      "name_cn": "遗落旧蜕",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
      }
     ],
     "obtain": [
@@ -49313,6 +52916,53 @@
       "text_cn": "生命值提高7%，攻击力提高13.5%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "元素凝質",
+      "name_cn": "元素凝质",
+      "quantity": 216
+     },
+     {
+      "name": "雷元素微粒",
+      "name_cn": "雷元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "本質之砂",
+      "name_cn": "本质之砂",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-常青之庇Ⅴ",
@@ -49399,6 +53049,53 @@
       "text_cn": "普攻与重击伤害提高4.5%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "密文輪盤",
+      "name_cn": "密文轮盘",
+      "quantity": 216
+     },
+     {
+      "name": "暗元素微粒",
+      "name_cn": "暗元素微粒",
+      "quantity": 2430
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "凝形晶核",
+      "name_cn": "凝形晶核",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-常青之庇Ⅴ",
@@ -49480,6 +53177,53 @@
       "text_cn": "攻击力提高70点"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "星質原液",
+      "name_cn": "星质原液",
+      "quantity": 216
+     },
+     {
+      "name": "雷元素微粒",
+      "name_cn": "雷元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "順滑凝脂",
+      "name_cn": "顺滑凝脂",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-日月之捍Ⅴ",
@@ -49559,6 +53303,53 @@
       "level": 3,
       "text": "暴擊率提高3.5%",
       "text_cn": "暴击率提高3.5%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "細密軟絨",
+      "name_cn": "细密软绒",
+      "quantity": 216
+     },
+     {
+      "name": "木元素微粒",
+      "name_cn": "木元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "獸靈之角",
+      "name_cn": "兽灵之角",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
      }
     ],
     "obtain": [
@@ -49647,6 +53438,53 @@
       "text_cn": "攻击力提高100点"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "斑斕飛羽",
+      "name_cn": "斑斓飞羽",
+      "quantity": 216
+     },
+     {
+      "name": "水元素微粒",
+      "name_cn": "水元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "鋒銳利喙",
+      "name_cn": "锋锐利喙",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-長風之護Ⅴ",
@@ -49731,6 +53569,53 @@
       "level": 2,
       "text": "暴擊率提高2.5%",
       "text_cn": "暴击率提高2.5%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "幽光鱗片",
+      "name_cn": "幽光鳞片",
+      "quantity": 216
+     },
+     {
+      "name": "地元素微粒",
+      "name_cn": "地元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "鱗光薄膜",
+      "name_cn": "鳞光薄膜",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
      }
     ],
     "obtain": [
@@ -49819,6 +53704,53 @@
       "text_cn": "暴击率提高3.5%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "移形軟殼",
+      "name_cn": "移形软壳",
+      "quantity": 216
+     },
+     {
+      "name": "火元素微粒",
+      "name_cn": "火元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "遺落舊蛻",
+      "name_cn": "遗落旧蜕",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-長風之護Ⅴ",
@@ -49903,6 +53835,53 @@
       "level": 3,
       "text": "攜帶者入場時，自身暴擊率提高7%，暴擊傷害提高14%，持續15秒。",
       "text_cn": "携带者入场时，自身暴击率提高7%，暴击伤害提高14%，持续15秒。"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "元素凝質",
+      "name_cn": "元素凝质",
+      "quantity": 216
+     },
+     {
+      "name": "水元素微粒",
+      "name_cn": "水元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "本質之砂",
+      "name_cn": "本质之砂",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
      }
     ],
     "obtain": [
@@ -49991,6 +53970,53 @@
       "text_cn": "携带者入场时，自身暴击率提高7%，暴击伤害提高14%，持续15秒。"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "密文輪盤",
+      "name_cn": "密文轮盘",
+      "quantity": 216
+     },
+     {
+      "name": "地元素微粒",
+      "name_cn": "地元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "凝形晶核",
+      "name_cn": "凝形晶核",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-日月之捍Ⅴ",
@@ -50077,6 +54103,53 @@
       "text_cn": "携带者入场时，自身暴击率提高7%，暴击伤害提高14%，持续15秒。"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "星質原液",
+      "name_cn": "星质原液",
+      "quantity": 216
+     },
+     {
+      "name": "火元素微粒",
+      "name_cn": "火元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "順滑凝脂",
+      "name_cn": "顺滑凝脂",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-日月之捍Ⅴ",
@@ -50158,6 +54231,53 @@
       "text_cn": "生命值提高12%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "細密軟絨",
+      "name_cn": "细密软绒",
+      "quantity": 216
+     },
+     {
+      "name": "地元素微粒",
+      "name_cn": "地元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "獸靈之角",
+      "name_cn": "兽灵之角",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-急熾之御Ⅴ",
@@ -50237,6 +54357,53 @@
       "level": 3,
       "text": "防禦力提高55點",
       "text_cn": "防御力提高55点"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "斑斕飛羽",
+      "name_cn": "斑斓飞羽",
+      "quantity": 216
+     },
+     {
+      "name": "水元素微粒",
+      "name_cn": "水元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "鋒銳利喙",
+      "name_cn": "锋锐利喙",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
      }
     ],
     "obtain": [
@@ -50325,6 +54492,53 @@
       "text_cn": "防御力提高17%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "幽光鱗片",
+      "name_cn": "幽光鳞片",
+      "quantity": 216
+     },
+     {
+      "name": "冰元素微粒",
+      "name_cn": "冰元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "鱗光薄膜",
+      "name_cn": "鳞光薄膜",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-丘藪之陲Ⅴ",
@@ -50409,6 +54623,53 @@
       "level": 2,
       "text": "星決蓄能恢復速度提高4%",
       "text_cn": "星决蓄能恢复速度提高4%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "移形軟殼",
+      "name_cn": "移形软壳",
+      "quantity": 216
+     },
+     {
+      "name": "火元素微粒",
+      "name_cn": "火元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "遺落舊蛻",
+      "name_cn": "遗落旧蜕",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
      }
     ],
     "obtain": [
@@ -50497,6 +54758,53 @@
       "text_cn": "星决蓄能恢复速度提高5%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "元素凝質",
+      "name_cn": "元素凝质",
+      "quantity": 216
+     },
+     {
+      "name": "光元素微粒",
+      "name_cn": "光元素微粒",
+      "quantity": 2430
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "本質之砂",
+      "name_cn": "本质之砂",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-丘藪之陲Ⅴ",
@@ -50581,6 +54889,53 @@
       "level": 4,
       "text": "攻擊力提高8%",
       "text_cn": "攻击力提高8%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "密文輪盤",
+      "name_cn": "密文轮盘",
+      "quantity": 216
+     },
+     {
+      "name": "風元素微粒",
+      "name_cn": "风元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "凝形晶核",
+      "name_cn": "凝形晶核",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
      }
     ],
     "obtain": [
@@ -50669,6 +55024,53 @@
       "text_cn": "星决蓄能恢复速度提高5%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "星質原液",
+      "name_cn": "星质原液",
+      "quantity": 216
+     },
+     {
+      "name": "冰元素微粒",
+      "name_cn": "冰元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "順滑凝脂",
+      "name_cn": "顺滑凝脂",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-急熾之御Ⅴ",
@@ -50753,6 +55155,53 @@
       "level": 4,
       "text": "星決蓄能恢復速度提高7%",
       "text_cn": "星决蓄能恢复速度提高7%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "細密軟絨",
+      "name_cn": "细密软绒",
+      "quantity": 216
+     },
+     {
+      "name": "火元素微粒",
+      "name_cn": "火元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "獸靈之角",
+      "name_cn": "兽灵之角",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
      }
     ],
     "obtain": [
@@ -50841,6 +55290,53 @@
       "text_cn": "普攻与重击伤害提高8%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "斑斕飛羽",
+      "name_cn": "斑斓飞羽",
+      "quantity": 216
+     },
+     {
+      "name": "光元素微粒",
+      "name_cn": "光元素微粒",
+      "quantity": 2430
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "鋒銳利喙",
+      "name_cn": "锋锐利喙",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-急熾之御Ⅴ",
@@ -50927,6 +55423,53 @@
       "text_cn": "星决蓄能恢复速度提高7%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "幽光鱗片",
+      "name_cn": "幽光鳞片",
+      "quantity": 216
+     },
+     {
+      "name": "風元素微粒",
+      "name_cn": "风元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "鱗光薄膜",
+      "name_cn": "鳞光薄膜",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-急熾之御Ⅴ",
@@ -51008,6 +55551,53 @@
       "text_cn": "生命值提高3%，攻击力提高6%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "移形軟殼",
+      "name_cn": "移形软壳",
+      "quantity": 216
+     },
+     {
+      "name": "火元素微粒",
+      "name_cn": "火元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "遺落舊蛻",
+      "name_cn": "遗落旧蜕",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-烈炎之佑Ⅴ",
@@ -51087,6 +55677,53 @@
       "level": 2,
       "text": "生命值提高3%，攻擊力提高6%",
       "text_cn": "生命值提高3%，攻击力提高6%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "元素凝質",
+      "name_cn": "元素凝质",
+      "quantity": 216
+     },
+     {
+      "name": "風元素微粒",
+      "name_cn": "风元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "本質之砂",
+      "name_cn": "本质之砂",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
      }
     ],
     "obtain": [
@@ -51175,6 +55812,53 @@
       "text_cn": "防御力提高12%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "密文輪盤",
+      "name_cn": "密文轮盘",
+      "quantity": 216
+     },
+     {
+      "name": "水元素微粒",
+      "name_cn": "水元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "凝形晶核",
+      "name_cn": "凝形晶核",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-厚巖之盾Ⅴ",
@@ -51259,6 +55943,53 @@
       "level": 2,
       "text": "生命值提高3%，攻擊力提高6%",
       "text_cn": "生命值提高3%，攻击力提高6%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "星質原液",
+      "name_cn": "星质原液",
+      "quantity": 216
+     },
+     {
+      "name": "木元素微粒",
+      "name_cn": "木元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "順滑凝脂",
+      "name_cn": "顺滑凝脂",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
      }
     ],
     "obtain": [
@@ -51347,6 +56078,53 @@
       "text_cn": "防御力提高105点"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "細密軟絨",
+      "name_cn": "细密软绒",
+      "quantity": 216
+     },
+     {
+      "name": "光元素微粒",
+      "name_cn": "光元素微粒",
+      "quantity": 2430
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "獸靈之角",
+      "name_cn": "兽灵之角",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-厚巖之盾Ⅴ",
@@ -51431,6 +56209,53 @@
       "level": 2,
       "text": "生命值提高3%，攻擊力提高6%",
       "text_cn": "生命值提高3%，攻击力提高6%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "斑斕飛羽",
+      "name_cn": "斑斓飞羽",
+      "quantity": 216
+     },
+     {
+      "name": "水元素微粒",
+      "name_cn": "水元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "鋒銳利喙",
+      "name_cn": "锋锐利喙",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
      }
     ],
     "obtain": [
@@ -51519,6 +56344,53 @@
       "text_cn": "星鸣技冷却时间减少2%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "幽光鱗片",
+      "name_cn": "幽光鳞片",
+      "quantity": 216
+     },
+     {
+      "name": "木元素微粒",
+      "name_cn": "木元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "鱗光薄膜",
+      "name_cn": "鳞光薄膜",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-烈炎之佑Ⅴ",
@@ -51605,6 +56477,53 @@
       "text_cn": "生命值提高5.5%，攻击力提高10.5%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "移形軟殼",
+      "name_cn": "移形软壳",
+      "quantity": 216
+     },
+     {
+      "name": "光元素微粒",
+      "name_cn": "光元素微粒",
+      "quantity": 2430
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "遺落舊蛻",
+      "name_cn": "遗落旧蜕",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-烈炎之佑Ⅴ",
@@ -51686,6 +56605,53 @@
       "text_cn": "星决蓄能恢复速度提高5%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "元素凝質",
+      "name_cn": "元素凝质",
+      "quantity": 216
+     },
+     {
+      "name": "冰元素微粒",
+      "name_cn": "冰元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "本質之砂",
+      "name_cn": "本质之砂",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-嚴寒之屏Ⅴ",
@@ -51765,6 +56731,53 @@
       "level": 3,
       "text": "星決蓄能恢復速度提高5%",
       "text_cn": "星决蓄能恢复速度提高5%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "密文輪盤",
+      "name_cn": "密文轮盘",
+      "quantity": 216
+     },
+     {
+      "name": "雷元素微粒",
+      "name_cn": "雷元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "凝形晶核",
+      "name_cn": "凝形晶核",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
      }
     ],
     "obtain": [
@@ -51853,6 +56866,53 @@
       "text_cn": "星决蓄能恢复速度提高4%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "星質原液",
+      "name_cn": "星质原液",
+      "quantity": 216
+     },
+     {
+      "name": "木元素微粒",
+      "name_cn": "木元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "順滑凝脂",
+      "name_cn": "顺滑凝脂",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-湍流之守Ⅴ",
@@ -51937,6 +56997,53 @@
       "level": 2,
       "text": "暴擊率提高2.5%",
       "text_cn": "暴击率提高2.5%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "細密軟絨",
+      "name_cn": "细密软绒",
+      "quantity": 216
+     },
+     {
+      "name": "光元素微粒",
+      "name_cn": "光元素微粒",
+      "quantity": 2430
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "獸靈之角",
+      "name_cn": "兽灵之角",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
      }
     ],
     "obtain": [
@@ -52025,6 +57132,53 @@
       "text_cn": "星决蓄能恢复速度提高4%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "斑斕飛羽",
+      "name_cn": "斑斓飞羽",
+      "quantity": 216
+     },
+     {
+      "name": "木元素微粒",
+      "name_cn": "木元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "鋒銳利喙",
+      "name_cn": "锋锐利喙",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-嚴寒之屏Ⅴ",
@@ -52111,6 +57265,53 @@
       "text_cn": "暴击率提高5%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "幽光鱗片",
+      "name_cn": "幽光鳞片",
+      "quantity": 216
+     },
+     {
+      "name": "光元素微粒",
+      "name_cn": "光元素微粒",
+      "quantity": 2430
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "鱗光薄膜",
+      "name_cn": "鳞光薄膜",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-嚴寒之屏Ⅴ",
@@ -52192,6 +57393,53 @@
       "text_cn": "生命值提高4%，攻击力提高7.5%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "移形軟殼",
+      "name_cn": "移形软壳",
+      "quantity": 216
+     },
+     {
+      "name": "木元素微粒",
+      "name_cn": "木元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "遺落舊蛻",
+      "name_cn": "遗落旧蜕",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-丘藪之陲Ⅴ",
@@ -52271,6 +57519,53 @@
       "level": 3,
       "text": "生命值提高4%，攻擊力提高7.5%",
       "text_cn": "生命值提高4%，攻击力提高7.5%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "元素凝質",
+      "name_cn": "元素凝质",
+      "quantity": 216
+     },
+     {
+      "name": "地元素微粒",
+      "name_cn": "地元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "本質之砂",
+      "name_cn": "本质之砂",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
      }
     ],
     "obtain": [
@@ -52359,6 +57654,53 @@
       "text_cn": "防御力提高12%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "密文輪盤",
+      "name_cn": "密文轮盘",
+      "quantity": 216
+     },
+     {
+      "name": "水元素微粒",
+      "name_cn": "水元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "凝形晶核",
+      "name_cn": "凝形晶核",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-急熾之御Ⅴ",
@@ -52443,6 +57785,53 @@
       "level": 4,
       "text": "攻擊力提高8%",
       "text_cn": "攻击力提高8%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "星質原液",
+      "name_cn": "星质原液",
+      "quantity": 216
+     },
+     {
+      "name": "地元素微粒",
+      "name_cn": "地元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "順滑凝脂",
+      "name_cn": "顺滑凝脂",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
      }
     ],
     "obtain": [
@@ -52531,6 +57920,53 @@
       "text_cn": "攻击力提高8%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "細密軟絨",
+      "name_cn": "细密软绒",
+      "quantity": 216
+     },
+     {
+      "name": "水元素微粒",
+      "name_cn": "水元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "獸靈之角",
+      "name_cn": "兽灵之角",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-丘藪之陲Ⅴ",
@@ -52615,6 +58051,53 @@
       "level": 4,
       "text": "星決蓄能恢復速度提高7%",
       "text_cn": "星决蓄能恢复速度提高7%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "斑斕飛羽",
+      "name_cn": "斑斓飞羽",
+      "quantity": 216
+     },
+     {
+      "name": "地元素微粒",
+      "name_cn": "地元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "鋒銳利喙",
+      "name_cn": "锋锐利喙",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
      }
     ],
     "obtain": [
@@ -52703,6 +58186,53 @@
       "text_cn": "携带者入场时，自身暴击率提高7%，暴击伤害提高14%，持续15秒。"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "幽光鱗片",
+      "name_cn": "幽光鳞片",
+      "quantity": 216
+     },
+     {
+      "name": "光元素微粒",
+      "name_cn": "光元素微粒",
+      "quantity": 2430
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "鱗光薄膜",
+      "name_cn": "鳞光薄膜",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-急熾之御Ⅴ",
@@ -52789,6 +58319,53 @@
       "text_cn": "携带者普攻触发暴击时，自身攻击力提高1%，暴击伤害提高1.5%，持续15秒，可叠加5层。"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "移形軟殼",
+      "name_cn": "移形软壳",
+      "quantity": 216
+     },
+     {
+      "name": "暗元素微粒",
+      "name_cn": "暗元素微粒",
+      "quantity": 2430
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "遺落舊蛻",
+      "name_cn": "遗落旧蜕",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-急熾之御Ⅴ",
@@ -52873,6 +58450,53 @@
       "level": 4,
       "text": "普攻與重擊傷害提高8%",
       "text_cn": "普攻与重击伤害提高8%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "元素凝質",
+      "name_cn": "元素凝质",
+      "quantity": 216
+     },
+     {
+      "name": "火元素微粒",
+      "name_cn": "火元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "本質之砂",
+      "name_cn": "本质之砂",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
      }
     ],
     "obtain": [
@@ -52963,6 +58587,53 @@
       "text_cn": "防御力降低2%，暴击率提高4%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "密文輪盤",
+      "name_cn": "密文轮盘",
+      "quantity": 216
+     },
+     {
+      "name": "地元素微粒",
+      "name_cn": "地元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "凝形晶核",
+      "name_cn": "凝形晶核",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-湍流之守Ⅴ",
@@ -53047,6 +58718,53 @@
       "level": 3,
       "text": "防禦力降低2%，暴擊率提高4%",
       "text_cn": "防御力降低2%，暴击率提高4%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "星質原液",
+      "name_cn": "星质原液",
+      "quantity": 216
+     },
+     {
+      "name": "水元素微粒",
+      "name_cn": "水元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "順滑凝脂",
+      "name_cn": "顺滑凝脂",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
      }
     ],
     "obtain": [
@@ -53135,6 +58853,53 @@
       "text_cn": "攻击力提高8%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "細密軟絨",
+      "name_cn": "细密软绒",
+      "quantity": 216
+     },
+     {
+      "name": "雷元素微粒",
+      "name_cn": "雷元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "獸靈之角",
+      "name_cn": "兽灵之角",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-厚巖之盾Ⅴ",
@@ -53219,6 +58984,53 @@
       "level": 4,
       "text": "星鳴技與星決技傷害提高8%",
       "text_cn": "星鸣技与星决技伤害提高8%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "斑斕飛羽",
+      "name_cn": "斑斓飞羽",
+      "quantity": 216
+     },
+     {
+      "name": "雷元素微粒",
+      "name_cn": "雷元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "鋒銳利喙",
+      "name_cn": "锋锐利喙",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
      }
     ],
     "obtain": [
@@ -53307,6 +59119,53 @@
       "text_cn": "普攻与重击伤害提高8%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "幽光鱗片",
+      "name_cn": "幽光鳞片",
+      "quantity": 216
+     },
+     {
+      "name": "風元素微粒",
+      "name_cn": "风元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "鱗光薄膜",
+      "name_cn": "鳞光薄膜",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-長風之護Ⅴ",
@@ -53391,6 +59250,53 @@
       "level": 1,
       "text": "星鳴技與星決技傷害提高3.5%",
       "text_cn": "星鸣技与星决技伤害提高3.5%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "移形軟殼",
+      "name_cn": "移形软壳",
+      "quantity": 216
+     },
+     {
+      "name": "火元素微粒",
+      "name_cn": "火元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "遺落舊蛻",
+      "name_cn": "遗落旧蜕",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
      }
     ],
     "obtain": [
@@ -53479,6 +59385,53 @@
       "text_cn": "超限会心率提高3%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "元素凝質",
+      "name_cn": "元素凝质",
+      "quantity": 216
+     },
+     {
+      "name": "冰元素微粒",
+      "name_cn": "冰元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "本質之砂",
+      "name_cn": "本质之砂",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-嚴寒之屏Ⅴ",
@@ -53565,6 +59518,53 @@
       "text_cn": "超限会心率提高3%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "密文輪盤",
+      "name_cn": "密文轮盘",
+      "quantity": 216
+     },
+     {
+      "name": "暗元素微粒",
+      "name_cn": "暗元素微粒",
+      "quantity": 2430
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "凝形晶核",
+      "name_cn": "凝形晶核",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-日月之捍Ⅴ",
@@ -53649,6 +59649,53 @@
       "level": 3,
       "text": "星鳴技冷卻時間減少2.5%",
       "text_cn": "星鸣技冷却时间减少2.5%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "星質原液",
+      "name_cn": "星质原液",
+      "quantity": 216
+     },
+     {
+      "name": "木元素微粒",
+      "name_cn": "木元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "順滑凝脂",
+      "name_cn": "顺滑凝脂",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
      }
     ],
     "obtain": [
@@ -53739,6 +59786,53 @@
       "text_cn": "星决蓄能恢复速度提高5%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "細密軟絨",
+      "name_cn": "细密软绒",
+      "quantity": 216
+     },
+     {
+      "name": "光元素微粒",
+      "name_cn": "光元素微粒",
+      "quantity": 2430
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "獸靈之角",
+      "name_cn": "兽灵之角",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-長風之護Ⅴ",
@@ -53825,6 +59919,53 @@
       "level": 4,
       "text": "生命值提高5.5%，攻擊力提高10.5%",
       "text_cn": "生命值提高5.5%，攻击力提高10.5%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "斑斕飛羽",
+      "name_cn": "斑斓飞羽",
+      "quantity": 216
+     },
+     {
+      "name": "水元素微粒",
+      "name_cn": "水元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "鋒銳利喙",
+      "name_cn": "锋锐利喙",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
      }
     ],
     "obtain": [
@@ -53915,6 +60056,53 @@
       "text_cn": "星鸣技与星决技伤害提高3.5%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "元素凝質",
+      "name_cn": "元素凝质",
+      "quantity": 216
+     },
+     {
+      "name": "風元素微粒",
+      "name_cn": "风元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "本質之砂",
+      "name_cn": "本质之砂",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-厚巖之盾Ⅴ",
@@ -53999,6 +60187,53 @@
       "level": 4,
       "text": "防禦力提高17%",
       "text_cn": "防御力提高17%"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "移形軟殼",
+      "name_cn": "移形软壳",
+      "quantity": 216
+     },
+     {
+      "name": "火元素微粒",
+      "name_cn": "火元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "遺落舊蛻",
+      "name_cn": "遗落旧蜕",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
      }
     ],
     "obtain": [
@@ -54087,6 +60322,53 @@
       "text_cn": "星决蓄能恢复速度提高5%"
      }
     ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "幽光鱗片",
+      "name_cn": "幽光鳞片",
+      "quantity": 216
+     },
+     {
+      "name": "水元素微粒",
+      "name_cn": "水元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "鱗光薄膜",
+      "name_cn": "鳞光薄膜",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
+     }
+    ],
     "obtain": [
      "家園-鍛造鋪",
      "委託-丘藪之陲Ⅴ",
@@ -54171,6 +60453,53 @@
       "level": 3,
       "text": "攜帶者入場時，自身暴擊率提高7%，暴擊傷害提高14%，持續15秒。",
       "text_cn": "携带者入场时，自身暴击率提高7%，暴击伤害提高14%，持续15秒。"
+     }
+    ],
+    "upgrade": [
+     {
+      "name": "普通的靈粹",
+      "name_cn": "普通的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "密文輪盤",
+      "name_cn": "密文轮盘",
+      "quantity": 216
+     },
+     {
+      "name": "冰元素微粒",
+      "name_cn": "冰元素微粒",
+      "quantity": 7300
+     },
+     {
+      "name": "尤尼",
+      "name_cn": "尤尼",
+      "quantity": 93000
+     },
+     {
+      "name": "凝聚的靈粹",
+      "name_cn": "凝聚的灵粹",
+      "quantity": 24
+     },
+     {
+      "name": "湧動的靈粹",
+      "name_cn": "涌动的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "縈光的靈粹",
+      "name_cn": "萦光的灵粹",
+      "quantity": 14
+     },
+     {
+      "name": "凝形晶核",
+      "name_cn": "凝形晶核",
+      "quantity": 144
+     },
+     {
+      "name": "幻彩的靈粹",
+      "name_cn": "幻彩的灵粹",
+      "quantity": 7
      }
     ],
     "obtain": [
@@ -54499,6 +60828,875 @@
      }
     ]
    }
-  ]
+  ],
+  "totems": [
+   {
+    "id": "facility-140001",
+    "name": "熾烈圖騰",
+    "name_cn": "炽烈图腾",
+    "effect": "火屬性傷害增幅",
+    "effect_cn": "火属性伤害增幅",
+    "ratio": true,
+    "levels": [
+     {
+      "level": 1,
+      "value": 0.2,
+      "to_next": 10000
+     },
+     {
+      "level": 2,
+      "value": 0.4,
+      "to_next": 20000
+     },
+     {
+      "level": 3,
+      "value": 0.6,
+      "to_next": 160000
+     },
+     {
+      "level": 4,
+      "value": 0.8,
+      "to_next": 160000
+     },
+     {
+      "level": 5,
+      "value": 1,
+      "to_next": 180000
+     },
+     {
+      "level": 6,
+      "value": 1.2,
+      "to_next": 180000
+     },
+     {
+      "level": 7,
+      "value": 1.4,
+      "to_next": 200000
+     },
+     {
+      "level": 8,
+      "value": 1.6,
+      "to_next": 200000
+     },
+     {
+      "level": 9,
+      "value": 1.8,
+      "to_next": 1400000
+     },
+     {
+      "level": 10,
+      "value": 2,
+      "to_next": 1400000
+     },
+     {
+      "level": 11,
+      "value": 2.2,
+      "to_next": 1400000
+     },
+     {
+      "level": 12,
+      "value": 2.4,
+      "to_next": 1400000
+     },
+     {
+      "level": 13,
+      "value": 2.6,
+      "to_next": 1540000
+     },
+     {
+      "level": 14,
+      "value": 2.8,
+      "to_next": 1540000
+     },
+     {
+      "level": 15,
+      "value": 3,
+      "to_next": null
+     }
+    ]
+   },
+   {
+    "id": "facility-140002",
+    "name": "風語圖騰",
+    "name_cn": "风语图腾",
+    "effect": "風屬性傷害增幅",
+    "effect_cn": "风属性伤害增幅",
+    "ratio": true,
+    "levels": [
+     {
+      "level": 1,
+      "value": 0.2,
+      "to_next": 10000
+     },
+     {
+      "level": 2,
+      "value": 0.4,
+      "to_next": 20000
+     },
+     {
+      "level": 3,
+      "value": 0.6,
+      "to_next": 160000
+     },
+     {
+      "level": 4,
+      "value": 0.8,
+      "to_next": 160000
+     },
+     {
+      "level": 5,
+      "value": 1,
+      "to_next": 180000
+     },
+     {
+      "level": 6,
+      "value": 1.2,
+      "to_next": 180000
+     },
+     {
+      "level": 7,
+      "value": 1.4,
+      "to_next": 200000
+     },
+     {
+      "level": 8,
+      "value": 1.6,
+      "to_next": 200000
+     },
+     {
+      "level": 9,
+      "value": 1.8,
+      "to_next": 1400000
+     },
+     {
+      "level": 10,
+      "value": 2,
+      "to_next": 1400000
+     },
+     {
+      "level": 11,
+      "value": 2.2,
+      "to_next": 1400000
+     },
+     {
+      "level": 12,
+      "value": 2.4,
+      "to_next": 1400000
+     },
+     {
+      "level": 13,
+      "value": 2.6,
+      "to_next": 1540000
+     },
+     {
+      "level": 14,
+      "value": 2.8,
+      "to_next": 1540000
+     },
+     {
+      "level": 15,
+      "value": 3,
+      "to_next": null
+     }
+    ]
+   },
+   {
+    "id": "facility-140003",
+    "name": "磐巖圖騰",
+    "name_cn": "磐岩图腾",
+    "effect": "地屬性傷害增幅",
+    "effect_cn": "地属性伤害增幅",
+    "ratio": true,
+    "levels": [
+     {
+      "level": 1,
+      "value": 0.2,
+      "to_next": 10000
+     },
+     {
+      "level": 2,
+      "value": 0.4,
+      "to_next": 20000
+     },
+     {
+      "level": 3,
+      "value": 0.6,
+      "to_next": 160000
+     },
+     {
+      "level": 4,
+      "value": 0.8,
+      "to_next": 160000
+     },
+     {
+      "level": 5,
+      "value": 1,
+      "to_next": 180000
+     },
+     {
+      "level": 6,
+      "value": 1.2,
+      "to_next": 180000
+     },
+     {
+      "level": 7,
+      "value": 1.4,
+      "to_next": 200000
+     },
+     {
+      "level": 8,
+      "value": 1.6,
+      "to_next": 200000
+     },
+     {
+      "level": 9,
+      "value": 1.8,
+      "to_next": 1400000
+     },
+     {
+      "level": 10,
+      "value": 2,
+      "to_next": 1400000
+     },
+     {
+      "level": 11,
+      "value": 2.2,
+      "to_next": 1400000
+     },
+     {
+      "level": 12,
+      "value": 2.4,
+      "to_next": 1400000
+     },
+     {
+      "level": 13,
+      "value": 2.6,
+      "to_next": 1540000
+     },
+     {
+      "level": 14,
+      "value": 2.8,
+      "to_next": 1540000
+     },
+     {
+      "level": 15,
+      "value": 3,
+      "to_next": null
+     }
+    ]
+   },
+   {
+    "id": "facility-140004",
+    "name": "翠生圖騰",
+    "name_cn": "翠生图腾",
+    "effect": "木屬性傷害增幅",
+    "effect_cn": "木属性伤害增幅",
+    "ratio": true,
+    "levels": [
+     {
+      "level": 1,
+      "value": 0.2,
+      "to_next": 10000
+     },
+     {
+      "level": 2,
+      "value": 0.4,
+      "to_next": 20000
+     },
+     {
+      "level": 3,
+      "value": 0.6,
+      "to_next": 160000
+     },
+     {
+      "level": 4,
+      "value": 0.8,
+      "to_next": 160000
+     },
+     {
+      "level": 5,
+      "value": 1,
+      "to_next": 180000
+     },
+     {
+      "level": 6,
+      "value": 1.2,
+      "to_next": 180000
+     },
+     {
+      "level": 7,
+      "value": 1.4,
+      "to_next": 200000
+     },
+     {
+      "level": 8,
+      "value": 1.6,
+      "to_next": 200000
+     },
+     {
+      "level": 9,
+      "value": 1.8,
+      "to_next": 1400000
+     },
+     {
+      "level": 10,
+      "value": 2,
+      "to_next": 1400000
+     },
+     {
+      "level": 11,
+      "value": 2.2,
+      "to_next": 1400000
+     },
+     {
+      "level": 12,
+      "value": 2.4,
+      "to_next": 1400000
+     },
+     {
+      "level": 13,
+      "value": 2.6,
+      "to_next": 1540000
+     },
+     {
+      "level": 14,
+      "value": 2.8,
+      "to_next": 1540000
+     },
+     {
+      "level": 15,
+      "value": 3,
+      "to_next": null
+     }
+    ]
+   },
+   {
+    "id": "facility-140005",
+    "name": "霜凍圖騰",
+    "name_cn": "霜冻图腾",
+    "effect": "冰屬性傷害增幅",
+    "effect_cn": "冰属性伤害增幅",
+    "ratio": true,
+    "levels": [
+     {
+      "level": 1,
+      "value": 0.2,
+      "to_next": 10000
+     },
+     {
+      "level": 2,
+      "value": 0.4,
+      "to_next": 20000
+     },
+     {
+      "level": 3,
+      "value": 0.6,
+      "to_next": 160000
+     },
+     {
+      "level": 4,
+      "value": 0.8,
+      "to_next": 160000
+     },
+     {
+      "level": 5,
+      "value": 1,
+      "to_next": 180000
+     },
+     {
+      "level": 6,
+      "value": 1.2,
+      "to_next": 180000
+     },
+     {
+      "level": 7,
+      "value": 1.4,
+      "to_next": 200000
+     },
+     {
+      "level": 8,
+      "value": 1.6,
+      "to_next": 200000
+     },
+     {
+      "level": 9,
+      "value": 1.8,
+      "to_next": 1400000
+     },
+     {
+      "level": 10,
+      "value": 2,
+      "to_next": 1400000
+     },
+     {
+      "level": 11,
+      "value": 2.2,
+      "to_next": 1400000
+     },
+     {
+      "level": 12,
+      "value": 2.4,
+      "to_next": 1400000
+     },
+     {
+      "level": 13,
+      "value": 2.6,
+      "to_next": 1540000
+     },
+     {
+      "level": 14,
+      "value": 2.8,
+      "to_next": 1540000
+     },
+     {
+      "level": 15,
+      "value": 3,
+      "to_next": null
+     }
+    ]
+   },
+   {
+    "id": "facility-140006",
+    "name": "浮波圖騰",
+    "name_cn": "浮波图腾",
+    "effect": "水屬性傷害增幅",
+    "effect_cn": "水属性伤害增幅",
+    "ratio": true,
+    "levels": [
+     {
+      "level": 1,
+      "value": 0.2,
+      "to_next": 10000
+     },
+     {
+      "level": 2,
+      "value": 0.4,
+      "to_next": 20000
+     },
+     {
+      "level": 3,
+      "value": 0.6,
+      "to_next": 160000
+     },
+     {
+      "level": 4,
+      "value": 0.8,
+      "to_next": 160000
+     },
+     {
+      "level": 5,
+      "value": 1,
+      "to_next": 180000
+     },
+     {
+      "level": 6,
+      "value": 1.2,
+      "to_next": 180000
+     },
+     {
+      "level": 7,
+      "value": 1.4,
+      "to_next": 200000
+     },
+     {
+      "level": 8,
+      "value": 1.6,
+      "to_next": 200000
+     },
+     {
+      "level": 9,
+      "value": 1.8,
+      "to_next": 1400000
+     },
+     {
+      "level": 10,
+      "value": 2,
+      "to_next": 1400000
+     },
+     {
+      "level": 11,
+      "value": 2.2,
+      "to_next": 1400000
+     },
+     {
+      "level": 12,
+      "value": 2.4,
+      "to_next": 1400000
+     },
+     {
+      "level": 13,
+      "value": 2.6,
+      "to_next": 1540000
+     },
+     {
+      "level": 14,
+      "value": 2.8,
+      "to_next": 1540000
+     },
+     {
+      "level": 15,
+      "value": 3,
+      "to_next": null
+     }
+    ]
+   },
+   {
+    "id": "facility-140007",
+    "name": "驚霆圖騰",
+    "name_cn": "惊霆图腾",
+    "effect": "雷屬性傷害增幅",
+    "effect_cn": "雷属性伤害增幅",
+    "ratio": true,
+    "levels": [
+     {
+      "level": 1,
+      "value": 0.2,
+      "to_next": 10000
+     },
+     {
+      "level": 2,
+      "value": 0.4,
+      "to_next": 20000
+     },
+     {
+      "level": 3,
+      "value": 0.6,
+      "to_next": 160000
+     },
+     {
+      "level": 4,
+      "value": 0.8,
+      "to_next": 160000
+     },
+     {
+      "level": 5,
+      "value": 1,
+      "to_next": 180000
+     },
+     {
+      "level": 6,
+      "value": 1.2,
+      "to_next": 180000
+     },
+     {
+      "level": 7,
+      "value": 1.4,
+      "to_next": 200000
+     },
+     {
+      "level": 8,
+      "value": 1.6,
+      "to_next": 200000
+     },
+     {
+      "level": 9,
+      "value": 1.8,
+      "to_next": 1400000
+     },
+     {
+      "level": 10,
+      "value": 2,
+      "to_next": 1400000
+     },
+     {
+      "level": 11,
+      "value": 2.2,
+      "to_next": 1400000
+     },
+     {
+      "level": 12,
+      "value": 2.4,
+      "to_next": 1400000
+     },
+     {
+      "level": 13,
+      "value": 2.6,
+      "to_next": 1540000
+     },
+     {
+      "level": 14,
+      "value": 2.8,
+      "to_next": 1540000
+     },
+     {
+      "level": 15,
+      "value": 3,
+      "to_next": null
+     }
+    ]
+   },
+   {
+    "id": "facility-140008",
+    "name": "流光圖騰",
+    "name_cn": "流光图腾",
+    "effect": "光屬性傷害增幅",
+    "effect_cn": "光属性伤害增幅",
+    "ratio": true,
+    "levels": [
+     {
+      "level": 1,
+      "value": 0.2,
+      "to_next": 10000
+     },
+     {
+      "level": 2,
+      "value": 0.4,
+      "to_next": 20000
+     },
+     {
+      "level": 3,
+      "value": 0.6,
+      "to_next": 160000
+     },
+     {
+      "level": 4,
+      "value": 0.8,
+      "to_next": 160000
+     },
+     {
+      "level": 5,
+      "value": 1,
+      "to_next": 180000
+     },
+     {
+      "level": 6,
+      "value": 1.2,
+      "to_next": 180000
+     },
+     {
+      "level": 7,
+      "value": 1.4,
+      "to_next": 200000
+     },
+     {
+      "level": 8,
+      "value": 1.6,
+      "to_next": 200000
+     },
+     {
+      "level": 9,
+      "value": 1.8,
+      "to_next": 1400000
+     },
+     {
+      "level": 10,
+      "value": 2,
+      "to_next": 1400000
+     },
+     {
+      "level": 11,
+      "value": 2.2,
+      "to_next": 1400000
+     },
+     {
+      "level": 12,
+      "value": 2.4,
+      "to_next": 1400000
+     },
+     {
+      "level": 13,
+      "value": 2.6,
+      "to_next": 1540000
+     },
+     {
+      "level": 14,
+      "value": 2.8,
+      "to_next": 1540000
+     },
+     {
+      "level": 15,
+      "value": 3,
+      "to_next": null
+     }
+    ]
+   },
+   {
+    "id": "facility-140009",
+    "name": "幽邃圖騰",
+    "name_cn": "幽邃图腾",
+    "effect": "暗屬性傷害增幅",
+    "effect_cn": "暗属性伤害增幅",
+    "ratio": true,
+    "levels": [
+     {
+      "level": 1,
+      "value": 0.2,
+      "to_next": 10000
+     },
+     {
+      "level": 2,
+      "value": 0.4,
+      "to_next": 20000
+     },
+     {
+      "level": 3,
+      "value": 0.6,
+      "to_next": 160000
+     },
+     {
+      "level": 4,
+      "value": 0.8,
+      "to_next": 160000
+     },
+     {
+      "level": 5,
+      "value": 1,
+      "to_next": 180000
+     },
+     {
+      "level": 6,
+      "value": 1.2,
+      "to_next": 180000
+     },
+     {
+      "level": 7,
+      "value": 1.4,
+      "to_next": 200000
+     },
+     {
+      "level": 8,
+      "value": 1.6,
+      "to_next": 200000
+     },
+     {
+      "level": 9,
+      "value": 1.8,
+      "to_next": 1400000
+     },
+     {
+      "level": 10,
+      "value": 2,
+      "to_next": 1400000
+     },
+     {
+      "level": 11,
+      "value": 2.2,
+      "to_next": 1400000
+     },
+     {
+      "level": 12,
+      "value": 2.4,
+      "to_next": 1400000
+     },
+     {
+      "level": 13,
+      "value": 2.6,
+      "to_next": 1540000
+     },
+     {
+      "level": 14,
+      "value": 2.8,
+      "to_next": 1540000
+     },
+     {
+      "level": 15,
+      "value": 3,
+      "to_next": null
+     }
+    ]
+   },
+   {
+    "id": "facility-140010",
+    "name": "活力圖騰",
+    "name_cn": "活力图腾",
+    "effect": "最大生命值提升",
+    "effect_cn": "最大生命值提升",
+    "ratio": false,
+    "levels": [
+     {
+      "level": 1,
+      "value": 80,
+      "to_next": 10000
+     },
+     {
+      "level": 2,
+      "value": 110,
+      "to_next": 20000
+     },
+     {
+      "level": 3,
+      "value": 140,
+      "to_next": 160000
+     },
+     {
+      "level": 4,
+      "value": 170,
+      "to_next": 160000
+     },
+     {
+      "level": 5,
+      "value": 200,
+      "to_next": 180000
+     },
+     {
+      "level": 6,
+      "value": 230,
+      "to_next": 180000
+     },
+     {
+      "level": 7,
+      "value": 260,
+      "to_next": 200000
+     },
+     {
+      "level": 8,
+      "value": 290,
+      "to_next": 200000
+     },
+     {
+      "level": 9,
+      "value": 320,
+      "to_next": 1400000
+     },
+     {
+      "level": 10,
+      "value": 350,
+      "to_next": 1400000
+     },
+     {
+      "level": 11,
+      "value": 380,
+      "to_next": 1400000
+     },
+     {
+      "level": 12,
+      "value": 410,
+      "to_next": 1400000
+     },
+     {
+      "level": 13,
+      "value": 440,
+      "to_next": 1540000
+     },
+     {
+      "level": 14,
+      "value": 470,
+      "to_next": 1540000
+     },
+     {
+      "level": 15,
+      "value": 500,
+      "to_next": null
+     }
+    ]
+   }
+  ],
+  "element_storage": {
+   "id": "facility-80011",
+   "name": "元素星楔",
+   "name_cn": "元素星楔",
+   "per_element": 1000
+  },
+  "permit": {
+   "id": "shop-2080301",
+   "name": "家園擴建許可",
+   "name_cn": "家园扩建许可",
+   "shop": "珍品道具",
+   "shop_cn": "珍品道具",
+   "price": 100000,
+   "currency": "閃亮的硬幣",
+   "currency_cn": "闪亮的硬币",
+   "unlock_level": 25
+  }
  }
 }

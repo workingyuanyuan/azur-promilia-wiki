@@ -63,6 +63,22 @@ KIBO_LIST_APPLIES = (f"公測 1.0 的遊戲資料：國服 PC 客戶端 {LSRC['c
                      f"奇波名稱為台服客戶端（資源 {LSRC['tw_package']}）的原文，由星原檔案室解出，{LSRC['read']} 讀取")
 KIBO_LAUNCH_SOURCE = {'title': f"星原檔案室：奇波（國服公測 {LSRC['client']}，資源 {LSRC['package']}；{LSRC['read']} 讀取）",
                       'url': 'https://promilia.wiki/zh-Hant/pet'}
+GEAR_LAUNCH_SOURCE = {'title': f"星原檔案室：裝備（國服公測 {LSRC['client']}，資源 {LSRC['package']}；{LSRC['read']} 讀取）",
+                      'url': 'https://promilia.wiki/equipment'}
+
+
+def gear_upgrade(i):
+    """One piece's enhancement costs to the cap, split into 靈粹 and 尤尼 (the same for every piece of
+    a rarity), element particles and pasture products (records/launch.json gear `upgrade`)."""
+    ranch = {d for k in LAUNCH_DATA['kibo'].values() for d in k['drops']}
+    out = {'common': [], 'element': [], 'ranch': []}
+    for c in i['upgrade']:
+        kind = ('common' if c['name'].endswith('靈粹') or c['name'] == '尤尼' else
+                'element' if c['name'].endswith('元素微粒') else 'ranch' if c['name'] in ranch else None)
+        if not kind:
+            sys.exit(f"gear {i['name']}: enhancement cost {c['name']} is no 靈粹, 尤尼, particle or pasture product")
+        out[kind].append(c)
+    return out
 
 
 def launch_kibo(old):
@@ -575,7 +591,13 @@ def housing_page(kibo):
         for x in k['L']['ranch']:
             if common(x):
                 fam['drops'][x['name']] = 1
-    fam_rows = [[name, '、'.join(f['drops']), f['n']] for name, f in sorted(families.items(), key=lambda x: -x[1]['n'])]
+    used = {}  # pasture product -> the gear pieces whose enhancement takes it
+    for i in LAUNCH_DATA['gear']['items'].values():
+        for c in gear_upgrade(i)['ranch']:
+            used.setdefault(c['name'], set()).add(i['name'])
+    fam_rows = [[name, '、'.join(f['drops']), f['n'], len(set().union(*(used.get(d, set()) for d in f['drops'])))]
+                for name, f in sorted(families.items(), key=lambda x: -x[1]['n'])]
+    unused = [r[0] for r in fam_rows if r[3] == 0]
     other = {}
     for k in kibo:
         for x in k['L']['ranch']:
@@ -583,9 +605,25 @@ def housing_page(kibo):
                 other.setdefault((x['name'], x['count'], x['minutes']), []).append(k)
     every = lambda m: f'每 {m // 60} 小時' if m % 60 == 0 else f'每 {m} 分鐘'
     other_rows = [[n, c, every(m), '、'.join(kibo_link(k) for k in ks)] for (n, c, m), ks in other.items()]
+    # The totems: every element totem has one table of levels, the 活力 totem another value column;
+    # stop when a totem differs from that shape.
+    tot = LAUNCH_DATA['home']['totems']
+    pct = [t for t in tot if t['ratio']]
+    hp = [t for t in tot if not t['ratio']]
+    if len(hp) != 1 or len(pct) != 9 or any(
+            [(x['level'], x['to_next']) for x in t['levels']] != [(x['level'], x['to_next']) for x in tot[0]['levels']]
+            or (t['ratio'] and t['levels'] != pct[0]['levels']) for t in tot):
+        sys.exit('home: the totems no longer share one table of levels')
+    num = lambda v: f'{v:g}'
+    totem_rows = [[t['name'], t['effect']] for t in tot]
+    level_rows = [[a['level'], f"{num(a['value'])}%", num(b['value']), a['to_next'] or '—']
+                  for a, b in zip(pct[0]['levels'], hp[0]['levels'])]
+    coins = sum(x['to_next'] or 0 for x in tot[0]['levels'])
+    store, permit = LAUNCH_DATA['home']['element_storage'], LAUNCH_DATA['home']['permit']
     body = [
         '## 採集設施', '', table(['設施', '奇波的工作', '產出'], gather),
         '- 採集設施只在派駐做該工作的奇波時產出。',
+        f"- {store['name']}放在家園後，各屬性元素微粒的儲存上限各提高 {store['per_element']}。",
         '- 春風滿馬的影片說投食點也產蛋與奶，且要先在牧場配置奇波才會產出；公測的遊戲資料把新鮮的蛋與醇厚的奶列為部分奇波的牧場產物。', '',
         '## 加工設施', '', table(['設施', '奇波的工作', '產出[^2]'], process),
         '- 加工設施有較大的版本：熔煉鋪、製革鋪、紡織鋪、工作室與料理鋪，各只能建一座，做比熔爐、製革台、紡車、工作台與烹飪鍋更高級的產物。',
@@ -596,7 +634,8 @@ def housing_page(kibo):
         '## 牧場', '',
         '- 牧場有兩種奇波：做照料的奇波照顧牧場，放牧的奇波產出材料。',
         '- 放牧的奇波大多依族產出兩種材料，每 12 或 18 分鐘各產出 1 個，間隔依奇波而定：', '',
-        table(['族', '產物', '奇波數'], fam_rows),
+        table(['族', '產物', '奇波數', '用於強化的裝備數'], fam_rows),
+        f"- 裝備強化消耗的牧場產物見[裝備的強化材料](/systems/gear/#強化材料)；{'與'.join(unused)}的產物不用於任何裝備的強化。",
         '- 部分奇波另外產出：', '',
         table(['產物', '數量', '間隔', '奇波'], other_rows),
         '## 農場', '',
@@ -604,8 +643,16 @@ def housing_page(kibo):
         '- 一開始只有旱田；家園等級提高後有良田，產量較高，可種特殊果樹。',
         '- 因子果樹的種子要手動種植，耕作小屋不會自動播種。',
         '- 作物有做料理的麥子，以及加工成布料的月麻、棉花。', '',
+        '## 圖騰', '',
+        '- 圖騰放在家園後，全隊獲得它的效果：', '',
+        table(['圖騰', '全隊效果'], totem_rows),
+        f"- 每座圖騰都是 1 到 {len(tot[0]['levels'])} 級，用{permit['currency']}升級；九座屬性圖騰的數值相同：", '',
+        table(['等級', '屬性傷害增幅', '最大生命值（活力圖騰）', f"升到下一級的{permit['currency']}"], level_rows),
+        f"- 一座圖騰從 1 級升到 {len(tot[0]['levels'])} 級共 {coins} {permit['currency']}。", '',
         '## 家園等級', '',
-        '- 家園等級提高後，作物的品質、可派駐奇波的數量上限、田地數量上限與奇波餐桌的食物上限都隨之提高。', '',
+        '- 家園等級提高後，作物的品質、可派駐奇波的數量上限、田地數量上限與奇波餐桌的食物上限都隨之提高。',
+        f"- 擴建家園要把{permit['name']}交給栗栗花；{permit['name']}在「{permit['shop']}」以 {permit['price']} {permit['currency']}購買，"
+        f"星識等級 {permit['unlock_level']} 級起可買。", '',
         '## 大地圖的設施', '',
         '- 在大地圖上解鎖的設施永久提高家園對應原料的產能，不必派駐奇波。', '',
         # Facts from one player's guide alone carry a footnote that links it (../AGENTS.md, Visible page).
@@ -618,12 +665,13 @@ def housing_page(kibo):
                  '採集設施只在派駐做該工作的奇波時產出；公測的礦場分成五座，各出不同的礦石。',
                  [{'title': f"星原檔案室：家園（國服公測 {LSRC['client']}，資源 {LSRC['package']}；{LSRC['read']} 讀取）",
                    'url': 'https://promilia.wiki/home'},
-                  KIBO_LAUNCH_SOURCE,
+                  KIBO_LAUNCH_SOURCE, GEAR_LAUNCH_SOURCE,
                   {'title': '《藍色星原：旅謠》| 公測前瞻節目回顧（YouTube，藍色星原旅謠官方頻道，2026-11-20）：30:40 起的家園',
                    'url': 'https://www.youtube.com/watch?v=1mlQZJMWxOo&t=1840s'},
                   NGA_HOME, VIDEO_HOME, {'title': '春風滿馬置頂的家園設施與奇波圖（Bilibili，2026-11-26）',
                                          'url': 'https://www.bilibili.com/video/BV1yky2zKEAu/#reply325160025184'}, LETTER],
-                 aliases=['家园', '家園系統', '家园系统', '家園設施', '家园设施', '蓝原家园', '奇波 牧場 產出', '家園 礦場'],
+                 aliases=['家园', '家園系統', '家园系统', '家園設施', '家园设施', '蓝原家园', '奇波 牧場 產出', '家園 礦場',
+                          '家園 圖騰', '家园 图腾', '圖騰 升級', '家園擴建許可', '家园扩建许可', '元素微粒 儲存上限'],
                  verified=LSRC['read'])
     return head + '\n' + '\n'.join(body)
 
@@ -661,6 +709,25 @@ def gear_page():
     cap_rows = [[STARS.get(r, r), '、'.join(str(c) for c in sorted({i['max_level'] for i in items if i['rarity'] == r})),
                  '、'.join(str(c) for c in sorted({i['max_star'] for i in items if i['rarity'] == r})),
                  '、'.join(sorted({'、'.join(map(str, i['copies'])) for i in items if i['rarity'] == r}))] for r in rarities]
+    # Enhancement: 靈粹 and 尤尼 per rarity (the same for every piece of it), the rest per piece.
+    up = {id(i): gear_upgrade(i) for i in items}
+    cost_rows = []
+    for r in rarities:
+        common = {tuple((c['name'], c['quantity']) for c in sorted(up[id(i)]['common'], key=lambda c: c['name'] == '尤尼'))
+                  for i in items if i['rarity'] == r}
+        if len(common) != 1:
+            sys.exit(f'gear {r}: pieces of one rarity with other 靈粹 or 尤尼')
+        common = next(iter(common))
+        cost_rows.append([STARS.get(r, r), '、'.join(f'{n} {q}' for n, q in common if n != '尤尼'),
+                          next(q for n, q in common if n == '尤尼')])
+    nranch = {r: {len(up[id(i)]['ranch']) for i in items if i['rarity'] == r} for r in rarities}
+    if any(len(v) != 1 or len(up[id(i)]['element']) != 1 for v in nranch.values() for i in items):
+        sys.exit('gear: a rarity with pieces of other counts of pasture products, or a piece without one particle')
+    two = [STARS[r] for r in rarities if nranch[r] == {2}]
+    one = [STARS[r] for r in rarities if nranch[r] == {1}]
+    qty = lambda cs: '、'.join(f"{c['name']} {c['quantity']}" for c in cs)
+    upgrade_rows = [[i['name'], i['slot'], STARS.get(i['rarity'], i['rarity']), qty(up[id(i)]['ranch']), qty(up[id(i)]['element'])]
+                    for r in rarities for slot in GEAR_SLOTS for i in items if i['rarity'] == r and i['slot'] == slot]
     set_rows = []
     for s in sets:
         pieces = [i for i in items if i['set'] == s['name']]
@@ -691,6 +758,9 @@ def gear_page():
         f'- 同名裝備有五種品級，主屬性依品級乘上倍率：{quality}。下方表中的主屬性是乘上倍率前的數值。', '',
         '## 強化與升星', '',
         table(['稀有度', '強化上限', '升星上限', '每升 1 星消耗的同名裝備'], cap_rows),
+        '- 強化到上限共消耗的靈粹與尤尼，同一稀有度的每件裝備相同：', '',
+        table(['稀有度', '靈粹', '尤尼'], cost_rows),
+        f"- 強化另外消耗一種元素微粒與牧場產物：{'、'.join(two)}裝備用兩種牧場產物，{'、'.join(one)}裝備用一種；各件用哪些見[強化材料](#強化材料)。",
         '- 升星依序解鎖詞條，或提高詞條等級；表中「詞條與等級」依解鎖順序排列，五星裝備的第一個詞條不需升星。',
         '- 繼承：低品級裝備的強化與升星可以轉到高品級的同名裝備上。[^1][^2]',
         '- 同名詞條的等級在全身的裝備間相加。[^1]', '',
@@ -700,6 +770,9 @@ def gear_page():
         table(['武器', '稀有度', '主屬性（強化 0 → 滿級）', '詞條與等級', '取得'], weapons),
         '## 上裝與下裝', '', slot_table({'上裝', '下裝'}),
         '## 耳環與戒指', '', slot_table({'耳環', '戒指'}),
+        '## 強化材料', '',
+        '- 每件裝備從強化 0 到上限共消耗的牧場產物與元素微粒；牧場產物由放牧的奇波產出（[家園的牧場](/systems/housing/#牧場)）。', '',
+        table(['裝備', '部位', '稀有度', '牧場產物', '元素微粒'], upgrade_rows),
         '## 詞條', '',
         table(['詞條', '等級', '效果'], affix_rows),
         '## 製作', '',
@@ -713,10 +786,9 @@ def gear_page():
                  f"公測 1.0 的遊戲資料：國服 PC 客戶端 {LSRC['client']}（資源 {LSRC['package']}），由星原檔案室解出，{LSRC['read']} 讀取；"
                  f"共 {len(items)} 件；繼承與詞條等級相加讀自 NGA 與 Bilibili 的玩家整理（2026-11-26、27）",
                  '表中的主屬性是乘上品級倍率前的數值；同名裝備的品級越高，主屬性越高，傳奇品級是 2 倍。',
-                 [{'title': f"星原檔案室：裝備（國服公測 {LSRC['client']}，資源 {LSRC['package']}；{LSRC['read']} 讀取）",
-                   'url': 'https://promilia.wiki/equipment'}, VIDEO_OFFICIAL, NGA_GEAR, VIDEO_LAOER],
+                 [GEAR_LAUNCH_SOURCE, VIDEO_OFFICIAL, NGA_GEAR, VIDEO_LAOER],
                  aliases=['装备', '裝備系統', '装备系统', '套裝', '套装', '裝備套裝', '武器', '詞條', '词条', '升星', '裝備 升星 幾件',
-                          '长空协奏', '蓝原 装备', '裝備 品級'],
+                          '长空协奏', '蓝原 装备', '裝備 品級', '裝備 強化材料', '装备 强化材料', '裝備 牧場材料'],
                  verified=LSRC['read'])
     return head + '\n' + '\n'.join(body)
 

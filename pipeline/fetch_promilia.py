@@ -1,6 +1,6 @@
 """Refill cache/promilia/ from 星原檔案室 (promilia.wiki): the launch-build game data it extracted
-from the mainland PC client (1.0.0.30, resources 3217420), the home's gathering facilities among
-them, and, for characters, Kibo, items and 靈子, the Taiwan service's own text from the Taiwan client's language tables (obt-tw).
+from the mainland PC client (1.0.0.30, resources 3217420), the home's gathering facilities, its
+other facilities and the shop entry of 家园扩建许可 among them, and, for characters, Kibo, items and 靈子, the Taiwan service's own text from the Taiwan client's language tables (obt-tw).
 
 Usage (in the site folder):
   python3 -I pipeline/fetch_promilia.py            # fetch what is missing
@@ -46,9 +46,11 @@ def main():
         for it in cat['items']:  # items: only the saddles' details (their recipes)
             if m != 'items' or it['category'] == '奇波鞍具':
                 get(it['detailUrl'].removeprefix('/content/v2/'))
-    # home: only the gathering facilities of the home (collection-*: their outputs)
+    # home: the gathering facilities (collection-*: their outputs), the facilities (家园设施: the
+    # totems' levels, the element storage) and the shop entry of 家园扩建许可 (its price and unlock)
     for it in get('catalogs/home.json.gz')['items']:
-        if it['category'] == '采集建筑' and it['id'].startswith('collection-'):
+        if ((it['category'] == '采集建筑' and it['id'].startswith('collection-')) or it['category'] == '家园设施'
+                or (it['category'] == '家园商店' and it['title'] == '家园扩建许可')):
             get(it['detailUrl'].removeprefix('/content/v2/'))
     tw = get('i18n/zh-Hant/manifest.json.gz')
     for m, c in tw['catalogs'].items():
