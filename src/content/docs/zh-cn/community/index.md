@@ -1,7 +1,7 @@
 ---
 title: "社群攻略"
-description: "《蓝色星原：旅谣》公测 1.0 攻略：强度榜、配队、伤害计算、家园配置与角色养成，出自 8 位 Bilibili、YouTube 创作者。"
-appliesTo: "公测 1.0；18 部 Bilibili 视频、1 部 YouTube 视频（2026-11-26 至 2026-12-05 发布，2026-11-27、2026-11-28、2026-11-30、2026-12-01、2026-12-02、2026-12-10 读取）"
+description: "《蓝色星原：旅谣》公测 1.0 攻略：强度榜、配队、伤害计算、家园配置与角色养成，出自 11 位 Bilibili、YouTube 创作者。"
+appliesTo: "公测 1.0；26 部 Bilibili 视频、1 部 YouTube 视频（2026-11-26 至 2026-12-07 发布，2026-11-27、2026-11-28、2026-11-30、2026-12-01、2026-12-02、2026-12-09、2026-12-10 读取）"
 caveat: "每项评价都是具名创作者的看法，各有自己的梯度与评估条件，不是游戏资料。"
 lastVerified: 2026-12-10
 aliases:
@@ -46,17 +46,33 @@ sources:
     url: https://www.bilibili.com/video/BV12n1yziEXe/
   - title: "【蓝色星原】家园农&牧场双毕业の究极焚绝，一图流轻松带你完全毕业1.0家园（Bilibili，黑礼服え，2026-12-03）"
     url: https://www.bilibili.com/video/BV15QkzzFEUf/
+  - title: "【蓝色星原】破坏王朝了！轮椅+强度 红宝石攻略：机制/灵子/奇波/装备/配队/循环（Bilibili，牢林丶，2026-12-05）"
+    url: https://www.bilibili.com/video/BV15Rk8zKEi4/
+  - title: "【蓝色星原】公测版本角色强度榜一周实战验证+开荒配队组合推荐（Bilibili，带侠虎，2026-12-02）"
+    url: https://www.bilibili.com/video/BV13216zAEq2/
+  - title: "【蓝色星原】公测开荒全角色从夯到拉排行榜！哪些角色推荐培养？哪些强度太低需要避坑？一个视频给你讲清楚（Bilibili，树池来了，2026-11-26）"
+    url: https://www.bilibili.com/video/BV1BgyyzJEmC/
+  - title: "【蓝色星原】大月卡灵子攻略-每张可以给谁用，推荐选哪张（Bilibili，带侠虎，2026-12-04）"
+    url: https://www.bilibili.com/video/BV1w3kszcEy8/
+  - title: "【蓝色星原】对不起，红宝石灵子没有下位替代（Bilibili，带侠虎，2026-12-07）"
+    url: https://www.bilibili.com/video/BV1hBkSzUEyB/
+  - title: "最新蓝色星原家园焚决！一键搞定饱食度、家园币、奇波罢工等问题，全阶段均可抄！含商店兑换优先级推荐（Bilibili，丸子，2026-12-02）"
+    url: https://www.bilibili.com/video/BV1yq1zzJED4/
+  - title: "[蓝色星原]深渊低配二队推荐，阿比直伤体系，无需五星专武，无需练常驻主c！（Bilibili，未来可惜r，2026-11-28）"
+    url: https://www.bilibili.com/video/BV1Et1Kz7Esr/
+  - title: "【蓝色星原】米砂全方位角色攻略（Bilibili，问号七月三，2026-12-03）"
+    url: https://www.bilibili.com/video/BV1TvkCz4EBB/
 ---
 
 ## 主题
 
 | 主题 | 内容 |
 | --- | --- |
-| [强度榜](/zh-cn/community/tier-list/) | 叫我棉被、春风满马、丸子的 3 份公测 1.0 强度榜，22 名角色在各榜的梯度 |
-| [配队](/zh-cn/community/teams/) | 叫我棉被、春风满马、泷泷泷ii、打游戏的老二、牢林丶、树池来了、黑礼服え为 7 名主力排的三人队伍 |
+| [强度榜](/zh-cn/community/tier-list/) | 叫我棉被、春风满马、丸子、带侠虎、树池来了的 5 份公测 1.0 强度榜，22 名角色在各榜的梯度 |
+| [配队](/zh-cn/community/teams/) | 叫我棉被、春风满马、泷泷泷ii、打游戏的老二、牢林丶、树池来了、黑礼服え、带侠虎、未来可惜r、问号七月三为 8 名主力排的三人队伍 |
 | [伤害计算](/zh-cn/community/damage/) | 泷泷泷ii、叫我棉被、黑礼服え为 4 名主力算出的队伍伤害，与灵子、队友、奇波、定弦的伤害比 |
-| [家园配置](/zh-cn/community/housing/) | 春风满马、打游戏的老二、黑礼服え的家园设施建设先后、各工作与设施的奇波、经营建议 |
-| [角色养成](/zh-cn/community/builds/) | 叫我棉被、牢林丶、泷泷泷ii、树池来了、黑礼服え为角色选的装备、灵子、奇波、定弦与操作循环 |
+| [家园配置](/zh-cn/community/housing/) | 春风满马、打游戏的老二、黑礼服え、丸子的家园设施建设先后、各工作与设施的奇波、经营建议 |
+| [角色养成](/zh-cn/community/builds/) | 叫我棉被、牢林丶、泷泷泷ii、树池来了、黑礼服え、带侠虎、未来可惜r、问号七月三为角色选的装备、灵子、奇波、定弦与操作循环 |
 
 ## 来源
 
@@ -81,3 +97,11 @@ sources:
 | 黑礼服え | Bilibili | [【蓝色星原】公测版！开荒家园毕业奇波一图流！新芽山谷 30级前家园毕业攻略！①](https://www.bilibili.com/video/BV1Q4y2zjEjA/) | 2026-11-26 | 公测 1.0 |
 | 黑礼服え | Bilibili | [【蓝色星原】1.0全家园毕业奇波一图流！含家园毕业奇波点位 轻松家园收益最大化！](https://www.bilibili.com/video/BV12n1yziEXe/) | 2026-11-29 | 公测 1.0 |
 | 黑礼服え | Bilibili | [【蓝色星原】家园农&牧场双毕业の究极焚绝，一图流轻松带你完全毕业1.0家园](https://www.bilibili.com/video/BV15QkzzFEUf/) | 2026-12-03 | 公测 1.0 |
+| 牢林丶 | Bilibili | [【蓝色星原】破坏王朝了！轮椅+强度 红宝石攻略：机制/灵子/奇波/装备/配队/循环](https://www.bilibili.com/video/BV15Rk8zKEi4/) | 2026-12-05 | 公测 1.0 |
+| 带侠虎 | Bilibili | [【蓝色星原】公测版本角色强度榜一周实战验证+开荒配队组合推荐](https://www.bilibili.com/video/BV13216zAEq2/) | 2026-12-02 | 公测 1.0 |
+| 树池来了 | Bilibili | [【蓝色星原】公测开荒全角色从夯到拉排行榜！哪些角色推荐培养？哪些强度太低需要避坑？一个视频给你讲清楚](https://www.bilibili.com/video/BV1BgyyzJEmC/) | 2026-11-26 | 公测 1.0 |
+| 带侠虎 | Bilibili | [【蓝色星原】大月卡灵子攻略-每张可以给谁用，推荐选哪张](https://www.bilibili.com/video/BV1w3kszcEy8/) | 2026-12-04 | 公测 1.0 |
+| 带侠虎 | Bilibili | [【蓝色星原】对不起，红宝石灵子没有下位替代](https://www.bilibili.com/video/BV1hBkSzUEyB/) | 2026-12-07 | 公测 1.0 |
+| 丸子 | Bilibili | [最新蓝色星原家园焚决！一键搞定饱食度、家园币、奇波罢工等问题，全阶段均可抄！含商店兑换优先级推荐](https://www.bilibili.com/video/BV1yq1zzJED4/) | 2026-12-02 | 公测 1.0 |
+| 未来可惜r | Bilibili | [[蓝色星原]深渊低配二队推荐，阿比直伤体系，无需五星专武，无需练常驻主c！](https://www.bilibili.com/video/BV1Et1Kz7Esr/) | 2026-11-28 | 公测 1.0 |
+| 问号七月三 | Bilibili | [【蓝色星原】米砂全方位角色攻略](https://www.bilibili.com/video/BV1TvkCz4EBB/) | 2026-12-03 | 公测 1.0 |

@@ -5191,6 +5191,1614 @@
     "tuotuolong"
    ],
    "late": []
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "faridah"
+   ],
+   "third": [
+    "starborn"
+   ],
+   "label": "",
+   "member_kibo": [
+    [
+     "liaoyanchilong",
+     "heibaiwuan"
+    ],
+    [
+     "menghuajiuwei",
+     "liuguangjinmiexingmiao"
+    ],
+    [
+     "tingyushou",
+     "dianyinhua"
+    ]
+   ],
+   "at": 33
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "gear",
+   "subject": "ruby",
+   "stage": "推薦",
+   "set": "藏鋒破勢",
+   "quality": "金色品質",
+   "pieces": {
+    "武器": "曠野烈陽"
+   },
+   "at": 153
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "隊伍要帶一個破壞位，因為破盾後的易傷對爆發型直傷角色是質變的提升",
+   "at": 18
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "破壞位選姬瑟貝露或法蘭塔都可以，作者自己用法蘭塔",
+   "at": 29
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "操作",
+   "text": "入場技動畫期間長按普攻，白拿一枚火印記，動畫結束後繼續按普攻接強化普攻，跳過一般重擊的上彈動畫",
+   "at": 97
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "操作",
+   "text": "強化普攻期間記得移動閃避敵人的技能，因為紅寶石沒有霸體，而移動和閃避不會打斷連段",
+   "at": 66
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "靈子",
+   "text": "首選專武月下秘儀，因為暴傷加成高；次選 4 星惡作劇前奏",
+   "at": 114
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "靈子",
+   "text": "不帶其他靈子，因為猛攻靈子大多加超限強度，而紅寶石是直傷主 C，收益很低",
+   "at": 119
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "奇波",
+   "text": "首選燎焰熾龍，因為牠本身傷害高、奇波特技也給雙暴加成",
+   "at": 129
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "奇波",
+   "text": "燎焰熾龍的潛能只升攻擊與暴擊，奇波因子首選提高牠傷害的詞條",
+   "at": 138
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "奇波",
+   "text": "前期沒有燎焰熾龍可先用黑白無安過渡",
+   "at": 147
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "裝備",
+   "text": "把金色裝備練到一定程度，紅寶石才能發力",
+   "at": 159
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "循環",
+   "text": "開場依序上星臨者、法蘭塔，各放奇波特技、星決技與星鳴技，法蘭塔用特殊追擊掛層數，到四層時按 F 觸發奇波合擊並立刻切紅寶石輸出；法蘭塔技能快轉好時再切回補層數讓敵人破盾，紅寶石在破盾時放星決技與奇波特技",
+   "at": 343
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "循環",
+   "text": "裝備練度不夠、一輪打不死時，照同樣的法蘭塔、星臨者、紅寶石順序再轉一輪，在 BOSS 起身後重新破盾",
+   "at": 413
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "faridah",
+   "topic": "操作",
+   "text": "到委託介面的入門訓練照官方教學練習特殊追擊",
+   "team_of": "ruby",
+   "at": 194
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "faridah",
+   "topic": "操作",
+   "text": "不要連續點左鍵，要看到紫色閃光再按來觸發特殊追擊",
+   "team_of": "ruby",
+   "at": 220
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "faridah",
+   "topic": "靈子",
+   "text": "帶 4 星歸來，性價比最高；要換 5 星就帶專武碧空之下提高隊伍上限",
+   "team_of": "ruby",
+   "at": 238
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "faridah",
+   "topic": "奇波",
+   "text": "可帶夢華九尾，奇波因子要給牠疊超限強度來提高奇波特技收益",
+   "team_of": "ruby",
+   "at": 245
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "faridah",
+   "topic": "奇波",
+   "text": "也可帶紅寶石 6 級好感度送的流光燼滅星喵",
+   "team_of": "ruby",
+   "at": 260
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "faridah",
+   "topic": "奇波",
+   "text": "夢華九尾與流光燼滅星喵擇一即可：作者實測兩者差距不大，前者要養奇波因子，後者拿到就能直接用",
+   "team_of": "ruby",
+   "at": 279
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "faridah",
+   "topic": "裝備",
+   "text": "武器帶任意有能量回復詞條的就行，4 件套選摧鋒",
+   "team_of": "ruby",
+   "at": 285
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "faridah",
+   "topic": "裝備",
+   "text": "疊破韌值以提高破盾效率，靠靈子等級與首飾等級的破韌值加成取得",
+   "team_of": "ruby",
+   "at": 291
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "faridah",
+   "topic": "裝備",
+   "text": "角色與靈子等級拉到 60 或 70 增加容錯，因為法蘭塔需要持續站場",
+   "team_of": "ruby",
+   "at": 302
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "faridah",
+   "topic": "循環",
+   "text": "法蘭塔破韌值較高時，循環中可不打奇波合擊，以免提前破盾對不上紅寶石的輸出軸，可自行微調",
+   "team_of": "ruby",
+   "at": 433
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "starborn",
+   "topic": "靈子",
+   "text": "帶今日風平浪靜",
+   "team_of": "ruby",
+   "at": 312
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "starborn",
+   "topic": "裝備",
+   "text": "武器帶任意有能量回復詞條的就行；4 件套三選一：行旅磨鋒提高全隊傷害、隙間銳影提高全隊破盾效率、復奏之章提高全隊星決技充能",
+   "team_of": "ruby",
+   "at": 317
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "starborn",
+   "topic": "裝備",
+   "text": "以深淵的難度，帶 4 件行旅磨鋒就夠用",
+   "team_of": "ruby",
+   "at": 331
+  },
+  {
+   "source": "laolin-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "starborn",
+   "topic": "奇波",
+   "text": "帶霆羽獸，因為紅寶石和法蘭塔都需要消耗雷印記；過渡可帶電音花",
+   "team_of": "ruby",
+   "at": 337
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "tushan-xiaoyu",
+   "value": "T0",
+   "at": 105
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "starborn",
+   "value": "T0.5",
+   "at": 140
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "metsa",
+   "value": "T0.5",
+   "at": 140
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "lan-xiangzi",
+   "value": "T0.5",
+   "at": 140
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "cathbelle",
+   "value": "T0.5",
+   "at": 140
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "ruby",
+   "value": "T1",
+   "at": 220
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "faridah",
+   "value": "T1",
+   "at": 220
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "mitty",
+   "value": "T1",
+   "at": 220
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "shalle",
+   "value": "T1",
+   "at": 280
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "abyy",
+   "value": "T1",
+   "at": 280
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "luruka",
+   "value": "T1",
+   "at": 280
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "morwyn-halkon",
+   "value": "T1",
+   "at": 320
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "pei-pei",
+   "value": "T1",
+   "at": 355
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "lily",
+   "value": "T1.5",
+   "at": 390
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "maple",
+   "value": "T1.5",
+   "at": 390
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "anais",
+   "value": "T1.5",
+   "at": 390
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "kataru",
+   "value": "T1.5",
+   "at": 390
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "han-youyou",
+   "value": "T1.5",
+   "at": 390
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "pengpeng",
+   "value": "T1.5",
+   "at": 390
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "terara",
+   "value": "T2",
+   "at": 490
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "symphoria-tarandelion",
+   "value": "T2",
+   "at": 490
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "tier",
+   "subject": "nono",
+   "value": "T2",
+   "at": 490
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "play",
+   "subject": "starborn",
+   "topic": "隊伍",
+   "text": "最萬金油的輔助，不限元素，可以加入任何隊伍",
+   "at": 159
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "play",
+   "subject": "lily",
+   "topic": "隊伍",
+   "text": "放完星鳴技就能直接切走、不用站場，所以特別適合塗山小玉",
+   "at": 431
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "play",
+   "subject": "terara",
+   "topic": "抽取",
+   "text": "公測深淵只要兩隊，一隊塗山小玉、一隊常駐五星時，忒拉拉的優先級就不高",
+   "at": 539
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "play",
+   "subject": "symphoria-tarandelion",
+   "topic": "隊伍",
+   "text": "平民玩家抽到塗山小玉前，可用西芙莉雅搭星臨者與莉莉過渡開荒大世界；打深淵則不如五星角色優先",
+   "at": 556
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "後期畢業時自帶九成多暴擊率，所以帶璐璐卡的玩法不是畢業配法",
+   "at": 637
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "打 BOSS 帶破壞角色更強，打群怪可以不帶破壞",
+   "reply": 321957583793
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "沒有破壞角色時，2 號位也可以帶蘭香子或璐璐卡，因為深淵難度不高",
+   "reply": 321954866241
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "play",
+   "subject": "faridah",
+   "topic": "抽取",
+   "text": "紅寶石隊在法蘭塔與姬瑟貝露間二選一時，純看強度選法蘭塔，但追擊時機需要熟練；姬瑟貝露強度稍低、操作簡單，之後也能搭源千代",
+   "reply": 321957366065
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "奇波",
+   "text": "帶森彩靈蝶，因為公測大幅削弱了獅鷲、加強了蝴蝶",
+   "reply": 321954866241
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "faridah",
+   "value": "拉完了",
+   "at": 29
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "nono",
+   "value": "拉完了",
+   "at": 40
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "symphoria-tarandelion",
+   "value": "拉完了",
+   "at": 45
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "pengpeng",
+   "value": "拉完了",
+   "at": 56
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "lily",
+   "value": "NPC",
+   "at": 106
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "abyy",
+   "value": "NPC",
+   "at": 118
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "luruka",
+   "value": "NPC",
+   "at": 136
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "cathbelle",
+   "value": "NPC",
+   "at": 153
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "maple",
+   "value": "NPC",
+   "at": 167
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "metsa",
+   "value": "NPC",
+   "at": 185
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "pei-pei",
+   "value": "NPC",
+   "at": 207
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "anais",
+   "value": "人上人",
+   "at": 229
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "shalle",
+   "value": "人上人",
+   "at": 245
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "lan-xiangzi",
+   "value": "人上人",
+   "at": 261
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "terara",
+   "value": "人上人",
+   "at": 279
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "ruby",
+   "value": "人上人",
+   "at": 292
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "han-youyou",
+   "value": "頂級",
+   "at": 319
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "mitty",
+   "value": "頂級",
+   "at": 334
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "morwyn-halkon",
+   "value": "頂級",
+   "at": 352
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "tushan-xiaoyu",
+   "value": "夯",
+   "at": 374
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "starborn",
+   "value": "夯",
+   "at": 389
+  },
+  {
+   "source": "shuchi-2026-11-26",
+   "kind": "tier",
+   "subject": "kataru",
+   "value": "夯",
+   "at": 411
+  },
+  {
+   "source": "daixiahu-2026-12-04-lingzi",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "靈子",
+   "text": "沒有 5 星靈子時用大月卡的碧水激浪代替，因為它是爆發型直傷角色的萬用卡，沒有其他條件；效果不及 5 星靈子",
+   "at": 42
+  },
+  {
+   "source": "daixiahu-2026-12-04-lingzi",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "靈子",
+   "text": "沒有 5 星靈子時用大月卡的林間舞會代替，因為補師都能用它",
+   "at": 105
+  },
+  {
+   "source": "daixiahu-2026-12-04-lingzi",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "靈子",
+   "text": "沒有 5 星靈子時用大月卡的林間舞會代替，因為補師都能用它",
+   "at": 105
+  },
+  {
+   "source": "daixiahu-2026-12-04-lingzi",
+   "kind": "play",
+   "subject": "lily",
+   "topic": "靈子",
+   "text": "不要把大月卡的夜棲鴞語給莉莉用，雖然卡上畫的是她，要給星臨者用",
+   "at": 174
+  },
+  {
+   "source": "daixiahu-2026-12-04-lingzi",
+   "kind": "play",
+   "subject": "starborn",
+   "topic": "靈子",
+   "text": "帶大月卡的夜棲鴞語，因為星臨者一套連招能疊 3 層直覺，到有星決技的輪次就能疊滿 5 層，適合塗山小玉、末音這類超限隊",
+   "at": 178
+  },
+  {
+   "source": "daixiahu-2026-12-04-lingzi",
+   "kind": "play",
+   "subject": "maple",
+   "topic": "靈子",
+   "text": "楓糖也帶大月卡的夜棲鴞語，因為她的技能、星決技和奇波都會加印記",
+   "at": 210
+  },
+  {
+   "source": "daixiahu-2026-12-04-lingzi",
+   "kind": "play",
+   "subject": "mitty",
+   "topic": "靈子",
+   "text": "米蒂也帶大月卡的夜棲鴞語，因為她的奇波、星決技和技能都會加印記",
+   "at": 221
+  },
+  {
+   "source": "daixiahu-2026-12-04-lingzi",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "靈子",
+   "text": "不要帶大月卡的猛攻對決，因為紅寶石要堆暴擊率與暴擊傷害，一輪只消耗 2 到 3 枚印記，超限強度對她沒用",
+   "at": 240
+  },
+  {
+   "source": "daixiahu-2026-12-04-lingzi",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "靈子",
+   "text": "把大月卡的猛攻對決給末音用，因為它在有 3 枚以上印記時提高超限強度",
+   "at": 260
+  },
+  {
+   "source": "daixiahu-2026-12-04-lingzi",
+   "kind": "play",
+   "subject": "starborn",
+   "topic": "靈子",
+   "text": "不缺替代靈子時，大月卡首選夜棲鴞語，因為疊滿後加的超限會心率很少有別的取得方式",
+   "at": 268
+  },
+  {
+   "source": "daixiahu-2026-12-07-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "靈子",
+   "text": "沒有專武月下秘儀時，不要用大月卡的碧水激浪代替，因為它只對爆發職業生效，紅寶石是猛攻職業，帶上只吃得到暴擊傷害；這收回了他先前的建議",
+   "at": 16
+  },
+  {
+   "source": "daixiahu-2026-12-07-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "靈子",
+   "text": "也不要用免費送的修行中代替月下秘儀，因為它同樣只對爆發職業生效",
+   "at": 95
+  },
+  {
+   "source": "daixiahu-2026-12-07-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "靈子",
+   "text": "一定要用專武月下秘儀，因為換其他靈子差距非常大，打不出影片中的效果",
+   "at": 136
+  },
+  {
+   "source": "daixiahu-2026-12-07-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "抽取",
+   "text": "沒有月下秘儀就不要練紅寶石，先攢抽數拿到月下秘儀再練",
+   "at": 181
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "topic": "加工設施",
+   "text": "除鍛造鋪外，加工設施都不派奇波，省下飽食度，多出的金麥拿去做金麥腿扒千層賣家園幣",
+   "reply": 321965007521
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "topic": "加工設施",
+   "text": "不必派加工奇波，因為製造能力有餘：不派奇波也做得完每天的原料，而每加工一件都消耗飽食度，派得越多虧得越多",
+   "at": 157
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "topic": "加工設施",
+   "text": "製造金色商品、磨坊做 4、5 星材料、熔爐煉空鐵礦時可以派奇波增產（置頂留言寫作熔爐熔煉鏡鐵礦）",
+   "at": 32
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "topic": "採集設施",
+   "text": "生產設施全都要派奇波，而且要用精確派駐，否則奇波可能亂跑，生產效率大打折扣",
+   "reply": 321965007521
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "topic": "採集設施",
+   "text": "生產奇波除了評分也要看天賦：選「XX先鋒」或「XX直覺」類，同品質同評分時先鋒優先",
+   "reply": 321965007521
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "facility": "kuangchang",
+   "text": "礦場派雷冠犛或藍晶刺，圖上的派駐數量是 5",
+   "reply": 321965007521
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "facility": "kuangchang",
+   "text": "礦場中空鐵礦場與鏡鐵礦場最重要，派評分與天賦都最好的奇波",
+   "at": 57
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "facility": "linguoyuan",
+   "text": "林果園派 1 隻雷冠犛或磐甲獸",
+   "reply": 321965007521
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "facility": "toushidian",
+   "text": "投食點派 1 隻落星貓",
+   "reply": 321965007521
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "facility": "nongchang",
+   "text": "耕作派 2 隻粒粒大王、絨絨雲或森浮浮，播種的奇波優先選 3 級種植先鋒；澆水派 1 隻水岩衛",
+   "reply": 321965007521
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "facility": "nongchang",
+   "text": "耕作小屋的種子按金麥 > 新月薯、派派 > 紅茄、狼椒 > 玉米、包菜的順序輪種，因為做金麥腿扒千層時總是金麥不夠",
+   "reply": 321965007521
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "facility": "yuansujitan",
+   "text": "元素祭壇派 1 隻水岩衛或利牙虎，天賦選元素能手",
+   "reply": 321965007521
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "facility": "yuansujitan",
+   "text": "配置時注意元素先鋒、提煉天性是製造天賦，對生產設施無效",
+   "at": 78
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "facility": "duanzaopu",
+   "text": "鍛造鋪派 1 隻笑面蝠",
+   "reply": 321965007521
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "facility": "duanzaopu",
+   "text": "鍛造鋪派評分 50 以上的奇波，因為作者測試認為鍛造鋪有隱藏機制，這樣才有機會做出傳奇裝備",
+   "at": 38
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "facility": "fuhuazhuang",
+   "text": "孵化樁依自己的奇波蛋數量派駐，也可以不放",
+   "reply": 321965007521
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "facility": "muchang",
+   "text": "牧場派 1 隻落星貓；牧場的 9 種奇波（菇嚕嚕、汐靈偶、菜雞、炎晶甲、葉冠駝、加杜、蔓音花、星鰩、秋日守望者）各放一樣多，優先選最高階段的個體，產出效率略高",
+   "reply": 321965007521
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "facility": "muchang",
+   "text": "牧場剩下不足 9 格的空位都放加杜，牠產的獸靈之角可做靈角擺飾、醇厚的奶可做珍珠薯泥；葉冠駝與炎晶甲不建議換掉，前者也產醇厚的奶，後者產焰光石原石",
+   "reply": 321965007521
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "facility": "pengrenguo",
+   "text": "部分 1 星金麥做小份波波餅當奇波食物；狼椒做跑得快或夏露露風味烤串補飽食度；其餘作物做金麥腿扒千層或暖洋洋燉菜；醇厚的奶做珍珠薯泥；牧場其他素材有什麼就做什麼金色、紫色商品",
+   "reply": 321965007521
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "facility": "pengrenguo",
+   "text": "做料理的材料星級不要差太多，把高星材料放在一起用，因為依作者的說法，料理的星級是材料星級之和除以材料種類數，有小數時有機率升星",
+   "reply": 321965007521
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "topic": "奇波派駐",
+   "text": "不要在家園掛機或在家園下線，否則牧場和耕地的奇波可能罷工減產；盡量用家園中樞",
+   "at": 105
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "topic": "貨品出售",
+   "text": "產品每天收菜後就開始做，等價格上漲再賣",
+   "reply": 321965007521
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "topic": "閃亮奇珍",
+   "text": "閃亮奇珍每週最先換幻彩的星結卡，其次是原初水滴（體力藥），再來是定向製造裝備的織造圖譜與潛能訓練補給，這兩樣用量大，月底前換完即可",
+   "at": 224
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "topic": "閃亮奇珍",
+   "text": "接著把裝備升級材料、角色與靈子經驗、奇波經驗果中性價比高的永久限購換完；最後換追憶的絲緒，它是不靠抽卡取得靈子的重要途徑；奇波蛋、高級星結卡、好感度禮物依需要換",
+   "at": 245
+  },
+  {
+   "source": "wanzi-2026-12-02-home",
+   "kind": "advice",
+   "topic": "閃亮奇珍",
+   "text": "商店的 10 種圖騰買來擺在家園即可，不要升級：升到 10 級只多 2% 增傷，卻要上百萬家園幣",
+   "at": 266
+  },
+  {
+   "source": "daixiahu-2026-12-07-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "靈子",
+   "text": "也不要用 4 星的惡作劇前奏代替月下秘儀，因為它加的火屬性傷害會被裝備與奇波已有的火傷稀釋，實際效果可能和佩佩的修行中差不多，與專武差距很大",
+   "reply": 322481956193
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "team",
+   "subject": "abyy",
+   "second": [
+    "luruka"
+   ],
+   "third": [
+    "anais"
+   ],
+   "label": "低配二隊",
+   "member_kibo": [
+    [
+     "luoguanlinghu"
+    ],
+    [
+     "sencailingdie"
+    ]
+   ],
+   "at": 226
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "gear",
+   "subject": "abyy",
+   "stage": "推薦",
+   "set": "昂揚巡禮",
+   "at": 23,
+   "pieces": {}
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "gear",
+   "subject": "luruka",
+   "stage": "推薦",
+   "set": "摧鋒",
+   "at": 115,
+   "pieces": {}
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "gear",
+   "subject": "anais",
+   "stage": "推薦",
+   "set": "行旅磨鋒",
+   "at": 180,
+   "pieces": {}
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "奇波",
+   "text": "開局自選奇波選了蘿冠靈狐的話就帶它，因為這隊打直傷",
+   "at": 13
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "奇波",
+   "text": "也可改帶輸出型奇波；影片用蘿冠靈狐只是因為手邊現成",
+   "reply": 325361213824
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "靈子",
+   "text": "直接帶三星的夜鴞圖騰並疊滿，因為破壞職業沒有特別好用的專武",
+   "at": 44
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "靈子",
+   "text": "之後抽到主 C 專武時，把夜鴞圖騰餵給五星靈子即可，不會浪費",
+   "at": 60
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "靈子",
+   "text": "阿比當主 C 時不帶她自己的專武，因為專武加的是擊破",
+   "reply": 325361613360
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "抽取",
+   "text": "不必追 1 定弦，因為它不提升傷害，只加一點破壞效率",
+   "at": 75
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "靈子",
+   "text": "這隊不用任何五星專武",
+   "at": 192
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "操作",
+   "text": "放完奇波技能後，在普攻第三段接長按噴水蓄力輸出",
+   "at": 280
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "循環",
+   "text": "出場順序為璐璐卡、艾妮絲、阿比：璐璐卡放技能與大招後長按重擊，艾妮絲放一次技能後切阿比，阿比放奇波主動技能、大招等技能後普攻，在第三段接噴水",
+   "at": 300
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "隊伍",
+   "text": "用這隊主打單體：作者說它打群怪較吃力，因為噴水範圍小、也不能像水龍王那樣轉向，對單體則非常好用",
+   "at": 348
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "操作",
+   "text": "有等級壓制時要控制站位，別把小怪打散，否則容易漏怪超時",
+   "at": 361
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "隊伍",
+   "text": "用這隊省下一個主 C 的資源，因為阿比與璐璐卡本來就要練，第三位不用練靈階、可隨意替換",
+   "at": 378
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "裝備",
+   "text": "盡量把暴擊堆高，因為前期暴擊率太低",
+   "at": 425
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "裝備",
+   "text": "把阿比等級升上去並強化裝備，打深淵傷害就足夠",
+   "at": 435
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "抽取",
+   "text": "不必練常駐輸出，因為常駐輸出之後估計會被限定取代，而阿比反正之後也要練",
+   "at": 448
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "裝備",
+   "text": "之後換 40 級金色裝備提高傷害，因為紫色裝備沒有副詞條",
+   "at": 469
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "裝備",
+   "text": "之後有限定主 C 時，把入場加攻那套裝備直接拿給主 C，因為裝備不綁角色、不會浪費",
+   "at": 476
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "隊伍",
+   "text": "讓阿比當二隊主輸出，因為前期的資源與體力不夠練兩隊",
+   "at": 512
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "抽取",
+   "text": "已有阿比與璐璐卡時自選不一定要夏兒，阿比加了倍率可直接當主 C 練，等限定主 C 出來再拿走裝備讓阿比回到破壞位",
+   "reply": 325359100464
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "隊伍",
+   "text": "第二位選璐璐卡，因為她和阿比是綁定的搭檔",
+   "team_of": "abyy",
+   "at": 83
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "抽取",
+   "text": "最好常駐抽到一隻、再自選一隻，阿比與璐璐卡就能打通深淵",
+   "team_of": "abyy",
+   "at": 92
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "靈子",
+   "text": "帶米砂的專武新生",
+   "team_of": "abyy",
+   "at": 107
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "奇波",
+   "text": "配一隻產風印記的主控奇波，因為璐璐卡帶新生",
+   "team_of": "abyy",
+   "at": 105
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "抽取",
+   "text": "常駐已有阿比時，自選選璐璐卡，靈子可以先留著",
+   "reply": 325644611600
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "anais",
+   "topic": "隊伍",
+   "text": "第三位選艾妮絲，因為她的攻擊力加成與重擊加成都是阿比需要的",
+   "team_of": "abyy",
+   "at": 129
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "anais",
+   "topic": "隊伍",
+   "text": "不必升艾妮絲的靈階，因為靈階只提升技能等級、不提升加攻數值，只要拉角色等級與專武等級",
+   "team_of": "abyy",
+   "at": 145
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "anais",
+   "topic": "靈子",
+   "text": "帶她自己的專武（治療時加攻擊）",
+   "team_of": "abyy",
+   "at": 160
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "anais",
+   "topic": "抽取",
+   "text": "用艾妮絲就要 1 定弦，沒有 1 定弦雖然也能用但不推薦",
+   "team_of": "abyy",
+   "at": 169
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "anais",
+   "topic": "循環",
+   "text": "上場只需放一次星鳴技，然後直接切阿比",
+   "team_of": "abyy",
+   "at": 185
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "隊伍",
+   "text": "不打算抽源千代的話，二隊用夏兒完全沒問題，打起來更輕鬆",
+   "reply": 325359576560
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "隊伍",
+   "text": "阿比、夏兒、璐璐卡同隊時由夏兒當主 C",
+   "reply": 325598478784
+  },
+  {
+   "source": "weilai-2026-11-28-abyy",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "直傷輸出（如紅寶石）基本都可以搭阿比＋璐璐卡",
+   "reply": 325359603712
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "team",
+   "subject": "tushan-xiaoyu",
+   "second": [
+    "maple",
+    "starborn"
+   ],
+   "third": [
+    "metsa"
+   ],
+   "at": 449
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "gear",
+   "subject": "metsa",
+   "stage": "畢業",
+   "set": "愈傷的慈悲",
+   "pieces": {},
+   "at": 607
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "gear",
+   "subject": "metsa",
+   "stage": "過渡",
+   "set": "行旅磨鋒",
+   "quality": "紫色品質",
+   "pieces": {},
+   "at": 619
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "隊伍",
+   "text": "主 C 打風屬性或木屬性傷害時搭配米砂，因為米砂給他們的提升很大",
+   "at": 72
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "隊伍",
+   "text": "最好的隊伍是塗山小玉隊，2 號位選楓糖或星臨者，因為米砂能補上塗山小玉產得少的風印記",
+   "at": 440
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "隊伍",
+   "text": "塗山小玉隊裡用米砂而不用星臨者，因為米砂給的增益比星臨者高，又沒有其他好隊伍可進；星臨者留給其他隊伍",
+   "reply": 322096373249
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "隊伍",
+   "text": "也可讓米砂進忒拉拉的隊伍（畫面上與寒悠悠同隊），因為忒拉拉傷害最高的星決技要同時消耗兩枚火印記和兩枚風印記，米砂正好提供兩枚風印記",
+   "at": 459
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "隊伍",
+   "text": "在需要聚怪的戰鬥中，於忒拉拉進場前切米砂放一次重擊聚怪；作者認為這時米砂比艾妮絲好得多",
+   "at": 479
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "操作",
+   "text": "長按普攻放重擊，不打整套普攻：重擊直接給目標掛上減防，還能把小怪和地上的球一起拉過來吃掉",
+   "at": 124
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "循環",
+   "text": "進場先放星決技取得增傷，再放星鳴技，最後長按普攻放重擊把球拉回來吃掉並掛上減防，然後切人",
+   "at": 408
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "循環",
+   "text": "沒有星決技的輪次只放星鳴技和重擊，拉回四個球吃滿被動後切人",
+   "at": 430
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "靈子",
+   "text": "首選專武新生，但米砂是常駐角色，前期不必優先抽專武",
+   "at": 503
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "靈子",
+   "text": "沒有專武時帶大月卡的林間舞會，因為持續 24 秒、觸發條件簡單；暗中觀察的攻擊力提升只持續 8 秒，米砂難以一直維持，一點都不痛要星決技觸發，開荒期難以每輪都有星決技",
+   "at": 515
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "裝備",
+   "text": "不要花體力或家園材料刻意刷紫色裝備，用大世界首領、家園商店等處拿到的紫色裝備過渡，等級上去後直接做金色品質的裝備",
+   "at": 621
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "奇波",
+   "text": "帶音霸蛙，因為米砂最好的隊伍是塗山小玉隊：它的主動技能給風屬性角色回復星決技能量並給一枚風印記，先天技能提高全隊超限強度和超限會心率",
+   "at": 646
+  },
+  {
+   "source": "wenhao-2026-12-03-metsa",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "奇波",
+   "text": "看到異色或閃光的小音浮、樂樂蛙也要抓，養大就是音霸蛙",
+   "at": 672
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "team",
+   "subject": "tushan-xiaoyu",
+   "second": [
+    "starborn"
+   ],
+   "third": [
+    "lily"
+   ],
+   "member_kibo": [
+    [
+     "sencailingdie"
+    ],
+    [
+     "tuotuolong"
+    ],
+    [
+     "yinbawa"
+    ]
+   ],
+   "at": 597
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "team",
+   "subject": "tushan-xiaoyu",
+   "second": [
+    "metsa"
+   ],
+   "third": [
+    "starborn"
+   ],
+   "member_kibo": [
+    [
+     "sencailingdie"
+    ],
+    [
+     "yinbawa"
+    ],
+    [
+     "tuotuolong"
+    ]
+   ],
+   "at": 603
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "team",
+   "subject": "tushan-xiaoyu",
+   "second": [
+    "lily"
+   ],
+   "third": [
+    "maple"
+   ],
+   "member_kibo": [
+    [
+     "sencailingdie"
+    ],
+    [
+     "yinbawa"
+    ],
+    [
+     "yinbawa",
+     "fenglingou"
+    ]
+   ],
+   "at": 610
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "team",
+   "subject": "morwyn-halkon",
+   "second": [
+    "starborn"
+   ],
+   "third": [
+    "mitty"
+   ],
+   "member_kibo": [
+    [
+     "dianjutang"
+    ],
+    [
+     "yinbawa"
+    ],
+    [
+     "kukuerke",
+     "tiezongbazhu"
+    ]
+   ],
+   "at": 614
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "team",
+   "subject": "shalle",
+   "second": [
+    "abyy"
+   ],
+   "third": [
+    "luruka"
+   ],
+   "member_kibo": [
+    [
+     "huangyuaerbi"
+    ],
+    [
+     "biyulinglong"
+    ],
+    [
+     "amaerdiya"
+    ]
+   ],
+   "at": 623
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "faridah",
+    "cathbelle"
+   ],
+   "third": [
+    "mitty"
+   ],
+   "member_kibo": [
+    [
+     "liaoyanchilong"
+    ],
+    [
+     "menghuajiuwei"
+    ],
+    [
+     "heibaiwuan"
+    ]
+   ],
+   "at": 631
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "team",
+   "subject": "pei-pei",
+   "second": [
+    "nono",
+    "kataru"
+   ],
+   "third": [
+    "pengpeng"
+   ],
+   "member_kibo": [
+    [
+     "keruixia"
+    ],
+    [
+     "luoguanlinghu"
+    ],
+    [
+     "heibaiwuan"
+    ]
+   ],
+   "at": 646
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "team",
+   "subject": "terara",
+   "second": [
+    "starborn"
+   ],
+   "third": [
+    "han-youyou"
+   ],
+   "member_kibo": [
+    [
+     "liaoyanchilong"
+    ],
+    [
+     "yinbawa"
+    ],
+    [
+     "menghuajiuwei"
+    ]
+   ],
+   "at": 653
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "team",
+   "subject": "symphoria-tarandelion",
+   "second": [
+    "starborn"
+   ],
+   "third": [
+    "lily"
+   ],
+   "member_kibo": [
+    [
+     "sencailingdie"
+    ],
+    [
+     "luoguanlinghu"
+    ],
+    [
+     "yinbawa"
+    ]
+   ],
+   "at": 662
+  },
+  {
+   "source": "daixiahu-2026-12-02",
+   "kind": "team",
+   "subject": "pei-pei",
+   "second": [
+    "abyy"
+   ],
+   "third": [
+    "luruka"
+   ],
+   "reply": 321954866241
   }
  ]
 }
