@@ -337,12 +337,12 @@ def kibo_page(k, by_id):
         return kibo_link(by_id[id_])
     facts = [
         ['圖鑑編號', k['no']], ['屬性', k['element']], ['種族', k['race']], ['成長階段', k['stage']], ['定位', k['tag']],
-        ['身高', k['height']], ['體型', k['size']], ['星彩（異色）', '有' if k['shiny'] else '無'],
+        ['身高', k['height']], ['體型', k['size']], ['異色', '有' if k['shiny'] else '無'],
     ]
     facts = [f for f in facts if f[1]]
     if k['ride']:
         r = k['ride']
-        facts.insert([f[0] for f in facts].index('星彩（異色）'), ['騎乘', f"可騎乘（{'、'.join(r['movement'])}），鞍具：[{r['saddle']['name']}](/kibo/riding/)"])
+        facts.insert([f[0] for f in facts].index('異色'), ['騎乘', f"可騎乘（{'、'.join(r['movement'])}），鞍具：[{r['saddle']['name']}](/kibo/riding/)"])
     rows = [[s['name'], s['kind'], game_text(s['text'])] for s in L['skills']]
     def need(e, start):
         items = '、'.join(f"{x['name']} ×{x['count']}" for x in e['items'])
@@ -393,7 +393,7 @@ def kibo_index(kibo):
                  '同一系列的幼年期與成熟期是不同的奇波，各有自己的技能與家園工作；「（特殊）」是劇情用的另一個版本。',
                  [KIBO_LAUNCH_SOURCE],
                  aliases=['奇波一覽', '奇波图鉴', 'Kibo list'], verified=LSRC['read'])
-    return head + '\n## 奇波\n\n' + table(['奇波', '屬性', '階段', '定位', '家園工作', '星彩'], rows)
+    return head + '\n## 奇波\n\n' + table(['奇波', '屬性', '階段', '定位', '家園工作', '異色'], rows)
 
 
 def kibo_work(kibo):
