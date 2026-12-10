@@ -1,5 +1,5 @@
 {
- "_about": "One record per claim of the community section: a source (records/community/sources.json), where in it the claim is shown (`at`: the second in the video; `reply`: the id of the creator's comment under the video, whose pictures or text carry the claim), the character it is about and the value in the source's own terms. `tier`: the tier on the source's list. `team`: one row of the source's team chart for a main damage dealer (`subject`): the second teammate and the third, any one of those listed; `label` is the source's own mark of the row (主推, 備選); `member_kibo`: the Kibo the source gives each member, main first, any one of those listed. `damage`: a whole team (`team`, main first), the Kibo each member carries (`kibo`, same order; empty where the source names none), the rotation in seconds, the total damage and the damage per second, as the source writes them. `lingzi`: the main's 靈子 compared: the 靈子, its 階 (滿 where the source writes 滿階), the damage against the source's base (`ratio`, 100% for the base), and where the source gives them the team (`team`) and its DPS. `kibo`: a Kibo the source names for the main beyond the one in its team row (`note`: when). Read from the charts on screen and the creator's comments. `facility`: a home facility (records/housing.json) on the source's build-order chart: its group on the chart, the tier, and the chart's own advice beside it (`note`). `job`: the Kibo the source recommends for one work, early and late; `evolutions`: those the source marks 及其进化体 (and its evolved forms). `advice`: one piece of the source's advice about a facility (`facility`) or another part of the home (`topic`), restated. `gear`: the gear the source puts on a main (`subject`): the set, the pieces by slot and the weapon (`pieces`, names as records/gear.json writes them), `stage` as the source says it (首選, 後期, 過渡), `quality` the gear quality where the source names it. `gear_order`: the order in which the source raises the slots (`order`: groups of slots that rank equal), with the source's own slot words (`words`). `dingxian`: the 定弦 the source recommends pulling for (`picks`). `play`: one piece of the source's advice on how to play or build a character (`subject`), under a `topic` (操作, 循環, 抽取, 靈子, 奇波, 裝備, 隊伍), restated; `team_of`: the main damage dealer whose team the advice is for, where it is for a teammate.",
+ "_about": "One record per claim of the community section: a source (records/community/sources.json), where in it the claim is shown (`at`: the second in the video; `reply`: the id of the creator's comment under the video, whose pictures or text carry the claim), the character it is about and the value in the source's own terms. `tier`: the tier on the source's list. `team`: one row of the source's team chart for a main damage dealer (`subject`): the second teammate and the third, any one of those listed; `label` is the source's own mark of the row (主推, 備選); `member_kibo`: the Kibo the source gives each member, main first, any one of those listed. `damage`: a whole team (`team`, main first), the Kibo each member carries (`kibo`, same order; empty where the source names none), the rotation in seconds, the total damage and the damage per second, as the source writes them. `lingzi`: the main's 靈子 compared: the 靈子, its 階 (滿 where the source writes 滿階), the damage against the source's base (`ratio`, 100% for the base), and where the source gives them the team (`team`) and its DPS. `note`: a condition the source writes beside one row. `compare`: the main's damage compared by one thing (`what`: 隊友, 奇波, 定弦), one record per row of the source's chart, as a share of its base (`ratio`, 100% for the base, which carries `measure`, what the chart measures): the whole team (`team`, main first) and its `group` on the chart; the Kibo (`kibo`) in one slot (`slot`) and the main's damage beside it (`personal`); or the 定弦 (`dingxian`) and the gain over the one before (`gain`). `kibo`: a Kibo the source names for the main beyond the one in its team row (`note`: when). Read from the charts on screen and the creator's comments. `facility`: a home facility (records/housing.json) on the source's build-order chart: its group on the chart, the tier, and the chart's own advice beside it (`note`). `job`: the Kibo the source recommends for one work, early and late; `evolutions`: those the source marks 及其进化体 (and its evolved forms). `advice`: one piece of the source's advice about a facility (`facility`) or another part of the home (`topic`), restated. `gear`: the gear the source puts on a main (`subject`): the set, the pieces by slot and the weapon (`pieces`, names as records/gear.json writes them), `stage` as the source says it (首選, 後期, 過渡), `quality` the gear quality where the source names it. `gear_order`: the order in which the source raises the slots (`order`: groups of slots that rank equal), with the source's own slot words (`words`). `dingxian`: the 定弦 the source recommends pulling for (`picks`). `play`: one piece of the source's advice on how to play or build a character (`subject`), under a `topic` (操作, 循環, 抽取, 靈子, 奇波, 裝備, 隊伍), restated; `team_of`: the main damage dealer whose team the advice is for, where it is for a teammate.",
  "claims": [
   {
    "source": "mianbei-2026-11-26",
@@ -3213,6 +3213,619 @@
    "text": "帶暗中觀察或一點都不痛",
    "team_of": "ruby",
    "at": 264
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 330,
+   "kind": "lingzi",
+   "subject": "ruby",
+   "lingzi": "yuexiamiyi",
+   "step": 1,
+   "ratio": "100.00%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 330,
+   "kind": "lingzi",
+   "subject": "ruby",
+   "lingzi": "yuexiamiyi",
+   "step": 5,
+   "ratio": "105.47%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 330,
+   "kind": "lingzi",
+   "subject": "ruby",
+   "lingzi": "chufangdemimi",
+   "step": 1,
+   "ratio": "90.40%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 330,
+   "kind": "lingzi",
+   "subject": "ruby",
+   "lingzi": "chufangdemimi",
+   "step": 5,
+   "ratio": "92.02%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 330,
+   "kind": "lingzi",
+   "subject": "ruby",
+   "lingzi": "menggongduijue",
+   "step": 1,
+   "ratio": "88.90%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 330,
+   "kind": "lingzi",
+   "subject": "ruby",
+   "lingzi": "menggongduijue",
+   "step": 5,
+   "ratio": "91.28%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 330,
+   "kind": "lingzi",
+   "subject": "ruby",
+   "lingzi": "shouliezitai",
+   "step": 5,
+   "ratio": "88.09%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 330,
+   "kind": "lingzi",
+   "subject": "ruby",
+   "lingzi": "ezuojuqianzou",
+   "step": 5,
+   "ratio": "87.22%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 330,
+   "kind": "lingzi",
+   "subject": "ruby",
+   "lingzi": "diandijilei",
+   "step": 1,
+   "ratio": "98.48%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 330,
+   "kind": "lingzi",
+   "subject": "ruby",
+   "lingzi": "diandijilei",
+   "step": 5,
+   "ratio": "109.69%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 330,
+   "kind": "lingzi",
+   "subject": "ruby",
+   "lingzi": "buzhuo「shanliang」",
+   "step": 1,
+   "ratio": "98.48%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 330,
+   "kind": "lingzi",
+   "subject": "ruby",
+   "lingzi": "buzhuo「shanliang」",
+   "step": 5,
+   "ratio": "109.69%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 330,
+   "kind": "lingzi",
+   "subject": "ruby",
+   "lingzi": "laju！zhan！",
+   "step": 5,
+   "ratio": "93.59%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 330,
+   "kind": "lingzi",
+   "subject": "ruby",
+   "lingzi": "lijianfengmang",
+   "step": 5,
+   "ratio": "89.06%",
+   "note": "本軸無重擊"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 490,
+   "kind": "compare",
+   "what": "隊友",
+   "subject": "ruby",
+   "team": [
+    "ruby",
+    "cathbelle",
+    "luruka"
+   ],
+   "group": "帶破韌",
+   "ratio": "100.00%",
+   "measure": "紅寶石在各隊伍的首輪個人傷害"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 490,
+   "kind": "compare",
+   "what": "隊友",
+   "subject": "ruby",
+   "team": [
+    "ruby",
+    "cathbelle",
+    "starborn"
+   ],
+   "group": "帶破韌",
+   "ratio": "95.58%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 490,
+   "kind": "compare",
+   "what": "隊友",
+   "subject": "ruby",
+   "team": [
+    "ruby",
+    "faridah",
+    "starborn"
+   ],
+   "group": "帶破韌",
+   "ratio": "92.75%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 490,
+   "kind": "compare",
+   "what": "隊友",
+   "subject": "ruby",
+   "team": [
+    "ruby",
+    "abyy",
+    "starborn"
+   ],
+   "group": "帶破韌",
+   "ratio": "72.81%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 490,
+   "kind": "compare",
+   "what": "隊友",
+   "subject": "ruby",
+   "team": [
+    "ruby",
+    "cathbelle",
+    "anais"
+   ],
+   "group": "帶破韌",
+   "ratio": "67.92%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 490,
+   "kind": "compare",
+   "what": "隊友",
+   "subject": "ruby",
+   "team": [
+    "ruby",
+    "starborn",
+    "luruka"
+   ],
+   "group": "雙輔助",
+   "ratio": "68.71%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 490,
+   "kind": "compare",
+   "what": "隊友",
+   "subject": "ruby",
+   "team": [
+    "ruby",
+    "lan-xiangzi",
+    "starborn"
+   ],
+   "group": "雙輔助",
+   "ratio": "63.73%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 490,
+   "kind": "compare",
+   "what": "隊友",
+   "subject": "ruby",
+   "team": [
+    "ruby",
+    "pengpeng",
+    "starborn"
+   ],
+   "group": "雙輔助",
+   "ratio": "54.86%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 490,
+   "kind": "compare",
+   "what": "隊友",
+   "subject": "ruby",
+   "team": [
+    "ruby",
+    "han-youyou",
+    "mitty"
+   ],
+   "group": "超限拐",
+   "ratio": "39.04%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 564,
+   "kind": "compare",
+   "what": "奇波",
+   "subject": "ruby",
+   "kibo": [
+    "menghuajiuwei"
+   ],
+   "slot": "2 號位",
+   "ratio": "100.00%",
+   "personal": "8.86 萬",
+   "measure": "紅寶石的個人傷害，1 號位燎焰熾龍與 3 號位霆羽獸不變，只換 2 號位的奇波"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 564,
+   "kind": "compare",
+   "what": "奇波",
+   "subject": "ruby",
+   "kibo": [
+    "yanjingjia"
+   ],
+   "slot": "2 號位",
+   "ratio": "88.39%",
+   "personal": "7.83 萬"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 564,
+   "kind": "compare",
+   "what": "奇波",
+   "subject": "ruby",
+   "kibo": [
+    "liuguangjinmiexingmiao"
+   ],
+   "slot": "2 號位",
+   "ratio": "86.37%",
+   "personal": "7.65 萬"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 740,
+   "kind": "compare",
+   "what": "定弦",
+   "subject": "ruby",
+   "dingxian": 0,
+   "ratio": "100.00%",
+   "measure": "紅寶石各定弦的傷害，固定打 12 槍，打完第 12 段回到第 7 段"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 740,
+   "kind": "compare",
+   "what": "定弦",
+   "subject": "ruby",
+   "dingxian": 1,
+   "ratio": "116.46%",
+   "gain": "+16.46%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 740,
+   "kind": "compare",
+   "what": "定弦",
+   "subject": "ruby",
+   "dingxian": 2,
+   "ratio": "120.46%",
+   "gain": "+3.43%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 740,
+   "kind": "compare",
+   "what": "定弦",
+   "subject": "ruby",
+   "dingxian": 3,
+   "ratio": "129.57%",
+   "gain": "+7.57%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 740,
+   "kind": "compare",
+   "what": "定弦",
+   "subject": "ruby",
+   "dingxian": 4,
+   "ratio": "163.14%",
+   "gain": "+25.91%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 740,
+   "kind": "compare",
+   "what": "定弦",
+   "subject": "ruby",
+   "dingxian": 5,
+   "ratio": "173.62%",
+   "gain": "+6.42%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 740,
+   "kind": "compare",
+   "what": "定弦",
+   "subject": "ruby",
+   "dingxian": 6,
+   "ratio": "187.30%",
+   "gain": "+7.88%",
+   "note": "首輪從 0 層防穿疊起；預先疊滿 50 層時較 5 定弦 +27.49%"
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "reply": 326133720384,
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "cathbelle",
+    "faridah",
+    "abyy"
+   ],
+   "third": [
+    "luruka"
+   ],
+   "member_kibo": [
+    [
+     "liaoyanchilong"
+    ],
+    [
+     "menghuajiuwei",
+     "yanjingjia",
+     "liuguangjinmiexingmiao"
+    ],
+    [
+     "tingyushou",
+     "dianyinhua"
+    ]
+   ]
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "reply": 326133720384,
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "cathbelle",
+    "faridah",
+    "abyy"
+   ],
+   "third": [
+    "starborn",
+    "lan-xiangzi",
+    "pengpeng"
+   ],
+   "label": "下位",
+   "member_kibo": [
+    [
+     "liaoyanchilong"
+    ],
+    [
+     "menghuajiuwei",
+     "yanjingjia",
+     "liuguangjinmiexingmiao"
+    ],
+    [
+     "tingyushou",
+     "dianyinhua"
+    ]
+   ]
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "at": 380,
+   "kind": "gear",
+   "subject": "ruby",
+   "stage": "推薦",
+   "set": "藏鋒破勢",
+   "pieces": {
+    "上裝": "勇者的銳意",
+    "下裝": "勇者的篇章",
+    "耳環": "耀陽的征途",
+    "戒指": "灼熱的長路",
+    "武器": "曠野烈陽"
+   }
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "操作",
+   "text": "破韌隊伍中等首領倒地或將要倒地時再開星決技，讓星決技與強化普攻吃到倒地的易傷",
+   "at": 235
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "抽取",
+   "text": "定弦抽到哪用到哪，因為常駐角色不能硬抽",
+   "at": 776
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "靈子",
+   "text": "首選專武月下秘儀；沒有時依序帶末音的專武廚房的秘密、大月卡的猛攻對決，再來是四星的狩獵姿態或惡作劇前奏",
+   "at": 356
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "靈子",
+   "text": "沒有專武又開到家園隨機的點滴積累或捕捉「閃亮」時可以帶；作者說這兩張 5 階的理論傷害比專武高 9.69%，但受擊會掉增益、要疊層，又極難開到，所以不列入考慮",
+   "at": 336
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "奇波",
+   "text": "1 號位帶燎焰熾龍，作者說它給紅寶石暴擊 +16%、暴傷 +30%，自己也有傷害",
+   "at": 565
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "奇波",
+   "text": "2 號位帶夢華九尾，作者說它多給紅寶石一枚火印記並提高火屬性傷害",
+   "at": 587
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "奇波",
+   "text": "3 號位帶霆羽獸，作者說它補上星決技要的雷印記並給 4% 易傷；沒有時用電音花過渡，它也能產雷印記",
+   "at": 607
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "裝備",
+   "text": "詞條刷暴擊與暴傷",
+   "at": 373
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "隊友選能加直傷、暴擊暴傷或泛用增益的角色，不選寒悠悠、米蒂這類超限輔助，因為在璐璐卡與星臨者的隊伍中、紅寶石自己穿暴擊套時，紅寶石的傷害 95% 是直傷，超限只佔 5%",
+   "at": 43
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "不必為印記帶輔助：星決技只要一枚火印記與一枚雷印記，火印記紅寶石自己的重擊就能產出，雷印記可靠奇波補",
+   "at": 252
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "2 號位優先帶破韌副 C（姬瑟貝露、法蘭塔、阿比），因為首領倒地的易傷、破韌角色的易傷與增益，紅寶石開星決技後都吃得到",
+   "at": 441
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "3 號位帶璐璐卡，作者說她的重擊給敵人減防 21%、星鳴技與星決技給全隊暴擊、天賦給暴傷；沒有時用星臨者、蘭香子或芃芃",
+   "at": 534
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "cathbelle",
+   "topic": "靈子",
+   "text": "有專武帶專武徹底清理！，沒有時依序帶大月卡的破壞大王、四星的女僕的療養日",
+   "team_of": "ruby",
+   "at": 385
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "faridah",
+   "topic": "靈子",
+   "text": "有專武帶專武碧空之下，沒有時依序帶大月卡的破壞大王、四星的歸來",
+   "team_of": "ruby",
+   "at": 397
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "cathbelle",
+   "topic": "裝備",
+   "text": "帶摧鋒 4 件，給全隊傷害 +15%；不刷隙間銳影，因為它只提高破韌速度，作者說破韌的壓力不大",
+   "team_of": "ruby",
+   "at": 403
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "cathbelle",
+   "topic": "裝備",
+   "text": "武器隨便帶一把充能的，不卡星決技的能量就行",
+   "team_of": "ruby",
+   "at": 417
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "faridah",
+   "topic": "裝備",
+   "text": "帶摧鋒 4 件，給全隊傷害 +15%；不刷隙間銳影，因為它只提高破韌速度，作者說破韌的壓力不大",
+   "team_of": "ruby",
+   "at": 403
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "faridah",
+   "topic": "裝備",
+   "text": "武器隨便帶一把充能的，不卡星決技的能量就行",
+   "team_of": "ruby",
+   "at": 417
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "循環",
+   "text": "以紅寶石、法蘭塔、星臨者為例：法蘭塔星鳴技起手取得兩枚風印記；切星臨者先放奇波特技再放星鳴技；切法蘭塔複製出三枚雷印記，放星決技消耗兩枚風印記；切紅寶石登場消耗一枚雷印記，普攻兩下；切回法蘭塔打出一層破韌，再普攻幾下，免得紅寶石之後卡在破韌，星鳴技冷卻好就放，連點普攻打出追擊；切星臨者放星決技、奇波特技與星鳴技；紅寶石登場放奇波特技，普攻接重擊取得火印記，卡在首領倒地時開星決技，之後一直按住普攻，直到子彈打空或首領倒地恢復，再進下一輪",
+   "at": 634
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "循環",
+   "text": "想疊滿 6 層趁勝追擊，就在法蘭塔連攜登場後打一套追擊；作者示範的循環省去這套追擊，只有 4 層，因為追擊要看角色身上閃藍光時打普攻，實戰不一定打得出",
+   "at": 680
+  },
+  {
+   "source": "heilifu-2026-12-05-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "循環",
+   "text": "換 2 號位時照該破韌角色的破韌循環打，用姬瑟貝露更好，破韌更快；有璐璐卡時換掉星臨者，在循環中插入一輪璐璐卡的重擊掛上降防",
+   "at": 708
   }
  ]
 }

@@ -77,10 +77,14 @@ ELEMENTS = ['火', '水', '風', '雷', '冰', '木', '地', '光', '暗', '無'
 HOME = ('facility', 'job', 'advice')
 # Claims about how a character is built: gear, the order of raising its slots, 定弦 to pull for.
 BUILD = ('gear', 'gear_order', 'dingxian', 'play')
+# Claims of the damage page: whole teams, and a main's damage compared by 靈子, teammates, Kibo or 定弦.
+DAMAGE = ('damage', 'lingzi', 'compare')
 PLAY = ['操作', '循環', '抽取', '靈子', '奇波', '裝備', '隊伍']
 # Topics of advice about running the home rather than one facility, in the order of play.
 RUNNING = ['心得', '設施擺放', '奇波派駐', '訂單看板', '貨品出售', '閃亮奇珍']
 GEAR_SLOTS = ['上裝', '下裝', '耳環', '戒指', '武器']
+# What a source compares for one main by its share of a base (kind `compare`), in the order of the page.
+COMPARE = ['隊友', '奇波', '定弦']
 JOBS = ['伐木', '採礦', '元素', '照料', '燃火', '手工', '澆水', '耕作', '鍛造']
 
 
@@ -110,6 +114,8 @@ def main():
     for c in claims:  # every name resolves against the site's name records
         if c['kind'] == 'play' and c['topic'] not in PLAY:
             raise SystemExit(f"records/community/claims.json: unknown topic {c['topic']}")
+        if c['kind'] == 'compare' and c['what'] not in COMPARE:
+            raise SystemExit(f"records/community/claims.json: unknown comparison {c['what']}")
         for slug in [*([c['subject']] if c['kind'] not in HOME else []), *([c['team_of']] if c.get('team_of') else []), *c.get('second', []), *c.get('third', []), *c.get('team', [])]:
             if slug not in chars:
                 raise SystemExit(f'records/community/claims.json: unknown character {slug}')
@@ -142,7 +148,7 @@ def main():
 
     tier_sources = [s for s in sources.values() if any(c['source'] == s['id'] and c['kind'] == 'tier' for c in claims)]
     team_sources = [s for s in sources.values() if any(c['source'] == s['id'] and c['kind'] == 'team' for c in claims)]
-    damage_sources = [s for s in sources.values() if any(c['source'] == s['id'] and c['kind'] in ('damage', 'lingzi') for c in claims)]
+    damage_sources = [s for s in sources.values() if any(c['source'] == s['id'] and c['kind'] in DAMAGE for c in claims)]
     write('community/tier-list.md', tier_page(tier_sources, claims, chars, name))
     write('community/teams.md', teams_page(team_sources, claims, chars, name, kibo_name))
     home_sources = [s for s in sources.values() if any(c['source'] == s['id'] and c['kind'] in HOME for c in claims)]
@@ -191,6 +197,13 @@ def creators(srcs):
     return '、'.join(dict.fromkeys(s['creator'] for s in srcs))
 
 
+def by_creators(srcs, sentence):
+    """A description that names the creators, or counts them where the names would pass the 70
+    characters a description may have in Chinese (../AGENTS.md)."""
+    text = sentence(creators(srcs))
+    return text if len(text) <= 70 else sentence(f"{len(dict.fromkeys(s['creator'] for s in srcs))} 位創作者")
+
+
 def platforms(srcs):
     return list(dict.fromkeys(s['platform'] for s in srcs))
 
@@ -226,7 +239,7 @@ def tier_page(srcs, claims, chars, name):
                 rest = ''.join(f"；{cite(s, tier[(s['id'], c['slug'])])}排在 {tier[(s['id'], c['slug'])]['value']}" for s in others)
                 agree.append(f"- {name(c['slug'])}：{len(on)} 份榜排在{label}（{where}）{rest}。")
     n = len(srcs)
-    head = front('強度榜', f"《藍色星原：旅謠》公測 1.0 的 {n} 份玩家強度榜：{creators(srcs)}為 {len(subjects)} 名角色排的梯度。",
+    head = front('強度榜', by_creators(srcs, lambda who: f"《藍色星原：旅謠》公測 1.0 的 {n} 份玩家強度榜：{who}為 {len(subjects)} 名角色排的梯度。"),
                  applies(srcs),
                  '梯度只在各自的榜內有意義：' + '；'.join(f"{s['creator']}分 {len(s['scale'])} 級（{s['scale'][0]} 到 {s['scale'][-1]}）" for s in srcs) + '。各榜的評估條件也不同。',
                  srcs, ['强度榜', '角色強度榜', '節奏榜', 'tier list', 'Azur Promilia tier list'])
@@ -276,7 +289,7 @@ def teams_page(srcs, claims, chars, name, kibo_name):
         body += [f"## {m['name_tw']}", '', table(head_row, rows)]
     body += ['## 各來源的條件', '', table(['創作者', '評估條件'],
                                     [[f"[{s['creator']}]({s['url']})", s['conditions']] for s in srcs])]
-    head = front('配隊', f"《藍色星原：旅謠》公測 1.0 的玩家配隊：{creators(srcs)}為 {len(mains)} 名主力排的三人隊伍。",
+    head = front('配隊', by_creators(srcs, lambda who: f"《藍色星原：旅謠》公測 1.0 的玩家配隊：{who}為 {len(mains)} 名主力排的三人隊伍。"),
                  applies(srcs),
                  '一列的 3 號隊友是擇一，不是同時上場；各來源的條件不同：' + '，'.join(f"{s['creator']}看{s['focus']}" for s in srcs) + '。',
                  srcs, ['配队', '隊伍搭配', '配隊推薦', 'team comp', 'Azur Promilia teams'])
@@ -298,7 +311,7 @@ def sources_of(srcs, teams, main, pair):
 def damage_page(srcs, claims, chars, lingzi, name, kibo_name):
     ours = [c for c in claims if any(c['source'] == s['id'] for s in srcs)]
     dmg = [c for c in ours if c['kind'] == 'damage']
-    mains = [c for c in character_order(chars.values()) if any(d['subject'] == c['slug'] for d in dmg)]
+    mains = [c for c in character_order(chars.values()) if any(d['subject'] == c['slug'] for d in ours if d['kind'] in DAMAGE)]
     by_id = {s['id']: s for s in srcs}
     rows = []
     for m in mains:
@@ -306,6 +319,7 @@ def damage_page(srcs, claims, chars, lingzi, name, kibo_name):
             team = '、'.join(f"{name(x)}（{kibo_name(k)}）" for x, k in zip(d['team'], d['kibo'])) if d['kibo'] else '、'.join(name(x) for x in d['team'])
             who = cite(by_id[d['source']], d) + (f"（{d['note']}）" if d.get('note') else '')
             rows.append([team, d['seconds'], d['total'], d['dps'], who])
+    ratio = lambda c: c['ratio'] + (f"（{c['note']}）" if c.get('note') else '')
     notes = [f"- {name(k['subject'])}：{cite(by_id[k['source']], k)}寫明{k['note']}可把奇波換成{'、'.join(kibo_name(x) for x in k['kibo'])}。"
              for k in ours if k['kind'] == 'kibo']
     body = ['## 隊伍傷害', '', table(['隊伍與奇波（主力在前）', '軸長（秒）', '總傷害', '軸內 DPS', '來源'], rows)]
@@ -318,7 +332,7 @@ def damage_page(srcs, claims, chars, lingzi, name, kibo_name):
         body += [f"## {m['name_tw']}的靈子", '']
         for s in (s for s in srcs if any(c['source'] == s['id'] for c in lz_all)):
             lz = [c for c in lz_all if c['source'] == s['id']]
-            base = next((c for c in lz if c['ratio'] in ('100%', '100.0%')), lz[0])
+            base = next((c for c in lz if c['ratio'] in ('100%', '100.0%', '100.00%')), lz[0])
             base_name = f"{lingzi[base['lingzi']]['name_tw']} {base['step']} 階"
             if base.get('team'):
                 team = '、'.join(name(x) for x in base['team'])
@@ -328,9 +342,28 @@ def damage_page(srcs, claims, chars, lingzi, name, kibo_name):
             else:
                 body += [f"- {cite(s, base)}比較{m['name_tw']}帶各靈子的傷害，以{base_name}為 100%。", '',
                          table(['靈子', '稀有度', '階', f"傷害比（{cite(s, base)}）"],
-                               [[lingzi[c['lingzi']]['name_tw'], lingzi[c['lingzi']]['rarity'], c['step'], c['ratio']] for c in lz])]
+                               [[lingzi[c['lingzi']]['name_tw'], lingzi[c['lingzi']]['rarity'], c['step'], ratio(c)] for c in lz])]
+        for what in COMPARE:
+            cs = [c for c in ours if c['kind'] == 'compare' and c['subject'] == m['slug'] and c['what'] == what]
+            if not cs:
+                continue
+            body += [f"## {m['name_tw']}的{what}", '']
+            for s in (s for s in srcs if any(c['source'] == s['id'] for c in cs)):
+                mine = [c for c in cs if c['source'] == s['id']]
+                base = next(c for c in mine if c['ratio'] in ('100%', '100.00%'))
+                share = f"傷害比（{cite(s, base)}）"
+                if what == '隊友':
+                    basis = f"{'、'.join(name(x) for x in base['team'][1:])}的隊伍"
+                    head_row, rows = ['分組', '隊友', share], [[c.get('group', '—'), '、'.join(name(x) for x in c['team'][1:]), ratio(c)] for c in mine]
+                elif what == '奇波':
+                    basis = f"{base['slot']}帶{kibo_name(base['kibo'][0])}"
+                    head_row, rows = [f"{base['slot']}的奇波", share, '個人傷害'], [[kibo_name(c['kibo'][0]), ratio(c), c.get('personal', '—')] for c in mine]
+                else:
+                    basis = f"{base['dingxian']} 定弦"
+                    head_row, rows = ['定弦', share, '較前一定弦'], [[c['dingxian'], ratio(c), c.get('gain', '—')] for c in mine]
+                body += [f"- {cite(s, base)}比較{base['measure']}，以{spaced(basis)}為 100%。", '', table(head_row, rows)]
     body += ['## 各來源的條件', '', table(['創作者', '評估條件'], [[f"[{s['creator']}]({s['url']})", s['conditions']] for s in srcs])]
-    head = front('傷害計算', f"《藍色星原：旅謠》公測 1.0 的玩家傷害計算：{creators(srcs)}為 {len(mains)} 名主力的隊伍算出的總傷害、DPS 與靈子差距。",
+    head = front('傷害計算', by_creators(srcs, lambda who: f"《藍色星原：旅謠》公測 1.0 的玩家傷害計算：{who}為 {len(mains)} 名主力算的隊伍傷害與靈子、隊友、奇波、定弦的傷害比。"),
                  applies(srcs),
                  'DPS 只在同一來源的條件內可比：' + '；'.join(f"{s['creator']}算的是{s['focus']}，{s['damage_note']}" for s in srcs) + '。',
                  srcs, ['伤害计算', '配隊傷害', 'DPS', '靈子對比', '灵子对比', 'Azur Promilia damage calculation'])
@@ -414,7 +447,7 @@ def builds_page(srcs, claims, chars, name):
             body.append(f"- {x['topic']}{team}：{cite(by_id[x['source']], x)}建議{spaced(x['text'])}。")
         body.append('')
     body += ['## 來源的條件', '', table(['創作者', '條件'], [[f"[{s['creator']}]({s['url']})", s['conditions']] for s in srcs])]
-    head = front('角色養成', f"《藍色星原：旅謠》公測 1.0 的玩家養成攻略：{creators(srcs)}為角色選的裝備、靈子、奇波、定弦與操作循環。",
+    head = front('角色養成', by_creators(srcs, lambda who: f"《藍色星原：旅謠》公測 1.0 的玩家養成攻略：{who}為角色選的裝備、靈子、奇波、定弦與操作循環。"),
                  applies(srcs),
                  '裝備、套裝與靈子的名稱依公測 1.0 的遊戲資料；部分攻略的畫面取自第三次測試。',
                  srcs, ['角色养成', '裝備推薦', '装备推荐', '配裝', '配装', '定弦推薦', '定弦推荐', '畢業裝備', '毕业装备'])
@@ -425,11 +458,11 @@ def index_page(sources, tier_sources, team_sources, damage_sources, home_sources
     srcs = list(sources.values())
     n_tier = len({c['subject'] for c in claims if c['kind'] == 'tier'})
     n_team = len({c['subject'] for c in claims if c['kind'] == 'team'})
-    n_damage = len({c['subject'] for c in claims if c['kind'] == 'damage'})
+    n_damage = len({c['subject'] for c in claims if c['kind'] in DAMAGE})
     topics = table(['主題', '內容'], [
         ['[強度榜](/community/tier-list/)', f"{creators(tier_sources)}的 {len(tier_sources)} 份公測 1.0 強度榜，{n_tier} 名角色在各榜的梯度"],
         ['[配隊](/community/teams/)', f"{creators(team_sources)}為 {n_team} 名主力排的三人隊伍"],
-        ['[傷害計算](/community/damage/)', f"{creators(damage_sources)}為 {n_damage} 名主力的隊伍算出的總傷害、DPS 與靈子差距"],
+        ['[傷害計算](/community/damage/)', f"{creators(damage_sources)}為 {n_damage} 名主力算出的隊伍傷害，與靈子、隊友、奇波、定弦的傷害比"],
         ['[家園配置](/community/housing/)', f"{creators(home_sources)}的家園設施建設先後、各工作推薦的奇波與經營建議"],
         ['[角色養成](/community/builds/)', f"{creators(build_sources)}為角色選的裝備、靈子、奇波、定弦與操作循環"],
     ])

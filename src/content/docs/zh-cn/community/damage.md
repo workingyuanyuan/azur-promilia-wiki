@@ -1,9 +1,9 @@
 ---
 title: "伤害计算"
-description: "《蓝色星原：旅谣》公测 1.0 的玩家伤害计算：泷泷泷ii、叫我棉被为 3 名主力的队伍算出的总伤害、DPS 与灵子差距。"
-appliesTo: "公测 1.0；3 部 Bilibili 视频（2026-11-27 至 2026-11-29 发布，2026-11-27、2026-11-28、2026-12-02 读取）"
-caveat: "DPS 只在同一来源的条件内可比：泷泷泷ii算的是毕业练度的热启动伤害，敌人为 Lv100 首领、防御 1000，不含先天因子特性；叫我棉被算的是开荒期的涂山小玉，灵子以花之舞 1 阶为 100%，满阶与 1 阶并列；泷泷泷ii算的是毕业练度的末音合轴，末音 0 定弦带厨房的秘密 1 阶、辅助 6 定弦，含奇波先天因子增益。"
-lastVerified: 2026-12-02
+description: "《蓝色星原：旅谣》公测 1.0 的玩家伤害计算：泷泷泷ii、叫我棉被、黑礼服え为 4 名主力算的队伍伤害与灵子、队友、奇波、定弦的伤害比。"
+appliesTo: "公测 1.0；4 部 Bilibili 视频（2026-11-27 至 2026-12-05 发布，2026-11-27、2026-11-28、2026-12-02、2026-12-10 读取）"
+caveat: "DPS 只在同一来源的条件内可比：泷泷泷ii算的是毕业练度的热启动伤害，敌人为 Lv100 首领、防御 1000，不含先天因子特性；叫我棉被算的是开荒期的涂山小玉，灵子以花之舞 1 阶为 100%，满阶与 1 阶并列；泷泷泷ii算的是毕业练度的末音合轴，末音 0 定弦带厨房的秘密 1 阶、辅助 6 定弦，含奇波先天因子增益；黑礼服え算的是红宝石的直伤配置，伤害比以 30 秒爆发轴计算，破韧队友一轮破韧一次。"
+lastVerified: 2026-12-10
 aliases:
   - "傷害計算"
   - "配隊傷害"
@@ -18,6 +18,8 @@ sources:
     url: https://www.bilibili.com/video/BV1VQ1WzRER9/
   - title: "【蓝色星原】末音进阶合轴手法&最优毕业奇波、灵子、装备养成|附一图流（Bilibili，泷泷泷ii，2026-11-29）"
     url: https://www.bilibili.com/video/BV1gd1yzkEUy/
+  - title: "【蓝色星原】红宝石竟是常驻最大赢家？！红宝石角色评测 配装/配队/奇波推荐（Bilibili，黑礼服え，2026-12-05）"
+    url: https://www.bilibili.com/video/BV1tNCAzUERS/
 ---
 
 ## 队伍伤害
@@ -82,6 +84,67 @@ sources:
 | 猛攻对决 | SSR | 1 | 95.8% |
 | 星晚的追忆 | SR | 5 | 88.4% |
 
+## 红宝石的灵子
+
+- [黑礼服え](https://www.bilibili.com/video/BV1tNCAzUERS/)比较红宝石带各灵子的伤害，以月下秘仪 1 阶为 100%。
+
+| 灵子 | 稀有度 | 阶 | 伤害比（黑礼服え） |
+| --- | --- | --- | --- |
+| 月下秘仪 | SSR | 1 | 100.00% |
+| 月下秘仪 | SSR | 5 | 105.47% |
+| 厨房的秘密 | SSR | 1 | 90.40% |
+| 厨房的秘密 | SSR | 5 | 92.02% |
+| 猛攻对决 | SSR | 1 | 88.90% |
+| 猛攻对决 | SSR | 5 | 91.28% |
+| 狩猎姿态 | SR | 5 | 88.09% |
+| 恶作剧前奏 | SR | 5 | 87.22% |
+| 点滴积累 | SSR | 1 | 98.48% |
+| 点滴积累 | SSR | 5 | 109.69% |
+| 捕捉「闪亮」 | SSR | 1 | 98.48% |
+| 捕捉「闪亮」 | SSR | 5 | 109.69% |
+| 拉锯！战！ | SR | 5 | 93.59% |
+| 利箭锋芒 | SSR | 5 | 89.06%（本轴无重击） |
+
+## 红宝石的队友
+
+- [黑礼服え](https://www.bilibili.com/video/BV1tNCAzUERS/)比较红宝石在各队伍的首轮个人伤害，以[姬瑟贝露](/zh-cn/characters/cathbelle/)、[璐璐卡](/zh-cn/characters/luruka/)的队伍为 100%。
+
+| 分组 | 队友 | 伤害比（黑礼服え） |
+| --- | --- | --- |
+| 带破韧 | [姬瑟贝露](/zh-cn/characters/cathbelle/)、[璐璐卡](/zh-cn/characters/luruka/) | 100.00% |
+| 带破韧 | [姬瑟贝露](/zh-cn/characters/cathbelle/)、[星临者](/zh-cn/characters/starborn/) | 95.58% |
+| 带破韧 | [法兰塔](/zh-cn/characters/faridah/)、[星临者](/zh-cn/characters/starborn/) | 92.75% |
+| 带破韧 | [阿比](/zh-cn/characters/abyy/)、[星临者](/zh-cn/characters/starborn/) | 72.81% |
+| 带破韧 | [姬瑟贝露](/zh-cn/characters/cathbelle/)、[艾妮丝](/zh-cn/characters/anais/) | 67.92% |
+| 双辅助 | [星临者](/zh-cn/characters/starborn/)、[璐璐卡](/zh-cn/characters/luruka/) | 68.71% |
+| 双辅助 | [兰香子](/zh-cn/characters/lan-xiangzi/)、[星临者](/zh-cn/characters/starborn/) | 63.73% |
+| 双辅助 | [芃芃](/zh-cn/characters/pengpeng/)、[星临者](/zh-cn/characters/starborn/) | 54.86% |
+| 超限拐 | [寒悠悠](/zh-cn/characters/han-youyou/)、[米蒂](/zh-cn/characters/mitty/) | 39.04% |
+
+## 红宝石的奇波
+
+- [黑礼服え](https://www.bilibili.com/video/BV1tNCAzUERS/)比较红宝石的个人伤害，1 号位燎焰炽龙与 3 号位霆羽兽不变，只换 2 号位的奇波，以 2 号位带[梦华九尾](/zh-cn/kibo/menghuajiuwei/)为 100%。
+
+| 2 号位的奇波 | 伤害比（黑礼服え） | 个人伤害 |
+| --- | --- | --- |
+| [梦华九尾](/zh-cn/kibo/menghuajiuwei/) | 100.00% | 8.86 万 |
+| [炎晶甲](/zh-cn/kibo/yanjingjia/) | 88.39% | 7.83 万 |
+| [流光烬灭星喵](/zh-cn/kibo/liuguangjinmiexingmiao/) | 86.37% | 7.65 万 |
+
+## 红宝石的定弦
+
+- [黑礼服え](https://www.bilibili.com/video/BV1tNCAzUERS/)比较红宝石各定弦的伤害，固定打 12 枪，打完第 12 段回到第 7 段，以 0 定弦为 100%。
+
+| 定弦 | 伤害比（黑礼服え） | 较前一定弦 |
+| --- | --- | --- |
+| 0 | 100.00% | — |
+| 1 | 116.46% | +16.46% |
+| 2 | 120.46% | +3.43% |
+| 3 | 129.57% | +7.57% |
+| 4 | 163.14% | +25.91% |
+| 5 | 173.62% | +6.42% |
+| 6 | 187.30%（首轮从 0 层防穿叠起；预先叠满 50 层时较 5 定弦 +27.49%） | +7.88% |
+
 ## 忒拉拉的灵子
 
 - [泷泷泷ii](https://www.bilibili.com/video/BV1KH1HzqECe/#reply321412649201)在[忒拉拉](/zh-cn/characters/terara/)、[寒悠悠](/zh-cn/characters/han-youyou/)、[星临者](/zh-cn/characters/starborn/)的队伍中比较主力的灵子，以狩猎姿态 5 阶的队伍伤害为 100%。
@@ -100,3 +163,4 @@ sources:
 | [泷泷泷ii](https://www.bilibili.com/video/BV1KH1HzqECe/) | 毕业练度的热启动爆发：角色 Lv100，五星角色 0+1，四星角色满定弦并带满阶四星灵子，星临者 4 定弦，毕业金装 4 件套；敌人为 Lv100 标准首领、防御 1000、无属性克制；满能量、零印记起手；奇波技能增益按上限计，不含奇波自身的伤害、随机因子与先天因子；公测安装版 1.0.0.30 |
 | [叫我棉被](https://www.bilibili.com/video/BV1VQ1WzRER9/) | 涂山小玉一人的攻略：开荒期的操作、灵子、装备、奇波与配队；部分画面取自第三次测试（视频简介） |
 | [泷泷泷ii](https://www.bilibili.com/video/BV1gd1yzkEUy/) | 末音一人的进阶合轴与配装，数据出自作者留言的一图流：Lv100 毕业练度、两金配置（末音 0 定弦带厨房的秘密 1 阶），米蒂与星临者 6 定弦，毕业金装 4 件套，含奇波先天因子增益；公测安装版 1.0.0.30 |
+| [黑礼服え](https://www.bilibili.com/video/BV1tNCAzUERS/) | 红宝石一人的评测：灵子、装备、定弦、配队、破韧队友的养成与奇波，一图流也贴在置顶留言；伤害比都以 30 秒的爆发轴计算，配队的比较用深渊的爆发轴，破韧队友一轮破韧一次；灵子以月下秘仪 1 阶为 100%，队伍以姬瑟贝露与璐璐卡的队伍为 100%，奇波以 2 号位带梦华九尾为 100%（1 号位燎焰炽龙、3 号位霆羽兽不变），定弦以 0 定弦为 100% |
