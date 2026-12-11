@@ -17519,6 +17519,7 @@
     "surprise": false,
     "diff": 1,
     "level": 20,
+    "unlock_level": 1,
     "elements": [
      "火",
      "風"
@@ -17550,6 +17551,7 @@
     "surprise": false,
     "diff": 1,
     "level": 20,
+    "unlock_level": 1,
     "elements": [
      "風",
      "水"
@@ -17581,6 +17583,7 @@
     "surprise": false,
     "diff": 2,
     "level": 30,
+    "unlock_level": 15,
     "elements": [
      "火",
      "風"
@@ -17612,6 +17615,7 @@
     "surprise": false,
     "diff": 2,
     "level": 30,
+    "unlock_level": 15,
     "elements": [
      "風",
      "水"
@@ -17643,6 +17647,7 @@
     "surprise": false,
     "diff": 3,
     "level": 50,
+    "unlock_level": 20,
     "elements": [
      "木",
      "雷",
@@ -17680,6 +17685,7 @@
     "surprise": false,
     "diff": 3,
     "level": 50,
+    "unlock_level": 20,
     "elements": [
      "火",
      "風"
@@ -17716,6 +17722,7 @@
     "surprise": false,
     "diff": 3,
     "level": 50,
+    "unlock_level": 20,
     "elements": [
      "地",
      "冰"
@@ -17752,6 +17759,7 @@
     "surprise": false,
     "diff": 3,
     "level": 50,
+    "unlock_level": 20,
     "elements": [
      "光"
     ],
@@ -17787,6 +17795,7 @@
     "surprise": false,
     "diff": 3,
     "level": 50,
+    "unlock_level": 20,
     "elements": [
      "風",
      "水"
@@ -17823,6 +17832,7 @@
     "surprise": false,
     "diff": 4,
     "level": 60,
+    "unlock_level": 30,
     "elements": [
      "木",
      "雷",
@@ -17857,6 +17867,7 @@
     "surprise": false,
     "diff": 4,
     "level": 60,
+    "unlock_level": 30,
     "elements": [
      "火",
      "風"
@@ -17890,6 +17901,7 @@
     "surprise": false,
     "diff": 4,
     "level": 60,
+    "unlock_level": 30,
     "elements": [
      "地",
      "冰"
@@ -17923,6 +17935,7 @@
     "surprise": false,
     "diff": 4,
     "level": 60,
+    "unlock_level": 30,
     "elements": [
      "光"
     ],
@@ -17955,6 +17968,7 @@
     "surprise": false,
     "diff": 4,
     "level": 60,
+    "unlock_level": 30,
     "elements": [
      "風",
      "水"
@@ -17988,6 +18002,7 @@
     "surprise": false,
     "diff": 5,
     "level": 70,
+    "unlock_level": 40,
     "elements": [
      "火",
      "風"
@@ -18024,6 +18039,7 @@
     "surprise": false,
     "diff": 5,
     "level": 70,
+    "unlock_level": 40,
     "elements": [
      "風",
      "水"
@@ -18060,6 +18076,7 @@
     "surprise": false,
     "diff": 5,
     "level": 70,
+    "unlock_level": 40,
     "elements": [
      "木",
      "雷",
@@ -18097,6 +18114,7 @@
     "surprise": false,
     "diff": 5,
     "level": 70,
+    "unlock_level": 40,
     "elements": [
      "火",
      "風",
@@ -18134,6 +18152,7 @@
     "surprise": false,
     "diff": 5,
     "level": 70,
+    "unlock_level": 40,
     "elements": [
      "地",
      "冰"
@@ -18170,6 +18189,7 @@
     "surprise": false,
     "diff": 5,
     "level": 70,
+    "unlock_level": 40,
     "elements": [
      "光"
     ],
@@ -18205,6 +18225,7 @@
     "surprise": false,
     "diff": 5,
     "level": 70,
+    "unlock_level": 40,
     "elements": [
      "地",
      "水",
@@ -18243,6 +18264,7 @@
     "surprise": false,
     "diff": 5,
     "level": 70,
+    "unlock_level": 40,
     "elements": [
      "光"
     ],
@@ -18279,6 +18301,7 @@
     "surprise": false,
     "diff": 5,
     "level": 70,
+    "unlock_level": 40,
     "elements": [
      "木",
      "雷",
@@ -18315,6 +18338,7 @@
     "surprise": false,
     "diff": 5,
     "level": 70,
+    "unlock_level": 40,
     "elements": [
      "火",
      "冰",
@@ -18351,6 +18375,7 @@
     "surprise": false,
     "diff": 6,
     "level": 80,
+    "unlock_level": 50,
     "elements": [
      "火",
      "風"
@@ -18387,6 +18412,7 @@
     "surprise": false,
     "diff": 6,
     "level": 80,
+    "unlock_level": 50,
     "elements": [
      "風",
      "水"
@@ -18423,6 +18449,7 @@
     "surprise": false,
     "diff": 6,
     "level": 80,
+    "unlock_level": 50,
     "elements": [
      "木",
      "雷",
@@ -18460,6 +18487,7 @@
     "surprise": false,
     "diff": 6,
     "level": 80,
+    "unlock_level": 50,
     "elements": [
      "火",
      "風",
@@ -18497,6 +18525,7 @@
     "surprise": false,
     "diff": 6,
     "level": 80,
+    "unlock_level": 50,
     "elements": [
      "地",
      "冰"
@@ -18533,6 +18562,7 @@
     "surprise": false,
     "diff": 6,
     "level": 80,
+    "unlock_level": 50,
     "elements": [
      "光"
     ],
@@ -18568,6 +18598,7 @@
     "surprise": false,
     "diff": 6,
     "level": 80,
+    "unlock_level": 50,
     "elements": [
      "地",
      "水",
@@ -18606,6 +18637,7 @@
     "surprise": false,
     "diff": 6,
     "level": 80,
+    "unlock_level": 50,
     "elements": [
      "光"
     ],
@@ -18642,6 +18674,7 @@
     "surprise": false,
     "diff": 6,
     "level": 80,
+    "unlock_level": 50,
     "elements": [
      "木",
      "雷",
@@ -18678,6 +18711,7 @@
     "surprise": false,
     "diff": 6,
     "level": 80,
+    "unlock_level": 50,
     "elements": [
      "火",
      "冰",
@@ -18714,6 +18748,7 @@
     "surprise": true,
     "diff": 1,
     "level": 20,
+    "unlock_level": 1,
     "elements": [
      "地",
      "冰"
@@ -18745,6 +18780,7 @@
     "surprise": true,
     "diff": 2,
     "level": 30,
+    "unlock_level": 15,
     "elements": [
      "地",
      "冰"
@@ -18776,6 +18812,7 @@
     "surprise": true,
     "diff": 3,
     "level": 50,
+    "unlock_level": 20,
     "elements": [
      "地",
      "冰"
@@ -18816,6 +18853,7 @@
     "surprise": true,
     "diff": 4,
     "level": 60,
+    "unlock_level": 30,
     "elements": [
      "地",
      "冰"
@@ -18853,6 +18891,7 @@
     "surprise": true,
     "diff": 5,
     "level": 70,
+    "unlock_level": 40,
     "elements": [
      "地",
      "冰"
@@ -18903,6 +18942,7 @@
     "surprise": true,
     "diff": 6,
     "level": 80,
+    "unlock_level": 50,
     "elements": [
      "地",
      "冰"
@@ -18953,6 +18993,7 @@
     "surprise": true,
     "diff": 1,
     "level": 20,
+    "unlock_level": 1,
     "elements": [
      "木",
      "雷",
@@ -18985,6 +19026,7 @@
     "surprise": true,
     "diff": 2,
     "level": 30,
+    "unlock_level": 15,
     "elements": [
      "木",
      "雷",
@@ -19017,6 +19059,7 @@
     "surprise": true,
     "diff": 3,
     "level": 50,
+    "unlock_level": 20,
     "elements": [
      "木",
      "雷",
@@ -19058,6 +19101,7 @@
     "surprise": true,
     "diff": 4,
     "level": 60,
+    "unlock_level": 30,
     "elements": [
      "木",
      "雷",
@@ -19096,6 +19140,7 @@
     "surprise": true,
     "diff": 5,
     "level": 70,
+    "unlock_level": 40,
     "elements": [
      "木",
      "雷",
@@ -19147,6 +19192,7 @@
     "surprise": true,
     "diff": 6,
     "level": 80,
+    "unlock_level": 50,
     "elements": [
      "木",
      "雷",
@@ -20002,5 +20048,895 @@
   "chapter": "第一章 稚嫩的羽翼",
   "three_star_hero": "101003",
   "ja": "天道の余塵"
+ },
+ "player_level": {
+  "levels": [
+   {
+    "lv": 1,
+    "exp": 200,
+    "stamina": 300,
+    "reward": []
+   },
+   {
+    "lv": 2,
+    "exp": 500,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 3,
+    "exp": 700,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 4,
+    "exp": 900,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 5,
+    "exp": 1100,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 6,
+    "exp": 1300,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 7,
+    "exp": 1500,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 8,
+    "exp": 1700,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 9,
+    "exp": 2000,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 10,
+    "exp": 2300,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 11,
+    "exp": 2700,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 12,
+    "exp": 3100,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 13,
+    "exp": 3300,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 14,
+    "exp": 3500,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 15,
+    "exp": 3700,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 16,
+    "exp": 3800,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 17,
+    "exp": 3900,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 2
+     }
+    ]
+   },
+   {
+    "lv": 18,
+    "exp": 4000,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 2
+     }
+    ]
+   },
+   {
+    "lv": 19,
+    "exp": 4050,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 2
+     }
+    ]
+   },
+   {
+    "lv": 20,
+    "exp": 4100,
+    "stamina": 300,
+    "reward": []
+   },
+   {
+    "lv": 21,
+    "exp": 4150,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 2
+     }
+    ]
+   },
+   {
+    "lv": 22,
+    "exp": 4200,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 2
+     }
+    ]
+   },
+   {
+    "lv": 23,
+    "exp": 4300,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 2
+     }
+    ]
+   },
+   {
+    "lv": 24,
+    "exp": 4400,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 2
+     }
+    ]
+   },
+   {
+    "lv": 25,
+    "exp": 4500,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 2
+     }
+    ]
+   },
+   {
+    "lv": 26,
+    "exp": 4600,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 27,
+    "exp": 4700,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 28,
+    "exp": 4800,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 29,
+    "exp": 4850,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 30,
+    "exp": 4800,
+    "stamina": 300,
+    "reward": []
+   },
+   {
+    "lv": 31,
+    "exp": 4850,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 32,
+    "exp": 4900,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 33,
+    "exp": 4950,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 34,
+    "exp": 5000,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 35,
+    "exp": 5050,
+    "stamina": 300,
+    "reward": []
+   },
+   {
+    "lv": 36,
+    "exp": 5100,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 37,
+    "exp": 5200,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 38,
+    "exp": 5300,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 39,
+    "exp": 5400,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 40,
+    "exp": 5500,
+    "stamina": 300,
+    "reward": []
+   },
+   {
+    "lv": 41,
+    "exp": 5550,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 42,
+    "exp": 5600,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 43,
+    "exp": 5650,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 44,
+    "exp": 5700,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 45,
+    "exp": 5750,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 46,
+    "exp": 5800,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 47,
+    "exp": 5850,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 48,
+    "exp": 5900,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 49,
+    "exp": 5950,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 50,
+    "exp": 6000,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 51,
+    "exp": 6100,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 52,
+    "exp": 6200,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 53,
+    "exp": 6300,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 54,
+    "exp": 6400,
+    "stamina": 300,
+    "reward": []
+   },
+   {
+    "lv": 55,
+    "exp": 6500,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 56,
+    "exp": 6600,
+    "stamina": 300,
+    "reward": []
+   },
+   {
+    "lv": 57,
+    "exp": 6700,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 58,
+    "exp": 6800,
+    "stamina": 300,
+    "reward": []
+   },
+   {
+    "lv": 59,
+    "exp": 6900,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 60,
+    "exp": 7000,
+    "stamina": 300,
+    "reward": []
+   },
+   {
+    "lv": 61,
+    "exp": 7200,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 62,
+    "exp": 7400,
+    "stamina": 300,
+    "reward": []
+   },
+   {
+    "lv": 63,
+    "exp": 7600,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 64,
+    "exp": 7800,
+    "stamina": 300,
+    "reward": []
+   },
+   {
+    "lv": 65,
+    "exp": 8000,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 66,
+    "exp": 8100,
+    "stamina": 300,
+    "reward": []
+   },
+   {
+    "lv": 67,
+    "exp": 8200,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 68,
+    "exp": 8300,
+    "stamina": 300,
+    "reward": []
+   },
+   {
+    "lv": 69,
+    "exp": 8400,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 70,
+    "exp": 10000,
+    "stamina": 300,
+    "reward": []
+   },
+   {
+    "lv": 71,
+    "exp": 15000,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 72,
+    "exp": 20000,
+    "stamina": 300,
+    "reward": []
+   },
+   {
+    "lv": 73,
+    "exp": 25000,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 74,
+    "exp": 30000,
+    "stamina": 300,
+    "reward": []
+   },
+   {
+    "lv": 75,
+    "exp": 35000,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 76,
+    "exp": 40000,
+    "stamina": 300,
+    "reward": []
+   },
+   {
+    "lv": 77,
+    "exp": 45000,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 78,
+    "exp": 50000,
+    "stamina": 300,
+    "reward": []
+   },
+   {
+    "lv": 79,
+    "exp": 60000,
+    "stamina": 300,
+    "reward": [
+     {
+      "name": "連結力",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "lv": 80,
+    "exp": 200000,
+    "stamina": 300,
+    "reward": []
+   }
+  ],
+  "unlocks": [
+   {
+    "name": "角色宿舍",
+    "parent": null,
+    "level": 10,
+    "tasks": [
+     {
+      "name": "初見新芽山谷",
+      "whole": false
+     }
+    ]
+   },
+   {
+    "name": "家園中樞-耕作小屋",
+    "parent": null,
+    "level": 10,
+    "tasks": [
+     {
+      "name": "初見新芽山谷",
+      "whole": false
+     }
+    ]
+   },
+   {
+    "name": "家園心得",
+    "parent": null,
+    "level": 10,
+    "tasks": [
+     {
+      "name": "初見新芽山谷",
+      "whole": false
+     }
+    ]
+   },
+   {
+    "name": "圖騰柱",
+    "parent": null,
+    "level": 10,
+    "tasks": []
+   },
+   {
+    "name": "宿舍管理",
+    "parent": null,
+    "level": 10,
+    "tasks": [
+     {
+      "name": "初見新芽山谷",
+      "whole": false
+     }
+    ]
+   },
+   {
+    "name": "閃亮奇珍",
+    "parent": null,
+    "level": 13,
+    "tasks": [
+     {
+      "name": "村民的心願",
+      "whole": true
+     }
+    ]
+   },
+   {
+    "name": "家園中樞-牧場奇波",
+    "parent": "家園中樞",
+    "level": 15,
+    "tasks": [
+     {
+      "name": "初見新芽山谷",
+      "whole": false
+     }
+    ]
+   },
+   {
+    "name": "潛能訓練",
+    "parent": "奇波",
+    "level": 20,
+    "tasks": []
+   },
+   {
+    "name": "奇波源脈",
+    "parent": "奇波",
+    "level": 20,
+    "tasks": []
+   },
+   {
+    "name": "世界難度",
+    "parent": null,
+    "level": 25,
+    "tasks": [
+     {
+      "name": "初見新芽山谷",
+      "whole": false
+     },
+     {
+      "name": "群星的試煉·一",
+      "whole": true
+     }
+    ]
+   }
+  ]
  }
 }

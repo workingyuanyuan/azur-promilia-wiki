@@ -979,8 +979,8 @@ def entrust_page():
             body += [f"- {'、'.join(daily)}屬於日常委託。", '']
     body += ['## 往厄殘影', '', table(['委託', '難度', '推薦等級', '消耗原初之流', '委託展示的獎勵'],
                                     [[w['name'], x['diff'], x['level'], x['stamina'], reward(x)] for w in E['weekly'] for x in w['stages']])]
-    body += ['## 危機討伐', '', table(['委託', '委託人', '類型', '難度', '推薦隊伍等級', '推薦屬性', '消耗', '委託展示的獎勵'],
-                                    [[c['name'], c['npc'], '驚喜' if c['surprise'] else '常規', c['diff'], c['level'], '、'.join(c['elements']),
+    body += ['## 危機討伐', '', table(['委託', '委託人', '類型', '難度', '開放的星識等級', '推薦隊伍等級', '推薦屬性', '消耗', '委託展示的獎勵'],
+                                    [[c['name'], c['npc'], '驚喜' if c['surprise'] else '常規', c['diff'], c['unlock_level'], c['level'], '、'.join(c['elements']),
                                       f"{c['cost']['name']} ×{c['cost']['count']}", reward(c)] for c in E['crisis']])]
     for k in E['keys']:
         n = sum(1 for c in E['crisis'] if c['surprise'] == k['surprise'])
@@ -999,6 +999,7 @@ def entrust_page():
                azd_source('CN/tables/dungeon_material_diff.json', '難度名'),
                azd_source('CN/tables/dungeon_weekly.json', '往厄殘影'),
                azd_source('CN/tables/dungeon_crisiscrusade.json', '危機討伐'),
+               azd_source('CN/tables/common_condition.json', '開放條件 2004 星識等級'),
                azd_source('CN/tables/accessory_customed.json', '獎勵中的裝備'),
                azd_source('CN/tables/common_item.json', '道具名稱'),
                azd_source('CN/tables/currency.json', '貨幣名稱'),
@@ -1083,6 +1084,42 @@ def abyss_page(by_id):
     return head + '\n' + '\n'.join(body)
 
 
+def player_level_page():
+    """星識等級 (records/azurdata.json `player_level`)."""
+    P = AZD['player_level']
+    L = P['levels']
+    caps = {x['stamina'] for x in L}
+    if len(caps) != 1:
+        raise SystemExit(f'player level: stamina caps {caps}')
+    cap = caps.pop()
+    total = sum(x['exp'] for x in L[:-1])
+    reward_names = list(dict.fromkeys(i['name'] for x in L for i in x['reward']))
+    rew_total = {n: sum(i['count'] for x in L for i in x['reward'] if i['name'] == n) for n in reward_names}
+    body = ['## 各級經驗與獎勵', '',
+            table(['星識等級', '升到下一級所需經驗', '升到這一級的獎勵'],
+                  [[x['lv'], x['exp'] if x is not L[-1] else '—', '、'.join(f"{i['name']} ×{i['count']}" for i in x['reward']) or '—'] for x in L]),
+            f"- 從 1 級升到 {L[-1]['lv']} 級共需 {total} 經驗，沿途共得" + '、'.join(f"{n} {c}" for n, c in rew_total.items()) + '。', '',
+            '## 依星識等級開放的功能', '',
+            table(['功能', '所屬', '星識等級', '另需的任務進度'],
+                  [[u['name'], u['parent'] or '—', u['level'],
+                    '、'.join(f"完成任務「{t['name']}」" if t['whole'] else f"任務「{t['name']}」進行到指定步驟" for t in u['tasks']) or '—']
+                   for u in P['unlocks']]),
+            '']
+    desc = f"星識等級是玩家本身的等級：從 1 級升到 {L[-1]['lv']} 級共需 {total} 經驗，原初之流上限每一級都是 {cap}。"
+    sources = [azd_source('CN/tables/player_level.json', '星識等級、升級經驗、體力上限、獎勵'),
+               azd_source('CN/tables/system_unlock.json', '功能開放條件'),
+               azd_source('CN/tables/common_condition.json', '條件 2004 星識等級、12045 與 2007 完成任務'),
+               azd_source('CN/tables/task.json', '任務名稱'),
+               azd_source('CN/tables/currency.json', '貨幣名稱')]
+    head = front('星識等級', desc,
+                 f"{AZD_APPLIES}；功能、任務與貨幣的名稱為國服文字轉為繁體字",
+                 f"開放功能的條件除了星識等級，多數還要求任務進度，兩者都達到才開放。",
+                 sources,
+                 aliases=['星识等级', '玩家等級', '玩家等级', '帳號等級', '账号等级', '升級經驗', '体力上限', '體力上限', '連結力', '连结力'],
+                 verified='2026-12-11')
+    return head + '\n' + '\n'.join(body)
+
+
 def main():
     chars = load('characters.json')
     kibo = load('kibo.json')
@@ -1133,6 +1170,7 @@ def main():
         write('systems/gear.md', gear_page())
     write('systems/entrust.md', entrust_page())
     write('systems/abyss.md', abyss_page(by_id))
+    write('systems/player-level.md', player_level_page())
     print('characters with pages:', len(written), 'kibo pages:', pages)
     build_community.main()
 

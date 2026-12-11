@@ -139,6 +139,7 @@ def main():
     kibo_more = build_kibo_more()
     entrust = build_entrust()
     abyss = build_abyss()
+    player = build_player_level()
 
     game = {r['title']: r['value'] for r in table('game')['rows']}
     out = {
@@ -150,7 +151,7 @@ def main():
         'gear_smelt': smelt, 'gear_refund_levels_checked': checked,
         'element_stove': stove,
         'home_sell_limit': int(game['HOME_EXCHANGE_SELL_LIMIT']),
-        'eggs': eggs, 'special_forms': special, 'kibo': kibo_more, 'entrust': entrust, 'abyss': abyss,
+        'eggs': eggs, 'special_forms': special, 'kibo': kibo_more, 'entrust': entrust, 'abyss': abyss, 'player_level': player,
     }
     (RECORDS / 'azurdata.json').write_text(json.dumps(out, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     print('azurdata', commit[:10], version['resource_versions']['default_package'], '| smelt', len(smelt),
@@ -159,7 +160,7 @@ def main():
           '| special forms', len(special), '| hatched by eggs', len(eggs['hatched_by']),
           '| codex places', sum(1 for k in kibo_more.values() if k['place']),
           '| entrusts', len(entrust['material']), len(entrust['weekly']), len(entrust['crisis']),
-          '| abyss levels', sum(len(m['levels']) for m in abyss['modes']))
+          '| abyss levels', sum(len(m['levels']) for m in abyss['modes']), '| player levels', len(player['levels']), 'unlocks', len(player['unlocks']))
 
 
 TYPES = ['普通', '異色', '閃光', '異色閃光', '星彩', '星彩閃光']
@@ -430,13 +431,18 @@ def build_entrust():
     if {f'往厄殘影-{n}' for n in weekly} != tokens:
         sys.exit(f'weekly: {sorted(weekly)} against the tokens {sorted(tokens)}')
 
+    import re
     c = table('dungeon_crisiscrusade')
     ct = c['texts']['zh-CN']
     crisis = []
     for r in c['rows']:
         key, n = r['stamina'].split('|')
+        unlock = re.fullmatch(r'2004#(\d+)', str(r['taskUnlock']))
+        if not unlock:
+            sys.exit(f"crisis {r['id']}: unlock {r['taskUnlock']}")
         crisis.append({'name': s2tw.convert(ct[str(r['name'])]).strip(), 'npc': s2tw.convert(ct[str(r['entrustNpc'])]),
                        'surprise': {1: False, 2: True}[r['difftype']], 'diff': r['difficulty'], 'level': r['level'],
+                       'unlock_level': int(unlock.group(1)),
                        'elements': [ELEMENT_CODE[int(x)] for x in str(r['recommendedelement']).split('|') if x],
                        'cost': {'name': name_currency(key, None), 'count': int(n)}, **rewards(r['rewardShow'])})
     # Which material entrusts are 日常委託: the item and currency names 日常委托-<name><difficulty>.
@@ -549,6 +555,55 @@ def build_abyss():
     if not ja:
         sys.exit('abyss: no Japanese name in the help text')
     return {'modes': modes, 'direct_pass': skip, 'chapter': '第一章 稚嫩的羽翼', 'three_star_hero': hid, 'ja': ja}
+
+
+def build_player_level():
+    """星識等級 (player_level: 星识等级, 升级需要经验值, 体力上限, 奖励), and what it unlocks: system_unlock rows whose
+    解锁且条件 joins conditions with && and names a level (common_condition 2004 Level, shown 星识等级需达到{playerlevel}级),
+    with their tasks (12045 CompleteTaskStep and 2007 CompleteTask, task.json names). Levels 999 and 9999 lock a
+    system, level 1 is every player's; both are left out, and so is a system whose locked text says 暂未开放."""
+    import re
+    pl = table('player_level')
+    levels = []
+    for r in pl['rows']:
+        items = []
+        for part in filter(None, r['reward'].split('|')):
+            kind, id_, n = part.split('#')
+            if kind != '10':
+                sys.exit(f'player level {r["id"]}: reward {part}')
+            items.append({'name': name_currency(id_, None), 'count': int(n)})
+        levels.append({'lv': r['id'], 'exp': r['exp'], 'stamina': r['stamina'], 'reward': items})
+    if [x['lv'] for x in levels] != list(range(1, len(levels) + 1)):
+        sys.exit('player_level: levels are not 1..n')
+    task = table('task')
+    task_name = {r['id']: s2tw.convert(task['texts']['zh-CN'][str(r['name'])]) for r in task['rows']}
+    su = table('system_unlock')
+    st = su['texts']['zh-CN']
+    names = {r['id']: st.get(str(r['name']), r['name']) for r in su['rows']}
+    unlocks = []
+    for r in su['rows']:
+        cond = r['unlockCondi']
+        if '2004#' not in cond:
+            continue
+        parts = [x.strip('()') for x in cond.split('&&')]
+        if any('|' in x for x in parts):
+            sys.exit(f'system_unlock {r["id"]}: {cond}')
+        lv, tasks = None, []
+        for x in parts:
+            f = x.split('#')
+            if f[0] == '2004':
+                lv = int(f[1])
+            elif f[0] in ('12045', '2007'):
+                tasks.append({'name': task_name[int(f[1])], 'whole': f[0] == '2007'})
+            else:
+                sys.exit(f'system_unlock {r["id"]}: condition {x}')
+        if lv in (1, 999, 9999) or '暂未开放' in st.get(str(r['lockTips']), ''):
+            continue
+        up = names.get(r['upOneLevel']) if r['upOneLevel'] else None
+        unlocks.append({'name': s2tw.convert(names[r['id']]), 'parent': s2tw.convert(up) if up else None, 'level': lv,
+                        'tasks': tasks})
+    unlocks.sort(key=lambda u: u['level'])
+    return {'levels': levels, 'unlocks': unlocks}
 
 
 _ITEMS = {}
