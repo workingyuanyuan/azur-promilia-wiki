@@ -1,0 +1,391 @@
+{
+ "_about": "Written by pipeline/build_azurdata.py from cache/azurdata/ (AzurPromiliaData); do not edit by hand.",
+ "source": {
+  "repo": "https://github.com/X-Zero-L/AzurPromiliaData",
+  "commit": "9af959edb37ddbd432402ade149afcbf05c15963",
+  "client": "1.0.1",
+  "package": "3292500"
+ },
+ "gear_smelt": [
+  {
+   "rarity": "5星",
+   "item": "黃玉",
+   "count": 5
+  },
+  {
+   "rarity": "4星",
+   "item": "黃玉",
+   "count": 2
+  },
+  {
+   "rarity": "3星",
+   "item": "尤尼",
+   "count": 500
+  },
+  {
+   "rarity": "2星",
+   "item": "破損的獸皮",
+   "count": 15
+  },
+  {
+   "rarity": "1星",
+   "item": "纖維",
+   "count": 10
+  }
+ ],
+ "gear_refund_levels_checked": 2044,
+ "element_stove": [
+  {
+   "out": "地元素微粒",
+   "out_id": "700",
+   "seconds": 6,
+   "from": [
+    {
+     "id": "701",
+     "count": 3
+    },
+    {
+     "id": "702",
+     "count": 3
+    },
+    {
+     "id": "703",
+     "count": 3
+    },
+    {
+     "id": "704",
+     "count": 3
+    },
+    {
+     "id": "705",
+     "count": 3
+    },
+    {
+     "id": "706",
+     "count": 3
+    },
+    {
+     "id": "707",
+     "count": 1
+    },
+    {
+     "id": "708",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "out": "水元素微粒",
+   "out_id": "701",
+   "seconds": 6,
+   "from": [
+    {
+     "id": "700",
+     "count": 3
+    },
+    {
+     "id": "702",
+     "count": 3
+    },
+    {
+     "id": "703",
+     "count": 3
+    },
+    {
+     "id": "704",
+     "count": 3
+    },
+    {
+     "id": "705",
+     "count": 3
+    },
+    {
+     "id": "706",
+     "count": 3
+    },
+    {
+     "id": "707",
+     "count": 1
+    },
+    {
+     "id": "708",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "out": "火元素微粒",
+   "out_id": "702",
+   "seconds": 6,
+   "from": [
+    {
+     "id": "700",
+     "count": 3
+    },
+    {
+     "id": "701",
+     "count": 3
+    },
+    {
+     "id": "703",
+     "count": 3
+    },
+    {
+     "id": "704",
+     "count": 3
+    },
+    {
+     "id": "705",
+     "count": 3
+    },
+    {
+     "id": "706",
+     "count": 3
+    },
+    {
+     "id": "707",
+     "count": 1
+    },
+    {
+     "id": "708",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "out": "風元素微粒",
+   "out_id": "703",
+   "seconds": 6,
+   "from": [
+    {
+     "id": "700",
+     "count": 3
+    },
+    {
+     "id": "701",
+     "count": 3
+    },
+    {
+     "id": "702",
+     "count": 3
+    },
+    {
+     "id": "704",
+     "count": 3
+    },
+    {
+     "id": "705",
+     "count": 3
+    },
+    {
+     "id": "706",
+     "count": 3
+    },
+    {
+     "id": "707",
+     "count": 1
+    },
+    {
+     "id": "708",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "out": "冰元素微粒",
+   "out_id": "704",
+   "seconds": 6,
+   "from": [
+    {
+     "id": "700",
+     "count": 3
+    },
+    {
+     "id": "701",
+     "count": 3
+    },
+    {
+     "id": "702",
+     "count": 3
+    },
+    {
+     "id": "703",
+     "count": 3
+    },
+    {
+     "id": "705",
+     "count": 3
+    },
+    {
+     "id": "706",
+     "count": 3
+    },
+    {
+     "id": "707",
+     "count": 1
+    },
+    {
+     "id": "708",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "out": "雷元素微粒",
+   "out_id": "705",
+   "seconds": 6,
+   "from": [
+    {
+     "id": "700",
+     "count": 3
+    },
+    {
+     "id": "701",
+     "count": 3
+    },
+    {
+     "id": "702",
+     "count": 3
+    },
+    {
+     "id": "703",
+     "count": 3
+    },
+    {
+     "id": "704",
+     "count": 3
+    },
+    {
+     "id": "706",
+     "count": 3
+    },
+    {
+     "id": "707",
+     "count": 1
+    },
+    {
+     "id": "708",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "out": "木元素微粒",
+   "out_id": "706",
+   "seconds": 6,
+   "from": [
+    {
+     "id": "700",
+     "count": 3
+    },
+    {
+     "id": "701",
+     "count": 3
+    },
+    {
+     "id": "702",
+     "count": 3
+    },
+    {
+     "id": "703",
+     "count": 3
+    },
+    {
+     "id": "704",
+     "count": 3
+    },
+    {
+     "id": "705",
+     "count": 3
+    },
+    {
+     "id": "707",
+     "count": 1
+    },
+    {
+     "id": "708",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "out": "光元素微粒",
+   "out_id": "707",
+   "seconds": 6,
+   "from": [
+    {
+     "id": "700",
+     "count": 10
+    },
+    {
+     "id": "701",
+     "count": 10
+    },
+    {
+     "id": "702",
+     "count": 10
+    },
+    {
+     "id": "703",
+     "count": 10
+    },
+    {
+     "id": "704",
+     "count": 10
+    },
+    {
+     "id": "705",
+     "count": 10
+    },
+    {
+     "id": "706",
+     "count": 10
+    },
+    {
+     "id": "708",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "out": "暗元素微粒",
+   "out_id": "708",
+   "seconds": 6,
+   "from": [
+    {
+     "id": "700",
+     "count": 10
+    },
+    {
+     "id": "701",
+     "count": 10
+    },
+    {
+     "id": "702",
+     "count": 10
+    },
+    {
+     "id": "703",
+     "count": 10
+    },
+    {
+     "id": "704",
+     "count": 10
+    },
+    {
+     "id": "705",
+     "count": 10
+    },
+    {
+     "id": "706",
+     "count": 10
+    },
+    {
+     "id": "707",
+     "count": 3
+    }
+   ]
+  }
+ ],
+ "home_sell_limit": 10000000
+}

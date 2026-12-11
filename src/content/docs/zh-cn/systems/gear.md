@@ -1,7 +1,7 @@
 ---
 title: "装备"
 description: "装备是角色的武器、上装、下装、耳环与戒指五个部位，上装到戒指四个部位可凑成套装。"
-appliesTo: "公测 1.0 的游戏资料：国服 PC 客户端 1.0.0.30（资源 3217420），由星原档案室解出，2026-12-08 读取；共 147 件；继承与词条等级相加读自 NGA 与 Bilibili 的玩家整理（2026-11-26、27），熔炼读自 Bilibili 与 YouTube 的两支玩家视频（2026-12-06、10）"
+appliesTo: "公测 1.0 的游戏资料：国服 PC 客户端 1.0.0.30（资源 3217420），由星原档案室解出，2026-12-08 读取；共 147 件；继承与词条等级相加读自 NGA 与 Bilibili 的玩家整理（2026-11-26、27），熔炼的返还依国服 Android 客户端 1.0.1（资源 3292500）的设定表，AzurPromiliaData commit 9af959edb3，熔炼清单与升星读自 Bilibili 与 YouTube 的两支玩家视频（2026-12-06、10）"
 caveat: "表中的主属性是乘上品级倍率前的数值；同名装备的品级越高，主属性越高，传奇品级是 2 倍。"
 lastVerified: 2026-12-08
 aliases:
@@ -36,6 +36,10 @@ sources:
     url: https://bbs.nga.cn/read.php?tid=47985685
   - title: "【蓝色星原：旅谣】公测入坑指南（Bilibili，打游戏的老二，2026-11-27）：17:09 起的装备系统"
     url: https://www.bilibili.com/video/BV1Wey6z7E8p/?t=1029
+  - title: "AzurPromiliaData：CN/tables/accessory.json，熔炼返还 smeltReturn（国服 Android 1.0.1，资源 3292500；commit 9af959edb3）"
+    url: https://github.com/X-Zero-L/AzurPromiliaData/blob/9af959edb37ddbd432402ade149afcbf05c15963/CN/tables/accessory.json
+  - title: "AzurPromiliaData：CN/tables/accessory_level.json，各强化等级的熔炼返还 return_item（国服 Android 1.0.1，资源 3292500；commit 9af959edb3）"
+    url: https://github.com/X-Zero-L/AzurPromiliaData/blob/9af959edb37ddbd432402ade149afcbf05c15963/CN/tables/accessory_level.json
   - title: "【蓝色星原】刷金装前必看！50级金装讲解/强化熔炼/刷取/微粒避坑干货攻略分享（Bilibili，小问号Official，2026-12-06）"
     url: https://www.bilibili.com/video/BV1Q9CuzuEiH/
   - title: "【蓝色星原：旅谣】先继承再升星＝白亏1万尤尼！50级金装怎么养、去哪刷一次讲清楚（YouTube，CD喜德，2026-12-10）"
@@ -518,10 +522,20 @@ sources:
 
 ## 熔炼
 
-- 熔炼把装备分解成材料；强化过或升星过的装备，要在熔炼清单勾选「强化过」「升星过」才会列出。[^3][^4]
-- 强化消耗的灵粹、元素微粒[^3][^4]与尤尼[^3]全数退还。
+- 熔炼把装备分解成材料，每件依稀有度返还：
+
+| 稀有度 | 每件返还 |
+| --- | --- |
+| 五星 | [黄玉](/zh-cn/systems/housing/#采集设施) ×5 |
+| 四星 | [黄玉](/zh-cn/systems/housing/#采集设施) ×2 |
+| 三星 | 尤尼 ×500 |
+| 二星 | 破损的兽皮 ×15 |
+| 一星 | 纤维 ×10 |
+
+- 强化过的装备熔炼时，强化消耗的灵粹、元素微粒、牧场产物与尤尼全数退还。
+- 熔炼清单预设不列出强化过或升星过的装备，勾选「强化过」「升星过」后才列出。[^3][^4]
 - 升星消耗的尤尼[^3]与升星材料[^4]不退还。
-- 五星装备熔炼另退[黄玉](/zh-cn/systems/housing/#采集设施)：每件 5 个，升过星的按本体加升星时消耗的装备件数计算，例如升 1 星的五星装备算 2 件，退 10 个。[^3][^4]
+- 升过星的装备，返还按本体加升星时消耗的装备件数计算，例如升 1 星的五星装备算 2 件，退 10 个黄玉。[^3][^4]
 
 [^1]: [666bj，蓝原数据机制导论 7.5 装备品级成长体系（NGA 玩家社区，简体中文，2026-11-26）](https://bbs.nga.cn/read.php?tid=47985685)
 [^2]: [打游戏的老二，公测入坑指南，17:09 起的装备系统（Bilibili，2026-11-27）](https://www.bilibili.com/video/BV1Wey6z7E8p/?t=1029)

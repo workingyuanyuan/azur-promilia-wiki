@@ -1,7 +1,7 @@
 ---
 title: "裝備"
 description: "裝備是角色的武器、上裝、下裝、耳環與戒指五個部位，上裝到戒指四個部位可湊成套裝。"
-appliesTo: "公測 1.0 的遊戲資料：國服 PC 客戶端 1.0.0.30（資源 3217420），由星原檔案室解出，2026-12-08 讀取；共 147 件；繼承與詞條等級相加讀自 NGA 與 Bilibili 的玩家整理（2026-11-26、27），熔煉讀自 Bilibili 與 YouTube 的兩支玩家影片（2026-12-06、10）"
+appliesTo: "公測 1.0 的遊戲資料：國服 PC 客戶端 1.0.0.30（資源 3217420），由星原檔案室解出，2026-12-08 讀取；共 147 件；繼承與詞條等級相加讀自 NGA 與 Bilibili 的玩家整理（2026-11-26、27），熔煉的返還依國服 Android 客戶端 1.0.1（資源 3292500）的設定表，AzurPromiliaData commit 9af959edb3，熔煉清單與升星讀自 Bilibili 與 YouTube 的兩支玩家影片（2026-12-06、10）"
 caveat: "表中的主屬性是乘上品級倍率前的數值；同名裝備的品級越高，主屬性越高，傳奇品級是 2 倍。"
 lastVerified: 2026-12-08
 aliases:
@@ -36,6 +36,10 @@ sources:
     url: https://bbs.nga.cn/read.php?tid=47985685
   - title: "【蓝色星原：旅谣】公测入坑指南（Bilibili，打遊戲的老二，2026-11-27）：17:09 起的裝備系統"
     url: https://www.bilibili.com/video/BV1Wey6z7E8p/?t=1029
+  - title: "AzurPromiliaData：CN/tables/accessory.json，熔煉返還 smeltReturn（國服 Android 1.0.1，資源 3292500；commit 9af959edb3）"
+    url: https://github.com/X-Zero-L/AzurPromiliaData/blob/9af959edb37ddbd432402ade149afcbf05c15963/CN/tables/accessory.json
+  - title: "AzurPromiliaData：CN/tables/accessory_level.json，各強化等級的熔煉返還 return_item（國服 Android 1.0.1，資源 3292500；commit 9af959edb3）"
+    url: https://github.com/X-Zero-L/AzurPromiliaData/blob/9af959edb37ddbd432402ade149afcbf05c15963/CN/tables/accessory_level.json
   - title: "【蓝色星原】刷金装前必看！50级金装讲解/强化熔炼/刷取/微粒避坑干货攻略分享（Bilibili，小问号Official，2026-12-06）"
     url: https://www.bilibili.com/video/BV1Q9CuzuEiH/
   - title: "【藍色星原：旅謠】先繼承再升星＝白虧1萬尤尼！50級金裝怎麼養、去哪刷一次講清楚（YouTube，CD喜德，2026-12-10）"
@@ -518,10 +522,20 @@ sources:
 
 ## 熔煉
 
-- 熔煉把裝備分解成材料；強化過或升星過的裝備，要在熔煉清單勾選「強化過」「升星過」才會列出。[^3][^4]
-- 強化消耗的靈粹、元素微粒[^3][^4]與尤尼[^3]全數退還。
+- 熔煉把裝備分解成材料，每件依稀有度返還：
+
+| 稀有度 | 每件返還 |
+| --- | --- |
+| 五星 | [黃玉](/systems/housing/#採集設施) ×5 |
+| 四星 | [黃玉](/systems/housing/#採集設施) ×2 |
+| 三星 | 尤尼 ×500 |
+| 二星 | 破損的獸皮 ×15 |
+| 一星 | 纖維 ×10 |
+
+- 強化過的裝備熔煉時，強化消耗的靈粹、元素微粒、牧場產物與尤尼全數退還。
+- 熔煉清單預設不列出強化過或升星過的裝備，勾選「強化過」「升星過」後才列出。[^3][^4]
 - 升星消耗的尤尼[^3]與升星材料[^4]不退還。
-- 五星裝備熔煉另退[黃玉](/systems/housing/#採集設施)：每件 5 個，升過星的按本體加升星時消耗的裝備件數計算，例如升 1 星的五星裝備算 2 件，退 10 個。[^3][^4]
+- 升過星的裝備，返還按本體加升星時消耗的裝備件數計算，例如升 1 星的五星裝備算 2 件，退 10 個黃玉。[^3][^4]
 
 [^1]: [666bj，蓝原数据机制导论 7.5 装备品级成长体系（NGA 玩家社區，簡體中文，2026-11-26）](https://bbs.nga.cn/read.php?tid=47985685)
 [^2]: [打遊戲的老二，公测入坑指南，17:09 起的裝備系統（Bilibili，2026-11-27）](https://www.bilibili.com/video/BV1Wey6z7E8p/?t=1029)

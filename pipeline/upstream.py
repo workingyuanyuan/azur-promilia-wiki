@@ -23,6 +23,8 @@ Watched:
 
   5. The launch-build data of 星原檔案室 (promilia.wiki) that records/launch.json was built from:
      the fingerprints in its Taiwan-text manifest (one request) against `signature` there.
+  6. AzurPromiliaData (github.com/X-Zero-L/AzurPromiliaData), whose tables records/azurdata.json was
+     built from: the newest commit of its main branch (one request) against `source.commit` there.
 UPSTREAM_SKIP_BWIKI=1 skips 3 and 4 and says so in a note.
 
 A line whose `kind: id` is a key of upstream/held.json is printed as `held: <line> — <reason>`,
@@ -403,6 +405,21 @@ def main():
         if old_sig.get(k) != live.get(k):
             differences.append(f'launch data changed: promilia/{k}: {str(old_sig.get(k))[:12]}..{str(live.get(k))[:12]}')
     summary.append(f"launch data: {sum(old_sig.get(k) == live.get(k) for k in live)} of {len(live)} fingerprints unchanged")
+
+    # 6. AzurPromiliaData (records/azurdata.json, pipeline/build_azurdata.py).
+    azd = json.loads((ROOT / 'records' / 'azurdata.json').read_text(encoding='utf-8'))['source']
+    from urllib.request import Request, urlopen  # a bare `import urllib` here would shadow the module above
+    req = Request('https://api.github.com/repos/X-Zero-L/AzurPromiliaData/commits/main',
+                  headers={'User-Agent': UA, 'Accept': 'application/vnd.github+json'})
+    try:
+        with urlopen(req, timeout=60) as r:
+            head = json.load(r)
+    except OSError as e:
+        raise NotMade(f'AzurPromiliaData: {e}')
+    if head['sha'] != azd['commit']:
+        differences.append(f"azurdata changed: AzurPromiliaData/main: {azd['commit'][:10]}..{head['sha'][:10]} "
+                           f"{head['commit']['committer']['date'][:10]} {head['commit']['message'].splitlines()[0][:80]}")
+    summary.append(f"AzurPromiliaData: {'unchanged' if head['sha'] == azd['commit'] else 'new commit'}")
 
     holding = [line for line in differences if key_of(line) in held]
     differences = [line for line in differences if key_of(line) not in held]

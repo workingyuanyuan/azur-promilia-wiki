@@ -8,6 +8,8 @@ uv run --with opencc-python-reimplemented --with pypinyin python3 -I pipeline/bu
 uv run -q --with opencc-python-reimplemented --with pypinyin python3 -I pipeline/gametext.py     # cache/bwiki -> records/gametext.json
 python3 -I pipeline/fetch_promilia.py                                                           # refill cache/promilia/ (launch build, 星原檔案室)
 uv run -q --with opencc-python-reimplemented python3 -I pipeline/build_launch.py                 # cache/promilia -> records/launch.json (stops on an unexpected shape)
+python3 -I pipeline/fetch_azurdata.py                                                          # cache/azurdata/ at the commit pinned there (AzurPromiliaData, ~550 MB)
+uv run -q --with opencc-python-reimplemented python3 -I pipeline/build_azurdata.py               # cache/azurdata -> records/azurdata.json (stops on an unexpected table)
 uv run --with opencc-python-reimplemented --with pypinyin python3 -I pipeline/build_pages.py                     # records -> generated root pages, community section included
 uv run --with opencc-python-reimplemented python3 -I scripts/to-zh-cn.py                         # root pages -> src/content/docs/zh-cn/
 ```
@@ -15,8 +17,9 @@ uv run --with opencc-python-reimplemented python3 -I scripts/to-zh-cn.py        
 | Path | What |
 | --- | --- |
 | `records/housing.json`, `records/elements.json`, `records/kibo_en.json` | The home (facilities, the work each takes, outputs from BWIKI item pages of the third test, the launch mines from 666bj, pasture products), element advantage, English Kibo names |
+| `records/azurdata.json` | Facts 星原檔案室 lacks, from AzurPromiliaData's mainland 1.0.1 tables: gear smelting returns, the element stove, the weekly sale cap |
 | `records/launch.json` | The launch build's data and game text (Taiwan and mainland strings side by side); where an entry is here, its page rests on it and the BWIKI records give way |
-| `cache/` | Copies of sources, not committed: `bwiki/`, `promilia/`, `art-tw/`, `baha/`, `wikiru/` |
+| `cache/` | Copies of sources, not committed: `bwiki/`, `promilia/`, `azurdata/`, `art-tw/`, `baha/`, `wikiru/` |
 
 ## Game text
 

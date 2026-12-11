@@ -1,7 +1,7 @@
 ---
 title: "家园"
 description: "《蓝色星原：旅谣》的家园：奇波在采集、加工、牧场与农场设施工作，产出星结卡、灵子、装备与料理的材料。"
-appliesTo: "公测 1.0 的游戏资料：国服 PC 客户端 1.0.0.30（资源 3217420），由星原档案室解出，2026-12-08 读取；设施的工作与加工产出另依公测首日的两份玩家整理（NGA、Bilibili，2026-11-26）；因子果树的播种依官方 2026-12-07 的项目组来信；元素微粒兑换、料理星级与出售上限依三支玩家视频（Bilibili、YouTube，2026-12-06、10）"
+appliesTo: "公测 1.0 的游戏资料：国服 PC 客户端 1.0.0.30（资源 3217420），由星原档案室解出，2026-12-08 读取；设施的工作与加工产出另依公测首日的两份玩家整理（NGA、Bilibili，2026-11-26）；因子果树的播种依官方 2026-12-07 的项目组来信；元素微粒兑换与出售上限依国服 Android 客户端 1.0.1（资源 3292500）的设定表，AzurPromiliaData commit 9af959edb3；料理星级与出售介面的文字依一支玩家视频（YouTube，2026-12-06）"
 caveat: "采集设施只在派驻做该工作的奇波时产出；公测的矿场分成五座，各出不同的矿石。"
 lastVerified: 2026-12-08
 aliases:
@@ -45,10 +45,10 @@ sources:
     url: https://www.bilibili.com/video/BV1yky2zKEAu/#reply325160025184
   - title: "《蓝色星原：旅谣》公测版本 项目组来信（港澳台官方网站，2026-12-07）"
     url: https://azurpromilia.jimi-global.com/home/news/detail/918296694548992000
-  - title: "【蓝色星原】刷金装前必看！50级金装讲解/强化熔炼/刷取/微粒避坑干货攻略分享（Bilibili，小问号Official，2026-12-06）"
-    url: https://www.bilibili.com/video/BV1Q9CuzuEiH/
-  - title: "【蓝色星原：旅谣】先继承再升星＝白亏1万尤尼！50级金装怎么养、去哪刷一次讲清楚（YouTube，CD喜德，2026-12-10）"
-    url: https://www.youtube.com/watch?v=fmXSMwq1pls
+  - title: "AzurPromiliaData：apc/home_recipes.json，元素石炉的配方（国服 Android 1.0.1，资源 3292500；commit 9af959edb3）"
+    url: https://github.com/X-Zero-L/AzurPromiliaData/blob/9af959edb37ddbd432402ade149afcbf05c15963/apc/home_recipes.json
+  - title: "AzurPromiliaData：CN/tables/game.json，HOME_EXCHANGE_SELL_LIMIT（国服 Android 1.0.1，资源 3292500；commit 9af959edb3）"
+    url: https://github.com/X-Zero-L/AzurPromiliaData/blob/9af959edb37ddbd432402ade149afcbf05c15963/CN/tables/game.json
   - title: "【蓝色星原：旅谣】加工设施别放奇波！饱食度、家园币、罢工一次解决｜种田顺序＋闪亮奇珍兑换顺序（YouTube，CD喜德，2026-12-06）"
     url: https://www.youtube.com/watch?v=TMIjQOHJttg
 ---
@@ -177,9 +177,9 @@ sources:
 
 - 在大地图上解锁的设施永久提高家园对应原料的产能，不必派驻奇波。
 
-## 元素微粒兑换、料理星级与出售上限
+## 元素微粒兑换
 
-- 元素石炉把一种元素微粒换成另一种：[^3][^4]
+- 元素石炉把一种元素微粒换成另一种，每换 1 个 6 秒：
 
 | 消耗 | 换得 | 比例 |
 | --- | --- | --- |
@@ -188,11 +188,14 @@ sources:
 | 地、水、火、风、冰、雷、木元素微粒之一 | 光元素微粒或暗元素微粒 | 10 换 1 |
 | 光元素微粒或暗元素微粒 | 地、水、火、风、冰、雷、木元素微粒之一 | 1 换 1 |
 
-- 料理的星级由材料星级之和除以材料种类数算出：4 星、4 星、5 星三种材料除得 4.33，做出 4 星，有机率 5 星；3 星、3 星、4 星除得 3.33，做出 3 星，有机率 4 星；1 星、4 星、5 星除得 3.33，做出 3 星。[^5]
-- 货品出售每周的所得有上限 10000000，出售介面写作「本周获得上限」。[^5]
+## 货品出售
+
+- 货品出售每周的所得有上限 10000000；出售介面写作「本周获得上限」。[^3]
+
+## 料理星级
+
+- 料理的星级由材料星级之和除以材料种类数算出：4 星、4 星、5 星三种材料除得 4.33，做出 4 星，有机率 5 星；3 星、3 星、4 星除得 3.33，做出 3 星，有机率 4 星；1 星、4 星、5 星除得 3.33，做出 3 星。[^3]
 
 [^1]: [666bj，蓝原数据机制导论 PART 06 家园系统（NGA 玩家社区，简体中文，2026-11-26）](https://bbs.nga.cn/read.php?tid=47985685)
 [^2]: [春风满马，家园系统全解视频](https://www.bilibili.com/video/BV1yky2zKEAu/)与[置顶的家园设施与奇波图](https://www.bilibili.com/video/BV1yky2zKEAu/#reply325160025184)（Bilibili，2026-11-26）
-[^3]: [小问号Official，刷金装前必看（Bilibili，简体中文，2026-12-06）：5:24 起的熔炼、8:25 起的元素石炉](https://www.bilibili.com/video/BV1Q9CuzuEiH/)
-[^4]: [CD喜德，50级金装怎么养（YouTube，2026-12-10）：4:44 起的熔炼、7:06 起的元素微粒](https://www.youtube.com/watch?v=fmXSMwq1pls)
-[^5]: [CD喜德，加工设施别放奇波（YouTube，2026-12-06）：5:13 起的料理星级、5:47 起的货品出售](https://www.youtube.com/watch?v=TMIjQOHJttg)
+[^3]: [CD喜德，加工设施别放奇波（YouTube，2026-12-06）：5:13 起的料理星级、5:47 起的货品出售](https://www.youtube.com/watch?v=TMIjQOHJttg)
