@@ -45,7 +45,7 @@ Fetching, building the records and writing the pages: the commands and their ord
 
 ## Content rules
 
-- Never edit by hand: `src/content/docs/zh-cn/`, `characters/` (except the hand-written ones listed in `pipeline/build_pages.py`), `kibo/`, `community/`, and `systems/lingzi`, `systems/elements`, `systems/housing`, `systems/gear`, `systems/entrust`, `systems/abyss`, `systems/player-level`. Hand-written: `index.md` and the other pages of `systems/`.
+- Never edit by hand: `src/content/docs/zh-cn/`, `characters/` (except the hand-written ones listed in `pipeline/build_pages.py`), `kibo/`, `community/`, and each `systems/` page that a `write(...)` call in `pipeline/build_pages.py` names. Hand-written: `index.md` and the other pages of `systems/`.
 - Game text is written by `pipeline/gametext.py` into `records/gametext.json` (how: `pipeline/README.md`); flavour text of gear is left out.
 - Text the site writes itself: `records/text/characters/<slug>.json` (description, scope, caveat, lead, the note above the skill table, the kind of each skill) and `records/text/lingzi.json`, checked by `pipeline/check_text.py char <slug>`: fields present, description length, a lead that does not follow the character's introduction, the prose patterns.
 - A character page exists only when its text file exists; a Kibo page only when every skill and trait of it has text. Index and lookup pages list every character and Kibo, linked where a page exists.

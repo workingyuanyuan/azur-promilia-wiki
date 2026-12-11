@@ -140,6 +140,7 @@ def main():
     entrust = build_entrust()
     abyss = build_abyss()
     player = build_player_level()
+    favor = build_favorability()
 
     game = {r['title']: r['value'] for r in table('game')['rows']}
     out = {
@@ -152,6 +153,7 @@ def main():
         'element_stove': stove,
         'home_sell_limit': int(game['HOME_EXCHANGE_SELL_LIMIT']),
         'eggs': eggs, 'special_forms': special, 'kibo': kibo_more, 'entrust': entrust, 'abyss': abyss, 'player_level': player,
+        'favorability': favor,
     }
     (RECORDS / 'azurdata.json').write_text(json.dumps(out, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     print('azurdata', commit[:10], version['resource_versions']['default_package'], '| smelt', len(smelt),
@@ -159,6 +161,7 @@ def main():
           '| egg pools', len(eggs['pools']), '| affix groups', len(eggs['affix_groups']), '| alt checked', eggs['affix_alt_checked'],
           '| special forms', len(special), '| hatched by eggs', len(eggs['hatched_by']),
           '| codex places', sum(1 for k in kibo_more.values() if k['place']),
+          '| favorability heroes', len(favor['heroes']), 'gifts', len(favor['gifts']),
           '| entrusts', len(entrust['material']), len(entrust['weekly']), len(entrust['crisis']),
           '| abyss levels', sum(len(m['levels']) for m in abyss['modes']), '| player levels', len(player['levels']), 'unlocks', len(player['unlocks']))
 
@@ -604,6 +607,94 @@ def build_player_level():
                         'tasks': tasks})
     unlocks.sort(key=lambda u: u['level'])
     return {'levels': levels, 'unlocks': unlocks}
+
+
+def build_favorability():
+    """角色好感度 (hero_favorability_exp: 好感度等级, 提升至下级所需好感度经验值; hero_favorability_info: per character
+    and level 等级对应属性加值, 等级对应奖励 and 好感度等级描述; hero_favorability_gift: 一般好感度, 喜爱好感度, 喜爱角色).
+    The attribute codes are named by pet_attributeinheritance (2001 攻击, 2005 生命). Each level's attribute, reward
+    and unlocks are checked to be the same for every character, except the level-10 item and the 剧情 parts, which
+    are kept per character. The describing text is parsed only to count letters and stories and to read the
+    剧情's reward, and is checked against the attribute column."""
+    import re
+    ex = sorted(table('hero_favorability_exp')['rows'], key=lambda r: r['favorabilityLevel'])
+    if [r['favorabilityLevel'] for r in ex] != list(range(len(ex))) or ex[-1]['favorabilityExp'] != 0:
+        sys.exit('hero_favorability_exp: levels')
+    to_level = {r['favorabilityLevel'] + 1: r['favorabilityExp'] for r in ex[:-1]}
+    pai = table('pet_attributeinheritance')
+    attr_name = {str(r['attrVal']): pai['texts']['zh-CN'][str(r['name'])] for r in pai['rows']}
+
+    def reward(s):
+        out = []
+        for part in filter(None, s.split('|')):
+            kind, id_, n = part.split('#')
+            if kind == '10':
+                out.append({'name': name_currency(id_, None), 'count': int(n), 'item': id_, 'kind': 'currency'})
+            elif kind == '3':
+                out.append({'name': item_name(id_), 'count': int(n), 'item': id_, 'kind': 'item'})
+            else:
+                sys.exit(f'favorability reward {part}')
+        return out
+
+    info = table('hero_favorability_info')
+    it = info['texts']['zh-CN']
+    common, heroes = {}, {}
+    for r in sorted(info['rows'], key=lambda r: (r['heroId'], r['favorabilityLevel'])):
+        h, lv = str(r['heroId']), r['favorabilityLevel']
+        attrs = []
+        for part in filter(None, r['levelUpAttribute'].split('|')):
+            code, v = part.split('#')
+            attrs.append({'name': s2tw.convert(attr_name[code]), 'value': int(v)})
+        letters = stories = 0
+        plots = []
+        for line in (it[k] for k in r['info'].split('|')):
+            m = re.fullmatch(r'<属性>角色(.+)\+(\d+)', line)
+            if m:
+                if {'name': s2tw.convert(m.group(1)), 'value': int(m.group(2))} not in attrs:
+                    sys.exit(f'favorability {r["id"]}: text {line} vs {attrs}')
+                continue
+            m = re.fullmatch(r'<信件>解锁邮局信件\*(\d+)', line)
+            if m:
+                letters += int(m.group(1))
+                continue
+            m = re.fullmatch(r'<故事>解锁故事\*(\d+)', line)
+            if m:
+                stories += int(m.group(1))
+                continue
+            m = re.fullmatch(r'<剧情>解锁剧情\*1，完成可获得(.+)\*(\d+)', line)
+            if m:
+                plots.append({'level': lv, 'name': s2tw.convert(m.group(1)), 'count': int(m.group(2))})
+                continue
+            sys.exit(f'favorability {r["id"]}: text {line}')
+        rw = reward(r['reward'])
+        own = [x for x in rw if x['kind'] == 'item' and x['item'].startswith('112')]
+        rest = [x for x in rw if x not in own]
+        key = (lv, json.dumps(attrs, ensure_ascii=False), json.dumps(rest, ensure_ascii=False), letters, stories, len(own))
+        if lv not in common:
+            common[lv] = key
+        elif common[lv] != key:
+            sys.exit(f'favorability {r["id"]}: level {lv} differs between characters')
+        e = heroes.setdefault(h, {'item': None, 'plots': [], 'likes': []})
+        if own:
+            e['item'] = own[0]['name']
+        e['plots'] += plots
+    levels = []
+    for lv, (_, a, rw, letters, stories, own) in sorted(common.items()):
+        levels.append({'lv': lv, 'exp': to_level[lv], 'attrs': json.loads(a), 'reward': json.loads(rw),
+                       'own_item': bool(own), 'letters': letters, 'stories': stories})
+    if [x['lv'] for x in levels] != sorted(to_level) or any(not e['item'] for e in heroes.values()):
+        sys.exit('favorability: levels or level-10 items')
+    g = table('hero_favorability_gift')
+    gifts = []
+    for r in g['rows']:
+        likes = [x for x in str(r['favourHero']).split('|') if x]
+        if not likes or any(x not in heroes for x in likes):
+            sys.exit(f'favorability gift {r["id"]}: {r["favourHero"]}')
+        name = item_name(str(r['id']))
+        gifts.append({'name': name, 'normal': r['normalValue'], 'liked': r['favourValue']})
+        for x in likes:
+            heroes[x]['likes'].append(name)
+    return {'levels': levels, 'heroes': heroes, 'gifts': gifts}
 
 
 _ITEMS = {}

@@ -1120,6 +1120,68 @@ def player_level_page():
     return head + '\n' + '\n'.join(body)
 
 
+def favorability_page():
+    """角色好感度 (records/azurdata.json `favorability`)."""
+    from fractions import Fraction
+    F = AZD['favorability']
+    L, H, G = F['levels'], F['heroes'], F['gifts']
+    ratios = {Fraction(g['liked'], g['normal']) for g in G}
+    if len(ratios) != 1:
+        raise SystemExit(f'favorability: liked/normal ratios {ratios}')
+    ratio = ratios.pop()
+    total = sum(x['exp'] for x in L)
+    top = L[-1]['lv']
+
+    def opens(x):
+        out = []
+        if x['letters']:
+            out.append(f"郵局信件 {x['letters']} 封")
+        if x['stories']:
+            out.append(f"故事 {x['stories']} 篇")
+        return '、'.join(out)
+
+    likes = {len(H[h]['likes']) for h in H}
+    if len(likes) != 1:
+        raise SystemExit(f'favorability: liked gifts per character {likes}')
+    likes = likes.pop()
+    rows, run = [], 0
+    for x in L:
+        run += x['exp']
+        rw = [f"{i['name']} ×{i['count']}" for i in x['reward']] + (['各角色不同的道具 ×1'] if x['own_item'] else [])
+        rows.append([x['lv'], x['exp'], run, '、'.join(f"{a['name']} +{a['value']}" for a in x['attrs']), '、'.join(rw), opens(x)])
+    order = [h for h in OWNERS if h in H]
+    plots = [h for h in order if H[h]['plots']]
+    by_plot = {json.dumps(H[h]['plots'], ensure_ascii=False) for h in plots}
+    if len(by_plot) != 1:
+        raise SystemExit('favorability: the 劇情 rewards differ between characters')
+    P = H[plots[0]]['plots']
+    body = ['## 各級所需經驗與獎勵', '',
+            table(['好感度等級', '從上一級升到這一級所需經驗', '從 0 級起累計', '屬性加成', '獎勵', '解鎖'], rows),
+            '- ' + '、'.join(OWNERS[h][1] for h in plots) + '另在好感度 ' + '、'.join(f"{p['level']}" for p in P)
+            + ' 級各解鎖一段劇情；完成後的獎勵：' + '、'.join(f"{p['level']} 級{p['name']} ×{p['count']}" for p in P) + '。', '',
+            '## 禮物', '',
+            table(['禮物', '好感度', '送給喜愛它的角色時的好感度'], [[g['name'], g['normal'], g['liked']] for g in G]),
+            '## 各角色喜愛的禮物', '',
+            table(['角色', '喜愛的禮物', f'好感度 {top} 級得到的道具'],
+                  [[OWNERS[h][1], '、'.join(H[h]['likes']), H[h]['item']] for h in order]),
+            '']
+    desc = f"好感度是每位角色各自的等級，從 0 級升到 {top} 級共需 {total} 經驗，贈送禮物可提升。"
+    sources = [azd_source('CN/tables/hero_favorability_exp.json', '好感度等級與升級經驗'),
+               azd_source('CN/tables/hero_favorability_info.json', '各角色各級的屬性加成、獎勵與解鎖'),
+               azd_source('CN/tables/hero_favorability_gift.json', '禮物的好感度與喜愛的角色'),
+               azd_source('CN/tables/pet_attributeinheritance.json', '屬性名稱'),
+               azd_source('CN/tables/currency.json', '貨幣名稱'),
+               azd_source('CN/tables/common_item.json', '道具名稱')]
+    head = front('好感度', desc,
+                 f"{AZD_APPLIES}；道具名稱為台服客戶端的名稱，無台服名稱者為國服文字轉為繁體字",
+                 f"每位角色喜愛 {likes} 種禮物，送喜愛的禮物得到的好感度是一般的 {float(ratio):g} 倍。",
+                 sources,
+                 aliases=['角色好感度', '好感度等級', '好感度等级', '牽絆', '牵绊', '牽絆等級', '牵绊等级', '牽絆禮物', '牵绊礼物',
+                          '好感度禮物', '好感度礼物', '送禮', '送礼', '喜愛的禮物', '喜欢的礼物', '郵局信件', '邮局信件'],
+                 verified='2026-12-11')
+    return head + '\n' + '\n'.join(body)
+
+
 def main():
     chars = load('characters.json')
     kibo = load('kibo.json')
@@ -1171,6 +1233,7 @@ def main():
     write('systems/entrust.md', entrust_page())
     write('systems/abyss.md', abyss_page(by_id))
     write('systems/player-level.md', player_level_page())
+    write('systems/favorability.md', favorability_page())
     print('characters with pages:', len(written), 'kibo pages:', pages)
     build_community.main()
 
