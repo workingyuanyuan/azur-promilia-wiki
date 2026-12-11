@@ -8,6 +8,7 @@ import { ORIGIN, BASE, TITLE, DESCRIPTION } from './src/lib/site.mjs';
 import { satteri } from '@astrojs/markdown-satteri';
 import { hastBase, hastFootnotes } from './src/lib/hast-base.mjs';
 import { KIBO, KIBO_TABLES } from './src/lib/kibo-nav.mjs';
+import { anchorLabel } from './src/lib/anchor-label.mjs';
 
 export default defineConfig({
 	site: ORIGIN,
@@ -81,5 +82,7 @@ export default defineConfig({
 				}),
 			],
 		}),
+		// After Starlight: moves the heading anchor's hidden label to aria-label.
+		anchorLabel(),
 	],
 });
