@@ -142,6 +142,7 @@ def main():
     player = build_player_level()
     favor = build_favorability()
     home_level = build_home_level()
+    world = build_world_difficulty()
 
     game = {r['title']: r['value'] for r in table('game')['rows']}
     out = {
@@ -155,6 +156,7 @@ def main():
         'home_sell_limit': int(game['HOME_EXCHANGE_SELL_LIMIT']),
         'eggs': eggs, 'special_forms': special, 'kibo': kibo_more, 'entrust': entrust, 'abyss': abyss, 'player_level': player,
         'favorability': favor, 'home_level': home_level,
+        'world_difficulty': world,
     }
     (RECORDS / 'azurdata.json').write_text(json.dumps(out, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     print('azurdata', commit[:10], version['resource_versions']['default_package'], '| smelt', len(smelt),
@@ -162,7 +164,7 @@ def main():
           '| egg pools', len(eggs['pools']), '| affix groups', len(eggs['affix_groups']), '| alt checked', eggs['affix_alt_checked'],
           '| special forms', len(special), '| hatched by eggs', len(eggs['hatched_by']),
           '| codex places', sum(1 for k in kibo_more.values() if k['place']),
-          '| home levels', len(home_level),
+          '| home levels', len(home_level), '| world difficulties', len(world['levels']),
           '| favorability heroes', len(favor['heroes']), 'gifts', len(favor['gifts']),
           '| entrusts', len(entrust['material']), len(entrust['weekly']), len(entrust['crisis']),
           '| abyss levels', sum(len(m['levels']) for m in abyss['modes']), '| player levels', len(player['levels']), 'unlocks', len(player['unlocks']))
@@ -724,6 +726,73 @@ def build_home_level():
         out.append({'lv': r['id'], 'exp': r['exp'], 'worker': r['worker_max'], 'pasture': r['pasture_woker_max'],
                     'food': r['table_food_max'], 'reward': items})
     return out
+
+
+def build_world_difficulty():
+    """世界難度 (world_difficulty: 难度名, 包装名词, 包装标题; world_difficulty_city per map: 难度名称,
+    难度对应的怪物强度区间, 解锁所需星识条件, 新增奇波, 奇波潜能最高外显). The maps are named by world_area's area <scene>000 (type 0)
+    of the scene (100 新芽山谷, 101 弗利斯城邦). A city condition is one task condition (2007 a
+    whole task, 12045 a step of it). world_difficulty's 难度简述 gives other level ranges than the city rows and is
+    kept to show the difference. Left out: its taskId (not in task.json) and lock columns (0 everywhere), 因子库, and
+    world_difficulty_obj_level (monster levels per area group, whose groups the page cannot tie to a player's state)."""
+    import re
+    wd = table('world_difficulty')
+    wt = wd['texts']['zh-CN']
+    levels = []
+    for r in sorted(wd['rows'], key=lambda r: r['id']):
+        if any(r[k] for k in ('lockstargift', 'lockskill', 'lockSoulEssence', 'lockpet')):
+            sys.exit(f'world_difficulty {r["id"]}: a lock column is set')
+        note = re.fullmatch(r'lv\.(\d+)-lv\.(\d+)', wt[str(r['note'])])
+        if not note:
+            sys.exit(f'world_difficulty {r["id"]}: 难度简述 {wt[str(r["note"])]}')
+        levels.append({'lv': r['id'], 'name': s2tw.convert(wt[str(r['name'])]), 'title': s2tw.convert(wt[str(r['modifierName'])]),
+                       'state': s2tw.convert(''.join(wt[x] for x in r['modifierTitle'].split('|'))),
+                       'note': [int(note.group(1)), int(note.group(2))]})
+    wa = table('world_area')
+    maps = {r['sceneId']: s2tw.convert(wa['texts']['zh-CN'][str(r['name'])]) for r in wa['rows']
+            if r['id'] == r['sceneId'] * 1000 and r['type'] == 0}
+    task = table('task')
+    tt = task['texts']['zh-CN']
+    tasks = {r['id']: r for r in task['rows']}
+    tname = lambda i: s2tw.convert(tt[str(tasks[i]['name'])])
+    wc = table('world_difficulty_city')
+    ct = wc['texts']['zh-CN']
+    by_title = {x['title']: x for x in levels}
+    city = []
+    for r in sorted(wc['rows'], key=lambda r: (r['mapid'], r['difficultLv'])):
+        if r['mapid'] not in maps:
+            sys.exit(f'world_difficulty_city {r["id"]}: map {r["mapid"]} has no name')
+        title = s2tw.convert(ct[str(r['name'])])
+        if by_title.get(title, {}).get('lv') != r['difficultLv']:
+            sys.exit(f'world_difficulty_city {r["id"]}: {title} is not level {r["difficultLv"]}')
+        m = re.fullmatch(r'Lv\.(\d+) - Lv\.(\d+)', ct[str(r['desc'])])
+        if not m:
+            sys.exit(f'world_difficulty_city {r["id"]}: range {ct[str(r["desc"])]}')
+        f = r['condition'].split('#')
+        if f[0] == '2007' and len(f) == 2:
+            cond = {'task': tname(int(f[1])), 'whole': True}
+        elif f[0] == '12045' and len(f) == 3:
+            cond = {'task': tname(int(f[1])), 'whole': False}
+        else:
+            sys.exit(f'world_difficulty_city {r["id"]}: condition {r["condition"]}')
+        top = re.search(r'tex_icon_petscore_([A-Z]+)\.png$', r['petAbilityTop'])
+        city.append({'map': maps[r['mapid']], 'lv': r['difficultLv'], 'low': int(m.group(1)), 'high': int(m.group(2)),
+                     'cond': cond, 'kibo': [x for x in r['addPet'].split('|') if x], 'pet_top': top.group(1)})
+    # Each trial task's own condition: the first names a level; the others the previous trial and a level, joined
+    # by '|' (its meaning is not given), so the page lists what the condition names and says no more.
+    trials = []
+    for c in city:
+        name = c['cond']['task']
+        if not name.startswith('群星的試煉') or any(t['task'] == name for t in trials):
+            continue
+        r = next(r for r in task['rows'] if tname(r['id']) == name)
+        parts = r['unlockcondition'].split('|')
+        lv = [int(x.split('#')[1]) for x in parts if x.startswith('2004#')]
+        prev = [tname(int(x.split('#')[1])) for x in parts if x.startswith('2007#')]
+        if len(lv) != 1 or len(parts) != 1 + len(prev) or len(prev) > 1:
+            sys.exit(f'{name}: condition {r["unlockcondition"]}')
+        trials.append({'task': name, 'level': lv[0], 'prev': prev[0] if prev else None})
+    return {'levels': levels, 'city': city, 'trials': trials}
 
 
 _ITEMS = {}

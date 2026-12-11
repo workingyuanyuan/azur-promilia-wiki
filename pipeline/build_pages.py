@@ -1213,6 +1213,66 @@ def home_level_page():
     return head + '\n' + '\n'.join(body)
 
 
+def world_difficulty_page(by_id):
+    """世界難度 (records/azurdata.json `world_difficulty`)."""
+    W = AZD['world_difficulty']
+    maps = list(dict.fromkeys(c['map'] for c in W['city']))
+    at = {(c['map'], c['lv']): c for c in W['city']}
+    rows = []
+    for x in W['levels']:
+        cs = [at[(m, x['lv'])] for m in maps if (m, x['lv']) in at]
+        conds = {json.dumps(c['cond'], ensure_ascii=False) for c in cs}
+        tops = {c['pet_top'] for c in cs}
+        if len(conds) != 1 or len(tops) != 1:
+            raise SystemExit(f"world difficulty {x['lv']}: maps differ in condition or Kibo rank")
+        c = cs[0]['cond']
+        cond = f"完成任務「{c['task']}」" if c['whole'] else f"任務「{c['task']}」進行到指定步驟"
+        rows.append([x['lv'], x['name'], x['title'], x['state'], cond,
+                     *[f"{at[(m, x['lv'])]['low']}–{at[(m, x['lv'])]['high']}" if (m, x['lv']) in at else '—' for m in maps],
+                     tops.pop()])
+    added = {}
+    for c in W['city']:
+        if c['kibo']:
+            added.setdefault(c['map'], []).append(c)
+    T = W['trials']
+    if T[0]['prev'] or any(t['prev'] != p['task'] for p, t in zip(T, T[1:])):
+        raise SystemExit('world difficulty: the trials do not form one chain')
+    body = ['## 各級難度', '',
+            table(['等級', '難度', '名稱', '星脈', '開放條件', *[f'{m}怪物強度區間' for m in maps], '奇波潛能最高評級'], rows),
+            f"- 任務「{T[0]['task']}」的開放條件是星識等級 {T[0]['level']} 級；之後各段的開放條件列出前一段試煉與星識等級："
+            + '、'.join(f"{t['task'].rsplit('·', 1)[-1]} {t['level']} 級" for t in T[1:]) + '。',
+            "- 世界難度表的難度簡述給的是不分地圖的怪物等級區間，與上表的怪物強度區間不同：" + '、'.join(f"{x['lv']} 級 {x['note'][0]}–{x['note'][1]}" for x in W['levels']) + '。']
+    for m, cs in added.items():
+        lists = {tuple(c['kibo']) for c in cs}
+        if len(lists) != 1:
+            raise SystemExit(f'world difficulty: {m} adds different Kibo by level')
+        ks = []
+        for k in lists.pop():
+            kb = by_id.get(k) or by_id.get(int(k))
+            if not kb:
+                raise SystemExit(f'world difficulty: Kibo {k} outside the catalogue')
+            ks.append(kibo_link(kb))
+        first = min(cs, key=lambda c: c['lv'])
+        title = next(x['title'] for x in W['levels'] if x['lv'] == first['lv'])
+        body.append(f"- {m}從第 {first['lv']} 級（{title}）起新增 {len(ks)} 種奇波：" + '、'.join(ks) + '。')
+    body.append('')
+    lo, hi = W['levels'][0], W['levels'][-1]
+    desc = f"世界難度共 {len(W['levels'])} 級，從{lo['name']}的{lo['title']}到{hi['name']}的{hi['title']}，難度越高怪物強度區間越高。"
+    sources = [azd_source('CN/tables/world_difficulty.json', '難度名稱與星脈'),
+               azd_source('CN/tables/world_difficulty_city.json', '各地圖的怪物強度區間、開放條件、新增奇波、奇波潛能最高評級'),
+               azd_source('CN/tables/world_area.json', '地圖名稱'),
+               azd_source('CN/tables/task.json', '任務名稱與開放條件'),
+               azd_source('CN/tables/common_condition.json', '條件 2004 星識等級、12045 與 2007 完成任務')]
+    head = front('世界難度', desc,
+                 f"{AZD_APPLIES}；難度、地圖、任務與奇波以外的名稱為國服文字轉為繁體字",
+                 f"第 2 級起，每一級要先完成對應的一段「群星的試煉」任務；新芽山谷與弗利斯城邦的怪物強度區間不同。",
+                 sources,
+                 aliases=['世界难度', '世界等級', '世界等级', '星脈', '星脉', '群星的試煉', '群星的试炼', '難度等級', '难度等级',
+                          '初之星溯', '恆之星淵', '恒之星渊', 'World difficulty'],
+                 verified='2026-12-11')
+    return head + '\n' + '\n'.join(body)
+
+
 def main():
     chars = load('characters.json')
     kibo = load('kibo.json')
@@ -1266,6 +1326,7 @@ def main():
     write('systems/player-level.md', player_level_page())
     write('systems/favorability.md', favorability_page())
     write('systems/home-level.md', home_level_page())
+    write('systems/world-difficulty.md', world_difficulty_page(by_id))
     print('characters with pages:', len(written), 'kibo pages:', pages)
     build_community.main()
 
