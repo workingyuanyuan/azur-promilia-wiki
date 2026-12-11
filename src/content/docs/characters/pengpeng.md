@@ -16,6 +16,8 @@ art:
 sources:
   - title: "星原檔案室：芃芃（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）"
     url: https://promilia.wiki/zh-Hant/hero/101007
+  - title: "星原檔案室：糖啾啾（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）"
+    url: https://promilia.wiki/zh-Hant/pet/500748
   - title: "BWIKI：芃芃（修訂 24994，2026-11-29）"
     url: https://wiki.biligame.com/ap/index.php?title=%E8%8A%83%E8%8A%83&oldid=24994
   - title: "《藍色星原：旅謠》「恆常觀測」玩法機率公告（台港澳官方網站，2026-11-26）：常駐角色"
@@ -47,6 +49,7 @@ sources:
 | 種族 | 帕米族 |
 | 日文配音 | 小山内怜央 |
 | 加入版本 | 公測 1.0 |
+| 專屬奇波 | [糖啾啾](/kibo/tangjiujiu/)：芃芃的牽絆等級達 6 級時領取 |
 
 ## 技能
 

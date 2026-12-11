@@ -1,7 +1,7 @@
 ---
 title: "奇波养成"
 description: 奇波有星彩、闪光、异色与专属奇波之分，靠星结卡与奇波蛋取得，以潜能训练、牵绊等级与因子培养。
-appliesTo: 公测 1.0，依官方公测前瞻节目（2026-11-20）；异色、幻彩的星结卡与奇波蛋依公测 1.0 的游戏资料（国服 PC 客户端 1.0.0.30，资源 3217420；文字为台服客户端资源 3221745 的原文），由星原档案室解出，2026-12-08 读取；因子读自两份公测首日的玩家整理（NGA，2026-11-26；Bilibili，2026-11-27）；特殊形态的机率读自一份玩家整理（Bilibili，2026-12-01）
+appliesTo: 公测 1.0，依官方公测前瞻节目（2026-11-20）；专属奇波的取得、异色、幻彩的星结卡与奇波蛋依公测 1.0 的游戏资料（国服 PC 客户端 1.0.0.30，资源 3217420；文字为台服客户端资源 3221745 的原文），由星原档案室解出，2026-12-08 读取；因子读自两份公测首日的玩家整理（NGA，2026-11-26；Bilibili，2026-11-27）；特殊形态的机率读自一份玩家整理（Bilibili，2026-12-01）
 caveat: 星彩只改外观，属性与天赋与普通个体相同；闪光看的是奇波有没有闪光因子，普通奇波与星彩奇波都可能有。
 lastVerified: 2026-11-28
 aliases:
@@ -15,6 +15,10 @@ aliases:
   - "闪光星彩"
   - "专属奇波"
   - "專屬奇波"
+  - "好感度專屬奇波"
+  - "好感度专属奇波"
+  - "角色專屬奇波"
+  - "好感 6 級 奇波"
   - "幻彩的星結卡"
   - "幻彩的星结卡"
   - "奇波蛋"
@@ -31,6 +35,34 @@ sources:
     url: https://www.youtube.com/watch?v=1mlQZJMWxOo&t=540s
   - title: 星原档案室：奇波（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）
     url: https://promilia.wiki/zh-Hant/pet
+  - title: 星原档案室：流光烬灭星喵（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）
+    url: https://promilia.wiki/zh-Hant/pet/500753
+  - title: 星原档案室：洛伊莱（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）
+    url: https://promilia.wiki/zh-Hant/pet/500309
+  - title: 星原档案室：帕莫拉（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）
+    url: https://promilia.wiki/zh-Hant/pet/500296
+  - title: 星原档案室：阿兹莱霆（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）
+    url: https://promilia.wiki/zh-Hant/pet/500490
+  - title: 星原档案室：大白大黑（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）
+    url: https://promilia.wiki/zh-Hant/pet/500750
+  - title: 星原档案室：莱朵斯（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）
+    url: https://promilia.wiki/zh-Hant/pet/500751
+  - title: 星原档案室：乌尔（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）
+    url: https://promilia.wiki/zh-Hant/pet/500072
+  - title: 星原档案室：糖啾啾（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）
+    url: https://promilia.wiki/zh-Hant/pet/500748
+  - title: 星原档案室：雪绒花（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）
+    url: https://promilia.wiki/zh-Hant/pet/500544
+  - title: 星原档案室：小火球（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）
+    url: https://promilia.wiki/zh-Hant/pet/500747
+  - title: 星原档案室：木钉（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）
+    url: https://promilia.wiki/zh-Hant/pet/500754
+  - title: 星原档案室：拱拱（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）
+    url: https://promilia.wiki/zh-Hant/pet/500091
+  - title: 星原档案室：丝绒（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）
+    url: https://promilia.wiki/zh-Hant/pet/500755
+  - title: 星原档案室：盖娅（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）
+    url: https://promilia.wiki/zh-Hant/pet/500752
   - title: 星原档案室：幻彩的星结卡（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）
     url: https://promilia.wiki/zh-Hant/items/1000091
   - title: 星原档案室：恒光之蛋·自选（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）
@@ -55,8 +87,26 @@ sources:
 
 ## 专属奇波
 
-- 专属奇波是与某位角色缔结了契约的奇波个体。做完相关任务，或把该角色的牵绊等级提高，就能直接得到。
-- 例如[霜刃狼](/zh-cn/kibo/shuangrenlang/)乌尔是[忒拉拉](/zh-cn/characters/terara/)的专属奇波；忒拉拉抚摸乌尔时有抚摸普通霜刃狼时没有的表现。
+- 专属奇波是与某位角色缔结了契约的奇波个体，有自己的图鉴编号。
+- 14 种专属奇波中，13 种在所属角色的牵绊等级达 6 级时领取；[忒拉拉](/zh-cn/characters/terara/)的[乌尔](/zh-cn/kibo/wuer/)在主线任务中取得。
+- 乌尔是一只[霜刃狼](/zh-cn/kibo/shuangrenlang/)；忒拉拉抚摸乌尔时有抚摸普通霜刃狼时没有的表现。
+
+| 角色 | 专属奇波 | 取得 |
+| --- | --- | --- |
+| [红宝石](/zh-cn/characters/ruby/) | [流光烬灭星喵](/zh-cn/kibo/liuguangjinmiexingmiao/) | 角色牵绊等级 6 级 |
+| [夏儿](/zh-cn/characters/shalle/) | [洛伊莱](/zh-cn/kibo/luoyilai/) | 角色牵绊等级 6 级 |
+| [法兰塔](/zh-cn/characters/faridah/) | [帕莫拉](/zh-cn/kibo/pamola/) | 角色牵绊等级 6 级 |
+| [末音](/zh-cn/characters/morwyn-halkon/) | [阿兹莱霆](/zh-cn/kibo/azilaiting/) | 角色牵绊等级 6 级 |
+| [兰香子](/zh-cn/characters/lan-xiangzi/) | [大白大黑](/zh-cn/kibo/dabaidahei/) | 角色牵绊等级 6 级 |
+| [米砂](/zh-cn/characters/metsa/) | [莱朵斯](/zh-cn/kibo/latiya/) | 角色牵绊等级 6 级 |
+| [忒拉拉](/zh-cn/characters/terara/) | [乌尔](/zh-cn/kibo/wuer/) | 主线任务 |
+| [芃芃](/zh-cn/characters/pengpeng/) | [糖啾啾](/zh-cn/kibo/tangjiujiu/) | 角色牵绊等级 6 级 |
+| [莉莉](/zh-cn/characters/lily/) | [雪绒花](/zh-cn/kibo/xueronghua/) | 角色牵绊等级 6 级 |
+| [米蒂](/zh-cn/characters/mitty/) | [小火球](/zh-cn/kibo/xiaohuoqiu/) | 角色牵绊等级 6 级 |
+| [卡塔露](/zh-cn/characters/kataru/) | [木钉](/zh-cn/kibo/muding/) | 角色牵绊等级 6 级 |
+| [诺诺](/zh-cn/characters/nono/) | [拱拱](/zh-cn/kibo/gonggong/) | 角色牵绊等级 6 级 |
+| [枫糖](/zh-cn/characters/maple/) | [丝绒](/zh-cn/kibo/sirong/) | 角色牵绊等级 6 级 |
+| [艾妮丝](/zh-cn/characters/anais/) | [盖娅](/zh-cn/kibo/gaiya/) | 角色牵绊等级 6 级 |
 
 ## 取得
 
@@ -102,7 +152,7 @@ sources:
 ## 特殊形态的机率
 
 - 特殊形态有五种：异色、星彩、闪光，以及叠加的闪光异色、闪光星彩。[^3]
-- 星彩是 15 种流光配色之一，198 种奇波共用这 15 种；17 种专属奇波没有星彩。[^3]
+- 星彩是 15 种流光配色之一，198 种奇波共用这 15 种，其余 17 种没有星彩。[^3]
 - 异色换成另一套固定配色，没有流光；森彩灵蝶的三种异色以 6:4:3 的权重抽出。[^3]
 - 闪光保留原本的配色，身边环绕金星粒子；只有带闪光的形态带彩色因子，森彩灵蝶的彩色因子有 6 种。[^3]
 

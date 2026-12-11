@@ -16,6 +16,8 @@ art:
 sources:
   - title: "星原档案室：米蒂（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）"
     url: https://promilia.wiki/zh-Hant/hero/108003
+  - title: "星原档案室：小火球（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）"
+    url: https://promilia.wiki/zh-Hant/pet/500747
   - title: "BWIKI：米蒂（修订 24976，2026-11-29）"
     url: https://wiki.biligame.com/ap/index.php?title=%E7%B1%B3%E8%92%82&oldid=24976
   - title: "《蓝色星原：旅谣》「恒常观测」玩法机率公告（港澳台官方网站，2026-11-26）：常驻角色"
@@ -47,6 +49,7 @@ sources:
 | 种族 | 兽人族 |
 | 日文配音 | 日高里菜 |
 | 加入版本 | 公测 1.0 |
+| 专属奇波 | [小火球](/zh-cn/kibo/xiaohuoqiu/)：米蒂的牵绊等级达 6 级时领取 |
 
 ## 技能
 

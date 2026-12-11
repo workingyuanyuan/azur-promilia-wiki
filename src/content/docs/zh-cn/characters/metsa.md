@@ -16,6 +16,8 @@ art:
 sources:
   - title: "星原档案室：米砂（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）"
     url: https://promilia.wiki/zh-Hant/hero/107002
+  - title: "星原档案室：莱朵斯（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）"
+    url: https://promilia.wiki/zh-Hant/pet/500751
   - title: "BWIKI：米砂（修订 24972，2026-11-29）"
     url: https://wiki.biligame.com/ap/index.php?title=%E7%B1%B3%E7%A0%82&oldid=24972
   - title: "《蓝色星原：旅谣》「恒常观测」玩法机率公告（港澳台官方网站，2026-11-26）：常驻角色"
@@ -45,6 +47,7 @@ sources:
 | 种族 | 木精灵族 |
 | 日文配音 | 伊藤静 |
 | 加入版本 | 公测 1.0 |
+| 专属奇波 | [莱朵斯](/zh-cn/kibo/latiya/)：米砂的牵绊等级达 6 级时领取 |
 
 ## 技能
 

@@ -17,6 +17,8 @@ art:
 sources:
   - title: "星原档案室：红宝石（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）"
     url: https://promilia.wiki/zh-Hant/hero/103002
+  - title: "星原档案室：流光烬灭星喵（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）"
+    url: https://promilia.wiki/zh-Hant/pet/500753
   - title: "BWIKI：红宝石（修订 24998，2026-11-29）"
     url: https://wiki.biligame.com/ap/index.php?title=%E7%BA%A2%E5%AE%9D%E7%9F%B3&oldid=24998
   - title: "《蓝色星原：旅谣》「恒常观测」玩法机率公告（港澳台官方网站，2026-11-26）：常驻角色"
@@ -46,6 +48,7 @@ sources:
 | 种族 | 智人族 |
 | 日文配音 | 水树奈々 |
 | 加入版本 | 公测 1.0 |
+| 专属奇波 | [流光烬灭星喵](/zh-cn/kibo/liuguangjinmiexingmiao/)：红宝石的牵绊等级达 6 级时领取 |
 
 ## 技能
 

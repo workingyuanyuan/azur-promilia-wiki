@@ -17,6 +17,8 @@ art:
 sources:
   - title: "星原档案室：末音（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）"
     url: https://promilia.wiki/zh-Hant/hero/109001
+  - title: "星原档案室：阿兹莱霆（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）"
+    url: https://promilia.wiki/zh-Hant/pet/500490
   - title: "BWIKI：末音（修订 25001，2026-11-29）"
     url: https://wiki.biligame.com/ap/index.php?title=%E6%9C%AB%E9%9F%B3&oldid=25001
   - title: "《蓝色星原：旅谣》「恒常观测」玩法机率公告（港澳台官方网站，2026-11-26）：常驻角色"
@@ -46,6 +48,7 @@ sources:
 | 种族 | 高等精灵族 |
 | 日文配音 | 佐仓绫音 |
 | 加入版本 | 公测 1.0 |
+| 专属奇波 | [阿兹莱霆](/zh-cn/kibo/azilaiting/)：末音的牵绊等级达 6 级时领取 |
 
 ## 技能
 

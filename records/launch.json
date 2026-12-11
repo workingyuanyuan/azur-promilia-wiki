@@ -52,6 +52,7 @@
  "characters": {
   "kataru": {
    "id": "108005",
+   "kibo": "500754",
    "rarity": "4星",
    "class": "賦予",
    "name_en": "KATALUA",
@@ -179,6 +180,7 @@
   },
   "han-youyou": {
    "id": "101003",
+   "kibo": null,
    "rarity": "4星",
    "class": "增幅",
    "name_en": "HAN YOUYOU",
@@ -306,6 +308,7 @@
   },
   "terara": {
    "id": "108001",
+   "kibo": "500072",
    "rarity": "4星",
    "class": "猛攻",
    "name_en": "TERARA",
@@ -433,6 +436,7 @@
   },
   "starborn": {
    "id": "199001",
+   "kibo": null,
    "rarity": "4星",
    "class": "增幅",
    "name_en": "STARBORN",
@@ -560,6 +564,7 @@
   },
   "maple": {
    "id": "199008",
+   "kibo": "500755",
    "rarity": "4星",
    "class": "增幅",
    "name_en": "MAPLE",
@@ -687,6 +692,7 @@
   },
   "mitty": {
    "id": "108003",
+   "kibo": "500747",
    "rarity": "4星",
    "class": "增幅",
    "name_en": "MITTY",
@@ -814,6 +820,7 @@
   },
   "anais": {
    "id": "112002",
+   "kibo": "500752",
    "rarity": "4星",
    "class": "賦予",
    "name_en": "ANAIS",
@@ -941,6 +948,7 @@
   },
   "pengpeng": {
    "id": "101007",
+   "kibo": "500748",
    "rarity": "4星",
    "class": "增幅",
    "name_en": "PENGPENG",
@@ -1068,6 +1076,7 @@
   },
   "lily": {
    "id": "102001",
+   "kibo": "500544",
    "rarity": "4星",
    "class": "增幅",
    "name_en": "LILY",
@@ -1195,6 +1204,7 @@
   },
   "symphoria-tarandelion": {
    "id": "107001",
+   "kibo": null,
    "rarity": "4星",
    "class": "猛攻",
    "name_en": "SYMPHORIA",
@@ -1322,6 +1332,7 @@
   },
   "nono": {
    "id": "199003",
+   "kibo": "500091",
    "rarity": "4星",
    "class": "破壞",
    "name_en": "NONO",
@@ -1449,6 +1460,7 @@
   },
   "pei-pei": {
    "id": "101008",
+   "kibo": null,
    "rarity": "5星",
    "class": "爆發",
    "name_en": "PEIPEI",
@@ -1576,6 +1588,7 @@
   },
   "tushan-xiaoyu": {
    "id": "101010",
+   "kibo": null,
    "rarity": "5星",
    "class": "猛攻",
    "name_en": "TUSHANXIAOYU",
@@ -1703,6 +1716,7 @@
   },
   "shalle": {
    "id": "109002",
+   "kibo": "500309",
    "rarity": "5星",
    "class": "爆發",
    "name_en": "SHALLE",
@@ -1830,6 +1844,7 @@
   },
   "cathbelle": {
    "id": "112001",
+   "kibo": null,
    "rarity": "5星",
    "class": "破壞",
    "name_en": "CATHBELLE",
@@ -1957,6 +1972,7 @@
   },
   "morwyn-halkon": {
    "id": "109001",
+   "kibo": "500490",
    "rarity": "5星",
    "class": "猛攻",
    "name_en": "MORWYN",
@@ -2084,6 +2100,7 @@
   },
   "faridah": {
    "id": "111001",
+   "kibo": "500296",
    "rarity": "5星",
    "class": "破壞",
    "name_en": "FARIDAH",
@@ -2211,6 +2228,7 @@
   },
   "luruka": {
    "id": "108002",
+   "kibo": null,
    "rarity": "5星",
    "class": "賦予",
    "name_en": "LURUKA",
@@ -2338,6 +2356,7 @@
   },
   "metsa": {
    "id": "107002",
+   "kibo": "500751",
    "rarity": "5星",
    "class": "賦予",
    "name_en": "METSA",
@@ -2465,6 +2484,7 @@
   },
   "ruby": {
    "id": "103002",
+   "kibo": "500753",
    "rarity": "5星",
    "class": "猛攻",
    "name_en": "RUBY",
@@ -2592,6 +2612,7 @@
   },
   "lan-xiangzi": {
    "id": "101014",
+   "kibo": "500750",
    "rarity": "5星",
    "class": "增幅",
    "name_en": "LAN XIANGZI",
@@ -2719,6 +2740,7 @@
   },
   "abyy": {
    "id": "107003",
+   "kibo": null,
    "rarity": "5星",
    "class": "破壞",
    "name_en": "ABBY",
@@ -4337,6 +4359,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50076501",
@@ -4545,6 +4568,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50013901",
@@ -4771,6 +4795,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50076401",
@@ -4972,6 +4997,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50008403",
@@ -5138,6 +5164,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50008303",
@@ -5297,6 +5324,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50013801",
@@ -5512,6 +5540,7 @@
    ],
    "shiny": true,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50015602",
@@ -5680,6 +5709,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50015802",
@@ -5837,6 +5867,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50000602",
@@ -6051,6 +6082,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50000502",
@@ -6252,6 +6284,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50021101",
@@ -6482,6 +6515,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50021201",
@@ -6693,6 +6727,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50081701",
@@ -6878,6 +6913,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50081801",
@@ -7083,6 +7119,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50076601",
@@ -7305,6 +7342,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50021601",
@@ -7482,6 +7520,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50024601",
@@ -7638,6 +7677,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50061101",
@@ -7802,6 +7842,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50061001",
@@ -7962,6 +8003,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50060901",
@@ -8118,6 +8160,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50021401",
@@ -8295,6 +8338,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50008503",
@@ -8457,6 +8501,10 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": {
+    "hero": "101007",
+    "bond_level": 6
+   },
    "skills": [
     {
      "id": "50074801",
@@ -8598,6 +8646,7 @@
    ],
    "shiny": true,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50003801",
@@ -8764,6 +8813,10 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": {
+    "hero": "108003",
+    "bond_level": 6
+   },
    "skills": [
     {
      "id": "50074702",
@@ -8903,6 +8956,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50021501",
@@ -9063,6 +9117,7 @@
    ],
    "shiny": true,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50015702",
@@ -9217,6 +9272,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50014001",
@@ -9459,6 +9515,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50005801",
@@ -9608,6 +9665,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50000702",
@@ -9817,6 +9875,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50024401",
@@ -9973,6 +10032,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50024501",
@@ -10135,6 +10195,7 @@
    ],
    "shiny": true,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50003701",
@@ -10320,6 +10381,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50003901",
@@ -10482,6 +10544,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50081401",
@@ -10644,6 +10707,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50081301",
@@ -10810,6 +10874,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50081201",
@@ -10967,6 +11032,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50036401",
@@ -11113,6 +11179,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50029301",
@@ -11291,6 +11358,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50011001",
@@ -11437,6 +11505,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50011101",
@@ -11609,6 +11678,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50002616",
@@ -11762,6 +11832,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50026202",
@@ -11892,6 +11963,7 @@
    ],
    "shiny": true,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50018602",
@@ -12021,6 +12093,7 @@
    ],
    "shiny": true,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50006701",
@@ -12171,6 +12244,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50039901",
@@ -12361,6 +12435,10 @@
      ]
     }
    },
+   "exclusive": {
+    "hero": "112002",
+    "bond_level": 6
+   },
    "skills": [
     {
      "id": "50075201",
@@ -12498,6 +12576,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50026302",
@@ -12622,6 +12701,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50026102",
@@ -12748,6 +12828,7 @@
    ],
    "shiny": true,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50018702",
@@ -12878,6 +12959,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50029401",
@@ -13082,6 +13164,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50029501",
@@ -13260,6 +13343,7 @@
    ],
    "shiny": true,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50000302",
@@ -13442,6 +13526,7 @@
    ],
    "shiny": true,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50000202",
@@ -13611,6 +13696,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50009701",
@@ -13815,6 +13901,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50009801",
@@ -14013,6 +14100,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50006801",
@@ -14137,6 +14225,7 @@
    ],
    "shiny": true,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50006601",
@@ -14262,6 +14351,7 @@
    ],
    "shiny": true,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50000404",
@@ -14439,6 +14529,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50035701",
@@ -14563,6 +14654,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50060502",
@@ -14761,6 +14853,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50060602",
@@ -14960,6 +15053,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50006501",
@@ -15125,6 +15219,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50012302",
@@ -15391,6 +15486,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50012402",
@@ -15658,6 +15754,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50012702",
@@ -15818,6 +15915,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50012602",
@@ -15998,6 +16096,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50005601",
@@ -16171,6 +16270,7 @@
    ],
    "shiny": true,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50004401",
@@ -16460,6 +16560,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50012002",
@@ -16611,6 +16712,7 @@
    ],
    "shiny": true,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50004501",
@@ -16885,6 +16987,7 @@
    ],
    "shiny": true,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50030401",
@@ -17025,6 +17128,7 @@
    ],
    "shiny": true,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50030501",
@@ -17190,6 +17294,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50030601",
@@ -17338,6 +17443,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50012802",
@@ -17497,6 +17603,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50012502",
@@ -17760,6 +17867,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50036901",
@@ -17968,6 +18076,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50009203",
@@ -18123,6 +18232,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50037101",
@@ -18292,6 +18402,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50035801",
@@ -18417,6 +18528,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50006401",
@@ -18600,6 +18712,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50018502",
@@ -18758,6 +18871,7 @@
    ],
    "shiny": true,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50004302",
@@ -19024,6 +19138,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50005504",
@@ -19190,6 +19305,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50036801",
@@ -19396,6 +19512,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50035301",
@@ -19562,6 +19679,10 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": {
+    "hero": "102001",
+    "bond_level": 6
+   },
    "skills": [
     {
      "id": "50054401",
@@ -19710,6 +19831,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50000102",
@@ -19887,6 +20009,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50037001",
@@ -20093,6 +20216,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50005401",
@@ -20256,6 +20380,10 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": {
+    "hero": "109001",
+    "bond_level": 6
+   },
    "skills": [
     {
      "id": "50049001",
@@ -20458,6 +20586,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50006901",
@@ -20683,6 +20812,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50007001",
@@ -20915,6 +21045,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50017502",
@@ -21065,6 +21196,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50016602",
@@ -21328,6 +21460,10 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": {
+    "hero": "199003",
+    "bond_level": 6
+   },
    "skills": [
     {
      "id": "50009101",
@@ -21444,6 +21580,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50013001",
@@ -21673,6 +21810,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50013101",
@@ -21877,6 +22015,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50012901",
@@ -22102,6 +22241,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50002504",
@@ -22237,6 +22377,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50057601",
@@ -22473,6 +22614,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50008201",
@@ -22709,6 +22851,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50082001",
@@ -22888,6 +23031,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50016402",
@@ -23145,6 +23289,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50016502",
@@ -23403,6 +23548,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50017402",
@@ -23554,6 +23700,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50017302",
@@ -23722,6 +23869,10 @@
      ]
     }
    },
+   "exclusive": {
+    "hero": "111001",
+    "bond_level": 6
+   },
    "skills": [
     {
      "id": "50029601",
@@ -23887,6 +24038,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50081901",
@@ -24054,6 +24206,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50024801",
@@ -24262,6 +24415,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50024701",
@@ -24466,6 +24620,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50024901",
@@ -24691,6 +24846,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50023101",
@@ -24848,6 +25004,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50016801",
@@ -25057,6 +25214,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50016701",
@@ -25265,6 +25423,7 @@
    ],
    "shiny": true,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50005701",
@@ -25389,6 +25548,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50011502",
@@ -25549,6 +25709,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50011402",
@@ -25705,6 +25866,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50002102",
@@ -25865,6 +26027,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50025501",
@@ -26025,6 +26188,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50071301",
@@ -26181,6 +26345,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50071401",
@@ -26341,6 +26506,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50071501",
@@ -26518,6 +26684,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50025601",
@@ -26675,6 +26842,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50008003",
@@ -26936,6 +27104,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50011602",
@@ -27113,6 +27282,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50002201",
@@ -27270,6 +27440,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50008102",
@@ -27545,6 +27716,10 @@
      "materials": []
     }
    },
+   "exclusive": {
+    "hero": "108001",
+    "main_story": true
+   },
    "skills": [
     {
      "id": "50007201",
@@ -27693,6 +27868,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50035601",
@@ -27841,6 +28017,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50002001",
@@ -27997,6 +28174,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50007903",
@@ -28154,6 +28332,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50087101",
@@ -28331,6 +28510,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50025401",
@@ -28500,6 +28680,7 @@
      "materials": []
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50002404",
@@ -28694,6 +28875,7 @@
      "materials": []
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50002404",
@@ -28824,6 +29006,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50053701",
@@ -29017,6 +29200,10 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": {
+    "hero": "107002",
+    "bond_level": 6
+   },
    "skills": [
     {
      "id": "50075101",
@@ -29133,6 +29320,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50042101",
@@ -29257,6 +29445,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50041901",
@@ -29382,6 +29571,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50051701",
@@ -29611,6 +29801,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50042001",
@@ -29760,6 +29951,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50026001",
@@ -29885,6 +30077,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50014901",
@@ -30065,6 +30258,7 @@
    ],
    "shiny": true,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50004805",
@@ -30304,6 +30498,7 @@
     ],
     "saddle": null
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50002304",
@@ -30484,6 +30679,7 @@
     ],
     "saddle": null
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50002304",
@@ -30605,6 +30801,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50051601",
@@ -30833,6 +31030,7 @@
    ],
    "shiny": true,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50004604",
@@ -31067,6 +31265,7 @@
    ],
    "shiny": true,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50004705",
@@ -31303,6 +31502,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50014801",
@@ -31485,6 +31685,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50014701",
@@ -31662,6 +31863,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50025901",
@@ -31791,6 +31993,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50051801",
@@ -32039,6 +32242,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50020901",
@@ -32203,6 +32407,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50020801",
@@ -32369,6 +32574,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50089701",
@@ -32483,6 +32689,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50089601",
@@ -32597,6 +32804,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50025801",
@@ -32744,6 +32952,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50003503",
@@ -32900,6 +33109,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50020701",
@@ -33062,6 +33272,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50005202",
@@ -33228,6 +33439,7 @@
    ],
    "shiny": true,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50013202",
@@ -33391,6 +33603,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50013402",
@@ -33608,6 +33821,7 @@
    ],
    "shiny": true,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50013302",
@@ -33844,6 +34058,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50004202",
@@ -34067,6 +34282,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50059903",
@@ -34191,6 +34407,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50060003",
@@ -34326,6 +34543,10 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": {
+    "hero": "108005",
+    "bond_level": 6
+   },
    "skills": [
     {
      "id": "50075401",
@@ -34527,6 +34748,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50013701",
@@ -34682,6 +34904,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50013501",
@@ -34830,6 +35053,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50047001",
@@ -35092,6 +35316,7 @@
    ],
    "shiny": true,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50004102",
@@ -35313,6 +35538,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50046903",
@@ -35575,6 +35801,7 @@
    ],
    "shiny": true,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50004002",
@@ -35784,6 +36011,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50046701",
@@ -35907,6 +36135,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50060103",
@@ -36037,6 +36266,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50005102",
@@ -36214,6 +36444,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50046801",
@@ -36358,6 +36589,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50005302",
@@ -36524,6 +36756,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50093301",
@@ -36807,6 +37040,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50036703",
@@ -36931,6 +37165,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50011801",
@@ -37108,6 +37343,10 @@
      ]
     }
    },
+   "exclusive": {
+    "hero": "109002",
+    "bond_level": 6
+   },
    "skills": [
     {
      "id": "50030901",
@@ -37258,6 +37497,7 @@
    ],
    "shiny": true,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50009305",
@@ -37529,6 +37769,7 @@
    ],
    "shiny": true,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50031302",
@@ -37770,6 +38011,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50036603",
@@ -37899,6 +38141,10 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": {
+    "hero": "199008",
+    "bond_level": 6
+   },
    "skills": [
     {
      "id": "50075503",
@@ -38161,6 +38407,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50020601",
@@ -38277,6 +38524,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50011701",
@@ -38436,6 +38684,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50093201",
@@ -38719,6 +38968,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50036503",
@@ -38845,6 +39095,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50081601",
@@ -39154,6 +39405,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50060201",
@@ -39351,6 +39603,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50032001",
@@ -39565,6 +39818,10 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": {
+    "hero": "101014",
+    "bond_level": 6
+   },
    "skills": [
     {
      "id": "50075001",
@@ -39815,6 +40072,7 @@
    ],
    "shiny": true,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50021301",
@@ -40040,6 +40298,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50055801",
@@ -40296,6 +40555,10 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": {
+    "hero": "103002",
+    "bond_level": 6
+   },
    "skills": [
     {
      "id": "50075301",
@@ -40466,6 +40729,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50036001",
@@ -40691,6 +40955,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50017901",
@@ -40954,6 +41219,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50009601",
@@ -41115,6 +41381,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50009501",
@@ -41277,6 +41544,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50031901",
@@ -41478,6 +41746,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50055701",
@@ -41761,6 +42030,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50018101",
@@ -42002,6 +42272,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50035401",
@@ -42125,6 +42396,7 @@
    ],
    "shiny": true,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50057301",
@@ -42266,6 +42538,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50018001",
@@ -42513,6 +42786,7 @@
    ],
    "shiny": true,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50022001",
@@ -42775,6 +43049,7 @@
    ],
    "shiny": true,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50057401",
@@ -42949,6 +43224,7 @@
      ]
     }
    },
+   "exclusive": null,
    "skills": [
     {
      "id": "50035501",
@@ -43072,6 +43348,7 @@
    ],
    "shiny": true,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50057501",
@@ -43233,6 +43510,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50081501",
@@ -43543,6 +43821,7 @@
    ],
    "shiny": false,
    "mount": null,
+   "exclusive": null,
    "skills": [
     {
      "id": "50032101",

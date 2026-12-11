@@ -17,6 +17,8 @@ art:
 sources:
   - title: "星原檔案室：夏兒（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）"
     url: https://promilia.wiki/zh-Hant/hero/109002
+  - title: "星原檔案室：洛伊萊（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）"
+    url: https://promilia.wiki/zh-Hant/pet/500309
   - title: "BWIKI：夏儿（修訂 25002，2026-11-29）"
     url: https://wiki.biligame.com/ap/index.php?title=%E5%A4%8F%E5%84%BF&oldid=25002
   - title: "《藍色星原：旅謠》「恆常觀測」玩法機率公告（台港澳官方網站，2026-11-26）：常駐角色"
@@ -48,6 +50,7 @@ sources:
 | 種族 | 高等精靈族 |
 | 日文配音 | 大西沙織 |
 | 加入版本 | 公測 1.0 |
+| 專屬奇波 | [洛伊萊](/kibo/luoyilai/)：夏兒的牽絆等級達 6 級時領取 |
 
 ## 技能
 

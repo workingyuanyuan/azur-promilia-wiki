@@ -17,6 +17,8 @@ art:
 sources:
   - title: "星原檔案室：紅寶石（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）"
     url: https://promilia.wiki/zh-Hant/hero/103002
+  - title: "星原檔案室：流光燼滅星喵（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）"
+    url: https://promilia.wiki/zh-Hant/pet/500753
   - title: "BWIKI：红宝石（修訂 24998，2026-11-29）"
     url: https://wiki.biligame.com/ap/index.php?title=%E7%BA%A2%E5%AE%9D%E7%9F%B3&oldid=24998
   - title: "《藍色星原：旅謠》「恆常觀測」玩法機率公告（台港澳官方網站，2026-11-26）：常駐角色"
@@ -46,6 +48,7 @@ sources:
 | 種族 | 智人族 |
 | 日文配音 | 水樹奈々 |
 | 加入版本 | 公測 1.0 |
+| 專屬奇波 | [流光燼滅星喵](/kibo/liuguangjinmiexingmiao/)：紅寶石的牽絆等級達 6 級時領取 |
 
 ## 技能
 

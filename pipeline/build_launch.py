@@ -15,7 +15,8 @@ Only these fields are read, and the script stops when one of them is not what it
   characters  skills[].levels[].description / cooldownSeconds / energyCost (promilia's
               skillBreakNotice dates the skill text to 3217420), attributes (稀有度, 职业,
               英文名, 主属性, 副属性, 阵营, 角色势力, 种族), the weapon tag of the catalog,
-              heroProfile.grades (定弦). The class is the Taiwan text of the subtitle where it
+              heroProfile.grades (定弦), recommendations.fixedPet (the character's own Kibo,
+              where the catalog shows it). The class is the Taiwan text of the subtitle where it
               is official.
   靈子        attributes (稀有度, 职业, 属性), numeric.attributes (values at levels 1 and 100),
               skills[0].levels (one star, full stars); promilia marks only their pictures 三测.
@@ -24,7 +25,8 @@ Only these fields are read, and the script stops when one of them is not what it
               range), talentPools (home talents, mainland text: the Taiwan text has none),
               ranch (pasture products), petSkills.battle (level 1 of its one variant 当前原生配置;
               特技 = 固定技能, 技能, 合击 = 合擊技能), petTraits, petAcquisition.evolution (the line,
-              levels and items), the catalog's
+              levels and items; `exclusive` marks a character's own Kibo), petAcquisition.sources
+              of a character's own Kibo (how it is received), the catalog's
               特殊 facet. Not read: the top-level `skills` (the third test's skills), petSkills.duel
               (the 奇波對決 card game), `relations` (dated 2302423, the third test). Joined to
               records/kibo.json by id: its slug is kept; a Kibo only in the launch data gets the slug
@@ -157,7 +159,10 @@ def characters():
             name, name_cn, _ = text_pair(g['title'], tg.get('title'), f"{c['slug']} 定弦 {g['grade']} name")
             text, text_cn, st = text_pair(g['description'], tg.get('description'), f"{c['slug']} 定弦 {g['grade']}")
             grades.append({'grade': g['grade'], 'name': name, 'name_cn': name_cn, 'text': text, 'text_cn': text_cn, 'status': st})
-        out[c['slug']] = {'id': c['id'], 'rarity': attr['稀有度'], 'class': cls, 'name_en': attr['英文名'],
+        # The character's own Kibo (專屬奇波); one the catalog does not show has no page and is left out.
+        fp = (d.get('recommendations') or {}).get('fixedPet')
+        own = fp['id'] if fp and fp.get('catalogVisible') else None
+        out[c['slug']] = {'id': c['id'], 'kibo': own, 'rarity': attr['稀有度'], 'class': cls, 'name_en': attr['英文名'],
                           'element': element, 'weapon': s2tw.convert(weapon[0]),
                           'faction': camp if power in (camp, s2tw.convert(attr['阵营'])) else f'{power}-{camp}',
                           'race': s2tw.convert(attr['种族']), 'skills': sorted(skills, key=lambda x: x['n']), 'grades': grades}
@@ -298,6 +303,28 @@ def kibo():
         if not traits:
             sys.exit(f'{where}: no traits')
         evo = d['petAcquisition']['evolution']
+        # A character's own Kibo (evolution.exclusive) and how it is received, from the source of
+        # kind 角色牵绊奖励 (the character's bond level: unlockCondition 13000#<character>#<level>)
+        # or 角色剧情获得 (a main-story quest: unlockCondition 12045#<quest>#<node>).
+        own = [s for s in d['petAcquisition']['sources'] if s['kind'] in ('角色牵绊奖励', '角色剧情获得')]
+        exclusive = None
+        if evo.get('exclusive') or own:
+            if not evo.get('exclusive') or len(own) != 1 or len(evo['nodes']) != 1:
+                sys.exit(f"{where}: exclusive {evo.get('exclusive')} with sources {[s['kind'] for s in own]}")
+            s = own[0]
+            hero = s['href'].removeprefix('/hero/')
+            ev = [e for e in s['evidence'] if e.startswith('char_kibo:')]
+            if f'hero:{hero}.kiboId={i}' not in s['evidence'] or len(ev) != 1:
+                sys.exit(f"{where}: evidence {s['evidence']}")
+            if s['kind'] == '角色牵绊奖励':
+                m = re.fullmatch(rf'char_kibo:{hero}\.getType=1 / unlockCondition=13000#{hero}#(\d+)', ev[0])
+                if not m or s['description'] != f'牵绊等级{m.group(1)}级领取':
+                    sys.exit(f"{where}: bond reward {ev[0]} {s['description']}")
+                exclusive = {'hero': hero, 'bond_level': int(m.group(1))}
+            else:
+                if not re.fullmatch(rf'char_kibo:{hero}\.getType=2 / unlockCondition=12045#\d+#\d+', ev[0]) or s['description'] != '主线任务获得':
+                    sys.exit(f"{where}: story reward {ev[0]} {s['description']}")
+                exclusive = {'hero': hero, 'main_story': True}
         ids = [n['id'] for n in evo['nodes']]
         if i not in ids or len(evo['steps']) != len(ids) - 1:
             sys.exit(f'{where}: evolution {ids} with {len(evo["steps"])} steps')
@@ -362,7 +389,7 @@ def kibo():
                      'stage': s2tw.convert(a['阶段']), 'tag': s2tw.convert(a['标签']), 'height': a['身高'],
                      'size': s2tw.convert(a['体型']), 'work': [s2tw.convert(w) for w in work], 'drops': drops,
                      'drops_cn': [x for x in a['掉落素材'].split('、') if x],
-                     'shiny': '异色' in a, 'mount': mount,
+                     'shiny': '异色' in a, 'mount': mount, 'exclusive': exclusive,
                      'skills': skills, 'traits': traits,
                      'labor': labor, 'talents': talents, 'ranch': ranch,
                      'chain': chain if len(chain) > 1 else [],
@@ -583,6 +610,15 @@ def main():
         'gear': gear(),
         'home': home(),
     }
+    # A character's own Kibo and the Kibo's character name each other.
+    by_id = {k['id']: k for k in out['kibo'].values()}
+    for slug, c in out['characters'].items():
+        if c['kibo'] and (c['kibo'] not in by_id or (by_id[c['kibo']]['exclusive'] or {}).get('hero') != c['id']):
+            sys.exit(f"{slug}: own Kibo {c['kibo']} does not name the character")
+    heroes = {c['id'] for c in out['characters'].values()}
+    for k in by_id.values():
+        if k['exclusive'] and k['exclusive']['hero'] in heroes and k['id'] not in {c['kibo'] for c in out['characters'].values()}:
+            sys.exit(f"Kibo {k['id']}: its character does not name it")
     (RECORDS / 'launch.json').write_text(json.dumps(out, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     conv = sum(s['status'] != 'official' for c in out['characters'].values() for s in c['skills'] + c['grades'])
     kconv = sum(s['status'] != 'official' for k in out['kibo'].values() for s in k['skills'] + k['traits'])

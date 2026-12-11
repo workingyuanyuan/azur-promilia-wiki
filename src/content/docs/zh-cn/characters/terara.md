@@ -16,6 +16,8 @@ art:
 sources:
   - title: "星原档案室：忒拉拉（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）"
     url: https://promilia.wiki/zh-Hant/hero/108001
+  - title: "星原档案室：乌尔（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）"
+    url: https://promilia.wiki/zh-Hant/pet/500072
   - title: "BWIKI：忒拉拉（修订 24974，2026-11-29）"
     url: https://wiki.biligame.com/ap/index.php?title=%E5%BF%92%E6%8B%89%E6%8B%89&oldid=24974
   - title: "《蓝色星原：旅谣》「恒常观测」玩法机率公告（港澳台官方网站，2026-11-26）：常驻角色"
@@ -47,6 +49,7 @@ sources:
 | 种族 | 兽人族 |
 | 日文配音 | ファイルーズあい |
 | 加入版本 | 公测 1.0 |
+| 专属奇波 | [乌尔](/zh-cn/kibo/wuer/)：主线任务中取得 |
 
 ## 技能
 

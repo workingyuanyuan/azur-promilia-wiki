@@ -1,7 +1,7 @@
 ---
 title: 奇波養成
 description: 奇波有星彩、閃光、異色與專屬奇波之分，靠星結卡與奇波蛋取得，以潛能訓練、牽絆等級與因子培養。
-appliesTo: 公測 1.0，依官方公測前瞻節目（2026-11-20）；異色、幻彩的星結卡與奇波蛋依公測 1.0 的遊戲資料（國服 PC 客戶端 1.0.0.30，資源 3217420；文字為台服客戶端資源 3221745 的原文），由星原檔案室解出，2026-12-08 讀取；因子讀自兩份公測首日的玩家整理（NGA，2026-11-26；Bilibili，2026-11-27）；特殊形態的機率讀自一份玩家整理（Bilibili，2026-12-01）
+appliesTo: 公測 1.0，依官方公測前瞻節目（2026-11-20）；專屬奇波的取得、異色、幻彩的星結卡與奇波蛋依公測 1.0 的遊戲資料（國服 PC 客戶端 1.0.0.30，資源 3217420；文字為台服客戶端資源 3221745 的原文），由星原檔案室解出，2026-12-08 讀取；因子讀自兩份公測首日的玩家整理（NGA，2026-11-26；Bilibili，2026-11-27）；特殊形態的機率讀自一份玩家整理（Bilibili，2026-12-01）
 caveat: 星彩只改外觀，屬性與天賦與普通個體相同；閃光看的是奇波有沒有閃光因子，普通奇波與星彩奇波都可能有。
 lastVerified: 2026-11-28
 aliases:
@@ -15,6 +15,10 @@ aliases:
   - 闪光星彩
   - 专属奇波
   - 專屬奇波
+  - 好感度專屬奇波
+  - 好感度专属奇波
+  - 角色專屬奇波
+  - 好感 6 級 奇波
   - 幻彩的星結卡
   - 幻彩的星结卡
   - 奇波蛋
@@ -31,6 +35,34 @@ sources:
     url: https://www.youtube.com/watch?v=1mlQZJMWxOo&t=540s
   - title: 星原檔案室：奇波（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）
     url: https://promilia.wiki/zh-Hant/pet
+  - title: 星原檔案室：流光燼滅星喵（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）
+    url: https://promilia.wiki/zh-Hant/pet/500753
+  - title: 星原檔案室：洛伊萊（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）
+    url: https://promilia.wiki/zh-Hant/pet/500309
+  - title: 星原檔案室：帕莫拉（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）
+    url: https://promilia.wiki/zh-Hant/pet/500296
+  - title: 星原檔案室：阿茲萊霆（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）
+    url: https://promilia.wiki/zh-Hant/pet/500490
+  - title: 星原檔案室：大白大黑（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）
+    url: https://promilia.wiki/zh-Hant/pet/500750
+  - title: 星原檔案室：萊朵斯（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）
+    url: https://promilia.wiki/zh-Hant/pet/500751
+  - title: 星原檔案室：烏爾（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）
+    url: https://promilia.wiki/zh-Hant/pet/500072
+  - title: 星原檔案室：糖啾啾（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）
+    url: https://promilia.wiki/zh-Hant/pet/500748
+  - title: 星原檔案室：雪絨花（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）
+    url: https://promilia.wiki/zh-Hant/pet/500544
+  - title: 星原檔案室：小火球（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）
+    url: https://promilia.wiki/zh-Hant/pet/500747
+  - title: 星原檔案室：木釘（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）
+    url: https://promilia.wiki/zh-Hant/pet/500754
+  - title: 星原檔案室：諾諾的豬（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）
+    url: https://promilia.wiki/zh-Hant/pet/500091
+  - title: 星原檔案室：絲絨（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）
+    url: https://promilia.wiki/zh-Hant/pet/500755
+  - title: 星原檔案室：蓋婭（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）
+    url: https://promilia.wiki/zh-Hant/pet/500752
   - title: 星原檔案室：幻彩的星結卡（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）
     url: https://promilia.wiki/zh-Hant/items/1000091
   - title: 星原檔案室：恆光之蛋·自選（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）
@@ -55,8 +87,26 @@ sources:
 
 ## 專屬奇波
 
-- 專屬奇波是與某位角色締結了契約的奇波個體。做完相關任務，或把該角色的牽絆等級提高，就能直接得到。
-- 例如[霜刃狼](/kibo/shuangrenlang/)烏爾是[忒拉拉](/characters/terara/)的專屬奇波；忒拉拉撫摸烏爾時有撫摸普通霜刃狼時沒有的表現。
+- 專屬奇波是與某位角色締結了契約的奇波個體，有自己的圖鑑編號。
+- 14 種專屬奇波中，13 種在所屬角色的牽絆等級達 6 級時領取；[忒拉拉](/characters/terara/)的[烏爾](/kibo/wuer/)在主線任務中取得。
+- 烏爾是一隻[霜刃狼](/kibo/shuangrenlang/)；忒拉拉撫摸烏爾時有撫摸普通霜刃狼時沒有的表現。
+
+| 角色 | 專屬奇波 | 取得 |
+| --- | --- | --- |
+| [紅寶石](/characters/ruby/) | [流光燼滅星喵](/kibo/liuguangjinmiexingmiao/) | 角色牽絆等級 6 級 |
+| [夏兒](/characters/shalle/) | [洛伊萊](/kibo/luoyilai/) | 角色牽絆等級 6 級 |
+| [法蘭塔](/characters/faridah/) | [帕莫拉](/kibo/pamola/) | 角色牽絆等級 6 級 |
+| [末音](/characters/morwyn-halkon/) | [阿茲萊霆](/kibo/azilaiting/) | 角色牽絆等級 6 級 |
+| [蘭香子](/characters/lan-xiangzi/) | [大白大黑](/kibo/dabaidahei/) | 角色牽絆等級 6 級 |
+| [米砂](/characters/metsa/) | [萊朵斯](/kibo/latiya/) | 角色牽絆等級 6 級 |
+| [忒拉拉](/characters/terara/) | [烏爾](/kibo/wuer/) | 主線任務 |
+| [芃芃](/characters/pengpeng/) | [糖啾啾](/kibo/tangjiujiu/) | 角色牽絆等級 6 級 |
+| [莉莉](/characters/lily/) | [雪絨花](/kibo/xueronghua/) | 角色牽絆等級 6 級 |
+| [米蒂](/characters/mitty/) | [小火球](/kibo/xiaohuoqiu/) | 角色牽絆等級 6 級 |
+| [卡塔露](/characters/kataru/) | [木釘](/kibo/muding/) | 角色牽絆等級 6 級 |
+| [諾諾](/characters/nono/) | [諾諾的豬](/kibo/gonggong/) | 角色牽絆等級 6 級 |
+| [楓糖](/characters/maple/) | [絲絨](/kibo/sirong/) | 角色牽絆等級 6 級 |
+| [艾妮絲](/characters/anais/) | [蓋婭](/kibo/gaiya/) | 角色牽絆等級 6 級 |
 
 ## 取得
 
@@ -102,7 +152,7 @@ sources:
 ## 特殊形態的機率
 
 - 特殊形態有五種：異色、星彩、閃光，以及疊加的閃光異色、閃光星彩。[^3]
-- 星彩是 15 種流光配色之一，198 種奇波共用這 15 種；17 種專屬奇波沒有星彩。[^3]
+- 星彩是 15 種流光配色之一，198 種奇波共用這 15 種，其餘 17 種沒有星彩。[^3]
 - 異色換成另一套固定配色，沒有流光；森彩靈蝶的三種異色以 6:4:3 的權重抽出。[^3]
 - 閃光保留原本的配色，身邊環繞金星粒子；只有帶閃光的形態帶彩色因子，森彩靈蝶的彩色因子有 6 種。[^3]
 

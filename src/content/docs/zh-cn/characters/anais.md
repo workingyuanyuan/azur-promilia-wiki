@@ -17,6 +17,8 @@ art:
 sources:
   - title: "星原档案室：艾妮丝（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）"
     url: https://promilia.wiki/zh-Hant/hero/112002
+  - title: "星原档案室：盖娅（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）"
+    url: https://promilia.wiki/zh-Hant/pet/500752
   - title: "BWIKI：艾妮丝（修订 25004，2026-11-29）"
     url: https://wiki.biligame.com/ap/index.php?title=%E8%89%BE%E5%A6%AE%E4%B8%9D&oldid=25004
   - title: "《蓝色星原：旅谣》「恒常观测」玩法机率公告（港澳台官方网站，2026-11-26）：常驻角色"
@@ -48,6 +50,7 @@ sources:
 | 种族 | 兽人族 |
 | 日文配音 | 薄井友里 |
 | 加入版本 | 公测 1.0 |
+| 专属奇波 | [盖娅](/zh-cn/kibo/gaiya/)：艾妮丝的牵绊等级达 6 级时领取 |
 
 ## 技能
 

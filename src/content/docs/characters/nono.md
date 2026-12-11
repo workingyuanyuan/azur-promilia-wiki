@@ -17,6 +17,8 @@ art:
 sources:
   - title: "星原檔案室：諾諾（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）"
     url: https://promilia.wiki/zh-Hant/hero/199003
+  - title: "星原檔案室：諾諾的豬（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）"
+    url: https://promilia.wiki/zh-Hant/pet/500091
   - title: "BWIKI：诺诺（修訂 25005，2026-11-29）"
     url: https://wiki.biligame.com/ap/index.php?title=%E8%AF%BA%E8%AF%BA&oldid=25005
   - title: "《藍色星原：旅謠》「恆常觀測」玩法機率公告（台港澳官方網站，2026-11-26）：常駐角色"
@@ -46,6 +48,7 @@ sources:
 | 種族 | 帕米族 |
 | 日文配音 | 岩井映美里 |
 | 加入版本 | 公測 1.0 |
+| 專屬奇波 | [諾諾的豬](/kibo/gonggong/)：諾諾的牽絆等級達 6 級時領取 |
 
 ## 技能
 

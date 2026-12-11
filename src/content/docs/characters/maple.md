@@ -17,6 +17,8 @@ art:
 sources:
   - title: "星原檔案室：楓糖（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）"
     url: https://promilia.wiki/zh-Hant/hero/199008
+  - title: "星原檔案室：絲絨（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）"
+    url: https://promilia.wiki/zh-Hant/pet/500755
   - title: "BWIKI：枫糖（修訂 24985，2026-11-29）"
     url: https://wiki.biligame.com/ap/index.php?title=%E6%9E%AB%E7%B3%96&oldid=24985
   - title: "《藍色星原：旅謠》「恆常觀測」玩法機率公告（台港澳官方網站，2026-11-26）：常駐角色"
@@ -48,6 +50,7 @@ sources:
 | 種族 | 獸人族 |
 | 日文配音 | 久保田未夢 |
 | 加入版本 | 公測 1.0 |
+| 專屬奇波 | [絲絨](/kibo/sirong/)：楓糖的牽絆等級達 6 級時領取 |
 
 ## 技能
 

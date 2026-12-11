@@ -17,6 +17,8 @@ art:
 sources:
   - title: "星原檔案室：法蘭塔（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）"
     url: https://promilia.wiki/zh-Hant/hero/111001
+  - title: "星原檔案室：帕莫拉（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）"
+    url: https://promilia.wiki/zh-Hant/pet/500296
   - title: "BWIKI：法兰塔（修訂 24992，2026-11-29）"
     url: https://wiki.biligame.com/ap/index.php?title=%E6%B3%95%E5%85%B0%E5%A1%94&oldid=24992
   - title: "《藍色星原：旅謠》「恆常觀測」玩法機率公告（台港澳官方網站，2026-11-26）：常駐角色"
@@ -46,6 +48,7 @@ sources:
 | 種族 | 獸人族 |
 | 日文配音 | 生天目仁美 |
 | 加入版本 | 公測 1.0 |
+| 專屬奇波 | [帕莫拉](/kibo/pamola/)：法蘭塔的牽絆等級達 6 級時領取 |
 
 ## 技能
 

@@ -17,6 +17,8 @@ art:
 sources:
   - title: "星原檔案室：卡塔露（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）"
     url: https://promilia.wiki/zh-Hant/hero/108005
+  - title: "星原檔案室：木釘（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）"
+    url: https://promilia.wiki/zh-Hant/pet/500754
   - title: "BWIKI：卡塔露（修訂 25000，2026-11-29）"
     url: https://wiki.biligame.com/ap/index.php?title=%E5%8D%A1%E5%A1%94%E9%9C%B2&oldid=25000
   - title: "《藍色星原：旅謠》「恆常觀測」玩法機率公告（台港澳官方網站，2026-11-26）：常駐角色"
@@ -46,6 +48,7 @@ sources:
 | 種族 | 獸人族 |
 | 日文配音 | 宮下早紀 |
 | 加入版本 | 公測 1.0 |
+| 專屬奇波 | [木釘](/kibo/muding/)：卡塔露的牽絆等級達 6 級時領取 |
 
 ## 技能
 

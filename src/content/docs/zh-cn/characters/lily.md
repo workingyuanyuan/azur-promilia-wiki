@@ -16,6 +16,8 @@ art:
 sources:
   - title: "星原档案室：莉莉（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）"
     url: https://promilia.wiki/zh-Hant/hero/102001
+  - title: "星原档案室：雪绒花（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）"
+    url: https://promilia.wiki/zh-Hant/pet/500544
   - title: "BWIKI：莉莉（修订 24988，2026-11-29）"
     url: https://wiki.biligame.com/ap/index.php?title=%E8%8E%89%E8%8E%89&oldid=24988
   - title: "《蓝色星原：旅谣》「恒常观测」玩法机率公告（港澳台官方网站，2026-11-26）：常驻角色"
@@ -45,6 +47,7 @@ sources:
 | 种族 | 智人族 |
 | 日文配音 | 金元寿子 |
 | 加入版本 | 公测 1.0 |
+| 专属奇波 | [雪绒花](/zh-cn/kibo/xueronghua/)：莉莉的牵绊等级达 6 级时领取 |
 
 ## 技能
 

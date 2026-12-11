@@ -16,6 +16,8 @@ art:
 sources:
   - title: "星原檔案室：莉莉（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）"
     url: https://promilia.wiki/zh-Hant/hero/102001
+  - title: "星原檔案室：雪絨花（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）"
+    url: https://promilia.wiki/zh-Hant/pet/500544
   - title: "BWIKI：莉莉（修訂 24988，2026-11-29）"
     url: https://wiki.biligame.com/ap/index.php?title=%E8%8E%89%E8%8E%89&oldid=24988
   - title: "《藍色星原：旅謠》「恆常觀測」玩法機率公告（台港澳官方網站，2026-11-26）：常駐角色"
@@ -45,6 +47,7 @@ sources:
 | 種族 | 智人族 |
 | 日文配音 | 金元寿子 |
 | 加入版本 | 公測 1.0 |
+| 專屬奇波 | [雪絨花](/kibo/xueronghua/)：莉莉的牽絆等級達 6 級時領取 |
 
 ## 技能
 

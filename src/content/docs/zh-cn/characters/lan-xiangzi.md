@@ -16,6 +16,8 @@ art:
 sources:
   - title: "星原档案室：兰香子（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）"
     url: https://promilia.wiki/zh-Hant/hero/101014
+  - title: "星原档案室：大白大黑（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）"
+    url: https://promilia.wiki/zh-Hant/pet/500750
   - title: "BWIKI：兰香子（修订 24997，2026-11-29）"
     url: https://wiki.biligame.com/ap/index.php?title=%E5%85%B0%E9%A6%99%E5%AD%90&oldid=24997
   - title: "《蓝色星原：旅谣》「恒常观测」玩法机率公告（港澳台官方网站，2026-11-26）：常驻角色"
@@ -47,6 +49,7 @@ sources:
 | 种族 | 智人族 |
 | 日文配音 | 工藤文音 |
 | 加入版本 | 公测 1.0 |
+| 专属奇波 | [大白大黑](/zh-cn/kibo/dabaidahei/)：兰香子的牵绊等级达 6 级时领取 |
 
 ## 技能
 

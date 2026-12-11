@@ -17,6 +17,8 @@ art:
 sources:
   - title: "星原檔案室：末音（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）"
     url: https://promilia.wiki/zh-Hant/hero/109001
+  - title: "星原檔案室：阿茲萊霆（國服公測 1.0.0.30，資源 3217420；2026-12-08 讀取）"
+    url: https://promilia.wiki/zh-Hant/pet/500490
   - title: "BWIKI：末音（修訂 25001，2026-11-29）"
     url: https://wiki.biligame.com/ap/index.php?title=%E6%9C%AB%E9%9F%B3&oldid=25001
   - title: "《藍色星原：旅謠》「恆常觀測」玩法機率公告（台港澳官方網站，2026-11-26）：常駐角色"
@@ -46,6 +48,7 @@ sources:
 | 種族 | 高等精靈族 |
 | 日文配音 | 佐倉綾音 |
 | 加入版本 | 公測 1.0 |
+| 專屬奇波 | [阿茲萊霆](/kibo/azilaiting/)：末音的牽絆等級達 6 級時領取 |
 
 ## 技能
 

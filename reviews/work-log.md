@@ -60,6 +60,8 @@ The skin took traits from the game's interface in play, studied in frames of lau
 
 2026-12-11, `systems/gear`, `systems/housing` (generated): Claude Opus added 熔煉 (gear) and 元素微粒兌換、料理星級與出售上限 (home) to `pipeline/build_pages.py` from three player videos (小问号Official `BV1Q9CuzuEiH`; CD喜德 `fmXSMwq1pls`, `TMIjQOHJttg`), asked with Gemini and read from frames; Claude Sonnet checked every sentence against the frames (no number wrong; two added words, one over-cited footnote and the dish rule's wording fixed before the build). Provenance in `SOURCES.md`.
 
+2026-12-11, `systems/kibo`, 14 `kibo/` and 13 `characters/` pages (generated): Claude Opus added the 專屬奇波 from the launch data (`pipeline/build_launch.py` reads `petAcquisition.evolution.exclusive` and its source, and `recommendations.fixedPet`; `pipeline/build_pages.py` writes a row 取得 on the Kibo pages, a row 專屬奇波 on the character pages and the character in the Kibo descriptions; the table on `systems/kibo` by hand), compared with the NGA table `tid=48037988`. Claude Sonnet checked about 70 claims against the data and the NGA picture: no wrong pairing, level, count, link or source; on its points the 星彩 line now counts the other 17 Kibo rather than calling them 專屬, and the opening line says each has its own 圖鑑編號. The prose reader (Sonnet) flagged the Kibo row for repeating the character of the answer line; the row now gives only how it is received.
+
 ## Agent test
 
 2026-11-22, site only (12 questions, one Claude Sonnet reader, one run, local): 11 pass, 1 partial, 0 fail with 20 fetches; `tests/agent-eval/results/2026-11-22/scores.md`. The baseline on BWIKI and Bahamut was not run (BWIKI's firewall blocked the address; Bahamut refuses non-browser fetchers); run both after launch.

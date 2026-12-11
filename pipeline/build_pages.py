@@ -163,6 +163,13 @@ def stars(r):
 
 
 KIBO_PAGES = set()
+# Character id -> (Taiwan name, link or plain name), for a character's own Kibo (專屬奇波); filled in main().
+OWNERS = {}
+
+
+def own_kibo_how(name, e):
+    """How a character's own Kibo is received (records/launch.json kibo `exclusive`)."""
+    return f"{name}的牽絆等級達 {e['bond_level']} 級時領取" if e.get('bond_level') else '主線任務中取得'
 
 
 def kibo_link(k):
@@ -234,6 +241,9 @@ def character_page(c, text, kibo_by_cn):
         ['日服名稱', NAMES_JA.get(c['slug'], {}).get('name_ja')], ['戰鬥定位', '、'.join(c['role'])], ['類型', c['type']], ['陣營', c['faction']], ['種族', c['race']],
         ['日文配音', text.get('cv_ja') or c['cv_ja']], ['加入版本', BUILD.get(c['release_version'], c['release_version'])],
     ]
+    own = L and L['kibo'] and next((slug, k) for slug, k in LAUNCH_DATA['kibo'].items() if k['id'] == L['kibo'])
+    if own:
+        facts.append(['專屬奇波', f"[{own[1]['name']}](/kibo/{own[0]}/)：{own_kibo_how(c['name_tw'], own[1]['exclusive'])}"])
     facts = [f for f in facts if f[1] and f[1] != '未知']  # the game data's 未知 tells the reader nothing
     # Two kinds of picture (records/art.json): our cutout of an official illustration of the
     # Taiwan site (pipeline/cut_art.py), which links to the original; or the game's own card
@@ -272,6 +282,8 @@ def character_page(c, text, kibo_by_cn):
     if text.get('kibo'):
         body += ['## 奇波', '', text['kibo'], '']
     sources = ([launch_source('hero', L['id'], c['name_tw'])] if L else []) + [bwiki_source(c)]
+    if own:  # how the character's own Kibo is received is on the Kibo's page
+        sources.insert(1, launch_source('pet', own[1]['id'], own[1]['name']))
     if L and c['type']:
         sources.append(POOL_SOURCES[c['type'] == '限定'])
     applies = (LAUNCH_APPLIES + '；戰鬥定位、日文配音與加入版本為 BWIKI 整理的資料' + ('；類型依官方機率公告的卡池名單' if c['type'] else '')
@@ -340,6 +352,10 @@ def kibo_page(k, by_id):
         ['身高', k['height']], ['體型', k['size']], ['異色', '有' if k['shiny'] else '無'],
     ]
     facts = [f for f in facts if f[1]]
+    ex = L['exclusive']
+    if ex:
+        # The answer line names the character; the row gives how the Kibo is received.
+        facts.append(['取得', own_kibo_how(OWNERS[ex['hero']][1], ex)])
     if k['ride']:
         r = k['ride']
         facts.insert([f[0] for f in facts].index('異色'), ['騎乘', f"可騎乘（{'、'.join(r['movement'])}），鞍具：[{r['saddle']['name']}](/kibo/riding/)"])
@@ -358,7 +374,8 @@ def kibo_page(k, by_id):
         e = L['evolves_to']
         evo.append(['進化為', f"{link(e['id'])}（{need(e, ' 起')}）"])
     work = '、'.join(k['work']) or '無'
-    desc = f"{k['name_tw']}是{k['element']}屬性奇波，{k['stage']}，家園工作：{work}。"
+    desc = (f"{k['name_tw']}是{OWNERS[ex['hero']][0]}的專屬奇波，{k['element']}屬性，{k['stage']}，家園工作：{work}。" if ex else
+            f"{k['name_tw']}是{k['element']}屬性奇波，{k['stage']}，家園工作：{work}。")
     body = ['## 基本資料', '', table(['項目', '內容'], facts)]
     body += ['## 特性', '', table(['特性', '效果'], [[t['name'], game_text(t['text'])] for t in L['traits']])]
     body += ['## 技能', '', table(['技能', '種類', '效果（等級 1）'], rows)]
@@ -380,6 +397,8 @@ def kibo_page(k, by_id):
         applies += '；家園天賦文字為國服原文轉為繁體字'
     sources = [launch_source('pet', k['id'], k['name_tw'])]
     aliases = [k['name_cn'], k.get('name_en')] + ([o['name_tw'], o['name_cn']] if o else [])
+    if ex:
+        aliases += [f"{OWNERS[ex['hero']][0]}的專屬奇波", f"{OWNERS[ex['hero']][2]}专属奇波"]
     head = front(k['name_tw'], desc, applies,
                  '進化後是另一隻奇波，有自己的技能、特性與家園工作；技能倍率為技能等級 1 的數值。',
                  sources, aliases=aliases, verified=LSRC['read'])
@@ -836,6 +855,8 @@ def main():
             write(f"characters/{c['slug']}.md", character_page(c, json.loads(f.read_text(encoding='utf-8')), kibo_by_cn))
             written.add(c['slug'])
     write('characters/index.md', characters_index(chars, written))
+    for c in chars:
+        OWNERS[c['id']] = (c['name_tw'], f"[{c['name_tw']}](/characters/{c['slug']}/)" if c['slug'] in written else c['name_tw'], c['name_cn'])
     # 奇波: the launch build (records/launch.json), joined to records/kibo.json (launch_kibo).
     # Every Kibo of the launch build has its skill and trait text, so each has a page.
     records_kibo = kibo
