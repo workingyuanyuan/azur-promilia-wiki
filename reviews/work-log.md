@@ -58,6 +58,8 @@ The skin took traits from the game's interface in play, studied in frames of lau
 
 2026-12-11, `systems/kibo-eggs` (new), `systems/kibo`, `systems/index`, `index`: Claude Opus wrote the page 奇波蛋 from the launch data's eggs and talents and from 慢慢等's egg video (`BV1Ko16zxESC`), read from its slides; Claude Sonnet checked all 74 claims against the frames and the data (71 confirmed, 0 wrong, 3 unsupported as worded, fixed with four dropped qualifiers before the build). Provenance in `SOURCES.md`.
 
+2026-12-11, `systems/gear`, `systems/housing` (generated): Claude Opus added 熔煉 (gear) and 元素微粒兌換、料理星級與出售上限 (home) to `pipeline/build_pages.py` from three player videos (小问号Official `BV1Q9CuzuEiH`; CD喜德 `fmXSMwq1pls`, `TMIjQOHJttg`), asked with Gemini and read from frames; Claude Sonnet checked every sentence against the frames (no number wrong; two added words, one over-cited footnote and the dish rule's wording fixed before the build). Provenance in `SOURCES.md`.
+
 ## Agent test
 
 2026-11-22, site only (12 questions, one Claude Sonnet reader, one run, local): 11 pass, 1 partial, 0 fail with 20 fetches; `tests/agent-eval/results/2026-11-22/scores.md`. The baseline on BWIKI and Bahamut was not run (BWIKI's firewall blocked the address; Bahamut refuses non-browser fetchers); run both after launch.

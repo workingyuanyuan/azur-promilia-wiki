@@ -541,6 +541,15 @@ def elements_page():
 
 # ---------------------------------------------------------------- the home (家園)
 
+VIDEO_XWH = {'title': '【蓝色星原】刷金装前必看！50级金装讲解/强化熔炼/刷取/微粒避坑干货攻略分享（Bilibili，小问号Official，2026-12-06）',
+             'url': 'https://www.bilibili.com/video/BV1Q9CuzuEiH/'}
+VIDEO_CD_GEAR = {'title': '【藍色星原：旅謠】先繼承再升星＝白虧1萬尤尼！50級金裝怎麼養、去哪刷一次講清楚（YouTube，CD喜德，2026-12-10）',
+                 'url': 'https://www.youtube.com/watch?v=fmXSMwq1pls'}
+VIDEO_CD_HOME = {'title': '【藍色星原：旅謠】加工設施別放奇波！飽食度、家園幣、罷工一次解決｜種田順序＋閃亮奇珍兌換順序（YouTube，CD喜德，2026-12-06）',
+                 'url': 'https://www.youtube.com/watch?v=TMIjQOHJttg'}
+FN_XWH = f"[小问号Official，刷金装前必看（Bilibili，簡體中文，2026-12-06）：5:24 起的熔煉、8:25 起的元素石爐]({VIDEO_XWH['url']})"
+FN_CD_GEAR = f"[CD喜德，50級金裝怎麼養（YouTube，2026-12-10）：4:44 起的熔煉、7:06 起的元素微粒]({VIDEO_CD_GEAR['url']})"
+FN_CD_HOME = f"[CD喜德，加工設施別放奇波（YouTube，2026-12-06）：5:13 起的料理星級、5:47 起的貨品出售]({VIDEO_CD_HOME['url']})"
 NGA_HOME = {'title': '蓝原数据机制导论（NGA 玩家社區，666bj，2026-11-26）：PART 06 家园系统', 'url': 'https://bbs.nga.cn/read.php?tid=47985685'}
 VIDEO_HOME = {'title': '【蓝色星原】一键毕业家园！最细最全萌新家园系统全解！（Bilibili，春風滿馬，2026-11-26）',
               'url': 'https://www.bilibili.com/video/BV1yky2zKEAu/'}
@@ -655,13 +664,25 @@ def housing_page(kibo):
         f"星識等級 {permit['unlock_level']} 級起可買。", '',
         '## 大地圖的設施', '',
         '- 在大地圖上解鎖的設施永久提高家園對應原料的產能，不必派駐奇波。', '',
+        '## 元素微粒兌換、料理星級與出售上限', '',
+        '- 元素石爐把一種元素微粒換成另一種：[^3][^4]', '',
+        table(['消耗', '換得', '比例'], [
+            ['地、水、火、風、冰、雷、木元素微粒之一', '這七種的另一種', '3 換 1'],
+            ['光元素微粒或暗元素微粒', '另一種（光換暗、暗換光）', '3 換 1'],
+            ['地、水、火、風、冰、雷、木元素微粒之一', '光元素微粒或暗元素微粒', '10 換 1'],
+            ['光元素微粒或暗元素微粒', '地、水、火、風、冰、雷、木元素微粒之一', '1 換 1']]),
+        '- 料理的星級由材料星級之和除以材料種類數算出：4 星、4 星、5 星三種材料除得 4.33，做出 4 星，有機率 5 星；'
+        '3 星、3 星、4 星除得 3.33，做出 3 星，有機率 4 星；1 星、4 星、5 星除得 3.33，做出 3 星。[^5]',
+        '- 貨品出售每週的所得有上限 10000000，出售介面寫作「本週獲得上限」。[^5]', '',
         # Facts from one player's guide alone carry a footnote that links it (../AGENTS.md, Visible page).
         f"[^1]: [666bj，蓝原数据机制导论 PART 06 家园系统（NGA 玩家社區，簡體中文，2026-11-26）]({NGA_HOME['url']})",
-        f"[^2]: [春風滿馬，家園系統全解影片]({VIDEO_HOME['url']})與[置頂的家園設施與奇波圖]({VIDEO_HOME['url']}#reply325160025184)（Bilibili，2026-11-26）", '',
+        f"[^2]: [春風滿馬，家園系統全解影片]({VIDEO_HOME['url']})與[置頂的家園設施與奇波圖]({VIDEO_HOME['url']}#reply325160025184)（Bilibili，2026-11-26）",
+        f"[^3]: {FN_XWH}", f"[^4]: {FN_CD_GEAR}", f"[^5]: {FN_CD_HOME}", '',
     ]
     head = front('家園', '《藍色星原：旅謠》的家園：奇波在採集、加工、牧場與農場設施工作，產出星結卡、靈子、裝備與料理的材料。',
                  f"公測 1.0 的遊戲資料：國服 PC 客戶端 {LSRC['client']}（資源 {LSRC['package']}），由星原檔案室解出，{LSRC['read']} 讀取；"
-                 '設施的工作與加工產出另依公測首日的兩份玩家整理（NGA、Bilibili，2026-11-26）；因子果樹的播種依官方 2026-12-07 的項目組來信',
+                 '設施的工作與加工產出另依公測首日的兩份玩家整理（NGA、Bilibili，2026-11-26）；因子果樹的播種依官方 2026-12-07 的項目組來信；'
+                 '元素微粒兌換、料理星級與出售上限依三支玩家影片（Bilibili、YouTube，2026-12-06、10）',
                  '採集設施只在派駐做該工作的奇波時產出；公測的礦場分成五座，各出不同的礦石。',
                  [{'title': f"星原檔案室：家園（國服公測 {LSRC['client']}，資源 {LSRC['package']}；{LSRC['read']} 讀取）",
                    'url': 'https://promilia.wiki/home'},
@@ -669,9 +690,12 @@ def housing_page(kibo):
                   {'title': '《藍色星原：旅謠》| 公測前瞻節目回顧（YouTube，藍色星原旅謠官方頻道，2026-11-20）：30:40 起的家園',
                    'url': 'https://www.youtube.com/watch?v=1mlQZJMWxOo&t=1840s'},
                   NGA_HOME, VIDEO_HOME, {'title': '春風滿馬置頂的家園設施與奇波圖（Bilibili，2026-11-26）',
-                                         'url': 'https://www.bilibili.com/video/BV1yky2zKEAu/#reply325160025184'}, LETTER],
+                                         'url': 'https://www.bilibili.com/video/BV1yky2zKEAu/#reply325160025184'}, LETTER,
+                  VIDEO_XWH, VIDEO_CD_GEAR, VIDEO_CD_HOME],
                  aliases=['家园', '家園系統', '家园系统', '家園設施', '家园设施', '蓝原家园', '奇波 牧場 產出', '家園 礦場',
-                          '家園 圖騰', '家园 图腾', '圖騰 升級', '家園擴建許可', '家园扩建许可', '元素微粒 儲存上限'],
+                          '家園 圖騰', '家园 图腾', '圖騰 升級', '家園擴建許可', '家园扩建许可', '元素微粒 儲存上限',
+                          '元素微粒 兌換', '元素微粒 兑换', '元素石爐', '元素石炉', '料理星級', '料理星级',
+                          '貨品出售 上限', '家園幣 每週上限', '家园币 每周上限'],
                  verified=LSRC['read'])
     return head + '\n' + '\n'.join(body)
 
@@ -778,17 +802,24 @@ def gear_page():
         '## 製作', '',
         '- 通關某一難度的裝備副本（委託，例如烈炎之佑、蒼雷之衛）後，就能在家園的鍛造鋪製作這個副本可能掉落的裝備；武器與防具在同一處製作。',
         '- ' + '；'.join(f"{STARS[r]}裝備出自{'、'.join(sorted(lv, key=ROMAN.index))}難度的委託" for r, lv in diffs.items()) + '。', '',
+        '## 熔煉', '',
+        '- 熔煉把裝備分解成材料；強化過或升星過的裝備，要在熔煉清單勾選「強化過」「升星過」才會列出。[^3][^4]',
+        '- 強化消耗的靈粹、元素微粒[^3][^4]與尤尼[^3]全數退還。',
+        '- 升星消耗的尤尼[^3]與升星材料[^4]不退還。',
+        '- 五星裝備熔煉另退[黃玉](/systems/housing/#採集設施)：每件 5 個，升過星的按本體加升星時消耗的裝備件數計算，例如升 1 星的五星裝備算 2 件，退 10 個。[^3][^4]', '',
         # Facts from one player's guide alone carry a footnote that links it (../AGENTS.md, Visible page).
         f"[^1]: [666bj，蓝原数据机制导论 7.5 装备品级成长体系（NGA 玩家社區，簡體中文，2026-11-26）]({NGA_GEAR['url']})",
-        f"[^2]: [打遊戲的老二，公测入坑指南，17:09 起的裝備系統（Bilibili，2026-11-27）]({VIDEO_LAOER['url']})", '',
+        f"[^2]: [打遊戲的老二，公测入坑指南，17:09 起的裝備系統（Bilibili，2026-11-27）]({VIDEO_LAOER['url']})",
+        f"[^3]: {FN_XWH}", f"[^4]: {FN_CD_GEAR}", '',
     ]
     head = front('裝備', '裝備是角色的武器、上裝、下裝、耳環與戒指五個部位，上裝到戒指四個部位可湊成套裝。',
                  f"公測 1.0 的遊戲資料：國服 PC 客戶端 {LSRC['client']}（資源 {LSRC['package']}），由星原檔案室解出，{LSRC['read']} 讀取；"
-                 f"共 {len(items)} 件；繼承與詞條等級相加讀自 NGA 與 Bilibili 的玩家整理（2026-11-26、27）",
+                 f"共 {len(items)} 件；繼承與詞條等級相加讀自 NGA 與 Bilibili 的玩家整理（2026-11-26、27），熔煉讀自 Bilibili 與 YouTube 的兩支玩家影片（2026-12-06、10）",
                  '表中的主屬性是乘上品級倍率前的數值；同名裝備的品級越高，主屬性越高，傳奇品級是 2 倍。',
-                 [GEAR_LAUNCH_SOURCE, VIDEO_OFFICIAL, NGA_GEAR, VIDEO_LAOER],
+                 [GEAR_LAUNCH_SOURCE, VIDEO_OFFICIAL, NGA_GEAR, VIDEO_LAOER, VIDEO_XWH, VIDEO_CD_GEAR],
                  aliases=['装备', '裝備系統', '装备系统', '套裝', '套装', '裝備套裝', '武器', '詞條', '词条', '升星', '裝備 升星 幾件',
-                          '长空协奏', '蓝原 装备', '裝備 品級', '裝備 強化材料', '装备 强化材料', '裝備 牧場材料'],
+                          '长空协奏', '蓝原 装备', '裝備 品級', '裝備 強化材料', '装备 强化材料', '裝備 牧場材料',
+                          '裝備熔煉', '装备熔炼', '熔煉 退還', '熔炼 返还', '裝備分解'],
                  verified=LSRC['read'])
     return head + '\n' + '\n'.join(body)
 
