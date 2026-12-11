@@ -4,7 +4,9 @@
   "repo": "https://github.com/X-Zero-L/AzurPromiliaData",
   "commit": "9af959edb37ddbd432402ade149afcbf05c15963",
   "client": "1.0.1",
-  "package": "3292500"
+  "package": "3292500",
+  "jp_client": "1.0.2",
+  "jp_package": "3075915"
  },
  "gear_smelt": [
   {
@@ -5112,7 +5114,4151 @@
      }
     }
    }
-  ]
+  ],
+  "hatched_by": {
+   "500023": [
+    {
+     "egg": "苗雞蛋",
+     "egg_id": "20004001",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "普通的恩贊奇波蛋",
+     "egg_id": "20101001",
+     "num": 445,
+     "den": 10356,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "20101002",
+     "num": 445,
+     "den": 10356,
+     "guarantee": null
+    },
+    {
+     "egg": "普通的豐壤奇波蛋",
+     "egg_id": "20201001",
+     "num": 128,
+     "den": 1389,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的豐穰奇波蛋",
+     "egg_id": "20201002",
+     "num": 128,
+     "den": 1389,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101001",
+     "num": 383,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101002",
+     "num": 383,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的恩贊奇波蛋",
+     "egg_id": "30101003",
+     "num": 383,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "30101004",
+     "num": 383,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·木",
+     "egg_id": "30102005",
+     "num": 1601,
+     "den": 11279,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·木",
+     "egg_id": "30202005",
+     "num": 2027,
+     "den": 10000,
+     "guarantee": null
+    }
+   ],
+   "500156": [
+    {
+     "egg": "火花雀蛋",
+     "egg_id": "20004002",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "普通的恩贊奇波蛋",
+     "egg_id": "20101001",
+     "num": 475,
+     "den": 10356,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "20101002",
+     "num": 475,
+     "den": 10356,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101001",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101002",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的恩贊奇波蛋",
+     "egg_id": "30101003",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "30101004",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·火",
+     "egg_id": "30102001",
+     "num": 645,
+     "den": 5483,
+     "guarantee": null
+    }
+   ],
+   "500095": [
+    {
+     "egg": "霧黏蛙蛋",
+     "egg_id": "20004003",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "普通的恩贊奇波蛋",
+     "egg_id": "20101001",
+     "num": 445,
+     "den": 10356,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "20101002",
+     "num": 445,
+     "den": 10356,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101001",
+     "num": 383,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101002",
+     "num": 383,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的恩贊奇波蛋",
+     "egg_id": "30101003",
+     "num": 383,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "30101004",
+     "num": 383,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·暗",
+     "egg_id": "30102009",
+     "num": 412,
+     "den": 3159,
+     "guarantee": null
+    }
+   ],
+   "500114": [
+    {
+     "egg": "冰靈仔蛋",
+     "egg_id": "20004004",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "普通的恩贊奇波蛋",
+     "egg_id": "20101001",
+     "num": 89,
+     "den": 2589,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "20101002",
+     "num": 89,
+     "den": 2589,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·冰",
+     "egg_id": "30102003",
+     "num": 2143,
+     "den": 5000,
+     "guarantee": null
+    }
+   ],
+   "500126": [
+    {
+     "egg": "風靈仔蛋",
+     "egg_id": "20004005",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "普通的恩贊奇波蛋",
+     "egg_id": "20101001",
+     "num": 89,
+     "den": 2589,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "20101002",
+     "num": 89,
+     "den": 2589,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·風",
+     "egg_id": "30102004",
+     "num": 191,
+     "den": 2000,
+     "guarantee": null
+    }
+   ],
+   "500147": [
+    {
+     "egg": "木靈仔蛋",
+     "egg_id": "20004006",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "普通的恩贊奇波蛋",
+     "egg_id": "20101001",
+     "num": 89,
+     "den": 2589,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "20101002",
+     "num": 89,
+     "den": 2589,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·木",
+     "egg_id": "30102005",
+     "num": 1281,
+     "den": 11279,
+     "guarantee": null
+    }
+   ],
+   "500213": [
+    {
+     "egg": "菇嚕嚕蛋",
+     "egg_id": "20004007",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "普通的恩贊奇波蛋",
+     "egg_id": "20101001",
+     "num": 89,
+     "den": 2589,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "20101002",
+     "num": 89,
+     "den": 2589,
+     "guarantee": null
+    },
+    {
+     "egg": "普通的豐壤奇波蛋",
+     "egg_id": "20201001",
+     "num": 307,
+     "den": 4167,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的豐穰奇波蛋",
+     "egg_id": "20201002",
+     "num": 307,
+     "den": 4167,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·暗",
+     "egg_id": "30102009",
+     "num": 1319,
+     "den": 12636,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·暗",
+     "egg_id": "30202009",
+     "num": 1379,
+     "den": 11724,
+     "guarantee": null
+    }
+   ],
+   "500123": [
+    {
+     "egg": "風靈苞蛋",
+     "egg_id": "20004008",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "普通的恩贊奇波蛋",
+     "egg_id": "20101001",
+     "num": 395,
+     "den": 10356,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "20101002",
+     "num": 395,
+     "den": 10356,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·風",
+     "egg_id": "30102004",
+     "num": 1061,
+     "den": 10000,
+     "guarantee": null
+    }
+   ],
+   "500093": [
+    {
+     "egg": "目絨兔蛋",
+     "egg_id": "20004009",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "普通的恩贊奇波蛋",
+     "egg_id": "20101001",
+     "num": 445,
+     "den": 10356,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "20101002",
+     "num": 445,
+     "den": 10356,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101001",
+     "num": 383,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101002",
+     "num": 383,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的恩贊奇波蛋",
+     "egg_id": "30101003",
+     "num": 383,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "30101004",
+     "num": 383,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·光",
+     "egg_id": "30102008",
+     "num": 2113,
+     "den": 12255,
+     "guarantee": null
+    }
+   ],
+   "500005": [
+    {
+     "egg": "火靈仔蛋",
+     "egg_id": "20004010",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "普通的恩贊奇波蛋",
+     "egg_id": "20101001",
+     "num": 89,
+     "den": 2589,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "20101002",
+     "num": 89,
+     "den": 2589,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·火",
+     "egg_id": "30102001",
+     "num": 484,
+     "den": 5483,
+     "guarantee": null
+    }
+   ],
+   "500173": [
+    {
+     "egg": "雷靈仔蛋",
+     "egg_id": "20004011",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "普通的恩贊奇波蛋",
+     "egg_id": "20101001",
+     "num": 89,
+     "den": 2589,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "20101002",
+     "num": 89,
+     "den": 2589,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·雷",
+     "egg_id": "30102007",
+     "num": 1604,
+     "den": 11999,
+     "guarantee": null
+    }
+   ],
+   "500164": [
+    {
+     "egg": "雷靈苞蛋",
+     "egg_id": "20004012",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "普通的恩贊奇波蛋",
+     "egg_id": "20101001",
+     "num": 395,
+     "den": 10356,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "20101002",
+     "num": 395,
+     "den": 10356,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·雷",
+     "egg_id": "30102007",
+     "num": 1783,
+     "den": 11999,
+     "guarantee": null
+    }
+   ],
+   "500046": [
+    {
+     "egg": "木靈苞蛋",
+     "egg_id": "20004013",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "普通的恩贊奇波蛋",
+     "egg_id": "20101001",
+     "num": 395,
+     "den": 10356,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "20101002",
+     "num": 395,
+     "den": 10356,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·木",
+     "egg_id": "30102005",
+     "num": 1423,
+     "den": 11279,
+     "guarantee": null
+    }
+   ],
+   "500002": [
+    {
+     "egg": "水靈仔蛋",
+     "egg_id": "20004014",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "普通的恩贊奇波蛋",
+     "egg_id": "20101001",
+     "num": 89,
+     "den": 2589,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "20101002",
+     "num": 89,
+     "den": 2589,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·水",
+     "egg_id": "30102002",
+     "num": 2000,
+     "den": 10001,
+     "guarantee": null
+    }
+   ],
+   "500133": [
+    {
+     "egg": "加多利蛋",
+     "egg_id": "20004015",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "普通的恩贊奇波蛋",
+     "egg_id": "20101001",
+     "num": 445,
+     "den": 10356,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "20101002",
+     "num": 445,
+     "den": 10356,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101001",
+     "num": 383,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101002",
+     "num": 383,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的恩贊奇波蛋",
+     "egg_id": "30101003",
+     "num": 383,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "30101004",
+     "num": 383,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·地",
+     "egg_id": "30102006",
+     "num": 598,
+     "den": 4999,
+     "guarantee": null
+    }
+   ],
+   "500120": [
+    {
+     "egg": "哈加蛋",
+     "egg_id": "20004016",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "普通的恩贊奇波蛋",
+     "egg_id": "20101001",
+     "num": 395,
+     "den": 10356,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "20101002",
+     "num": 395,
+     "den": 10356,
+     "guarantee": null
+    },
+    {
+     "egg": "普通的豐壤奇波蛋",
+     "egg_id": "20201001",
+     "num": 341,
+     "den": 4167,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的豐穰奇波蛋",
+     "egg_id": "20201002",
+     "num": 341,
+     "den": 4167,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·風",
+     "egg_id": "30102004",
+     "num": 1061,
+     "den": 10000,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·風",
+     "egg_id": "30202004",
+     "num": 361,
+     "den": 2500,
+     "guarantee": null
+    }
+   ],
+   "500035": [
+    {
+     "egg": "葉冠駝蛋",
+     "egg_id": "20004017",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "普通的恩贊奇波蛋",
+     "egg_id": "20101001",
+     "num": 395,
+     "den": 10356,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "20101002",
+     "num": 395,
+     "den": 10356,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·木",
+     "egg_id": "30102005",
+     "num": 1423,
+     "den": 11279,
+     "guarantee": null
+    }
+   ],
+   "500132": [
+    {
+     "egg": "嘟嚕蛋",
+     "egg_id": "20004018",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "普通的恩贊奇波蛋",
+     "egg_id": "20101001",
+     "num": 89,
+     "den": 2589,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "20101002",
+     "num": 89,
+     "den": 2589,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·地",
+     "egg_id": "30102006",
+     "num": 478,
+     "den": 4999,
+     "guarantee": null
+    }
+   ],
+   "500206": [
+    {
+     "egg": "馱馱龍蛋",
+     "egg_id": "20004019",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "普通的恩贊奇波蛋",
+     "egg_id": "20101001",
+     "num": 475,
+     "den": 10356,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "20101002",
+     "num": 475,
+     "den": 10356,
+     "guarantee": null
+    },
+    {
+     "egg": "普通的豐壤奇波蛋",
+     "egg_id": "20201001",
+     "num": 410,
+     "den": 4167,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的豐穰奇波蛋",
+     "egg_id": "20201002",
+     "num": 410,
+     "den": 4167,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101001",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101002",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的恩贊奇波蛋",
+     "egg_id": "30101003",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "30101004",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·光",
+     "egg_id": "30102008",
+     "num": 2254,
+     "den": 12255,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·光",
+     "egg_id": "30202008",
+     "num": 2667,
+     "den": 10000,
+     "guarantee": null
+    }
+   ],
+   "500896": [
+    {
+     "egg": "普通的恩贊奇波蛋",
+     "egg_id": "20101001",
+     "num": 89,
+     "den": 2589,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "20101002",
+     "num": 89,
+     "den": 2589,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101001",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101002",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的恩贊奇波蛋",
+     "egg_id": "30101003",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "30101004",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·木",
+     "egg_id": "30102005",
+     "num": 1281,
+     "den": 11279,
+     "guarantee": null
+    }
+   ],
+   "500602": [
+    {
+     "egg": "普通的恩贊奇波蛋",
+     "egg_id": "20101001",
+     "num": 178,
+     "den": 2589,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "20101002",
+     "num": 178,
+     "den": 2589,
+     "guarantee": null
+    },
+    {
+     "egg": "普通的豐壤奇波蛋",
+     "egg_id": "20201001",
+     "num": 614,
+     "den": 4167,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的豐穰奇波蛋",
+     "egg_id": "20201002",
+     "num": 614,
+     "den": 4167,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101001",
+     "num": 612,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101002",
+     "num": 612,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的恩贊奇波蛋",
+     "egg_id": "30101003",
+     "num": 612,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "30101004",
+     "num": 612,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·暗",
+     "egg_id": "30102009",
+     "num": 293,
+     "den": 1404,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201001",
+     "num": 263,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201002",
+     "num": 263,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的豐穰奇波蛋",
+     "egg_id": "30201003",
+     "num": 263,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的豐穰奇波蛋",
+     "egg_id": "30201004",
+     "num": 263,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·暗",
+     "egg_id": "30202009",
+     "num": 2759,
+     "den": 11724,
+     "guarantee": null
+    }
+   ],
+   "500365": [
+    {
+     "egg": "普通的恩贊奇波蛋",
+     "egg_id": "20101001",
+     "num": 178,
+     "den": 2589,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "20101002",
+     "num": 178,
+     "den": 2589,
+     "guarantee": null
+    },
+    {
+     "egg": "普通的豐壤奇波蛋",
+     "egg_id": "20201001",
+     "num": 614,
+     "den": 4167,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的豐穰奇波蛋",
+     "egg_id": "20201002",
+     "num": 614,
+     "den": 4167,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101001",
+     "num": 612,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101002",
+     "num": 612,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的恩贊奇波蛋",
+     "egg_id": "30101003",
+     "num": 612,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "30101004",
+     "num": 612,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·光",
+     "egg_id": "30102008",
+     "num": 676,
+     "den": 2451,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·光",
+     "egg_id": "30202008",
+     "num": 2,
+     "den": 5,
+     "guarantee": null
+    }
+   ],
+   "500092": [
+    {
+     "egg": "普通的恩贊奇波蛋",
+     "egg_id": "20101001",
+     "num": 475,
+     "den": 10356,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "20101002",
+     "num": 475,
+     "den": 10356,
+     "guarantee": null
+    },
+    {
+     "egg": "普通的豐壤奇波蛋",
+     "egg_id": "20201001",
+     "num": 410,
+     "den": 4167,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的豐穰奇波蛋",
+     "egg_id": "20201002",
+     "num": 410,
+     "den": 4167,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101001",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101002",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的恩贊奇波蛋",
+     "egg_id": "30101003",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "30101004",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·風",
+     "egg_id": "30102004",
+     "num": 1273,
+     "den": 10000,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·風",
+     "egg_id": "30202004",
+     "num": 1733,
+     "den": 10000,
+     "guarantee": null
+    }
+   ],
+   "500819": [
+    {
+     "egg": "普通的恩贊奇波蛋",
+     "egg_id": "20101001",
+     "num": 137,
+     "den": 2589,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "20101002",
+     "num": 137,
+     "den": 2589,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101001",
+     "num": 471,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101002",
+     "num": 471,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的恩贊奇波蛋",
+     "egg_id": "30101003",
+     "num": 471,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "30101004",
+     "num": 471,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·雷",
+     "egg_id": "30102007",
+     "num": 2468,
+     "den": 11999,
+     "guarantee": null
+    }
+   ],
+   "500371": [
+    {
+     "egg": "普通的豐壤奇波蛋",
+     "egg_id": "20201001",
+     "num": 614,
+     "den": 4167,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的豐穰奇波蛋",
+     "egg_id": "20201002",
+     "num": 614,
+     "den": 4167,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201001",
+     "num": 263,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201002",
+     "num": 263,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的豐穰奇波蛋",
+     "egg_id": "30201003",
+     "num": 263,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的豐穰奇波蛋",
+     "egg_id": "30201004",
+     "num": 263,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·風",
+     "egg_id": "30202004",
+     "num": 2599,
+     "den": 10000,
+     "guarantee": null
+    }
+   ],
+   "500817": [
+    {
+     "egg": "普通的豐壤奇波蛋",
+     "egg_id": "20201001",
+     "num": 473,
+     "den": 4167,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的豐穰奇波蛋",
+     "egg_id": "20201002",
+     "num": 473,
+     "den": 4167,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201001",
+     "num": 101,
+     "den": 2806,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201002",
+     "num": 101,
+     "den": 2806,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的豐穰奇波蛋",
+     "egg_id": "30201003",
+     "num": 101,
+     "den": 2806,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的豐穰奇波蛋",
+     "egg_id": "30201004",
+     "num": 101,
+     "den": 2806,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·火",
+     "egg_id": "30202001",
+     "num": 1087,
+     "den": 6087,
+     "guarantee": null
+    }
+   ],
+   "500043": [
+    {
+     "egg": "小浮蝶蛋",
+     "egg_id": "30004001",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101001",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101002",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的恩贊奇波蛋",
+     "egg_id": "30101003",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "30101004",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·風",
+     "egg_id": "30102004",
+     "num": 1273,
+     "den": 10000,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·光",
+     "egg_id": "30102008",
+     "num": 2254,
+     "den": 12255,
+     "guarantee": null
+    },
+    {
+     "egg": "風翼之蛋",
+     "egg_id": "40003005",
+     "num": 2667,
+     "den": 25000,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的風翼之蛋",
+     "egg_id": "40003011",
+     "num": 2667,
+     "den": 25000,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的冰鱗之蛋",
+     "egg_id": "50003001",
+     "num": 21,
+     "den": 250,
+     "guarantee": null
+    }
+   ],
+   "500051": [
+    {
+     "egg": "岩甲蜥蛋",
+     "egg_id": "30004002",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101001",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101002",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的恩贊奇波蛋",
+     "egg_id": "30101003",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "30101004",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·地",
+     "egg_id": "30102006",
+     "num": 1275,
+     "den": 9998,
+     "guarantee": null
+    }
+   ],
+   "500138": [
+    {
+     "egg": "紅寶蟲蛋",
+     "egg_id": "30004003",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101001",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101002",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的恩贊奇波蛋",
+     "egg_id": "30101003",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "30101004",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·火",
+     "egg_id": "30102001",
+     "num": 645,
+     "den": 5483,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·地",
+     "egg_id": "30102006",
+     "num": 1275,
+     "den": 9998,
+     "guarantee": null
+    },
+    {
+     "egg": "灼華之蛋",
+     "egg_id": "40003001",
+     "num": 1379,
+     "den": 18560,
+     "guarantee": null
+    },
+    {
+     "egg": "熾炎之蛋",
+     "egg_id": "40003002",
+     "num": 1379,
+     "den": 18560,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的灼華之蛋",
+     "egg_id": "40003007",
+     "num": 1379,
+     "den": 18560,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的熾炎之蛋",
+     "egg_id": "40003008",
+     "num": 1379,
+     "den": 18560,
+     "guarantee": null
+    }
+   ],
+   "500020": [
+    {
+     "egg": "小雪狼蛋",
+     "egg_id": "30004004",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101001",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101002",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的恩贊奇波蛋",
+     "egg_id": "30101003",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "30101004",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·冰",
+     "egg_id": "30102003",
+     "num": 2857,
+     "den": 5000,
+     "guarantee": null
+    },
+    {
+     "egg": "絨雪之蛋",
+     "egg_id": "40003004",
+     "num": 56007,
+     "den": 250000,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的絨雪之蛋",
+     "egg_id": "40003010",
+     "num": 56007,
+     "den": 250000,
+     "guarantee": null
+    }
+   ],
+   "500064": [
+    {
+     "egg": "柔風鷹蛋",
+     "egg_id": "30004005",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101001",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101002",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的恩贊奇波蛋",
+     "egg_id": "30101003",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "30101004",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·風",
+     "egg_id": "30102004",
+     "num": 1273,
+     "den": 10000,
+     "guarantee": null
+    },
+    {
+     "egg": "風翼之蛋",
+     "egg_id": "40003005",
+     "num": 2667,
+     "den": 25000,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的風翼之蛋",
+     "egg_id": "40003011",
+     "num": 2667,
+     "den": 25000,
+     "guarantee": null
+    }
+   ],
+   "500037": [
+    {
+     "egg": "焰羊羊蛋",
+     "egg_id": "30004006",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101001",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101002",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的恩贊奇波蛋",
+     "egg_id": "30101003",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "30101004",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·火",
+     "egg_id": "30102001",
+     "num": 645,
+     "den": 5483,
+     "guarantee": null
+    },
+    {
+     "egg": "灼華之蛋",
+     "egg_id": "40003001",
+     "num": 1379,
+     "den": 18560,
+     "guarantee": null
+    },
+    {
+     "egg": "熾炎之蛋",
+     "egg_id": "40003002",
+     "num": 1379,
+     "den": 18560,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的灼華之蛋",
+     "egg_id": "40003007",
+     "num": 1379,
+     "den": 18560,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的熾炎之蛋",
+     "egg_id": "40003008",
+     "num": 1379,
+     "den": 18560,
+     "guarantee": null
+    }
+   ],
+   "500083": [
+    {
+     "egg": "滾地犰蛋",
+     "egg_id": "30004007",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101001",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101002",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的恩贊奇波蛋",
+     "egg_id": "30101003",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "30101004",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·火",
+     "egg_id": "30102001",
+     "num": 645,
+     "den": 5483,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·地",
+     "egg_id": "30102006",
+     "num": 1275,
+     "den": 9998,
+     "guarantee": null
+    },
+    {
+     "egg": "灼華之蛋",
+     "egg_id": "40003001",
+     "num": 1379,
+     "den": 18560,
+     "guarantee": null
+    },
+    {
+     "egg": "熾炎之蛋",
+     "egg_id": "40003002",
+     "num": 1379,
+     "den": 18560,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的灼華之蛋",
+     "egg_id": "40003007",
+     "num": 1379,
+     "den": 18560,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的熾炎之蛋",
+     "egg_id": "40003008",
+     "num": 1379,
+     "den": 18560,
+     "guarantee": null
+    }
+   ],
+   "500058": [
+    {
+     "egg": "焰翎龍蛋",
+     "egg_id": "30004008",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101001",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101002",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的恩贊奇波蛋",
+     "egg_id": "30101003",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "30101004",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·火",
+     "egg_id": "30102001",
+     "num": 645,
+     "den": 5483,
+     "guarantee": null
+    },
+    {
+     "egg": "灼華之蛋",
+     "egg_id": "40003001",
+     "num": 1379,
+     "den": 18560,
+     "guarantee": null
+    },
+    {
+     "egg": "熾炎之蛋",
+     "egg_id": "40003002",
+     "num": 1379,
+     "den": 18560,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的灼華之蛋",
+     "egg_id": "40003007",
+     "num": 1379,
+     "den": 18560,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的熾炎之蛋",
+     "egg_id": "40003008",
+     "num": 1379,
+     "den": 18560,
+     "guarantee": null
+    }
+   ],
+   "500097": [
+    {
+     "egg": "水岩靈蛋",
+     "egg_id": "30004009",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201001",
+     "num": 329,
+     "den": 11224,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201002",
+     "num": 329,
+     "den": 11224,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的豐穰奇波蛋",
+     "egg_id": "30201003",
+     "num": 329,
+     "den": 11224,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的豐穰奇波蛋",
+     "egg_id": "30201004",
+     "num": 329,
+     "den": 11224,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·水",
+     "egg_id": "30202002",
+     "num": 1389,
+     "den": 5000,
+     "guarantee": null
+    },
+    {
+     "egg": "寶藍之蛋",
+     "egg_id": "40003003",
+     "num": 10297,
+     "den": 83350,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的寶藍之蛋",
+     "egg_id": "40003009",
+     "num": 10297,
+     "den": 83350,
+     "guarantee": null
+    }
+   ],
+   "500066": [
+    {
+     "egg": "兔耳鰩蛋",
+     "egg_id": "30004010",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101001",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101002",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的恩贊奇波蛋",
+     "egg_id": "30101003",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "30101004",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·水",
+     "egg_id": "30102002",
+     "num": 2667,
+     "den": 10001,
+     "guarantee": null
+    },
+    {
+     "egg": "寶藍之蛋",
+     "egg_id": "40003003",
+     "num": 10983,
+     "den": 83350,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的寶藍之蛋",
+     "egg_id": "40003009",
+     "num": 10983,
+     "den": 83350,
+     "guarantee": null
+    }
+   ],
+   "500186": [
+    {
+     "egg": "布魯達蛋",
+     "egg_id": "30004011",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101001",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101002",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的恩贊奇波蛋",
+     "egg_id": "30101003",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "30101004",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·水",
+     "egg_id": "30102002",
+     "num": 2667,
+     "den": 10001,
+     "guarantee": null
+    },
+    {
+     "egg": "寶藍之蛋",
+     "egg_id": "40003003",
+     "num": 10983,
+     "den": 83350,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的寶藍之蛋",
+     "egg_id": "40003009",
+     "num": 10983,
+     "den": 83350,
+     "guarantee": null
+    }
+   ],
+   "500040": [
+    {
+     "egg": "鐵球蜥蛋",
+     "egg_id": "30004012",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101001",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101002",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的恩贊奇波蛋",
+     "egg_id": "30101003",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "30101004",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·地",
+     "egg_id": "30102006",
+     "num": 1275,
+     "den": 9998,
+     "guarantee": null
+    }
+   ],
+   "500129": [
+    {
+     "egg": "呼姆猴蛋",
+     "egg_id": "30004013",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201001",
+     "num": 329,
+     "den": 11224,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201002",
+     "num": 329,
+     "den": 11224,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的豐穰奇波蛋",
+     "egg_id": "30201003",
+     "num": 329,
+     "den": 11224,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的豐穰奇波蛋",
+     "egg_id": "30201004",
+     "num": 329,
+     "den": 11224,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·雷",
+     "egg_id": "30202007",
+     "num": 2381,
+     "den": 12381,
+     "guarantee": null
+    },
+    {
+     "egg": "雷光之蛋",
+     "egg_id": "40003006",
+     "num": 6909,
+     "den": 62500,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的雷光之蛋",
+     "egg_id": "40003012",
+     "num": 6909,
+     "den": 62500,
+     "guarantee": null
+    }
+   ],
+   "500057": [
+    {
+     "egg": "豬古力蛋",
+     "egg_id": "30004014",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101001",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101002",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的恩贊奇波蛋",
+     "egg_id": "30101003",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "30101004",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·地",
+     "egg_id": "30102006",
+     "num": 1275,
+     "den": 9998,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·雷",
+     "egg_id": "30102007",
+     "num": 2139,
+     "den": 11999,
+     "guarantee": null
+    },
+    {
+     "egg": "雷光之蛋",
+     "egg_id": "40003006",
+     "num": 7371,
+     "den": 62500,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的雷光之蛋",
+     "egg_id": "40003012",
+     "num": 7371,
+     "den": 62500,
+     "guarantee": null
+    }
+   ],
+   "500179": [
+    {
+     "egg": "豎耳蝠蛋",
+     "egg_id": "30004015",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201001",
+     "num": 351,
+     "den": 11224,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201002",
+     "num": 351,
+     "den": 11224,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的豐穰奇波蛋",
+     "egg_id": "30201003",
+     "num": 351,
+     "den": 11224,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的豐穰奇波蛋",
+     "egg_id": "30201004",
+     "num": 351,
+     "den": 11224,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·暗",
+     "egg_id": "30202009",
+     "num": 613,
+     "den": 3908,
+     "guarantee": null
+    }
+   ],
+   "500354": [
+    {
+     "egg": "小暮鴞蛋",
+     "egg_id": "30004016",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101001",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101002",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的恩贊奇波蛋",
+     "egg_id": "30101003",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "30101004",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·暗",
+     "egg_id": "30102009",
+     "num": 293,
+     "den": 2106,
+     "guarantee": null
+    }
+   ],
+   "500261": [
+    {
+     "egg": "河狸仔蛋",
+     "egg_id": "30004017",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101001",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101002",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的恩贊奇波蛋",
+     "egg_id": "30101003",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "30101004",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·水",
+     "egg_id": "30102002",
+     "num": 2667,
+     "den": 10001,
+     "guarantee": null
+    },
+    {
+     "egg": "寶藍之蛋",
+     "egg_id": "40003003",
+     "num": 10983,
+     "den": 83350,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的寶藍之蛋",
+     "egg_id": "40003009",
+     "num": 10983,
+     "den": 83350,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的冰鱗之蛋",
+     "egg_id": "50003001",
+     "num": 21,
+     "den": 250,
+     "guarantee": null
+    }
+   ],
+   "500244": [
+    {
+     "egg": "焰哞哞蛋",
+     "egg_id": "30004018",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101001",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101002",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的恩贊奇波蛋",
+     "egg_id": "30101003",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "30101004",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·火",
+     "egg_id": "30102001",
+     "num": 645,
+     "den": 5483,
+     "guarantee": null
+    },
+    {
+     "egg": "灼華之蛋",
+     "egg_id": "40003001",
+     "num": 1379,
+     "den": 18560,
+     "guarantee": null
+    },
+    {
+     "egg": "熾炎之蛋",
+     "egg_id": "40003002",
+     "num": 1379,
+     "den": 18560,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的灼華之蛋",
+     "egg_id": "40003007",
+     "num": 1379,
+     "den": 18560,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的熾炎之蛋",
+     "egg_id": "40003008",
+     "num": 1379,
+     "den": 18560,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的冰鱗之蛋",
+     "egg_id": "50003001",
+     "num": 21,
+     "den": 250,
+     "guarantee": null
+    }
+   ],
+   "500258": [
+    {
+     "egg": "小芽狐蛋",
+     "egg_id": "30004019",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101001",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101002",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的恩贊奇波蛋",
+     "egg_id": "30101003",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "30101004",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·木",
+     "egg_id": "30102005",
+     "num": 1708,
+     "den": 11279,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的冰鱗之蛋",
+     "egg_id": "50003001",
+     "num": 21,
+     "den": 250,
+     "guarantee": null
+    }
+   ],
+   "500932": [
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101001",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101002",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的恩贊奇波蛋",
+     "egg_id": "30101003",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "30101004",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·光",
+     "egg_id": "30102008",
+     "num": 2254,
+     "den": 12255,
+     "guarantee": null
+    }
+   ],
+   "500135": [
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101001",
+     "num": 471,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101002",
+     "num": 471,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的恩贊奇波蛋",
+     "egg_id": "30101003",
+     "num": 471,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "30101004",
+     "num": 471,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·地",
+     "egg_id": "30102006",
+     "num": 1471,
+     "den": 9998,
+     "guarantee": null
+    }
+   ],
+   "500207": [
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101001",
+     "num": 612,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101002",
+     "num": 612,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的恩贊奇波蛋",
+     "egg_id": "30101003",
+     "num": 612,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "30101004",
+     "num": 612,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·木",
+     "egg_id": "30102005",
+     "num": 2562,
+     "den": 11279,
+     "guarantee": null
+    }
+   ],
+   "500368": [
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101001",
+     "num": 383,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101002",
+     "num": 383,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的恩贊奇波蛋",
+     "egg_id": "30101003",
+     "num": 383,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "30101004",
+     "num": 383,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·風",
+     "egg_id": "30102004",
+     "num": 597,
+     "den": 5000,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·雷",
+     "egg_id": "30102007",
+     "num": 2005,
+     "den": 11999,
+     "guarantee": null
+    },
+    {
+     "egg": "風翼之蛋",
+     "egg_id": "40003005",
+     "num": 2499,
+     "den": 25000,
+     "guarantee": null
+    },
+    {
+     "egg": "雷光之蛋",
+     "egg_id": "40003006",
+     "num": 6909,
+     "den": 62500,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的風翼之蛋",
+     "egg_id": "40003011",
+     "num": 2499,
+     "den": 25000,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的雷光之蛋",
+     "egg_id": "40003012",
+     "num": 6909,
+     "den": 62500,
+     "guarantee": null
+    }
+   ],
+   "500211": [
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101001",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101002",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的恩贊奇波蛋",
+     "egg_id": "30101003",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "30101004",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·火",
+     "egg_id": "30102001",
+     "num": 645,
+     "den": 5483,
+     "guarantee": null
+    },
+    {
+     "egg": "灼華之蛋",
+     "egg_id": "40003001",
+     "num": 1379,
+     "den": 18560,
+     "guarantee": null
+    },
+    {
+     "egg": "熾炎之蛋",
+     "egg_id": "40003002",
+     "num": 1379,
+     "den": 18560,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的灼華之蛋",
+     "egg_id": "40003007",
+     "num": 1379,
+     "den": 18560,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的熾炎之蛋",
+     "egg_id": "40003008",
+     "num": 1379,
+     "den": 18560,
+     "guarantee": null
+    }
+   ],
+   "500573": [
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101001",
+     "num": 612,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101002",
+     "num": 612,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的恩贊奇波蛋",
+     "egg_id": "30101003",
+     "num": 612,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "30101004",
+     "num": 612,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·風",
+     "egg_id": "30102004",
+     "num": 191,
+     "den": 1000,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·暗",
+     "egg_id": "30102009",
+     "num": 293,
+     "den": 1404,
+     "guarantee": null
+    },
+    {
+     "egg": "風翼之蛋",
+     "egg_id": "40003005",
+     "num": 8001,
+     "den": 50000,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的風翼之蛋",
+     "egg_id": "40003011",
+     "num": 8001,
+     "den": 50000,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的冰鱗之蛋",
+     "egg_id": "50003001",
+     "num": 21,
+     "den": 250,
+     "guarantee": null
+    }
+   ],
+   "500319": [
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101001",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101002",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的恩贊奇波蛋",
+     "egg_id": "30101003",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "30101004",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·火",
+     "egg_id": "30102001",
+     "num": 484,
+     "den": 5483,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·暗",
+     "egg_id": "30102009",
+     "num": 293,
+     "den": 1404,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201001",
+     "num": 51,
+     "den": 1403,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201002",
+     "num": 51,
+     "den": 1403,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的豐穰奇波蛋",
+     "egg_id": "30201003",
+     "num": 51,
+     "den": 1403,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的豐穰奇波蛋",
+     "egg_id": "30201004",
+     "num": 51,
+     "den": 1403,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·火",
+     "egg_id": "30202001",
+     "num": 1087,
+     "den": 6087,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·暗",
+     "egg_id": "30202009",
+     "num": 431,
+     "den": 2931,
+     "guarantee": null
+    },
+    {
+     "egg": "灼華之蛋",
+     "egg_id": "40003001",
+     "num": 497,
+     "den": 5800,
+     "guarantee": null
+    },
+    {
+     "egg": "熾炎之蛋",
+     "egg_id": "40003002",
+     "num": 497,
+     "den": 5800,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的灼華之蛋",
+     "egg_id": "40003007",
+     "num": 497,
+     "den": 5800,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的熾炎之蛋",
+     "egg_id": "40003008",
+     "num": 497,
+     "den": 5800,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的冰鱗之蛋",
+     "egg_id": "50003001",
+     "num": 21,
+     "den": 250,
+     "guarantee": null
+    }
+   ],
+   "500167": [
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101001",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的恩贊奇波蛋",
+     "egg_id": "30101002",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的恩贊奇波蛋",
+     "egg_id": "30101003",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的恩贊奇波蛋",
+     "egg_id": "30101004",
+     "num": 408,
+     "den": 15097,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·雷",
+     "egg_id": "30102007",
+     "num": 2000,
+     "den": 11999,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201001",
+     "num": 51,
+     "den": 1403,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201002",
+     "num": 51,
+     "den": 1403,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的豐穰奇波蛋",
+     "egg_id": "30201003",
+     "num": 51,
+     "den": 1403,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的豐穰奇波蛋",
+     "egg_id": "30201004",
+     "num": 51,
+     "den": 1403,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·雷",
+     "egg_id": "30202007",
+     "num": 2380,
+     "den": 12381,
+     "guarantee": null
+    },
+    {
+     "egg": "雷光之蛋",
+     "egg_id": "40003006",
+     "num": 18417,
+     "den": 125000,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的雷光之蛋",
+     "egg_id": "40003012",
+     "num": 18417,
+     "den": 125000,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的冰鱗之蛋",
+     "egg_id": "50003001",
+     "num": 21,
+     "den": 250,
+     "guarantee": null
+    }
+   ],
+   "500605": [
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201001",
+     "num": 263,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201002",
+     "num": 263,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的豐穰奇波蛋",
+     "egg_id": "30201003",
+     "num": 263,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的豐穰奇波蛋",
+     "egg_id": "30201004",
+     "num": 263,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·風",
+     "egg_id": "30202004",
+     "num": 2599,
+     "den": 10000,
+     "guarantee": null
+    },
+    {
+     "egg": "風翼之蛋",
+     "egg_id": "40003005",
+     "num": 8001,
+     "den": 50000,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的風翼之蛋",
+     "egg_id": "40003011",
+     "num": 8001,
+     "den": 50000,
+     "guarantee": null
+    }
+   ],
+   "500557": [
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201001",
+     "num": 219,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201002",
+     "num": 219,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的豐穰奇波蛋",
+     "egg_id": "30201003",
+     "num": 219,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的豐穰奇波蛋",
+     "egg_id": "30201004",
+     "num": 219,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·暗",
+     "egg_id": "30202009",
+     "num": 2299,
+     "den": 11724,
+     "guarantee": null
+    }
+   ],
+   "500713": [
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201001",
+     "num": 263,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201002",
+     "num": 263,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的豐穰奇波蛋",
+     "egg_id": "30201003",
+     "num": 263,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的豐穰奇波蛋",
+     "egg_id": "30201004",
+     "num": 263,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·冰",
+     "egg_id": "30202003",
+     "num": 1091,
+     "den": 2000,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·地",
+     "egg_id": "30202006",
+     "num": 787,
+     "den": 5000,
+     "guarantee": null
+    },
+    {
+     "egg": "絨雪之蛋",
+     "egg_id": "40003004",
+     "num": 42,
+     "den": 125,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的絨雪之蛋",
+     "egg_id": "40003010",
+     "num": 42,
+     "den": 125,
+     "guarantee": null
+    }
+   ],
+   "500117": [
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201001",
+     "num": 219,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201002",
+     "num": 219,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的豐穰奇波蛋",
+     "egg_id": "30201003",
+     "num": 219,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的豐穰奇波蛋",
+     "egg_id": "30201004",
+     "num": 219,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·光",
+     "egg_id": "30202008",
+     "num": 3333,
+     "den": 10000,
+     "guarantee": null
+    }
+   ],
+   "500469": [
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201001",
+     "num": 329,
+     "den": 11224,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201002",
+     "num": 329,
+     "den": 11224,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的豐穰奇波蛋",
+     "egg_id": "30201003",
+     "num": 329,
+     "den": 11224,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的豐穰奇波蛋",
+     "egg_id": "30201004",
+     "num": 329,
+     "den": 11224,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·地",
+     "egg_id": "30202006",
+     "num": 123,
+     "den": 1250,
+     "guarantee": null
+    }
+   ],
+   "500357": [
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201001",
+     "num": 329,
+     "den": 11224,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201002",
+     "num": 329,
+     "den": 11224,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的豐穰奇波蛋",
+     "egg_id": "30201003",
+     "num": 329,
+     "den": 11224,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的豐穰奇波蛋",
+     "egg_id": "30201004",
+     "num": 329,
+     "den": 11224,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·風",
+     "egg_id": "30202004",
+     "num": 13,
+     "den": 80,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·木",
+     "egg_id": "30202005",
+     "num": 2027,
+     "den": 10000,
+     "guarantee": null
+    },
+    {
+     "egg": "風翼之蛋",
+     "egg_id": "40003005",
+     "num": 2499,
+     "den": 25000,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的風翼之蛋",
+     "egg_id": "40003011",
+     "num": 2499,
+     "den": 25000,
+     "guarantee": null
+    }
+   ],
+   "500247": [
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201001",
+     "num": 263,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201002",
+     "num": 263,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的豐穰奇波蛋",
+     "egg_id": "30201003",
+     "num": 263,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的豐穰奇波蛋",
+     "egg_id": "30201004",
+     "num": 263,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·雷",
+     "egg_id": "30202007",
+     "num": 1270,
+     "den": 4127,
+     "guarantee": null
+    },
+    {
+     "egg": "雷光之蛋",
+     "egg_id": "40003006",
+     "num": 8841,
+     "den": 50000,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的雷光之蛋",
+     "egg_id": "40003012",
+     "num": 8841,
+     "den": 50000,
+     "guarantee": null
+    }
+   ],
+   "500599": [
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201001",
+     "num": 219,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201002",
+     "num": 219,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的豐穰奇波蛋",
+     "egg_id": "30201003",
+     "num": 219,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的豐穰奇波蛋",
+     "egg_id": "30201004",
+     "num": 219,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·地",
+     "egg_id": "30202006",
+     "num": 82,
+     "den": 625,
+     "guarantee": null
+    }
+   ],
+   "500467": [
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201001",
+     "num": 351,
+     "den": 11224,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201002",
+     "num": 351,
+     "den": 11224,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的豐穰奇波蛋",
+     "egg_id": "30201003",
+     "num": 351,
+     "den": 11224,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的豐穰奇波蛋",
+     "egg_id": "30201004",
+     "num": 351,
+     "den": 11224,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·地",
+     "egg_id": "30202006",
+     "num": 1049,
+     "den": 10000,
+     "guarantee": null
+    }
+   ],
+   "500815": [
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201001",
+     "num": 329,
+     "den": 11224,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201002",
+     "num": 329,
+     "den": 11224,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的豐穰奇波蛋",
+     "egg_id": "30201003",
+     "num": 329,
+     "den": 11224,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的豐穰奇波蛋",
+     "egg_id": "30201004",
+     "num": 329,
+     "den": 11224,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·地",
+     "egg_id": "30202006",
+     "num": 123,
+     "den": 1250,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·暗",
+     "egg_id": "30202009",
+     "num": 431,
+     "den": 2931,
+     "guarantee": null
+    }
+   ],
+   "500399": [
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201001",
+     "num": 329,
+     "den": 11224,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201002",
+     "num": 329,
+     "den": 11224,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的豐穰奇波蛋",
+     "egg_id": "30201003",
+     "num": 329,
+     "den": 11224,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的豐穰奇波蛋",
+     "egg_id": "30201004",
+     "num": 329,
+     "den": 11224,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·水",
+     "egg_id": "30202002",
+     "num": 1389,
+     "den": 5000,
+     "guarantee": null
+    },
+    {
+     "egg": "寶藍之蛋",
+     "egg_id": "40003003",
+     "num": 10297,
+     "den": 83350,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的寶藍之蛋",
+     "egg_id": "40003009",
+     "num": 10297,
+     "den": 83350,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的冰鱗之蛋",
+     "egg_id": "50003001",
+     "num": 21,
+     "den": 250,
+     "guarantee": null
+    }
+   ],
+   "500576": [
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201001",
+     "num": 263,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201002",
+     "num": 263,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的豐穰奇波蛋",
+     "egg_id": "30201003",
+     "num": 263,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的豐穰奇波蛋",
+     "egg_id": "30201004",
+     "num": 263,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·地",
+     "egg_id": "30202006",
+     "num": 787,
+     "den": 5000,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·雷",
+     "egg_id": "30202007",
+     "num": 1270,
+     "den": 4127,
+     "guarantee": null
+    },
+    {
+     "egg": "雷光之蛋",
+     "egg_id": "40003006",
+     "num": 8841,
+     "den": 50000,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的雷光之蛋",
+     "egg_id": "40003012",
+     "num": 8841,
+     "den": 50000,
+     "guarantee": null
+    }
+   ],
+   "500254": [
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201001",
+     "num": 219,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201002",
+     "num": 219,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的豐穰奇波蛋",
+     "egg_id": "30201003",
+     "num": 219,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的豐穰奇波蛋",
+     "egg_id": "30201004",
+     "num": 219,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·冰",
+     "egg_id": "30202003",
+     "num": 909,
+     "den": 2000,
+     "guarantee": null
+    },
+    {
+     "egg": "絨雪之蛋",
+     "egg_id": "40003004",
+     "num": 69993,
+     "den": 250000,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的絨雪之蛋",
+     "egg_id": "40003010",
+     "num": 69993,
+     "den": 250000,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的冰鱗之蛋",
+     "egg_id": "50003001",
+     "num": 21,
+     "den": 250,
+     "guarantee": null
+    }
+   ],
+   "500419": [
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201001",
+     "num": 219,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201002",
+     "num": 219,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的豐穰奇波蛋",
+     "egg_id": "30201003",
+     "num": 219,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的豐穰奇波蛋",
+     "egg_id": "30201004",
+     "num": 219,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·木",
+     "egg_id": "30202005",
+     "num": 2703,
+     "den": 10000,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·地",
+     "egg_id": "30202006",
+     "num": 82,
+     "den": 625,
+     "guarantee": null
+    }
+   ],
+   "500214": [
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201001",
+     "num": 263,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201002",
+     "num": 263,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的豐穰奇波蛋",
+     "egg_id": "30201003",
+     "num": 263,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的豐穰奇波蛋",
+     "egg_id": "30201004",
+     "num": 263,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·火",
+     "egg_id": "30202001",
+     "num": 471,
+     "den": 2029,
+     "guarantee": null
+    },
+    {
+     "egg": "灼華之蛋",
+     "egg_id": "40003001",
+     "num": 10339,
+     "den": 92800,
+     "guarantee": null
+    },
+    {
+     "egg": "熾炎之蛋",
+     "egg_id": "40003002",
+     "num": 10339,
+     "den": 92800,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的灼華之蛋",
+     "egg_id": "40003007",
+     "num": 10339,
+     "den": 92800,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的熾炎之蛋",
+     "egg_id": "40003008",
+     "num": 10339,
+     "den": 92800,
+     "guarantee": null
+    }
+   ],
+   "500293": [
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201001",
+     "num": 263,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201002",
+     "num": 263,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的豐穰奇波蛋",
+     "egg_id": "30201003",
+     "num": 263,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的豐穰奇波蛋",
+     "egg_id": "30201004",
+     "num": 263,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·火",
+     "egg_id": "30202001",
+     "num": 471,
+     "den": 2029,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·水",
+     "egg_id": "30202002",
+     "num": 1111,
+     "den": 2500,
+     "guarantee": null
+    },
+    {
+     "egg": "灼華之蛋",
+     "egg_id": "40003001",
+     "num": 10339,
+     "den": 92800,
+     "guarantee": null
+    },
+    {
+     "egg": "熾炎之蛋",
+     "egg_id": "40003002",
+     "num": 10339,
+     "den": 92800,
+     "guarantee": null
+    },
+    {
+     "egg": "寶藍之蛋",
+     "egg_id": "40003003",
+     "num": 16471,
+     "den": 83350,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的灼華之蛋",
+     "egg_id": "40003007",
+     "num": 10339,
+     "den": 92800,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的熾炎之蛋",
+     "egg_id": "40003008",
+     "num": 10339,
+     "den": 92800,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的寶藍之蛋",
+     "egg_id": "40003009",
+     "num": 16471,
+     "den": 83350,
+     "guarantee": null
+    }
+   ],
+   "500516": [
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201001",
+     "num": 263,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201002",
+     "num": 263,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的豐穰奇波蛋",
+     "egg_id": "30201003",
+     "num": 263,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的豐穰奇波蛋",
+     "egg_id": "30201004",
+     "num": 263,
+     "den": 5612,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·木",
+     "egg_id": "30202005",
+     "num": 3243,
+     "den": 10000,
+     "guarantee": null
+    }
+   ],
+   "500812": [
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201001",
+     "num": 101,
+     "den": 2806,
+     "guarantee": null
+    },
+    {
+     "egg": "稀有的豐壤奇波蛋",
+     "egg_id": "30201002",
+     "num": 101,
+     "den": 2806,
+     "guarantee": null
+    },
+    {
+     "egg": "健康的豐穰奇波蛋",
+     "egg_id": "30201003",
+     "num": 101,
+     "den": 2806,
+     "guarantee": null
+    },
+    {
+     "egg": "星彩的豐穰奇波蛋",
+     "egg_id": "30201004",
+     "num": 101,
+     "den": 2806,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·火",
+     "egg_id": "30202001",
+     "num": 1087,
+     "den": 6087,
+     "guarantee": null
+    },
+    {
+     "egg": "普通奇波蛋·地",
+     "egg_id": "30202006",
+     "num": 1211,
+     "den": 10000,
+     "guarantee": null
+    },
+    {
+     "egg": "灼華之蛋",
+     "egg_id": "40003001",
+     "num": 497,
+     "den": 5800,
+     "guarantee": null
+    },
+    {
+     "egg": "熾炎之蛋",
+     "egg_id": "40003002",
+     "num": 497,
+     "den": 5800,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的灼華之蛋",
+     "egg_id": "40003007",
+     "num": 497,
+     "den": 5800,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的熾炎之蛋",
+     "egg_id": "40003008",
+     "num": 497,
+     "den": 5800,
+     "guarantee": null
+    }
+   ],
+   "500609": [
+    {
+     "egg": "灼華之蛋",
+     "egg_id": "40003001",
+     "num": 4,
+     "den": 25,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的灼華之蛋",
+     "egg_id": "40003007",
+     "num": 4,
+     "den": 25,
+     "guarantee": 6
+    },
+    {
+     "egg": "恆光的青華幼狐蛋",
+     "egg_id": "50001006",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "曦光之蛋",
+     "egg_id": "50001201",
+     "num": 1,
+     "den": 6,
+     "guarantee": null
+    }
+   ],
+   "500764": [
+    {
+     "egg": "熾炎之蛋",
+     "egg_id": "40003002",
+     "num": 4,
+     "den": 25,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的熾炎之蛋",
+     "egg_id": "40003008",
+     "num": 4,
+     "den": 25,
+     "guarantee": 6
+    },
+    {
+     "egg": "恆光的熾龍仔蛋",
+     "egg_id": "50001007",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "曦光之蛋",
+     "egg_id": "50001201",
+     "num": 1,
+     "den": 6,
+     "guarantee": null
+    }
+   ],
+   "500110": [
+    {
+     "egg": "寶藍之蛋",
+     "egg_id": "40003003",
+     "num": 4,
+     "den": 25,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的寶藍之蛋",
+     "egg_id": "40003009",
+     "num": 4,
+     "den": 25,
+     "guarantee": 6
+    },
+    {
+     "egg": "恆光的寶藍雛龍蛋",
+     "egg_id": "50001008",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "曦光之蛋",
+     "egg_id": "50001201",
+     "num": 1,
+     "den": 6,
+     "guarantee": null
+    }
+   ],
+   "500079": [
+    {
+     "egg": "絨雪之蛋",
+     "egg_id": "40003004",
+     "num": 4,
+     "den": 25,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的絨雪之蛋",
+     "egg_id": "40003010",
+     "num": 4,
+     "den": 25,
+     "guarantee": 6
+    },
+    {
+     "egg": "恆光的雪球蛋",
+     "egg_id": "50001009",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "曦光之蛋",
+     "egg_id": "50001201",
+     "num": 1,
+     "den": 6,
+     "guarantee": null
+    }
+   ],
+   "500054": [
+    {
+     "egg": "風翼之蛋",
+     "egg_id": "40003005",
+     "num": 4,
+     "den": 25,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的風翼之蛋",
+     "egg_id": "40003011",
+     "num": 4,
+     "den": 25,
+     "guarantee": 6
+    },
+    {
+     "egg": "恆光的鷹嘴獸蛋",
+     "egg_id": "50001010",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "曦光之蛋",
+     "egg_id": "50001201",
+     "num": 1,
+     "den": 6,
+     "guarantee": null
+    }
+   ],
+   "500304": [
+    {
+     "egg": "風翼之蛋",
+     "egg_id": "40003005",
+     "num": 2667,
+     "den": 25000,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的風翼之蛋",
+     "egg_id": "40003011",
+     "num": 2667,
+     "den": 25000,
+     "guarantee": null
+    },
+    {
+     "egg": "庫庫蛋",
+     "egg_id": "40004001",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的冰鱗之蛋",
+     "egg_id": "50003001",
+     "num": 21,
+     "den": 250,
+     "guarantee": null
+    }
+   ],
+   "500069": [
+    {
+     "egg": "雷光之蛋",
+     "egg_id": "40003006",
+     "num": 4,
+     "den": 25,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的雷光之蛋",
+     "egg_id": "40003012",
+     "num": 4,
+     "den": 25,
+     "guarantee": 6
+    },
+    {
+     "egg": "恆光的導電螳蛋",
+     "egg_id": "50001011",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "曦光之蛋",
+     "egg_id": "50001201",
+     "num": 1,
+     "den": 6,
+     "guarantee": null
+    }
+   ],
+   "500871": [
+    {
+     "egg": "恆光的冰鱗之蛋",
+     "egg_id": "50001001",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    },
+    {
+     "egg": "光滑的冰鱗之蛋",
+     "egg_id": "50003001",
+     "num": 4,
+     "den": 25,
+     "guarantee": 6
+    }
+   ],
+   "500537": [
+    {
+     "egg": "恆光的金穗之蛋",
+     "egg_id": "50001002",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    }
+   ],
+   "500364": [
+    {
+     "egg": "恆光的甘霖之蛋",
+     "egg_id": "50001003",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    }
+   ],
+   "500220": [
+    {
+     "egg": "恆光的星雲伊歐蛋",
+     "egg_id": "50001004",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    }
+   ],
+   "500313": [
+    {
+     "egg": "恆光的絨心布里尼蛋",
+     "egg_id": "50001005",
+     "num": 1,
+     "den": 1,
+     "guarantee": null
+    }
+   ]
+  }
  },
  "special_forms": [
   {
@@ -9487,5 +13633,980 @@
    "once_total": 1000000,
    "alt_weights": null
   }
- ]
+ ],
+ "kibo": {
+  "500001": {
+   "ja": "シュネルフ",
+   "place": [
+    "新芽山谷",
+    "狼嚎平原"
+   ]
+  },
+  "500002": {
+   "ja": "レイニィ",
+   "place": null
+  },
+  "500003": {
+   "ja": "レインエル",
+   "place": null
+  },
+  "500004": {
+   "ja": "タイダレスト",
+   "place": [
+    "新芽山谷",
+    "霧葉密林"
+   ]
+  },
+  "500005": {
+   "ja": "フィフィ",
+   "place": null
+  },
+  "500006": {
+   "ja": "ファイエル",
+   "place": null
+  },
+  "500007": {
+   "ja": "イグネスト",
+   "place": [
+    "新芽山谷",
+    "緣巖山地"
+   ]
+  },
+  "500020": {
+   "ja": "モフンガ",
+   "place": null
+  },
+  "500021": {
+   "ja": "イースガル",
+   "place": null
+  },
+  "500022": {
+   "ja": "フィンヴォルフ",
+   "place": null
+  },
+  "500023": {
+   "ja": "キャベッコ",
+   "place": null
+  },
+  "500024": {
+   "ja": "キャバード",
+   "place": null
+  },
+  "500025": {
+   "ja": "ボアラーガ",
+   "place": [
+    "新芽山谷",
+    "狼嚎平原"
+   ]
+  },
+  "500026": {
+   "ja": "アズドラーン",
+   "place": null
+  },
+  "500035": {
+   "ja": "カメレウス",
+   "place": [
+    "新芽山谷",
+    "跡影崖谷遺蹟附近"
+   ]
+  },
+  "500037": {
+   "ja": "フラーメ",
+   "place": null
+  },
+  "500038": {
+   "ja": "イグニープ",
+   "place": null
+  },
+  "500039": {
+   "ja": "ブレイオス",
+   "place": null
+  },
+  "500040": {
+   "ja": "アイロ",
+   "place": null
+  },
+  "500041": {
+   "ja": "トリマンダ",
+   "place": null
+  },
+  "500042": {
+   "ja": "ギガンシャウラ",
+   "place": [
+    "新芽山谷",
+    "倚風林地"
+   ]
+  },
+  "500043": {
+   "ja": "ハルウ",
+   "place": null
+  },
+  "500044": {
+   "ja": "ハルシィ",
+   "place": null
+  },
+  "500045": {
+   "ja": "ハルシヨン",
+   "place": null
+  },
+  "500046": {
+   "ja": "ツーモ",
+   "place": null
+  },
+  "500047": {
+   "ja": "ツリィフ",
+   "place": null
+  },
+  "500048": {
+   "ja": "ツルネフィ",
+   "place": null
+  },
+  "500051": {
+   "ja": "ロッコロ",
+   "place": null
+  },
+  "500052": {
+   "ja": "センザロ",
+   "place": null
+  },
+  "500053": {
+   "ja": "グランザロス",
+   "place": [
+    "新芽山谷",
+    "緣巖山地"
+   ]
+  },
+  "500054": {
+   "ja": "グリファ",
+   "place": null
+  },
+  "500055": {
+   "ja": "グリフォン",
+   "place": null
+  },
+  "500056": {
+   "ja": "ウィングリフ",
+   "place": null
+  },
+  "500057": {
+   "ja": "チョノコ",
+   "place": null
+  },
+  "500058": {
+   "ja": "サラマンド",
+   "place": [
+    "新芽山谷",
+    "狼嚎平原"
+   ]
+  },
+  "500064": {
+   "ja": "ホークル",
+   "place": null
+  },
+  "500065": {
+   "ja": "スカイホーク",
+   "place": [
+    "新芽山谷",
+    "緣巖山地"
+   ]
+  },
+  "500066": {
+   "ja": "ピョンルー",
+   "place": null
+  },
+  "500067": {
+   "ja": "フライリー",
+   "place": null
+  },
+  "500068": {
+   "ja": "メテオール",
+   "place": [
+    "新芽山谷",
+    "跡影崖谷北部"
+   ]
+  },
+  "500069": {
+   "ja": "エレキリー",
+   "place": null
+  },
+  "500070": {
+   "ja": "エレキカッター",
+   "place": null
+  },
+  "500072": {
+   "ja": "ウル",
+   "place": null
+  },
+  "500079": {
+   "ja": "スノボウ",
+   "place": null
+  },
+  "500080": {
+   "ja": "スノウミー",
+   "place": null
+  },
+  "500081": {
+   "ja": "シャルビット",
+   "place": null
+  },
+  "500082": {
+   "ja": "ライカウモ",
+   "place": [
+    "弗利斯城邦",
+    "融冬湖"
+   ]
+  },
+  "500083": {
+   "ja": "グラゴ",
+   "place": null
+  },
+  "500084": {
+   "ja": "アルマロ",
+   "place": null
+  },
+  "500085": {
+   "ja": "マグマロス",
+   "place": null
+  },
+  "500091": {
+   "ja": "ブルル",
+   "place": null
+  },
+  "500092": {
+   "ja": "スウィーガ",
+   "place": null
+  },
+  "500093": {
+   "ja": "メロウミー",
+   "place": null
+  },
+  "500095": {
+   "ja": "ドロゲコ",
+   "place": null
+  },
+  "500096": {
+   "ja": "フォローグ",
+   "place": [
+    "新芽山谷",
+    "霧葉密林"
+   ]
+  },
+  "500097": {
+   "ja": "シードロ",
+   "place": null
+  },
+  "500098": {
+   "ja": "シーロック",
+   "place": null
+  },
+  "500110": {
+   "ja": "ラズリン",
+   "place": null
+  },
+  "500111": {
+   "ja": "ラザドゥーナ",
+   "place": null
+  },
+  "500114": {
+   "ja": "アイシィ",
+   "place": null
+  },
+  "500115": {
+   "ja": "アイシエル",
+   "place": null
+  },
+  "500116": {
+   "ja": "フローゼスト",
+   "place": null
+  },
+  "500117": {
+   "ja": "キラミィ",
+   "place": null
+  },
+  "500118": {
+   "ja": "スターミィ",
+   "place": [
+    "弗利斯城邦",
+    "豐饒谷地",
+    "東南方向"
+   ]
+  },
+  "500120": {
+   "ja": "ハーチャ",
+   "place": null
+  },
+  "500123": {
+   "ja": "フーモ",
+   "place": null
+  },
+  "500124": {
+   "ja": "フリィフ",
+   "place": null
+  },
+  "500125": {
+   "ja": "フルネフィ",
+   "place": [
+    "新芽山谷",
+    "跡影崖谷"
+   ]
+  },
+  "500126": {
+   "ja": "ウィンディ",
+   "place": null
+  },
+  "500127": {
+   "ja": "ウィンデル",
+   "place": null
+  },
+  "500128": {
+   "ja": "テンペスト",
+   "place": null
+  },
+  "500129": {
+   "ja": "ホーミィ",
+   "place": null
+  },
+  "500130": {
+   "ja": "ワオッキー",
+   "place": null
+  },
+  "500131": {
+   "ja": "グルマンク",
+   "place": null
+  },
+  "500132": {
+   "ja": "ドゥル",
+   "place": null
+  },
+  "500133": {
+   "ja": "ガドリ",
+   "place": null
+  },
+  "500134": {
+   "ja": "ガヤック",
+   "place": [
+    "新芽山谷",
+    "狼嚎平原"
+   ]
+  },
+  "500135": {
+   "ja": "ブロン",
+   "place": null
+  },
+  "500137": {
+   "ja": "ブローモル",
+   "place": null
+  },
+  "500138": {
+   "ja": "ルビッツ",
+   "place": null
+  },
+  "500139": {
+   "ja": "ルビートル",
+   "place": null
+  },
+  "500140": {
+   "ja": "クリムゾル",
+   "place": [
+    "新芽山谷",
+    "狼嚎平原"
+   ]
+  },
+  "500147": {
+   "ja": "ウッディ",
+   "place": null
+  },
+  "500148": {
+   "ja": "ウッデル",
+   "place": null
+  },
+  "500149": {
+   "ja": "バインデスト",
+   "place": null
+  },
+  "500156": {
+   "ja": "ピーチィ",
+   "place": null
+  },
+  "500157": {
+   "ja": "メルッポ",
+   "place": null
+  },
+  "500158": {
+   "ja": "スカーレック",
+   "place": [
+    "新芽山谷",
+    "緣巖山地"
+   ]
+  },
+  "500164": {
+   "ja": "リーモ",
+   "place": null
+  },
+  "500165": {
+   "ja": "ルリィフ",
+   "place": null
+  },
+  "500166": {
+   "ja": "ルルネフィ",
+   "place": [
+    "新芽山谷",
+    "霧葉密林東部"
+   ]
+  },
+  "500167": {
+   "ja": "ラファウ",
+   "place": null
+  },
+  "500168": {
+   "ja": "ラディーバ",
+   "place": null
+  },
+  "500173": {
+   "ja": "サンディ",
+   "place": null
+  },
+  "500174": {
+   "ja": "サンデル",
+   "place": null
+  },
+  "500175": {
+   "ja": "ヴォルテスト",
+   "place": [
+    "新芽山谷",
+    "霧葉密林"
+   ]
+  },
+  "500179": {
+   "ja": "チーキィ",
+   "place": null
+  },
+  "500180": {
+   "ja": "ニャバット",
+   "place": null
+  },
+  "500181": {
+   "ja": "チェシャバット",
+   "place": [
+    "弗利斯城邦",
+    "迷跡森林"
+   ]
+  },
+  "500185": {
+   "ja": "モルフォーレ",
+   "place": [
+    "新芽山谷",
+    "霧葉密林"
+   ]
+  },
+  "500186": {
+   "ja": "ブルーダ",
+   "place": null
+  },
+  "500187": {
+   "ja": "ブルーシィグナ",
+   "place": [
+    "弗利斯城邦",
+    "融冬湖"
+   ]
+  },
+  "500206": {
+   "ja": "トランゴ",
+   "place": [
+    "新芽山谷",
+    "跡影崖谷遺蹟附近"
+   ]
+  },
+  "500207": {
+   "ja": "キノカ",
+   "place": null
+  },
+  "500208": {
+   "ja": "ブラウディ",
+   "place": null
+  },
+  "500209": {
+   "ja": "ファウンディ",
+   "place": null
+  },
+  "500211": {
+   "ja": "フィドロ",
+   "place": null
+  },
+  "500212": {
+   "ja": "フィーロック",
+   "place": [
+    "新芽山谷",
+    "跡影崖谷"
+   ]
+  },
+  "500213": {
+   "ja": "グルル",
+   "place": null
+  },
+  "500214": {
+   "ja": "モーニャ",
+   "place": null
+  },
+  "500215": {
+   "ja": "メラリード",
+   "place": null
+  },
+  "500216": {
+   "ja": "レオバーンド",
+   "place": null
+  },
+  "500220": {
+   "ja": "ネビュリオン",
+   "place": [
+    "新芽山谷"
+   ]
+  },
+  "500231": {
+   "ja": "キングラーガ",
+   "place": [
+    "新芽山谷",
+    "狼嚎平原"
+   ]
+  },
+  "500244": {
+   "ja": "モーモ",
+   "place": null
+  },
+  "500245": {
+   "ja": "フレイモ",
+   "place": null
+  },
+  "500246": {
+   "ja": "タウリック",
+   "place": null
+  },
+  "500247": {
+   "ja": "フラウ",
+   "place": null
+  },
+  "500248": {
+   "ja": "ボールモウ",
+   "place": null
+  },
+  "500249": {
+   "ja": "フルーフォウス",
+   "place": null
+  },
+  "500254": {
+   "ja": "チーコ",
+   "place": null
+  },
+  "500255": {
+   "ja": "ティーガ",
+   "place": null
+  },
+  "500256": {
+   "ja": "ガルティガー",
+   "place": null
+  },
+  "500258": {
+   "ja": "リーフォ",
+   "place": null
+  },
+  "500259": {
+   "ja": "フラテール",
+   "place": null
+  },
+  "500260": {
+   "ja": "クローネック",
+   "place": null
+  },
+  "500261": {
+   "ja": "ビリバー",
+   "place": null
+  },
+  "500262": {
+   "ja": "ウェイバー",
+   "place": null
+  },
+  "500263": {
+   "ja": "マスティーバ",
+   "place": null
+  },
+  "500293": {
+   "ja": "ボマーク",
+   "place": null
+  },
+  "500294": {
+   "ja": "レイジャーク",
+   "place": null
+  },
+  "500295": {
+   "ja": "メイルジャーク",
+   "place": [
+    "弗利斯城邦",
+    "融冬湖"
+   ]
+  },
+  "500296": {
+   "ja": "パモーラ",
+   "place": null
+  },
+  "500297": {
+   "ja": "キャベッコ",
+   "place": null
+  },
+  "500298": {
+   "ja": "キャバード",
+   "place": null
+  },
+  "500304": {
+   "ja": "クック",
+   "place": null
+  },
+  "500305": {
+   "ja": "クックル",
+   "place": null
+  },
+  "500306": {
+   "ja": "クックルク",
+   "place": [
+    "新芽山谷",
+    "跡影崖谷"
+   ]
+  },
+  "500309": {
+   "ja": "ロイレー",
+   "place": null
+  },
+  "500313": {
+   "ja": "モフリーネ",
+   "place": [
+    "弗利斯城邦"
+   ]
+  },
+  "500319": {
+   "ja": "笑般若",
+   "place": null
+  },
+  "500320": {
+   "ja": "憤怨坊",
+   "place": null
+  },
+  "500321": {
+   "ja": "獄鬼面",
+   "place": null
+  },
+  "500353": {
+   "ja": "シュラーク",
+   "place": null
+  },
+  "500354": {
+   "ja": "ニャアホ",
+   "place": null
+  },
+  "500355": {
+   "ja": "ニィトール",
+   "place": null
+  },
+  "500356": {
+   "ja": "大狼ウル",
+   "place": null
+  },
+  "500357": {
+   "ja": "ポポティ",
+   "place": null
+  },
+  "500358": {
+   "ja": "ホワッポ",
+   "place": null
+  },
+  "500360": {
+   "ja": "ナイトフォール",
+   "place": null
+  },
+  "500364": {
+   "ja": "アマルテイア",
+   "place": [
+    "弗利斯城邦",
+    "融冬湖",
+    "東部"
+   ]
+  },
+  "500365": {
+   "ja": "ピカリン",
+   "place": null
+  },
+  "500366": {
+   "ja": "フィアール",
+   "place": null
+  },
+  "500367": {
+   "ja": "スピークル",
+   "place": [
+    "新芽山谷",
+    "倚風林地"
+   ]
+  },
+  "500368": {
+   "ja": "ピアッド",
+   "place": null
+  },
+  "500369": {
+   "ja": "フログーレ",
+   "place": null
+  },
+  "500370": {
+   "ja": "フログレーミ",
+   "place": [
+    "新芽山谷",
+    "霧葉密林"
+   ]
+  },
+  "500371": {
+   "ja": "モーキュン",
+   "place": null
+  },
+  "500399": {
+   "ja": "クロディーメ",
+   "place": null
+  },
+  "500419": {
+   "ja": "グレイニー",
+   "place": null
+  },
+  "500420": {
+   "ja": "グレナード",
+   "place": null
+  },
+  "500421": {
+   "ja": "グレイターグ",
+   "place": null
+  },
+  "500467": {
+   "ja": "ポニーロ",
+   "place": null
+  },
+  "500468": {
+   "ja": "ヘヴィーロ",
+   "place": [
+    "弗利斯城邦",
+    "融冬湖",
+    "東南部"
+   ]
+  },
+  "500469": {
+   "ja": "スキャーク",
+   "place": null
+  },
+  "500470": {
+   "ja": "オータミット",
+   "place": [
+    "弗利斯城邦",
+    "豐饒谷地"
+   ]
+  },
+  "500490": {
+   "ja": "アザレイ",
+   "place": null
+  },
+  "500516": {
+   "ja": "ウッダ",
+   "place": null
+  },
+  "500517": {
+   "ja": "リンディ",
+   "place": null
+  },
+  "500518": {
+   "ja": "フォーリー",
+   "place": null
+  },
+  "500537": {
+   "ja": "セレーシャ",
+   "place": [
+    "弗利斯城邦",
+    "豐饒谷地"
+   ]
+  },
+  "500544": {
+   "ja": "ハイディ",
+   "place": null
+  },
+  "500557": {
+   "ja": "小黒小白",
+   "place": null
+  },
+  "500558": {
+   "ja": "黒白無安",
+   "place": [
+    "弗利斯城邦",
+    "融冬湖"
+   ]
+  },
+  "500573": {
+   "ja": "バッティ",
+   "place": null
+  },
+  "500574": {
+   "ja": "ニィバット",
+   "place": null
+  },
+  "500575": {
+   "ja": "シェディーバ",
+   "place": null
+  },
+  "500576": {
+   "ja": "ライドン",
+   "place": null
+  },
+  "500599": {
+   "ja": "メーフィ",
+   "place": null
+  },
+  "500600": {
+   "ja": "メーフォン",
+   "place": null
+  },
+  "500601": {
+   "ja": "メーガルム",
+   "place": null
+  },
+  "500602": {
+   "ja": "ミミック",
+   "place": null
+  },
+  "500605": {
+   "ja": "ツイーチ",
+   "place": null
+  },
+  "500606": {
+   "ja": "ホーミーロウ",
+   "place": null
+  },
+  "500609": {
+   "ja": "青華の幼狐",
+   "place": null
+  },
+  "500610": {
+   "ja": "綺華の霊狐",
+   "place": null
+  },
+  "500611": {
+   "ja": "夢華の九尾",
+   "place": null
+  },
+  "500713": {
+   "ja": "サピッツ",
+   "place": null
+  },
+  "500714": {
+   "ja": "サピーラス",
+   "place": null
+  },
+  "500715": {
+   "ja": "コボルターグ",
+   "place": null
+  },
+  "500747": {
+   "ja": "フラミー",
+   "place": null
+  },
+  "500748": {
+   "ja": "糖啾",
+   "place": null
+  },
+  "500750": {
+   "ja": "大白大黒",
+   "place": null
+  },
+  "500751": {
+   "ja": "レイドス",
+   "place": null
+  },
+  "500752": {
+   "ja": "カエア",
+   "place": null
+  },
+  "500753": {
+   "ja": "滅びゆく光のスターミィ",
+   "place": null
+  },
+  "500754": {
+   "ja": "キクギ",
+   "place": null
+  },
+  "500755": {
+   "ja": "ベルベット",
+   "place": null
+  },
+  "500764": {
+   "ja": "ドラフィ",
+   "place": null
+  },
+  "500765": {
+   "ja": "ドラフォルグ",
+   "place": null
+  },
+  "500766": {
+   "ja": "ドラグブレイズ",
+   "place": null
+  },
+  "500812": {
+   "ja": "チョフコ",
+   "place": null
+  },
+  "500813": {
+   "ja": "フィアラーガ",
+   "place": null
+  },
+  "500814": {
+   "ja": "フレイムラーガ",
+   "place": [
+    "弗利斯城邦",
+    "迷跡森林",
+    "東部"
+   ]
+  },
+  "500815": {
+   "ja": "フィアーク",
+   "place": null
+  },
+  "500816": {
+   "ja": "ニートミット",
+   "place": null
+  },
+  "500817": {
+   "ja": "カラベッコ",
+   "place": null
+  },
+  "500818": {
+   "ja": "カラバード",
+   "place": null
+  },
+  "500819": {
+   "ja": "ララティ",
+   "place": null
+  },
+  "500820": {
+   "ja": "ララッポ",
+   "place": null
+  },
+  "500871": {
+   "ja": "ジェイディオン",
+   "place": null
+  },
+  "500896": {
+   "ja": "蒜絨",
+   "place": null
+  },
+  "500897": {
+   "ja": "蒜鳥",
+   "place": null
+  },
+  "500932": {
+   "ja": "イエローダ",
+   "place": null
+  },
+  "500933": {
+   "ja": "イエローアルビ",
+   "place": null
+  }
+ }
 }

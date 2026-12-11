@@ -108,12 +108,12 @@ if os.path.exists(launch):
 GAME_KEYS = sorted(GAME, key=len, reverse=True)
 
 # Japanese is never converted: the value of a table row labelled 日文配音 (the Japanese voice
-# actors, as BWIKI writes them: 小清水亜美, 長縄まりあ) and 日本語, the language's own name as
+# actors, as BWIKI writes them: 小清水亜美, 長縄まりあ) or 日服名稱 (青華の幼狐) and 日本語, the language's own name as
 # the Japanese client's settings write it (「日本語」), stay as written. page() stops when a
 # Japanese run (kana with the kanji around it; not the middle dot ・, which Chinese names use too)
 # of a root page is missing from its zh-cn output. A creator's handle that carries kana (黑禮服え,
 # records/community/sources.json) is Chinese and converts, so the check leaves it out.
-JA_KEEP = re.compile(r'(?<=^\| 日文配音 \| )[^|\n]+(?= \|$)|日本語', re.M)
+JA_KEEP = re.compile(r'(?<=^\| 日文配音 \| )[^|\n]+(?= \|$)|(?<=^\| 日服名稱 \| )[^|\n]+(?= \|$)|日本語', re.M)
 _sources = os.path.join(records, 'community', 'sources.json')
 CREATORS = sorted({x['creator'] for x in json.load(open(_sources, encoding='utf-8'))['sources']} if os.path.exists(_sources) else (), key=len, reverse=True)
 KANA_RUN = re.compile(r'[\u3005\u4e00-\u9fff\u3041-\u3096\u30a1-\u30fa\u30fc]*[\u3041-\u3096\u30a1-\u30fa\u30fc][\u3005\u4e00-\u9fff\u3041-\u3096\u30a1-\u30fa\u30fc]*')

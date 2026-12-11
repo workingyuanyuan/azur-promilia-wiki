@@ -1,14 +1,19 @@
 ---
 title: "菜鸡"
 description: "菜鸡是木属性奇波，成熟期，家园工作：耕作、照料。"
-appliesTo: "公测 1.0 的游戏资料：国服 PC 客户端 1.0.0.30（资源 3217420），奇波名称与技能、特性文字为台服客户端（资源 3221745）的原文，由星原档案室解出，2026-12-08 读取；家园天赋文字为国服原文转为繁体字"
+appliesTo: "公测 1.0 的游戏资料：国服 PC 客户端 1.0.0.30（资源 3217420），奇波名称与技能、特性文字为台服客户端（资源 3221745）的原文，由星原档案室解出，2026-12-08 读取；家园天赋文字为国服原文转为繁体字；日服名称依日服 PC 客户端 1.0.2（资源 3075915）的设定表，特殊形态的机率依国服 Android 客户端 1.0.1（资源 3292500）的设定表，AzurPromiliaData commit 9af959edb3"
 caveat: "进化后是另一只奇波，有自己的技能、特性与家园工作；技能倍率为技能等级 1 的数值。"
 lastVerified: 2026-12-08
 aliases:
   - "菜雞"
+  - "キャバード"
 sources:
   - title: "星原档案室：菜鸡（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）"
     url: https://promilia.wiki/zh-Hant/pet/500024
+  - title: "AzurPromiliaData：CN/tables/pet.json，奇波（特殊形态的刷新权重）（国服 Android 1.0.1，资源 3292500；commit 9af959edb3）"
+    url: https://github.com/X-Zero-L/AzurPromiliaData/blob/9af959edb37ddbd432402ade149afcbf05c15963/CN/tables/pet.json
+  - title: "AzurPromiliaData：JP/tables/pet.json，奇波的日服名称（日服 PC 客户端 1.0.2，资源 3075915；commit 9af959edb3）"
+    url: https://github.com/X-Zero-L/AzurPromiliaData/blob/9af959edb37ddbd432402ade149afcbf05c15963/JP/tables/pet.json
 ---
 
 ## 基本资料
@@ -16,6 +21,7 @@ sources:
 | 项目 | 内容 |
 | --- | --- |
 | 图鉴编号 | NO.13 |
+| 日服名称 | キャバード |
 | 属性 | 木 |
 | 种族 | 异生类·羽形族 |
 | 成长阶段 | 成熟期 |
@@ -70,3 +76,13 @@ sources:
 | 锋锐利喙 | 1 | 每 12 分钟 |
 | 斑斓飞羽 | 1 | 每 12 分钟 |
 | 新鲜的蛋 | 3 | 每 30 分钟 |
+
+## 特殊形态的机率
+
+| 形态 | 其他时候的刷新 | 每天 04:00 的刷新 |
+| --- | --- | --- |
+| 异色 | 0.0225% | 0.1125% |
+| 星彩 | 0.0225% | 0.1125% |
+| 闪光 | 0.0150% | 0.0750% |
+| 闪光异色 | 0.0064% | 0.0322% |
+| 闪光星彩 | 0.0064% | 0.0322% |

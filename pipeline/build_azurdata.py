@@ -23,6 +23,8 @@ The script stops when a table is not what it expects. What it reads:
                    refreshes), weights out of 1000000 over 0 普通 1 異色 2 閃光 3 異色閃光 4 星彩 5 星彩閃光 (1-3 as
                    pet_egg's comment, 4-5 as kibo_area_prob's `kiboSpecialType` comment), and petSpecialWeight
                    (which 異色 of several)
+  Kibo             JP/tables/pet.json `name` (Japanese name), CN pet `exploreNotice` (the codex's place for a
+                   Kibo not yet found), and per Kibo the eggs that hatch it, from the egg tables above
 """
 import json
 import subprocess
@@ -51,6 +53,7 @@ def table(name):
 def main():
     commit = subprocess.run(['git', '-C', str(AZD), 'rev-parse', 'HEAD'], check=True, capture_output=True, text=True).stdout.strip()
     version = load(AZD / 'CN' / 'version.json')
+    jp_version = load(AZD / 'JP' / 'version.json')
     items = load(AZD / 'apc' / 'items.json')
     items = items if isinstance(items, list) else items['items']
     cn_name = {str(i['id']).split(':')[-1]: i['name']['zh-CN'] for i in items if isinstance(i.get('name'), dict) and i['name'].get('zh-CN')}
@@ -133,22 +136,26 @@ def main():
 
     eggs = build_eggs()
     special = build_special()
+    kibo_more = build_kibo_more()
 
     game = {r['title']: r['value'] for r in table('game')['rows']}
     out = {
         '_about': 'Written by pipeline/build_azurdata.py from cache/azurdata/ (AzurPromiliaData); do not edit by hand.',
         'source': {'repo': 'https://github.com/X-Zero-L/AzurPromiliaData', 'commit': commit,
-                   'client': version['client_version'], 'package': version['resource_versions']['default_package']},
+                   'client': version['client_version'], 'package': version['resource_versions']['default_package'],
+                   'jp_client': jp_version['client_version'].removeprefix('jp-pc-'),
+                   'jp_package': jp_version['resource_versions']['default_package']},
         'gear_smelt': smelt, 'gear_refund_levels_checked': checked,
         'element_stove': stove,
         'home_sell_limit': int(game['HOME_EXCHANGE_SELL_LIMIT']),
-        'eggs': eggs, 'special_forms': special,
+        'eggs': eggs, 'special_forms': special, 'kibo': kibo_more,
     }
     (RECORDS / 'azurdata.json').write_text(json.dumps(out, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     print('azurdata', commit[:10], version['resource_versions']['default_package'], '| smelt', len(smelt),
           '| refund levels checked', checked, '| stove', len(stove), '| sell limit', out['home_sell_limit'],
           '| egg pools', len(eggs['pools']), '| affix groups', len(eggs['affix_groups']), '| alt checked', eggs['affix_alt_checked'],
-          '| special forms', len(special))
+          '| special forms', len(special), '| hatched by eggs', len(eggs['hatched_by']),
+          '| codex places', sum(1 for k in kibo_more.values() if k['place']))
 
 
 TYPES = ['普通', '異色', '閃光', '異色閃光', '星彩', '星彩閃光']
@@ -254,8 +261,45 @@ def build_eggs():
                 sys.exit(f"egg {r['id']}: guarantee {q['guaranteegrouprule']} {q['guaranteegroup4']}")
             g = {'id': gid, 'hatches': guar[gid]['guaranteeCount'], 'kibo': kibo(target[0][0])}
         pooled.append({'egg': egg_name(r['id']), 'egg_id': str(r['id']), 'tiers': tiers_out, 'guarantee': g})
+
+    # Every egg that hatches each Kibo of the catalogue, single-Kibo eggs included, under the name of the
+    # launch build (1.0.0.30): the Taiwan text where it has one, else the 1.0.0.30 mainland name by s2tw.
+    # The chance of one hatch is num / den (sum over the rarity rules of rule ‱ × weight / pool total).
+    def launch_name(id_):
+        t = (items.get(f'egg-{id_}') or {}).get('title') or {}
+        if not t:
+            return egg_name(id_)
+        return t['value'] if t['status'] == 'official' else s2tw.convert(t['value'])
+    listed = {k['id'] for k in load(RECORDS / 'launch.json')['kibo'].values()}
+    from fractions import Fraction
+    hatched_by = {}
+    for r in rows:
+        q = pi.get(r['id'])
+        if not q:
+            continue
+        p = prob[r['probList']]
+        share = {}
+        for col, pl in tiers:
+            if not p[col]:
+                continue
+            if not q[pl]:
+                sys.exit(f"egg {r['id']}: rule {r['probList']} draws {col} but {pl} is empty")
+            ws = weights(pt[q[pl]])
+            tot = sum(w for _, w in ws)
+            for k, w in ws:
+                share[k] = share.get(k, 0) + Fraction(p[col], 10000) * Fraction(w, tot)
+        if sum(share.values()) != 1:
+            sys.exit(f"egg {r['id']}: chances add up to {sum(share.values())}")
+        g = q['guaranteegrouprule'] and weights(q['guaranteegroup4'])[0][0]
+        for k, f in share.items():
+            if str(k) not in listed:
+                sys.exit(f"egg {r['id']}: Kibo {k} outside the catalogue")
+            hatched_by.setdefault(str(k), []).append({
+                'egg': launch_name(r['id']), 'egg_id': str(r['id']), 'num': f.numerator, 'den': f.denominator,
+                'guarantee': guar[int(q['guaranteegrouprule'])]['guaranteeCount'] if g == k else None})
     return {'hatch_seconds': hatch.pop(), 'special_weights': special,
-            'affix_groups': list(groups.values()), 'affix_alt_checked': alt_checked, 'pools': pooled}
+            'affix_groups': list(groups.values()), 'affix_alt_checked': alt_checked, 'pools': pooled,
+            'hatched_by': hatched_by}
 
 
 def build_special():
@@ -279,6 +323,34 @@ def build_special():
                     'daily': {TYPES[k]: w for k, w in dw if k}, 'daily_total': sum(w for _, w in dw),
                     'once': {TYPES[k]: w for k, w in ow if k}, 'once_total': sum(w for _, w in ow),
                     'alt_weights': [w for _, w in alt] if len(alt) > 1 else None})
+    return out
+
+
+def build_kibo_more():
+    """Per Kibo of the catalogue: the Japanese name (JP/tables/pet.json `name`, the Japanese PC 1.0.2) and the
+    place the codex names for a Kibo not yet found (CN pet `exploreNotice`, column comment 奇波获取途径), where
+    the text names one: '可前往<地圖>-<地區>[-<方位>]寻找'; the parts are kept, by s2tw."""
+    import re
+    listed = {k['id'] for k in load(RECORDS / 'launch.json')['kibo'].values()}
+    jp = load(AZD / 'JP' / 'tables' / 'pet.json')
+    jt = jp['texts']['ja-JP']
+    ja = {str(r['id']): jt.get(str(r['name'])) for r in jp['rows']}
+    cn = table('pet')
+    ct = cn['texts']['zh-CN']
+    out = {}
+    for r in cn['rows']:
+        id_ = str(r['id'])
+        if id_ not in listed:
+            continue
+        if not ja.get(id_):
+            sys.exit(f'pet {id_}: no Japanese name')
+        hint = ct.get(str(r.get('exploreNotice')), '')
+        m = re.fullmatch(r'暂未发现该奇波，可前往(.+)寻找', hint)
+        if hint and not m and not re.fullmatch(r'暂未发现该奇波，(去探索一下吧|可通过奇波蛋孵化获得|可通过提高.+好感度获取)', hint):
+            sys.exit(f'pet {id_}: codex hint {hint}')
+        out[id_] = {'ja': ja[id_], 'place': [s2tw.convert(x) for x in m.group(1).split('-')] if m else None}
+    if set(out) != listed:
+        sys.exit(f'kibo: not in the mainland pet table {sorted(listed - set(out))}')
     return out
 
 

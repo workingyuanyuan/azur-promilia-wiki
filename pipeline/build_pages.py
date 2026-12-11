@@ -59,6 +59,74 @@ def azd_source(path, what):
 
 
 AZD_APPLIES = f"國服 Android 客戶端 {ASRC['client']}（資源 {ASRC['package']}）的設定表，AzurPromiliaData commit {ASRC['commit'][:10]}"
+AZD_KIBO = AZD['kibo']
+AZD_SPECIAL = {k['id']: k for k in AZD['special_forms']}
+AZD_HATCHED = AZD['eggs']['hatched_by']
+# pet.json's weight types as the pages name the forms (systems/kibo), in the order they are listed there.
+FORMS = [('異色', '異色'), ('星彩', '星彩'), ('閃光', '閃光'), ('異色閃光', '閃光異色'), ('星彩閃光', '閃光星彩')]
+EGG_TABLES = ['pet_egg', 'egg_poolitem', 'egg_pooltype', 'egg_prob_list']
+# Eggs of one name with different pools are told apart by how many Kibo each can hatch, as
+# systems/kibo-eggs writes them (星彩的恩贊奇波蛋（蛋池 24 種）), or by item id where those counts are equal.
+EGG_POOL, EGG_IDS = {}, {}
+for _v in AZD_HATCHED.values():
+    for _e in _v:
+        EGG_POOL[_e['egg_id']] = EGG_POOL.get(_e['egg_id'], 0) + 1
+        EGG_IDS.setdefault(_e['egg'], set()).add(_e['egg_id'])
+
+
+def egg_label(e):
+    ids = EGG_IDS[e['egg']]
+    if len({EGG_POOL[i] for i in ids}) == len(ids):
+        return f"{e['egg']}（蛋池 {EGG_POOL[e['egg_id']]} 種）"
+    return f"{e['egg']}（道具編號 {e['egg_id']}）"
+
+
+def pct(f, places):
+    """A chance as a percent: 100% for certain, 0% for never, else rounded to `places` decimals."""
+    return '100%' if f == 1 else '0%' if f == 0 else f'{f * 100:.{places}f}%'
+
+
+def kibo_azd(k):
+    """The sections of a Kibo page from records/azurdata.json, the sources they rest on and the appliesTo clause."""
+    body, sources = [], []
+    sp = AZD_SPECIAL.get(k['id'])
+    if sp:
+        if any((sp[w]['異色'] > 0) != bool(k['shiny']) for w in ('once', 'daily')):
+            sys.exit(f"kibo {k['slug']}: 異色 weight {sp['once']['異色']} but 異色 {k['shiny']}")
+        rows = [[name, pct(sp['once'][t] / sp['once_total'], 4), pct(sp['daily'][t] / sp['daily_total'], 4)] for t, name in FORMS]
+        body += ['## 特殊形態的機率', '', table(['形態', '其他時候的刷新', '每天 04:00 的刷新'], rows)]
+        alt = sp['alt_weights']
+        if alt:
+            if not k['shiny']:
+                sys.exit(f"kibo {k['slug']}: 異色 weights {alt} but no 異色")
+            body += [f"- {len(alt)} 種異色的權重" + ('相同。' if len(set(alt)) == 1 else f"為 {':'.join(map(str, alt))}。"), '']
+    eggs = AZD_HATCHED.get(k['id'], [])
+    if eggs:
+        def chance(e):
+            f = e['num'] / e['den']
+            return pct(f, 2) + (f"，{e['guarantee']} 次孵化之內必定孵出" if e['guarantee'] else '')
+        # Two item ids of one name with the same chance are one row (稀有的恩贊奇波蛋 with and without
+        # affixes); with different chances, each name carries its pool's size.
+        rows = {}
+        for e in eggs:
+            same = [x for x in eggs if x['egg'] == e['egg']]
+            label = e['egg'] if len({chance(x) for x in same}) == 1 else egg_label(e)
+            if rows.setdefault(label, chance(e)) != chance(e):
+                sys.exit(f"kibo {k['slug']}: two eggs {label} with different chances")
+        body += ['## 奇波蛋', '', table(['蛋', '每次孵化孵出的機率'],
+                                       [[f"[{n}](/systems/kibo-eggs/)", c] for n, c in rows.items()])]
+    if sp or AZD_KIBO[k['id']]['place']:
+        sources.append(azd_source('CN/tables/pet.json', '奇波（' + '、'.join(
+            x for x, on in [('特殊形態的刷新權重', sp), ('圖鑑提示', AZD_KIBO[k['id']]['place'])] if on) + '）'))
+    sources.append({'title': f"AzurPromiliaData：JP/tables/pet.json，奇波的日服名稱（日服 PC 客戶端 {ASRC['jp_client']}，資源 {ASRC['jp_package']}；commit {ASRC['commit'][:10]}）",
+                    'url': f"{ASRC['repo']}/blob/{ASRC['commit']}/JP/tables/pet.json"})
+    if eggs:
+        sources += [azd_source(f'CN/tables/{t}.json', '奇波蛋') for t in EGG_TABLES + ['egg_guarantee'] * any(e['guarantee'] for e in eggs)]
+    what = '、'.join(x for x, on in [('圖鑑提示的地點', AZD_KIBO[k['id']]['place']), ('特殊形態的機率', sp), ('奇波蛋', eggs)] if on)
+    applies = (f"日服名稱依日服 PC 客戶端 {ASRC['jp_client']}（資源 {ASRC['jp_package']}）的設定表"
+               + (f"，{what}依{AZD_APPLIES}" if what else '')
+               + ('，地名為國服文字轉為繁體字' if AZD_KIBO[k['id']]['place'] else ''))
+    return body, sources, applies
 LAUNCH_APPLIES = (f"公測 1.0 的遊戲資料：國服 PC 客戶端 {LSRC['client']}（資源 {LSRC['package']}），"
                   f"技能文字為台服客戶端（資源 {LSRC['tw_package']}）的原文，由星原檔案室解出，{LSRC['read']} 讀取")
 
@@ -362,6 +430,10 @@ def kibo_page(k, by_id):
         ['圖鑑編號', k['no']], ['屬性', k['element']], ['種族', k['race']], ['成長階段', k['stage']], ['定位', k['tag']],
         ['身高', k['height']], ['體型', k['size']], ['異色', '有' if k['shiny'] else '無'],
     ]
+    more = AZD_KIBO[k['id']]
+    facts.insert(1, ['日服名稱', more['ja']])
+    if more['place']:
+        facts.append(['圖鑑提示的地點', ' · '.join(more['place'])])
     facts = [f for f in facts if f[1]]
     ex = L['exclusive']
     if ex:
@@ -401,13 +473,16 @@ def kibo_page(k, by_id):
     if L['ranch']:
         body += ['## 牧場產物', '', table(['產物', '數量', '間隔'],
                                        [[x['name'], x['count'], f"每 {x['minutes']} 分鐘"] for x in L['ranch']])]
+    azd_body, azd_sources, azd_applies = kibo_azd(k)
+    body += azd_body
     applies = KIBO_APPLIES
     if any(x['status'] != 'official' for x in L['skills'] + L['traits']):
         applies += '；台服客戶端未收錄的文字為國服原文轉為繁體字'
     if L['talents']:
         applies += '；家園天賦文字為國服原文轉為繁體字'
-    sources = [launch_source('pet', k['id'], k['name_tw'])]
-    aliases = [k['name_cn'], k.get('name_en')] + ([o['name_tw'], o['name_cn']] if o else [])
+    applies += '；' + azd_applies
+    sources = [launch_source('pet', k['id'], k['name_tw'])] + azd_sources
+    aliases = [k['name_cn'], k.get('name_en'), more['ja']] + ([o['name_tw'], o['name_cn']] if o else [])
     if ex:
         aliases += [f"{OWNERS[ex['hero']][0]}的專屬奇波", f"{OWNERS[ex['hero']][2]}专属奇波"]
     head = front(k['name_tw'], desc, applies,
