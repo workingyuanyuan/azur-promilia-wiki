@@ -137,6 +137,7 @@ def main():
     eggs = build_eggs()
     special = build_special()
     kibo_more = build_kibo_more()
+    entrust = build_entrust()
 
     game = {r['title']: r['value'] for r in table('game')['rows']}
     out = {
@@ -148,14 +149,15 @@ def main():
         'gear_smelt': smelt, 'gear_refund_levels_checked': checked,
         'element_stove': stove,
         'home_sell_limit': int(game['HOME_EXCHANGE_SELL_LIMIT']),
-        'eggs': eggs, 'special_forms': special, 'kibo': kibo_more,
+        'eggs': eggs, 'special_forms': special, 'kibo': kibo_more, 'entrust': entrust,
     }
     (RECORDS / 'azurdata.json').write_text(json.dumps(out, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     print('azurdata', commit[:10], version['resource_versions']['default_package'], '| smelt', len(smelt),
           '| refund levels checked', checked, '| stove', len(stove), '| sell limit', out['home_sell_limit'],
           '| egg pools', len(eggs['pools']), '| affix groups', len(eggs['affix_groups']), '| alt checked', eggs['affix_alt_checked'],
           '| special forms', len(special), '| hatched by eggs', len(eggs['hatched_by']),
-          '| codex places', sum(1 for k in kibo_more.values() if k['place']))
+          '| codex places', sum(1 for k in kibo_more.values() if k['place']),
+          '| entrusts', len(entrust['material']), len(entrust['weekly']), len(entrust['crisis']))
 
 
 TYPES = ['普通', '異色', '閃光', '異色閃光', '星彩', '星彩閃光']
@@ -352,6 +354,121 @@ def build_kibo_more():
     if set(out) != listed:
         sys.exit(f'kibo: not in the mainland pet table {sorted(listed - set(out))}')
     return out
+
+
+ELEMENT_CODE = {1: '火', 2: '風', 3: '地', 4: '木', 5: '冰', 6: '水', 7: '雷', 8: '光', 9: '暗'}
+
+
+def build_entrust():
+    """委託 and stamina: stamina.json (each of the day's purchases: stamina gained, price), dungeon_material.json
+    with its tags (dungeon_material_tag: 基礎材料, 首領挑戰, 武備獲取) and difficulty names, dungeon_weekly.json (往厄殘影,
+    as common_item names its tokens: 往厄残影-暗焰兽 …) and dungeon_crisiscrusade.json (危機討伐): per difficulty the
+    stamina (消耗体力) or key cost, the recommended level and the rewards the entrust shows (rewardShow; gear as the
+    set of the piece, joined by accessory_customed.accessoryId to the launch gear). The element code of
+    `recommendedelement` is the one of pet.element, checked against every Kibo of the launch build."""
+    launch = load(RECORDS / 'launch.json')
+    for r in table('pet')['rows']:
+        k = next((v for v in launch['kibo'].values() if str(v['id']) == str(r['id'])), None)
+        if k and '、'.join(ELEMENT_CODE[int(x)] for x in str(r['element']).split('|')) != k['element']:
+            sys.exit(f"pet {r['id']}: element {r['element']} is not {k['element']}")
+    tw_items = load(TW / 'catalogs' / 'items.json')['items']
+    ci = table('common_item')
+    ci_name = {str(r['id']): ci['texts']['zh-CN'].get(str(r['name'])) for r in ci['rows']}
+    gear = launch['gear']['items']
+    custom = {str(r['id']): str(r['accessoryId']) for r in table('accessory_customed')['rows']}
+
+    def item(id_):
+        t = (tw_items.get(id_) or {}).get('title') or {}
+        if t.get('status') == 'official':
+            return t['value']
+        if not ci_name.get(id_):
+            sys.exit(f'common item {id_}: no name')
+        return s2tw.convert(ci_name[id_])
+
+    def rewards(s):
+        out, sets, pieces = [], [], []
+        for part in filter(None, s.split('|')):
+            f = part.split('#')
+            kind, id_ = f[0], f[1]
+            if kind == '33':
+                g = gear.get(custom[id_])
+                if not g:
+                    sys.exit(f'reward {part}: gear {custom[id_]} not in the launch gear')
+                to, name = (sets, g['set']) if g['set'] else (pieces, g['name'])
+                if name not in to:
+                    to.append(name)
+                continue
+            name = name_currency(id_, None) if kind == '10' else item(id_) if kind == '3' else sys.exit(f'reward {part}: kind {kind}')
+            out.append({'name': name, 'count': int(f[2]) if len(f) > 2 else None})
+        return {'items': out, 'gear_sets': sets, 'gear_pieces': pieces}
+
+    buy = [{'n': r['id'], 'stamina': r['stamina'], 'price': rewards(r['price'].replace('|', '#'))['items'][0]}
+           for r in table('stamina')['rows']]
+    if [b['n'] for b in buy] != list(range(1, len(buy) + 1)):
+        sys.exit('stamina: purchase numbers are not 1..n')
+
+    m = table('dungeon_material')
+    mt = m['texts']['zh-CN']
+    tag_t = table('dungeon_material_tag')
+    tags = {r['id']: tag_t['texts']['zh-CN'][str(r['name'])] if 'texts' in tag_t and 'zh-CN' in tag_t['texts'] else r['name']
+            for r in tag_t['rows']}
+    tag_of = {r['id']: r['tagId'] for r in table('dungeon_material_type')['rows']}
+    diff = {r['diff']: r['name'] for r in table('dungeon_material_diff')['rows']}
+    material = {}
+    for r in m['rows']:
+        name = s2tw.convert(mt[str(r['name'])])
+        e = material.setdefault(r['type'], {'tag': s2tw.convert(tags[tag_of[r['type']]]), 'name': name, 'stages': []})
+        if e['name'] != name:
+            sys.exit(f"material entrust type {r['type']}: names {e['name']} and {name}")
+        e['stages'].append({'diff': diff[r['diff']], 'level': r['level'], 'stamina': r['stamina'], **rewards(r['rewardShow'])})
+    material = sorted(material.values(), key=lambda e: list(tags).index(next(k for k, v in tags.items() if s2tw.convert(v) == e['tag'])))
+
+    w = table('dungeon_weekly')
+    wt = w['texts']['zh-CN']
+    weekly = {}
+    for r in w['rows']:
+        cost = r['stamina'].split('#')
+        if cost[:2] != ['10', '3']:
+            sys.exit(f"weekly {r['id']}: cost {r['stamina']} is not stamina")
+        name = s2tw.convert(wt[str(r['name'])])
+        weekly.setdefault(name, []).append({'diff': r['difficulty'], 'level': int(wt[str(r['recommendedlevel'])]),
+                                            'stamina': int(cost[2]), **rewards(r['rewardShow'])})
+    tokens = {s2tw.convert(v) for v in ci['texts']['zh-CN'].values() if isinstance(v, str) and v.startswith('往厄残影-')}
+    if {f'往厄殘影-{n}' for n in weekly} != tokens:
+        sys.exit(f'weekly: {sorted(weekly)} against the tokens {sorted(tokens)}')
+
+    c = table('dungeon_crisiscrusade')
+    ct = c['texts']['zh-CN']
+    crisis = []
+    for r in c['rows']:
+        key, n = r['stamina'].split('|')
+        crisis.append({'name': s2tw.convert(ct[str(r['name'])]).strip(), 'npc': s2tw.convert(ct[str(r['entrustNpc'])]),
+                       'surprise': {1: False, 2: True}[r['difftype']], 'diff': r['difficulty'], 'level': r['level'],
+                       'elements': [ELEMENT_CODE[int(x)] for x in str(r['recommendedelement']).split('|') if x],
+                       'cost': {'name': name_currency(key, None), 'count': int(n)}, **rewards(r['rewardShow'])})
+    # Which material entrusts are 日常委託: the item and currency names 日常委托-<name><difficulty>.
+    import re
+    texts = [v for t in (ci, table('currency')) for v in t['texts']['zh-CN'].values() if isinstance(v, str)]
+    for e in material:
+        e['daily'] = any(v.startswith('日常委托-') and s2tw.convert(v[5:]).rstrip('ⅠⅡⅢⅣⅤⅥ') == e['name'] for v in texts)
+    # The keys of 危機討伐 (currency 411, 412): what their descriptions say of the weekly refill.
+    cu = table('currency')
+    keys = []
+    for r in cu['rows']:
+        if r['id'] not in (411, 412):
+            continue
+        d = cu['texts']['zh-CN'][str(r['desc'])]
+        m = re.search(r'每周一(?:自动)?恢复(\d+)枚', d)
+        x = re.search(r'每周可通过周常活跃宝箱额外获得(\d+)枚', d)
+        if not m or not d.startswith(('危机讨伐中', '突发危机讨伐中')):
+            sys.exit(f"currency {r['id']}: description {d}")
+        keys.append({'name': name_currency(str(r['id']), None), 'surprise': d.startswith('突发'),
+                     'weekly': int(m.group(1)), 'weekly_extra': int(x.group(1)) if x else None})
+    for c_ in crisis:
+        if c_['cost']['name'] != next(k['name'] for k in keys if k['surprise'] == c_['surprise']):
+            sys.exit(f"crisis {c_['name']}: key {c_['cost']['name']} against its type")
+    return {'stamina_buy': buy, 'material': material, 'keys': keys, 'weekly': [{'name': k, 'stages': v} for k, v in weekly.items()],
+            'crisis': crisis}
 
 
 def name_currency(id_, cn_name):

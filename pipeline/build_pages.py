@@ -3,7 +3,7 @@
 Pages: characters/index, characters/<slug> (for characters with restated text in
 records/text/characters/<slug>.json), kibo/index, kibo/work, kibo/elements, kibo/riding,
 kibo/<slug> (the Kibo of records/launch.json, joined to records/kibo.json by id),
-systems/lingzi, systems/elements, systems/housing (records/housing.json).
+systems/lingzi, systems/elements, systems/housing (records/housing.json), systems/entrust (records/azurdata.json).
 Simplified Chinese is written from these by scripts/to-zh-cn.py; never edit either by hand.
 
 Usage: uv run --with opencc-python-reimplemented python3 -I pipeline/build_pages.py
@@ -956,6 +956,66 @@ def gear_page():
     return head + '\n' + '\n'.join(body)
 
 
+def entrust_page():
+    """委託 and stamina purchases (records/azurdata.json `entrust`)."""
+    E = AZD['entrust']
+
+    def reward(x):
+        parts = ['、'.join(f"{i['name']} ×{i['count']}" if i['count'] else i['name'] for i in x['items'])]
+        if x['gear_sets']:
+            parts.append('套裝：' + '、'.join(x['gear_sets']))
+        if x['gear_pieces']:
+            parts.append('裝備：' + '、'.join(x['gear_pieces']))
+        return '；'.join(p for p in parts if p)
+    body = ['## 體力購買', '',
+            table(['當天第幾次', '獲得原初之流', '價格'],
+                  [[b['n'], b['stamina'], f"{b['price']['name']} ×{b['price']['count']}"] for b in E['stamina_buy']])]
+    tags = list(dict.fromkeys(m['tag'] for m in E['material']))
+    for t in tags:
+        rows = [[m['name'], x['diff'], x['level'], x['stamina'], reward(x)] for m in E['material'] if m['tag'] == t for x in m['stages']]
+        body += [f'## {t}', '', table(['委託', '難度', '推薦等級', '消耗原初之流', '委託展示的獎勵'], rows)]
+        daily = [m['name'] for m in E['material'] if m['tag'] == t and m['daily']]
+        if daily:
+            body += [f"- {'、'.join(daily)}屬於日常委託。", '']
+    body += ['## 往厄殘影', '', table(['委託', '難度', '推薦等級', '消耗原初之流', '委託展示的獎勵'],
+                                    [[w['name'], x['diff'], x['level'], x['stamina'], reward(x)] for w in E['weekly'] for x in w['stages']])]
+    body += ['## 危機討伐', '', table(['委託', '委託人', '類型', '難度', '推薦隊伍等級', '推薦屬性', '消耗', '委託展示的獎勵'],
+                                    [[c['name'], c['npc'], '驚喜' if c['surprise'] else '常規', c['diff'], c['level'], '、'.join(c['elements']),
+                                      f"{c['cost']['name']} ×{c['cost']['count']}", reward(c)] for c in E['crisis']])]
+    for k in E['keys']:
+        n = sum(1 for c in E['crisis'] if c['surprise'] == k['surprise'])
+        body += [f"- {k['name']}用於{'類型為驚喜的突發危機討伐（' + str(n) + ' 個）' if k['surprise'] else '常規的危機討伐（' + str(n) + ' 個）'}，"
+                 f"領取擊敗首領後掉落的寶物；每週一恢復 {k['weekly']} 枚"
+                 + (f"，每週另可從週常活躍寶箱得到 {k['weekly_extra']} 枚" if k['weekly_extra'] else '') + '。']
+    body += ['']
+    n_mat = len(E['material'])
+    keys = list(dict.fromkeys(c['cost']['name'] for c in E['crisis']))
+    desc = (f"委託是遊戲中的關卡：{n_mat} 種材料與武備委託、{len(E['weekly'])} 種往厄殘影、{len(E['crisis'])} 個危機討伐，"
+            f"各消耗原初之流（體力）或{'、'.join(keys)}。")
+    sources = [azd_source('CN/tables/stamina.json', '每天購買體力'),
+               azd_source('CN/tables/dungeon_material.json', '基礎材料、首領挑戰、武備獲取'),
+               azd_source('CN/tables/dungeon_material_tag.json', '委託分頁'),
+               azd_source('CN/tables/dungeon_material_type.json', '委託類別'),
+               azd_source('CN/tables/dungeon_material_diff.json', '難度名'),
+               azd_source('CN/tables/dungeon_weekly.json', '往厄殘影'),
+               azd_source('CN/tables/dungeon_crisiscrusade.json', '危機討伐'),
+               azd_source('CN/tables/accessory_customed.json', '獎勵中的裝備'),
+               azd_source('CN/tables/common_item.json', '道具名稱'),
+               azd_source('CN/tables/currency.json', '貨幣名稱'),
+               {'title': f"星原檔案室：道具（台服客戶端資源 {LSRC['tw_package']} 的名稱；{LSRC['read']} 讀取）", 'url': 'https://promilia.wiki/zh-Hant/items'},
+               GEAR_LAUNCH_SOURCE]
+    head = front('委託', desc,
+                 f"{AZD_APPLIES}；道具名稱為台服客戶端（資源 {LSRC['tw_package']}）的原文，台服沒有的名稱與委託、貨幣名稱為國服文字轉為繁體字；"
+                 f"裝備的套裝名依公測 1.0 的遊戲資料（國服 PC 客戶端 {LSRC['client']}），由星原檔案室解出，{LSRC['read']} 讀取",
+                 f"危機討伐消耗{'或'.join(keys)}，不消耗原初之流；每天買原初之流，"
+                 f"第 {next(b['n'] for b in E['stamina_buy'] if b['price']['count'] > E['stamina_buy'][0]['price']['count'])} 次起價格提高。",
+                 sources,
+                 aliases=['委托', '副本', '體力', '体力', '原初之流', '買體力', '买体力', '危機討伐', '危机讨伐', '往厄殘影', '往厄残影',
+                          '基礎材料', '首領挑戰', '武備獲取', '日常委託', '日常委托', '突發危機討伐', '突发危机讨伐', '晶鑰石', '晶钥石', '異輝晶鑰石', '刷材料', '週本', '周本'],
+                 verified='2026-12-11')
+    return head + '\n' + '\n'.join(body)
+
+
 def main():
     chars = load('characters.json')
     kibo = load('kibo.json')
@@ -1004,6 +1064,7 @@ def main():
     write('systems/housing.md', housing_page(kibo))
     if LAUNCH_DATA.get('gear'):
         write('systems/gear.md', gear_page())
+    write('systems/entrust.md', entrust_page())
     print('characters with pages:', len(written), 'kibo pages:', pages)
     build_community.main()
 

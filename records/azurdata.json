@@ -14608,5 +14608,4590 @@
    "ja": "イエローアルビ",
    "place": null
   }
+ },
+ "entrust": {
+  "stamina_buy": [
+   {
+    "n": 1,
+    "stamina": 60,
+    "price": {
+     "name": "秘虹晶",
+     "count": 60
+    }
+   },
+   {
+    "n": 2,
+    "stamina": 60,
+    "price": {
+     "name": "秘虹晶",
+     "count": 60
+    }
+   },
+   {
+    "n": 3,
+    "stamina": 60,
+    "price": {
+     "name": "秘虹晶",
+     "count": 60
+    }
+   },
+   {
+    "n": 4,
+    "stamina": 60,
+    "price": {
+     "name": "秘虹晶",
+     "count": 120
+    }
+   },
+   {
+    "n": 5,
+    "stamina": 60,
+    "price": {
+     "name": "秘虹晶",
+     "count": 120
+    }
+   },
+   {
+    "n": 6,
+    "stamina": 60,
+    "price": {
+     "name": "秘虹晶",
+     "count": 120
+    }
+   }
+  ],
+  "material": [
+   {
+    "tag": "基礎材料",
+    "name": "銀光閃閃",
+    "stages": [
+     {
+      "diff": "Ⅰ",
+      "level": 15,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "尤尼",
+        "count": 10000
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅱ",
+      "level": 35,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "尤尼",
+        "count": 15500
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅲ",
+      "level": 45,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "尤尼",
+        "count": 21000
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅳ",
+      "level": 55,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "尤尼",
+        "count": 26500
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅴ",
+      "level": 65,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "尤尼",
+        "count": 32000
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅵ",
+      "level": 75,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "尤尼",
+        "count": 37500
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     }
+    ],
+    "daily": true
+   },
+   {
+    "tag": "基礎材料",
+    "name": "結晶萃取",
+    "stages": [
+     {
+      "diff": "Ⅰ",
+      "level": 15,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 8
+       },
+       {
+        "name": "普通的星脈結晶",
+        "count": 9
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅱ",
+      "level": 35,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 12
+       },
+       {
+        "name": "普通的星脈結晶",
+        "count": 17
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅲ",
+      "level": 45,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "純澈的星脈結晶",
+        "count": 4
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 4
+       },
+       {
+        "name": "普通的星脈結晶",
+        "count": 4
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅳ",
+      "level": 55,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "純澈的星脈結晶",
+        "count": 6
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 2
+       },
+       {
+        "name": "普通的星脈結晶",
+        "count": 2
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅴ",
+      "level": 65,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "純澈的星脈結晶",
+        "count": 7
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 3
+       },
+       {
+        "name": "普通的星脈結晶",
+        "count": 4
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅵ",
+      "level": 75,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "純粹的星脈結晶",
+        "count": 2
+       },
+       {
+        "name": "純澈的星脈結晶",
+        "count": 3
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 5
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     }
+    ],
+    "daily": true
+   },
+   {
+    "tag": "基礎材料",
+    "name": "千錘百煉",
+    "stages": [
+     {
+      "diff": "Ⅰ",
+      "level": 15,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "凝聚的靈粹",
+        "count": 2
+       },
+       {
+        "name": "普通的靈粹",
+        "count": 10
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅱ",
+      "level": 35,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "凝聚的靈粹",
+        "count": 5
+       },
+       {
+        "name": "普通的靈粹",
+        "count": 10
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅲ",
+      "level": 45,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "湧動的靈粹",
+        "count": 3
+       },
+       {
+        "name": "凝聚的靈粹",
+        "count": 6
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅳ",
+      "level": 55,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "縈光的靈粹",
+        "count": 1
+       },
+       {
+        "name": "湧動的靈粹",
+        "count": 2
+       },
+       {
+        "name": "凝聚的靈粹",
+        "count": 4
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅴ",
+      "level": 65,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "縈光的靈粹",
+        "count": 2
+       },
+       {
+        "name": "湧動的靈粹",
+        "count": 2
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅵ",
+      "level": 75,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "幻彩的靈粹",
+        "count": 1
+       },
+       {
+        "name": "縈光的靈粹",
+        "count": 2
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     }
+    ],
+    "daily": true
+   },
+   {
+    "tag": "首領挑戰",
+    "name": "無懼之戰砧",
+    "stages": [
+     {
+      "diff": "Ⅰ",
+      "level": 20,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "角鬥尖刺·爍",
+        "count": 4
+       },
+       {
+        "name": "尤尼",
+        "count": 1000
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 1
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅱ",
+      "level": 40,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "角鬥尖刺·輝",
+        "count": 3
+       },
+       {
+        "name": "尤尼",
+        "count": 1500
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 2
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅲ",
+      "level": 60,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "角鬥尖刺·耀",
+        "count": 2
+       },
+       {
+        "name": "角鬥尖刺·輝",
+        "count": 1
+       },
+       {
+        "name": "尤尼",
+        "count": 2000
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 2
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅳ",
+      "level": 70,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "角鬥尖刺·耀",
+        "count": 2
+       },
+       {
+        "name": "角鬥尖刺·輝",
+        "count": 4
+       },
+       {
+        "name": "尤尼",
+        "count": 2500
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 3
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅴ",
+      "level": 80,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "角鬥尖刺·煌",
+        "count": 1
+       },
+       {
+        "name": "角鬥尖刺·耀",
+        "count": 1
+       },
+       {
+        "name": "尤尼",
+        "count": 3000
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 3
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅵ",
+      "level": 90,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "角鬥尖刺·煌",
+        "count": 1
+       },
+       {
+        "name": "角鬥尖刺·耀",
+        "count": 3
+       },
+       {
+        "name": "尤尼",
+        "count": 3500
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 3
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     }
+    ],
+    "daily": false
+   },
+   {
+    "tag": "首領挑戰",
+    "name": "凋零的輓歌",
+    "stages": [
+     {
+      "diff": "Ⅰ",
+      "level": 20,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "斷空凶翼·爍",
+        "count": 4
+       },
+       {
+        "name": "尤尼",
+        "count": 1000
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 1
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅱ",
+      "level": 40,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "斷空凶翼·輝",
+        "count": 3
+       },
+       {
+        "name": "尤尼",
+        "count": 1500
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 2
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅲ",
+      "level": 60,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "斷空凶翼·耀",
+        "count": 2
+       },
+       {
+        "name": "斷空凶翼·輝",
+        "count": 1
+       },
+       {
+        "name": "尤尼",
+        "count": 2000
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 2
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅳ",
+      "level": 70,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "斷空凶翼·耀",
+        "count": 2
+       },
+       {
+        "name": "斷空凶翼·輝",
+        "count": 4
+       },
+       {
+        "name": "尤尼",
+        "count": 2500
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 3
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅴ",
+      "level": 80,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "斷空凶翼·煌",
+        "count": 1
+       },
+       {
+        "name": "斷空凶翼·耀",
+        "count": 1
+       },
+       {
+        "name": "尤尼",
+        "count": 3000
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 3
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅵ",
+      "level": 90,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "斷空凶翼·煌",
+        "count": 1
+       },
+       {
+        "name": "斷空凶翼·耀",
+        "count": 3
+       },
+       {
+        "name": "尤尼",
+        "count": 3500
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 3
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     }
+    ],
+    "daily": false
+   },
+   {
+    "tag": "首領挑戰",
+    "name": "溫和的雷鳴",
+    "stages": [
+     {
+      "diff": "Ⅰ",
+      "level": 20,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "轟鳴雷霆·爍",
+        "count": 4
+       },
+       {
+        "name": "尤尼",
+        "count": 1000
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 1
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅱ",
+      "level": 40,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "轟鳴雷霆·輝",
+        "count": 3
+       },
+       {
+        "name": "尤尼",
+        "count": 1500
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 2
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅲ",
+      "level": 60,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "轟鳴雷霆·耀",
+        "count": 2
+       },
+       {
+        "name": "轟鳴雷霆·輝",
+        "count": 1
+       },
+       {
+        "name": "尤尼",
+        "count": 2000
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 2
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅳ",
+      "level": 70,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "轟鳴雷霆·耀",
+        "count": 2
+       },
+       {
+        "name": "轟鳴雷霆·輝",
+        "count": 4
+       },
+       {
+        "name": "尤尼",
+        "count": 2500
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 3
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅴ",
+      "level": 80,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "轟鳴雷霆·煌",
+        "count": 1
+       },
+       {
+        "name": "轟鳴雷霆·耀",
+        "count": 1
+       },
+       {
+        "name": "尤尼",
+        "count": 3000
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 3
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅵ",
+      "level": 90,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "轟鳴雷霆·煌",
+        "count": 1
+       },
+       {
+        "name": "轟鳴雷霆·耀",
+        "count": 3
+       },
+       {
+        "name": "尤尼",
+        "count": 3500
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 3
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     }
+    ],
+    "daily": false
+   },
+   {
+    "tag": "首領挑戰",
+    "name": "深巢夢魘",
+    "stages": [
+     {
+      "diff": "Ⅰ",
+      "level": 20,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "猩紅魅影·爍",
+        "count": 4
+       },
+       {
+        "name": "尤尼",
+        "count": 1000
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 1
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅱ",
+      "level": 40,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "猩紅魅影·輝",
+        "count": 3
+       },
+       {
+        "name": "尤尼",
+        "count": 1500
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 2
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅲ",
+      "level": 60,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "猩紅魅影·耀",
+        "count": 2
+       },
+       {
+        "name": "猩紅魅影·輝",
+        "count": 1
+       },
+       {
+        "name": "尤尼",
+        "count": 2000
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 2
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅳ",
+      "level": 70,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "猩紅魅影·耀",
+        "count": 2
+       },
+       {
+        "name": "猩紅魅影·輝",
+        "count": 4
+       },
+       {
+        "name": "尤尼",
+        "count": 2500
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 3
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅴ",
+      "level": 80,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "猩紅魅影·煌",
+        "count": 1
+       },
+       {
+        "name": "猩紅魅影·耀",
+        "count": 1
+       },
+       {
+        "name": "尤尼",
+        "count": 3000
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 3
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅵ",
+      "level": 90,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "猩紅魅影·煌",
+        "count": 1
+       },
+       {
+        "name": "猩紅魅影·耀",
+        "count": 3
+       },
+       {
+        "name": "尤尼",
+        "count": 3500
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 3
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     }
+    ],
+    "daily": false
+   },
+   {
+    "tag": "首領挑戰",
+    "name": "林間幻夢",
+    "stages": [
+     {
+      "diff": "Ⅰ",
+      "level": 20,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "蝶影幻夢·爍",
+        "count": 4
+       },
+       {
+        "name": "尤尼",
+        "count": 1000
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 1
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅱ",
+      "level": 40,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "蝶影幻夢·輝",
+        "count": 3
+       },
+       {
+        "name": "尤尼",
+        "count": 1500
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 2
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅲ",
+      "level": 60,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "蝶影幻夢·耀",
+        "count": 2
+       },
+       {
+        "name": "蝶影幻夢·輝",
+        "count": 1
+       },
+       {
+        "name": "尤尼",
+        "count": 2000
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 2
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅳ",
+      "level": 70,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "蝶影幻夢·耀",
+        "count": 2
+       },
+       {
+        "name": "蝶影幻夢·輝",
+        "count": 4
+       },
+       {
+        "name": "尤尼",
+        "count": 2500
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 3
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅴ",
+      "level": 80,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "蝶影幻夢·煌",
+        "count": 1
+       },
+       {
+        "name": "蝶影幻夢·耀",
+        "count": 1
+       },
+       {
+        "name": "尤尼",
+        "count": 3000
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 3
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅵ",
+      "level": 90,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "蝶影幻夢·煌",
+        "count": 1
+       },
+       {
+        "name": "蝶影幻夢·耀",
+        "count": 3
+       },
+       {
+        "name": "尤尼",
+        "count": 3500
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 3
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     }
+    ],
+    "daily": false
+   },
+   {
+    "tag": "首領挑戰",
+    "name": "吞噬之淵",
+    "stages": [
+     {
+      "diff": "Ⅰ",
+      "level": 20,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "鐵鬃統御·爍",
+        "count": 4
+       },
+       {
+        "name": "尤尼",
+        "count": 1000
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 1
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅱ",
+      "level": 40,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "鐵鬃統御·輝",
+        "count": 3
+       },
+       {
+        "name": "尤尼",
+        "count": 1500
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 2
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅲ",
+      "level": 60,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "鐵鬃統御·耀",
+        "count": 2
+       },
+       {
+        "name": "鐵鬃統御·輝",
+        "count": 1
+       },
+       {
+        "name": "尤尼",
+        "count": 2000
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 2
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅳ",
+      "level": 70,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "鐵鬃統御·耀",
+        "count": 2
+       },
+       {
+        "name": "鐵鬃統御·輝",
+        "count": 4
+       },
+       {
+        "name": "尤尼",
+        "count": 2500
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 3
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅴ",
+      "level": 80,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "鐵鬃統御·煌",
+        "count": 1
+       },
+       {
+        "name": "鐵鬃統御·耀",
+        "count": 1
+       },
+       {
+        "name": "尤尼",
+        "count": 3000
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 3
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅵ",
+      "level": 90,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "鐵鬃統御·煌",
+        "count": 1
+       },
+       {
+        "name": "鐵鬃統御·耀",
+        "count": 3
+       },
+       {
+        "name": "尤尼",
+        "count": 3500
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 3
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     }
+    ],
+    "daily": false
+   },
+   {
+    "tag": "首領挑戰",
+    "name": "焚灼之域",
+    "stages": [
+     {
+      "diff": "Ⅰ",
+      "level": 20,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "炎鬃燃魂·爍",
+        "count": 4
+       },
+       {
+        "name": "尤尼",
+        "count": 1000
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 1
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅱ",
+      "level": 40,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "炎鬃燃魂·輝",
+        "count": 3
+       },
+       {
+        "name": "尤尼",
+        "count": 1500
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 2
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅲ",
+      "level": 60,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "炎鬃燃魂·耀",
+        "count": 2
+       },
+       {
+        "name": "炎鬃燃魂·輝",
+        "count": 1
+       },
+       {
+        "name": "尤尼",
+        "count": 2000
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 2
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅳ",
+      "level": 70,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "炎鬃燃魂·耀",
+        "count": 2
+       },
+       {
+        "name": "炎鬃燃魂·輝",
+        "count": 4
+       },
+       {
+        "name": "尤尼",
+        "count": 2500
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 3
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅴ",
+      "level": 80,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "炎鬃燃魂·煌",
+        "count": 1
+       },
+       {
+        "name": "炎鬃燃魂·耀",
+        "count": 1
+       },
+       {
+        "name": "尤尼",
+        "count": 3000
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 3
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": "Ⅵ",
+      "level": 90,
+      "stamina": 30,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 300
+       },
+       {
+        "name": "炎鬃燃魂·煌",
+        "count": 1
+       },
+       {
+        "name": "炎鬃燃魂·耀",
+        "count": 3
+       },
+       {
+        "name": "尤尼",
+        "count": 3500
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 3
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     }
+    ],
+    "daily": false
+   },
+   {
+    "tag": "武備獲取",
+    "name": "蒼雷之衛",
+    "stages": [
+     {
+      "diff": "Ⅰ",
+      "level": 30,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 400
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": [
+       "歷戰勇士之鎧",
+       "歷戰勇士之裳",
+       "歷戰勇士耳飾",
+       "歷戰勇士之戒",
+       "歷戰勇士之劍"
+      ]
+     },
+     {
+      "diff": "Ⅱ",
+      "level": 50,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 400
+       }
+      ],
+      "gear_sets": [
+       "昂揚巡禮",
+       "摧鋒"
+      ],
+      "gear_pieces": [
+       "裂空之擊",
+       "逐風驚嵐",
+       "歷戰勇士之鎧",
+       "歷戰勇士之裳",
+       "歷戰勇士耳飾",
+       "歷戰勇士之戒",
+       "歷戰勇士之劍"
+      ]
+     },
+     {
+      "diff": "Ⅲ",
+      "level": 60,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 400
+       }
+      ],
+      "gear_sets": [
+       "昂揚巡禮",
+       "摧鋒"
+      ],
+      "gear_pieces": [
+       "裂空之擊",
+       "逐風驚嵐"
+      ]
+     },
+     {
+      "diff": "Ⅳ",
+      "level": 70,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 400
+       }
+      ],
+      "gear_sets": [
+       "藏鋒破勢",
+       "摧鋒",
+       "昂揚巡禮"
+      ],
+      "gear_pieces": [
+       "雷殛",
+       "曠野烈陽",
+       "裂空之擊",
+       "逐風驚嵐"
+      ]
+     },
+     {
+      "diff": "Ⅴ",
+      "level": 80,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 400
+       }
+      ],
+      "gear_sets": [
+       "藏鋒破勢",
+       "摧鋒",
+       "昂揚巡禮"
+      ],
+      "gear_pieces": [
+       "雷殛",
+       "曠野烈陽",
+       "裂空之擊",
+       "逐風驚嵐"
+      ]
+     }
+    ],
+    "daily": false
+   },
+   {
+    "tag": "武備獲取",
+    "name": "烈炎之佑",
+    "stages": [
+     {
+      "diff": "Ⅰ",
+      "level": 30,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 400
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": [
+       "卓行先鋒之披",
+       "卓行先鋒之裳",
+       "卓行先鋒耳飾",
+       "卓行先鋒之戒",
+       "卓行先鋒之匕"
+      ]
+     },
+     {
+      "diff": "Ⅱ",
+      "level": 50,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 400
+       }
+      ],
+      "gear_sets": [
+       "陷陣勇志",
+       "長空協奏"
+      ],
+      "gear_pieces": [
+       "深庭箴言",
+       "洪流之怒",
+       "卓行先鋒之披",
+       "卓行先鋒之裳",
+       "卓行先鋒耳飾",
+       "卓行先鋒之戒",
+       "卓行先鋒之匕"
+      ]
+     },
+     {
+      "diff": "Ⅲ",
+      "level": 60,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 400
+       }
+      ],
+      "gear_sets": [
+       "陷陣勇志",
+       "長空協奏"
+      ],
+      "gear_pieces": [
+       "深庭箴言",
+       "洪流之怒"
+      ]
+     },
+     {
+      "diff": "Ⅳ",
+      "level": 70,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 400
+       }
+      ],
+      "gear_sets": [
+       "愈傷的慈悲",
+       "長空協奏",
+       "陷陣勇志"
+      ],
+      "gear_pieces": [
+       "潮汐聖典",
+       "輝光裂痕",
+       "深庭箴言",
+       "洪流之怒"
+      ]
+     },
+     {
+      "diff": "Ⅴ",
+      "level": 80,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 400
+       }
+      ],
+      "gear_sets": [
+       "愈傷的慈悲",
+       "長空協奏",
+       "陷陣勇志"
+      ],
+      "gear_pieces": [
+       "潮汐聖典",
+       "輝光裂痕",
+       "深庭箴言",
+       "洪流之怒"
+      ]
+     }
+    ],
+    "daily": false
+   },
+   {
+    "tag": "武備獲取",
+    "name": "長風之護",
+    "stages": [
+     {
+      "diff": "Ⅳ",
+      "level": 70,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 400
+       }
+      ],
+      "gear_sets": [
+       "昂揚巡禮",
+       "隙間銳影",
+       "摧鋒"
+      ],
+      "gear_pieces": [
+       "雲嘯風吟",
+       "輝光裂痕",
+       "深庭箴言",
+       "洪流之怒"
+      ]
+     },
+     {
+      "diff": "Ⅴ",
+      "level": 80,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 400
+       }
+      ],
+      "gear_sets": [
+       "昂揚巡禮",
+       "隙間銳影",
+       "摧鋒"
+      ],
+      "gear_pieces": [
+       "雲嘯風吟",
+       "輝光裂痕",
+       "深庭箴言",
+       "洪流之怒"
+      ]
+     }
+    ],
+    "daily": false
+   },
+   {
+    "tag": "武備獲取",
+    "name": "厚巖之盾",
+    "stages": [
+     {
+      "diff": "Ⅳ",
+      "level": 70,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 400
+       }
+      ],
+      "gear_sets": [
+       "長空協奏",
+       "愈傷的慈悲",
+       "陷陣勇志"
+      ],
+      "gear_pieces": [
+       "無瑕重刃",
+       "迅霆斷嶽",
+       "承啟黎明",
+       "燃鐵之響"
+      ]
+     },
+     {
+      "diff": "Ⅴ",
+      "level": 80,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 400
+       }
+      ],
+      "gear_sets": [
+       "長空協奏",
+       "愈傷的慈悲",
+       "陷陣勇志"
+      ],
+      "gear_pieces": [
+       "無瑕重刃",
+       "迅霆斷嶽",
+       "承啟黎明",
+       "燃鐵之響"
+      ]
+     }
+    ],
+    "daily": false
+   },
+   {
+    "tag": "武備獲取",
+    "name": "常青之庇",
+    "stages": [
+     {
+      "diff": "Ⅱ",
+      "level": 50,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 400
+       }
+      ],
+      "gear_sets": [
+       "摧鋒",
+       "昂揚巡禮"
+      ],
+      "gear_pieces": [
+       "承啟黎明",
+       "燃鐵之響",
+       "歷戰勇士之鎧",
+       "歷戰勇士之裳",
+       "歷戰勇士耳飾",
+       "歷戰勇士之戒",
+       "歷戰勇士之劍"
+      ]
+     },
+     {
+      "diff": "Ⅲ",
+      "level": 60,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 400
+       }
+      ],
+      "gear_sets": [
+       "摧鋒",
+       "昂揚巡禮"
+      ],
+      "gear_pieces": [
+       "承啟黎明",
+       "燃鐵之響"
+      ]
+     },
+     {
+      "diff": "Ⅳ",
+      "level": 70,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 400
+       }
+      ],
+      "gear_sets": [
+       "摧鋒",
+       "藏鋒破勢",
+       "昂揚巡禮"
+      ],
+      "gear_pieces": [
+       "古木之諭",
+       "凌空",
+       "承啟黎明",
+       "燃鐵之響"
+      ]
+     },
+     {
+      "diff": "Ⅴ",
+      "level": 80,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 400
+       }
+      ],
+      "gear_sets": [
+       "摧鋒",
+       "藏鋒破勢",
+       "昂揚巡禮"
+      ],
+      "gear_pieces": [
+       "古木之諭",
+       "凌空",
+       "承啟黎明",
+       "燃鐵之響"
+      ]
+     }
+    ],
+    "daily": false
+   },
+   {
+    "tag": "武備獲取",
+    "name": "湍流之守",
+    "stages": [
+     {
+      "diff": "Ⅱ",
+      "level": 50,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 400
+       }
+      ],
+      "gear_sets": [
+       "長空協奏",
+       "行旅磨鋒"
+      ],
+      "gear_pieces": [
+       "裂空之擊",
+       "逐風驚嵐",
+       "卓行先鋒之披",
+       "卓行先鋒之裳",
+       "卓行先鋒耳飾",
+       "卓行先鋒之戒",
+       "卓行先鋒之匕"
+      ]
+     },
+     {
+      "diff": "Ⅲ",
+      "level": 60,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 400
+       }
+      ],
+      "gear_sets": [
+       "長空協奏",
+       "行旅磨鋒"
+      ],
+      "gear_pieces": [
+       "裂空之擊",
+       "逐風驚嵐"
+      ]
+     },
+     {
+      "diff": "Ⅳ",
+      "level": 70,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 400
+       }
+      ],
+      "gear_sets": [
+       "星月齊音",
+       "復奏之章",
+       "長空協奏",
+       "行旅磨鋒"
+      ],
+      "gear_pieces": [
+       "曠野烈陽",
+       "峰折川斷",
+       "裂空之擊",
+       "逐風驚嵐"
+      ]
+     },
+     {
+      "diff": "Ⅴ",
+      "level": 80,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 400
+       }
+      ],
+      "gear_sets": [
+       "星月齊音",
+       "復奏之章",
+       "長空協奏",
+       "行旅磨鋒"
+      ],
+      "gear_pieces": [
+       "曠野烈陽",
+       "峰折川斷",
+       "裂空之擊",
+       "逐風驚嵐"
+      ]
+     }
+    ],
+    "daily": false
+   },
+   {
+    "tag": "武備獲取",
+    "name": "嚴寒之屏",
+    "stages": [
+     {
+      "diff": "Ⅳ",
+      "level": 70,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 400
+       }
+      ],
+      "gear_sets": [
+       "復奏之章",
+       "星月齊音",
+       "行旅磨鋒",
+       "長空協奏"
+      ],
+      "gear_pieces": [
+       "霜雪萬年",
+       "不熄的炎光",
+       "承啟黎明",
+       "燃鐵之響"
+      ]
+     },
+     {
+      "diff": "Ⅴ",
+      "level": 80,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 400
+       }
+      ],
+      "gear_sets": [
+       "復奏之章",
+       "星月齊音",
+       "行旅磨鋒",
+       "長空協奏"
+      ],
+      "gear_pieces": [
+       "霜雪萬年",
+       "不熄的炎光",
+       "承啟黎明",
+       "燃鐵之響"
+      ]
+     }
+    ],
+    "daily": false
+   },
+   {
+    "tag": "武備獲取",
+    "name": "日月之捍",
+    "stages": [
+     {
+      "diff": "Ⅳ",
+      "level": 70,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 400
+       }
+      ],
+      "gear_sets": [
+       "隙間銳影",
+       "昂揚巡禮",
+       "摧鋒"
+      ],
+      "gear_pieces": [
+       "潮汐聖典",
+       "無光低語",
+       "裂空之擊",
+       "逐風驚嵐"
+      ]
+     },
+     {
+      "diff": "Ⅴ",
+      "level": 80,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 400
+       }
+      ],
+      "gear_sets": [
+       "隙間銳影",
+       "昂揚巡禮",
+       "摧鋒"
+      ],
+      "gear_pieces": [
+       "潮汐聖典",
+       "無光低語",
+       "裂空之擊",
+       "逐風驚嵐"
+      ]
+     }
+    ],
+    "daily": false
+   },
+   {
+    "tag": "武備獲取",
+    "name": "急熾之御",
+    "stages": [
+     {
+      "diff": "Ⅳ",
+      "level": 70,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 400
+       }
+      ],
+      "gear_sets": [
+       "陷陣勇志",
+       "行旅磨鋒"
+      ],
+      "gear_pieces": [
+       "暗華繚亂",
+       "破曉之光",
+       "深庭箴言",
+       "洪流之怒"
+      ]
+     },
+     {
+      "diff": "Ⅴ",
+      "level": 80,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 400
+       }
+      ],
+      "gear_sets": [
+       "陷陣勇志",
+       "行旅磨鋒"
+      ],
+      "gear_pieces": [
+       "暗華繚亂",
+       "破曉之光",
+       "深庭箴言",
+       "洪流之怒"
+      ]
+     }
+    ],
+    "daily": false
+   },
+   {
+    "tag": "武備獲取",
+    "name": "丘藪之陲",
+    "stages": [
+     {
+      "diff": "Ⅱ",
+      "level": 50,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 400
+       }
+      ],
+      "gear_sets": [
+       "行旅磨鋒",
+       "陷陣勇志"
+      ],
+      "gear_pieces": [
+       "深庭箴言",
+       "洪流之怒",
+       "卓行先鋒之披",
+       "卓行先鋒之裳",
+       "卓行先鋒耳飾",
+       "卓行先鋒之戒",
+       "卓行先鋒之匕"
+      ]
+     },
+     {
+      "diff": "Ⅲ",
+      "level": 60,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 400
+       }
+      ],
+      "gear_sets": [
+       "行旅磨鋒",
+       "陷陣勇志"
+      ],
+      "gear_pieces": [
+       "深庭箴言",
+       "洪流之怒"
+      ]
+     },
+     {
+      "diff": "Ⅳ",
+      "level": 70,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 400
+       }
+      ],
+      "gear_sets": [
+       "行旅磨鋒",
+       "陷陣勇志"
+      ],
+      "gear_pieces": [
+       "古木之諭",
+       "潮鳴之聲",
+       "深庭箴言",
+       "洪流之怒"
+      ]
+     },
+     {
+      "diff": "Ⅴ",
+      "level": 80,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "星識經驗",
+        "count": 400
+       }
+      ],
+      "gear_sets": [
+       "行旅磨鋒",
+       "陷陣勇志"
+      ],
+      "gear_pieces": [
+       "古木之諭",
+       "潮鳴之聲",
+       "深庭箴言",
+       "洪流之怒"
+      ]
+     }
+    ],
+    "daily": false
+   }
+  ],
+  "keys": [
+   {
+    "name": "晶鑰石",
+    "surprise": false,
+    "weekly": 5,
+    "weekly_extra": 5
+   },
+   {
+    "name": "異輝晶鑰石",
+    "surprise": true,
+    "weekly": 5,
+    "weekly_extra": null
+   }
+  ],
+  "weekly": [
+   {
+    "name": "暗焰獸",
+    "stages": [
+     {
+      "diff": 1,
+      "level": 20,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "悖論的利爪",
+        "count": 1
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 3
+       },
+       {
+        "name": "普通的星脈結晶",
+        "count": 3
+       },
+       {
+        "name": "尤尼",
+        "count": 2400
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": 2,
+      "level": 40,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "悖論的利爪",
+        "count": 2
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 4
+       },
+       {
+        "name": "普通的星脈結晶",
+        "count": 3
+       },
+       {
+        "name": "尤尼",
+        "count": 3200
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": 3,
+      "level": 60,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "悖論的利爪",
+        "count": 2
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 5
+       },
+       {
+        "name": "普通的星脈結晶",
+        "count": 3
+       },
+       {
+        "name": "尤尼",
+        "count": 4000
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": 4,
+      "level": 70,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "悖論的利爪",
+        "count": 3
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 6
+       },
+       {
+        "name": "普通的星脈結晶",
+        "count": 3
+       },
+       {
+        "name": "尤尼",
+        "count": 4800
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": 5,
+      "level": 80,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "悖論的利爪",
+        "count": 3
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 7
+       },
+       {
+        "name": "普通的星脈結晶",
+        "count": 3
+       },
+       {
+        "name": "尤尼",
+        "count": 5600
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": 6,
+      "level": 90,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "悖論的利爪",
+        "count": 4
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 8
+       },
+       {
+        "name": "普通的星脈結晶",
+        "count": 3
+       },
+       {
+        "name": "尤尼",
+        "count": 6400
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     }
+    ]
+   },
+   {
+    "name": "雙翼之舞",
+    "stages": [
+     {
+      "diff": 1,
+      "level": 20,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "林間的迷夢",
+        "count": 1
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 3
+       },
+       {
+        "name": "普通的星脈結晶",
+        "count": 3
+       },
+       {
+        "name": "尤尼",
+        "count": 2400
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": 2,
+      "level": 40,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "林間的迷夢",
+        "count": 2
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 4
+       },
+       {
+        "name": "普通的星脈結晶",
+        "count": 3
+       },
+       {
+        "name": "尤尼",
+        "count": 3200
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": 3,
+      "level": 60,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "林間的迷夢",
+        "count": 2
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 5
+       },
+       {
+        "name": "普通的星脈結晶",
+        "count": 3
+       },
+       {
+        "name": "尤尼",
+        "count": 4000
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": 4,
+      "level": 70,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "林間的迷夢",
+        "count": 3
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 6
+       },
+       {
+        "name": "普通的星脈結晶",
+        "count": 3
+       },
+       {
+        "name": "尤尼",
+        "count": 4800
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": 5,
+      "level": 80,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "林間的迷夢",
+        "count": 3
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 7
+       },
+       {
+        "name": "普通的星脈結晶",
+        "count": 3
+       },
+       {
+        "name": "尤尼",
+        "count": 5600
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": 6,
+      "level": 90,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "林間的迷夢",
+        "count": 4
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 8
+       },
+       {
+        "name": "普通的星脈結晶",
+        "count": 3
+       },
+       {
+        "name": "尤尼",
+        "count": 6400
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     }
+    ]
+   },
+   {
+    "name": "災隕者",
+    "stages": [
+     {
+      "diff": 1,
+      "level": 20,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "狂潮的迴響",
+        "count": 1
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 3
+       },
+       {
+        "name": "普通的星脈結晶",
+        "count": 3
+       },
+       {
+        "name": "尤尼",
+        "count": 2400
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": 2,
+      "level": 40,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "狂潮的迴響",
+        "count": 2
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 4
+       },
+       {
+        "name": "普通的星脈結晶",
+        "count": 3
+       },
+       {
+        "name": "尤尼",
+        "count": 3200
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": 3,
+      "level": 60,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "狂潮的迴響",
+        "count": 2
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 5
+       },
+       {
+        "name": "普通的星脈結晶",
+        "count": 3
+       },
+       {
+        "name": "尤尼",
+        "count": 4000
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": 4,
+      "level": 70,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "狂潮的迴響",
+        "count": 3
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 6
+       },
+       {
+        "name": "普通的星脈結晶",
+        "count": 3
+       },
+       {
+        "name": "尤尼",
+        "count": 4800
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": 5,
+      "level": 80,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "狂潮的迴響",
+        "count": 3
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 7
+       },
+       {
+        "name": "普通的星脈結晶",
+        "count": 3
+       },
+       {
+        "name": "尤尼",
+        "count": 5600
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     },
+     {
+      "diff": 6,
+      "level": 90,
+      "stamina": 40,
+      "items": [
+       {
+        "name": "狂潮的迴響",
+        "count": 4
+       },
+       {
+        "name": "清瑩的星脈結晶",
+        "count": 8
+       },
+       {
+        "name": "普通的星脈結晶",
+        "count": 3
+       },
+       {
+        "name": "尤尼",
+        "count": 6400
+       }
+      ],
+      "gear_sets": [],
+      "gear_pieces": []
+     }
+    ]
+   }
+  ],
+  "crisis": [
+   {
+    "name": "聲音太吵了",
+    "npc": "圖拉哥",
+    "surprise": false,
+    "diff": 1,
+    "level": 20,
+    "elements": [
+     "火",
+     "風"
+    ],
+    "cost": {
+     "name": "晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 20
+     },
+     {
+      "name": "尤尼",
+      "count": 500
+     }
+    ],
+    "gear_sets": [],
+    "gear_pieces": [
+     "歷戰勇士耳飾",
+     "歷戰勇士之戒",
+     "歷戰勇士之劍"
+    ]
+   },
+   {
+    "name": "危險的運輸路線",
+    "npc": "瑪蒂娜",
+    "surprise": false,
+    "diff": 1,
+    "level": 20,
+    "elements": [
+     "風",
+     "水"
+    ],
+    "cost": {
+     "name": "晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 20
+     },
+     {
+      "name": "尤尼",
+      "count": 500
+     }
+    ],
+    "gear_sets": [],
+    "gear_pieces": [
+     "卓行先鋒耳飾",
+     "卓行先鋒之戒",
+     "卓行先鋒之匕"
+    ]
+   },
+   {
+    "name": "管管奇波，救救草藥",
+    "npc": "圖拉哥",
+    "surprise": false,
+    "diff": 2,
+    "level": 30,
+    "elements": [
+     "火",
+     "風"
+    ],
+    "cost": {
+     "name": "晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 24
+     },
+     {
+      "name": "尤尼",
+      "count": 600
+     }
+    ],
+    "gear_sets": [],
+    "gear_pieces": [
+     "歷戰勇士耳飾",
+     "歷戰勇士之戒",
+     "歷戰勇士之劍"
+    ]
+   },
+   {
+    "name": "被阻截的路線",
+    "npc": "瑪蒂娜",
+    "surprise": false,
+    "diff": 2,
+    "level": 30,
+    "elements": [
+     "風",
+     "水"
+    ],
+    "cost": {
+     "name": "晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 24
+     },
+     {
+      "name": "尤尼",
+      "count": 600
+     }
+    ],
+    "gear_sets": [],
+    "gear_pieces": [
+     "卓行先鋒耳飾",
+     "卓行先鋒之戒",
+     "卓行先鋒之匕"
+    ]
+   },
+   {
+    "name": "迷幻之舞",
+    "npc": "珈那",
+    "surprise": false,
+    "diff": 3,
+    "level": 50,
+    "elements": [
+     "木",
+     "雷",
+     "暗"
+    ],
+    "cost": {
+     "name": "晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 28
+     },
+     {
+      "name": "尤尼",
+      "count": 700
+     }
+    ],
+    "gear_sets": [
+     "昂揚巡禮",
+     "長空協奏"
+    ],
+    "gear_pieces": [
+     "逐風驚嵐",
+     "承啟黎明",
+     "歷戰勇士耳飾",
+     "歷戰勇士之戒",
+     "歷戰勇士之劍"
+    ]
+   },
+   {
+    "name": "順路幫個忙",
+    "npc": "拉尼",
+    "surprise": false,
+    "diff": 3,
+    "level": 50,
+    "elements": [
+     "火",
+     "風"
+    ],
+    "cost": {
+     "name": "晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 28
+     },
+     {
+      "name": "尤尼",
+      "count": 700
+     }
+    ],
+    "gear_sets": [
+     "長空協奏",
+     "昂揚巡禮"
+    ],
+    "gear_pieces": [
+     "燃鐵之響",
+     "裂空之擊",
+     "歷戰勇士耳飾",
+     "歷戰勇士之戒",
+     "歷戰勇士之劍"
+    ]
+   },
+   {
+    "name": "豬王爭霸",
+    "npc": "梭裡",
+    "surprise": false,
+    "diff": 3,
+    "level": 50,
+    "elements": [
+     "地",
+     "冰"
+    ],
+    "cost": {
+     "name": "晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 28
+     },
+     {
+      "name": "尤尼",
+      "count": 700
+     }
+    ],
+    "gear_sets": [
+     "行旅磨鋒",
+     "摧鋒"
+    ],
+    "gear_pieces": [
+     "深庭箴言",
+     "逐風驚嵐",
+     "卓行先鋒耳飾",
+     "卓行先鋒之戒",
+     "卓行先鋒之匕"
+    ]
+   },
+   {
+    "name": "好機會",
+    "npc": "薩托爾",
+    "surprise": false,
+    "diff": 3,
+    "level": 50,
+    "elements": [
+     "光"
+    ],
+    "cost": {
+     "name": "晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 28
+     },
+     {
+      "name": "尤尼",
+      "count": 700
+     }
+    ],
+    "gear_sets": [
+     "摧鋒",
+     "陷陣勇志"
+    ],
+    "gear_pieces": [
+     "深庭箴言",
+     "洪流之怒",
+     "卓行先鋒耳飾",
+     "卓行先鋒之戒",
+     "卓行先鋒之匕"
+    ]
+   },
+   {
+    "name": "我踩錯地方了",
+    "npc": "闊葉",
+    "surprise": false,
+    "diff": 3,
+    "level": 50,
+    "elements": [
+     "風",
+     "水"
+    ],
+    "cost": {
+     "name": "晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 28
+     },
+     {
+      "name": "尤尼",
+      "count": 700
+     }
+    ],
+    "gear_sets": [
+     "陷陣勇志",
+     "行旅磨鋒"
+    ],
+    "gear_pieces": [
+     "燃鐵之響",
+     "洪流之怒",
+     "卓行先鋒耳飾",
+     "卓行先鋒之戒",
+     "卓行先鋒之匕"
+    ]
+   },
+   {
+    "name": "新人的第一次",
+    "npc": "娜奧米",
+    "surprise": false,
+    "diff": 4,
+    "level": 60,
+    "elements": [
+     "木",
+     "雷",
+     "暗"
+    ],
+    "cost": {
+     "name": "晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 32
+     },
+     {
+      "name": "尤尼",
+      "count": 800
+     }
+    ],
+    "gear_sets": [
+     "昂揚巡禮",
+     "長空協奏"
+    ],
+    "gear_pieces": [
+     "逐風驚嵐",
+     "承啟黎明"
+    ]
+   },
+   {
+    "name": "錘子啊！！！",
+    "npc": "莫莫",
+    "surprise": false,
+    "diff": 4,
+    "level": 60,
+    "elements": [
+     "火",
+     "風"
+    ],
+    "cost": {
+     "name": "晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 32
+     },
+     {
+      "name": "尤尼",
+      "count": 800
+     }
+    ],
+    "gear_sets": [
+     "長空協奏",
+     "昂揚巡禮"
+    ],
+    "gear_pieces": [
+     "燃鐵之響",
+     "裂空之擊"
+    ]
+   },
+   {
+    "name": "嚇唬一下就好",
+    "npc": "咔耶",
+    "surprise": false,
+    "diff": 4,
+    "level": 60,
+    "elements": [
+     "地",
+     "冰"
+    ],
+    "cost": {
+     "name": "晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 32
+     },
+     {
+      "name": "尤尼",
+      "count": 800
+     }
+    ],
+    "gear_sets": [
+     "行旅磨鋒",
+     "摧鋒"
+    ],
+    "gear_pieces": [
+     "深庭箴言",
+     "逐風驚嵐"
+    ]
+   },
+   {
+    "name": "抓住機會",
+    "npc": "薩托爾",
+    "surprise": false,
+    "diff": 4,
+    "level": 60,
+    "elements": [
+     "光"
+    ],
+    "cost": {
+     "name": "晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 32
+     },
+     {
+      "name": "尤尼",
+      "count": 800
+     }
+    ],
+    "gear_sets": [
+     "摧鋒",
+     "陷陣勇志"
+    ],
+    "gear_pieces": [
+     "深庭箴言",
+     "洪流之怒"
+    ]
+   },
+   {
+    "name": "想去那邊",
+    "npc": "諾瑪",
+    "surprise": false,
+    "diff": 4,
+    "level": 60,
+    "elements": [
+     "風",
+     "水"
+    ],
+    "cost": {
+     "name": "晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 32
+     },
+     {
+      "name": "尤尼",
+      "count": 800
+     }
+    ],
+    "gear_sets": [
+     "陷陣勇志",
+     "行旅磨鋒"
+    ],
+    "gear_pieces": [
+     "燃鐵之響",
+     "洪流之怒"
+    ]
+   },
+   {
+    "name": "像樣的獵物",
+    "npc": "巴拉隆",
+    "surprise": false,
+    "diff": 5,
+    "level": 70,
+    "elements": [
+     "火",
+     "風"
+    ],
+    "cost": {
+     "name": "晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 40
+     },
+     {
+      "name": "尤尼",
+      "count": 1000
+     }
+    ],
+    "gear_sets": [
+     "摧鋒",
+     "藏鋒破勢",
+     "昂揚巡禮"
+    ],
+    "gear_pieces": [
+     "雷殛",
+     "曠野烈陽",
+     "裂空之擊",
+     "逐風驚嵐"
+    ]
+   },
+   {
+    "name": "前段勘路",
+    "npc": "郎庫",
+    "surprise": false,
+    "diff": 5,
+    "level": 70,
+    "elements": [
+     "風",
+     "水"
+    ],
+    "cost": {
+     "name": "晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 40
+     },
+     {
+      "name": "尤尼",
+      "count": 1000
+     }
+    ],
+    "gear_sets": [
+     "藏鋒破勢",
+     "摧鋒",
+     "昂揚巡禮"
+    ],
+    "gear_pieces": [
+     "古木之諭",
+     "凌空",
+     "承啟黎明",
+     "燃鐵之響"
+    ]
+   },
+   {
+    "name": "……能不能留幾隻",
+    "npc": "塔米",
+    "surprise": false,
+    "diff": 5,
+    "level": 70,
+    "elements": [
+     "木",
+     "雷",
+     "暗"
+    ],
+    "cost": {
+     "name": "晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 40
+     },
+     {
+      "name": "尤尼",
+      "count": 1000
+     }
+    ],
+    "gear_sets": [
+     "隙間銳影",
+     "昂揚巡禮",
+     "摧鋒"
+    ],
+    "gear_pieces": [
+     "雲嘯風吟",
+     "輝光裂痕",
+     "深庭箴言",
+     "洪流之怒"
+    ]
+   },
+   {
+    "name": "影響訓練",
+    "npc": "芭可",
+    "surprise": false,
+    "diff": 5,
+    "level": 70,
+    "elements": [
+     "火",
+     "風",
+     "光"
+    ],
+    "cost": {
+     "name": "晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 40
+     },
+     {
+      "name": "尤尼",
+      "count": 1000
+     }
+    ],
+    "gear_sets": [
+     "昂揚巡禮",
+     "隙間銳影",
+     "摧鋒"
+    ],
+    "gear_pieces": [
+     "潮汐聖典",
+     "無光低語",
+     "裂空之擊",
+     "逐風驚嵐"
+    ]
+   },
+   {
+    "name": "誰準你們亂跑",
+    "npc": "哈普",
+    "surprise": false,
+    "diff": 5,
+    "level": 70,
+    "elements": [
+     "地",
+     "冰"
+    ],
+    "cost": {
+     "name": "晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 40
+     },
+     {
+      "name": "尤尼",
+      "count": 1000
+     }
+    ],
+    "gear_sets": [
+     "愈傷的慈悲",
+     "長空協奏",
+     "陷陣勇志"
+    ],
+    "gear_pieces": [
+     "無瑕重刃",
+     "迅霆斷嶽",
+     "承啟黎明",
+     "燃鐵之響"
+    ]
+   },
+   {
+    "name": "機會難得",
+    "npc": "阿希",
+    "surprise": false,
+    "diff": 5,
+    "level": 70,
+    "elements": [
+     "光"
+    ],
+    "cost": {
+     "name": "晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 40
+     },
+     {
+      "name": "尤尼",
+      "count": 1000
+     }
+    ],
+    "gear_sets": [
+     "長空協奏",
+     "愈傷的慈悲",
+     "陷陣勇志"
+    ],
+    "gear_pieces": [
+     "潮汐聖典",
+     "輝光裂痕",
+     "深庭箴言",
+     "洪流之怒"
+    ]
+   },
+   {
+    "name": "太多光點",
+    "npc": "利多",
+    "surprise": false,
+    "diff": 5,
+    "level": 70,
+    "elements": [
+     "地",
+     "水",
+     "光"
+    ],
+    "cost": {
+     "name": "晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 40
+     },
+     {
+      "name": "尤尼",
+      "count": 1000
+     }
+    ],
+    "gear_sets": [
+     "復奏之章",
+     "星月齊音",
+     "行旅磨鋒",
+     "長空協奏"
+    ],
+    "gear_pieces": [
+     "曠野烈陽",
+     "峰折川斷",
+     "裂空之擊",
+     "逐風驚嵐"
+    ]
+   },
+   {
+    "name": "按照書上所說",
+    "npc": "諾瑪",
+    "surprise": false,
+    "diff": 5,
+    "level": 70,
+    "elements": [
+     "光"
+    ],
+    "cost": {
+     "name": "晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 40
+     },
+     {
+      "name": "尤尼",
+      "count": 1000
+     }
+    ],
+    "gear_sets": [
+     "星月齊音",
+     "復奏之章",
+     "長空協奏",
+     "行旅磨鋒"
+    ],
+    "gear_pieces": [
+     "霜雪萬年",
+     "不熄的炎光",
+     "承啟黎明",
+     "燃鐵之響"
+    ]
+   },
+   {
+    "name": "我就是笑了它一下",
+    "npc": "闊葉",
+    "surprise": false,
+    "diff": 5,
+    "level": 70,
+    "elements": [
+     "木",
+     "雷",
+     "暗"
+    ],
+    "cost": {
+     "name": "晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 40
+     },
+     {
+      "name": "尤尼",
+      "count": 1000
+     }
+    ],
+    "gear_sets": [
+     "行旅磨鋒",
+     "陷陣勇志"
+    ],
+    "gear_pieces": [
+     "暗華繚亂",
+     "破曉之光",
+     "深庭箴言",
+     "洪流之怒"
+    ]
+   },
+   {
+    "name": "安靜處理",
+    "npc": "芭可",
+    "surprise": false,
+    "diff": 5,
+    "level": 70,
+    "elements": [
+     "火",
+     "冰",
+     "暗"
+    ],
+    "cost": {
+     "name": "晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 40
+     },
+     {
+      "name": "尤尼",
+      "count": 1000
+     }
+    ],
+    "gear_sets": [
+     "陷陣勇志",
+     "行旅磨鋒"
+    ],
+    "gear_pieces": [
+     "古木之諭",
+     "潮鳴之聲",
+     "裂空之擊",
+     "逐風驚嵐"
+    ]
+   },
+   {
+    "name": "外圍清掃",
+    "npc": "郎庫",
+    "surprise": false,
+    "diff": 6,
+    "level": 80,
+    "elements": [
+     "火",
+     "風"
+    ],
+    "cost": {
+     "name": "晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 48
+     },
+     {
+      "name": "尤尼",
+      "count": 1200
+     }
+    ],
+    "gear_sets": [
+     "摧鋒",
+     "藏鋒破勢",
+     "昂揚巡禮"
+    ],
+    "gear_pieces": [
+     "雷殛",
+     "曠野烈陽",
+     "裂空之擊",
+     "逐風驚嵐"
+    ]
+   },
+   {
+    "name": "順便採點草",
+    "npc": "拉尼",
+    "surprise": false,
+    "diff": 6,
+    "level": 80,
+    "elements": [
+     "風",
+     "水"
+    ],
+    "cost": {
+     "name": "晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 48
+     },
+     {
+      "name": "尤尼",
+      "count": 1200
+     }
+    ],
+    "gear_sets": [
+     "藏鋒破勢",
+     "摧鋒",
+     "昂揚巡禮"
+    ],
+    "gear_pieces": [
+     "古木之諭",
+     "凌空",
+     "承啟黎明",
+     "燃鐵之響"
+    ]
+   },
+   {
+    "name": "拿蝶練手",
+    "npc": "雷瓦",
+    "surprise": false,
+    "diff": 6,
+    "level": 80,
+    "elements": [
+     "木",
+     "雷",
+     "暗"
+    ],
+    "cost": {
+     "name": "晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 48
+     },
+     {
+      "name": "尤尼",
+      "count": 1200
+     }
+    ],
+    "gear_sets": [
+     "隙間銳影",
+     "昂揚巡禮",
+     "摧鋒"
+    ],
+    "gear_pieces": [
+     "雲嘯風吟",
+     "輝光裂痕",
+     "深庭箴言",
+     "洪流之怒"
+    ]
+   },
+   {
+    "name": "太燙了，但我想吃",
+    "npc": "蜜豆",
+    "surprise": false,
+    "diff": 6,
+    "level": 80,
+    "elements": [
+     "火",
+     "風",
+     "光"
+    ],
+    "cost": {
+     "name": "晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 48
+     },
+     {
+      "name": "尤尼",
+      "count": 1200
+     }
+    ],
+    "gear_sets": [
+     "昂揚巡禮",
+     "隙間銳影",
+     "摧鋒"
+    ],
+    "gear_pieces": [
+     "潮汐聖典",
+     "無光低語",
+     "裂空之擊",
+     "逐風驚嵐"
+    ]
+   },
+   {
+    "name": "……本來想撿海草",
+    "npc": "塔米",
+    "surprise": false,
+    "diff": 6,
+    "level": 80,
+    "elements": [
+     "地",
+     "冰"
+    ],
+    "cost": {
+     "name": "晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 48
+     },
+     {
+      "name": "尤尼",
+      "count": 1200
+     }
+    ],
+    "gear_sets": [
+     "愈傷的慈悲",
+     "長空協奏",
+     "陷陣勇志"
+    ],
+    "gear_pieces": [
+     "無瑕重刃",
+     "迅霆斷嶽",
+     "承啟黎明",
+     "燃鐵之響"
+    ]
+   },
+   {
+    "name": "別怪我沒攔著",
+    "npc": "哈普",
+    "surprise": false,
+    "diff": 6,
+    "level": 80,
+    "elements": [
+     "光"
+    ],
+    "cost": {
+     "name": "晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 48
+     },
+     {
+      "name": "尤尼",
+      "count": 1200
+     }
+    ],
+    "gear_sets": [
+     "長空協奏",
+     "愈傷的慈悲",
+     "陷陣勇志"
+    ],
+    "gear_pieces": [
+     "潮汐聖典",
+     "輝光裂痕",
+     "深庭箴言",
+     "洪流之怒"
+    ]
+   },
+   {
+    "name": "暗焰獸太壞了",
+    "npc": "咔耶",
+    "surprise": false,
+    "diff": 6,
+    "level": 80,
+    "elements": [
+     "地",
+     "水",
+     "光"
+    ],
+    "cost": {
+     "name": "晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 48
+     },
+     {
+      "name": "尤尼",
+      "count": 1200
+     }
+    ],
+    "gear_sets": [
+     "復奏之章",
+     "星月齊音",
+     "行旅磨鋒",
+     "長空協奏"
+    ],
+    "gear_pieces": [
+     "曠野烈陽",
+     "峰折川斷",
+     "裂空之擊",
+     "逐風驚嵐"
+    ]
+   },
+   {
+    "name": "白費了陽光",
+    "npc": "圖拉哥",
+    "surprise": false,
+    "diff": 6,
+    "level": 80,
+    "elements": [
+     "光"
+    ],
+    "cost": {
+     "name": "晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 48
+     },
+     {
+      "name": "尤尼",
+      "count": 1200
+     }
+    ],
+    "gear_sets": [
+     "星月齊音",
+     "復奏之章",
+     "長空協奏",
+     "行旅磨鋒"
+    ],
+    "gear_pieces": [
+     "霜雪萬年",
+     "不熄的炎光",
+     "承啟黎明",
+     "燃鐵之響"
+    ]
+   },
+   {
+    "name": "捲土重來",
+    "npc": "阿希",
+    "surprise": false,
+    "diff": 6,
+    "level": 80,
+    "elements": [
+     "木",
+     "雷",
+     "暗"
+    ],
+    "cost": {
+     "name": "晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 48
+     },
+     {
+      "name": "尤尼",
+      "count": 1200
+     }
+    ],
+    "gear_sets": [
+     "行旅磨鋒",
+     "陷陣勇志"
+    ],
+    "gear_pieces": [
+     "暗華繚亂",
+     "破曉之光",
+     "深庭箴言",
+     "洪流之怒"
+    ]
+   },
+   {
+    "name": "別驚擾太多",
+    "npc": "郎庫",
+    "surprise": false,
+    "diff": 6,
+    "level": 80,
+    "elements": [
+     "火",
+     "冰",
+     "暗"
+    ],
+    "cost": {
+     "name": "晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 48
+     },
+     {
+      "name": "尤尼",
+      "count": 1200
+     }
+    ],
+    "gear_sets": [
+     "陷陣勇志",
+     "行旅磨鋒"
+    ],
+    "gear_pieces": [
+     "古木之諭",
+     "潮鳴之聲",
+     "裂空之擊",
+     "逐風驚嵐"
+    ]
+   },
+   {
+    "name": "碼頭大危機",
+    "npc": "拉尼",
+    "surprise": true,
+    "diff": 1,
+    "level": 20,
+    "elements": [
+     "地",
+     "冰"
+    ],
+    "cost": {
+     "name": "異輝晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 40
+     },
+     {
+      "name": "尤尼",
+      "count": 500
+     }
+    ],
+    "gear_sets": [],
+    "gear_pieces": [
+     "歷戰勇士耳飾",
+     "卓行先鋒耳飾",
+     "歷戰勇士之劍"
+    ]
+   },
+   {
+    "name": "電光閃閃",
+    "npc": "烏松",
+    "surprise": true,
+    "diff": 2,
+    "level": 30,
+    "elements": [
+     "地",
+     "冰"
+    ],
+    "cost": {
+     "name": "異輝晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 48
+     },
+     {
+      "name": "尤尼",
+      "count": 600
+     }
+    ],
+    "gear_sets": [],
+    "gear_pieces": [
+     "歷戰勇士耳飾",
+     "卓行先鋒耳飾",
+     "歷戰勇士之劍"
+    ]
+   },
+   {
+    "name": "雷鳴陣陣",
+    "npc": "烏松",
+    "surprise": true,
+    "diff": 3,
+    "level": 50,
+    "elements": [
+     "地",
+     "冰"
+    ],
+    "cost": {
+     "name": "異輝晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 56
+     },
+     {
+      "name": "尤尼",
+      "count": 700
+     }
+    ],
+    "gear_sets": [
+     "昂揚巡禮",
+     "長空協奏",
+     "行旅磨鋒",
+     "摧鋒",
+     "陷陣勇志"
+    ],
+    "gear_pieces": [
+     "裂空之擊",
+     "逐風驚嵐",
+     "承啟黎明",
+     "歷戰勇士耳飾",
+     "卓行先鋒耳飾",
+     "歷戰勇士之劍"
+    ]
+   },
+   {
+    "name": "豬豬別撞我呀",
+    "npc": "莉娜",
+    "surprise": true,
+    "diff": 4,
+    "level": 60,
+    "elements": [
+     "地",
+     "冰"
+    ],
+    "cost": {
+     "name": "異輝晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 64
+     },
+     {
+      "name": "尤尼",
+      "count": 800
+     }
+    ],
+    "gear_sets": [
+     "昂揚巡禮",
+     "長空協奏",
+     "行旅磨鋒",
+     "摧鋒",
+     "陷陣勇志"
+    ],
+    "gear_pieces": [
+     "裂空之擊",
+     "逐風驚嵐",
+     "承啟黎明"
+    ]
+   },
+   {
+    "name": "其實是我先惹的",
+    "npc": "闊葉",
+    "surprise": true,
+    "diff": 5,
+    "level": 70,
+    "elements": [
+     "地",
+     "冰"
+    ],
+    "cost": {
+     "name": "異輝晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 80
+     },
+     {
+      "name": "尤尼",
+      "count": 1000
+     }
+    ],
+    "gear_sets": [
+     "陷陣勇志",
+     "長空協奏",
+     "星月齊音",
+     "藏鋒破勢",
+     "昂揚巡禮",
+     "摧鋒",
+     "隙間銳影",
+     "愈傷的慈悲",
+     "復奏之章",
+     "行旅磨鋒"
+    ],
+    "gear_pieces": [
+     "破曉之光",
+     "暗華繚亂",
+     "曠野烈陽",
+     "峰折川斷",
+     "潮鳴之聲",
+     "迅霆斷嶽",
+     "雷殛",
+     "無瑕重刃",
+     "裂空之擊",
+     "逐風驚嵐",
+     "承啟黎明"
+    ]
+   },
+   {
+    "name": "拿它們熱身",
+    "npc": "雷瓦",
+    "surprise": true,
+    "diff": 6,
+    "level": 80,
+    "elements": [
+     "地",
+     "冰"
+    ],
+    "cost": {
+     "name": "異輝晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 96
+     },
+     {
+      "name": "尤尼",
+      "count": 1200
+     }
+    ],
+    "gear_sets": [
+     "陷陣勇志",
+     "長空協奏",
+     "星月齊音",
+     "藏鋒破勢",
+     "昂揚巡禮",
+     "摧鋒",
+     "隙間銳影",
+     "愈傷的慈悲",
+     "復奏之章",
+     "行旅磨鋒"
+    ],
+    "gear_pieces": [
+     "破曉之光",
+     "暗華繚亂",
+     "曠野烈陽",
+     "峰折川斷",
+     "潮鳴之聲",
+     "迅霆斷嶽",
+     "雷殛",
+     "無瑕重刃",
+     "裂空之擊",
+     "逐風驚嵐",
+     "承啟黎明"
+    ]
+   },
+   {
+    "name": "緊急懸賞",
+    "npc": "阿希",
+    "surprise": true,
+    "diff": 1,
+    "level": 20,
+    "elements": [
+     "木",
+     "雷",
+     "暗"
+    ],
+    "cost": {
+     "name": "異輝晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 40
+     },
+     {
+      "name": "尤尼",
+      "count": 500
+     }
+    ],
+    "gear_sets": [],
+    "gear_pieces": [
+     "歷戰勇士之戒",
+     "卓行先鋒之戒",
+     "卓行先鋒之匕"
+    ]
+   },
+   {
+    "name": "先把蝶群撥開",
+    "npc": "拉克夏",
+    "surprise": true,
+    "diff": 2,
+    "level": 30,
+    "elements": [
+     "木",
+     "雷",
+     "暗"
+    ],
+    "cost": {
+     "name": "異輝晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 48
+     },
+     {
+      "name": "尤尼",
+      "count": 600
+     }
+    ],
+    "gear_sets": [],
+    "gear_pieces": [
+     "歷戰勇士之戒",
+     "卓行先鋒之戒",
+     "卓行先鋒之匕"
+    ]
+   },
+   {
+    "name": "逐風舞步",
+    "npc": "阿希",
+    "surprise": true,
+    "diff": 3,
+    "level": 50,
+    "elements": [
+     "木",
+     "雷",
+     "暗"
+    ],
+    "cost": {
+     "name": "異輝晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 56
+     },
+     {
+      "name": "尤尼",
+      "count": 700
+     }
+    ],
+    "gear_sets": [
+     "長空協奏",
+     "昂揚巡禮",
+     "摧鋒",
+     "陷陣勇志",
+     "行旅磨鋒"
+    ],
+    "gear_pieces": [
+     "燃鐵之響",
+     "深庭箴言",
+     "洪流之怒",
+     "歷戰勇士之戒",
+     "卓行先鋒之戒",
+     "卓行先鋒之匕"
+    ]
+   },
+   {
+    "name": "光線聚集",
+    "npc": "郎庫",
+    "surprise": true,
+    "diff": 4,
+    "level": 60,
+    "elements": [
+     "木",
+     "雷",
+     "暗"
+    ],
+    "cost": {
+     "name": "異輝晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 64
+     },
+     {
+      "name": "尤尼",
+      "count": 800
+     }
+    ],
+    "gear_sets": [
+     "長空協奏",
+     "昂揚巡禮",
+     "摧鋒",
+     "陷陣勇志",
+     "行旅磨鋒"
+    ],
+    "gear_pieces": [
+     "燃鐵之響",
+     "深庭箴言",
+     "洪流之怒"
+    ]
+   },
+   {
+    "name": "錘子啊！！！",
+    "npc": "莫莫",
+    "surprise": true,
+    "diff": 5,
+    "level": 70,
+    "elements": [
+     "木",
+     "雷",
+     "暗"
+    ],
+    "cost": {
+     "name": "異輝晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 80
+     },
+     {
+      "name": "尤尼",
+      "count": 1000
+     }
+    ],
+    "gear_sets": [
+     "陷陣勇志",
+     "長空協奏",
+     "星月齊音",
+     "藏鋒破勢",
+     "昂揚巡禮",
+     "摧鋒",
+     "隙間銳影",
+     "愈傷的慈悲",
+     "復奏之章",
+     "行旅磨鋒"
+    ],
+    "gear_pieces": [
+     "雲嘯風吟",
+     "不熄的炎光",
+     "霜雪萬年",
+     "無光低語",
+     "古木之諭",
+     "輝光裂痕",
+     "潮汐聖典",
+     "凌空",
+     "燃鐵之響",
+     "深庭箴言",
+     "洪流之怒"
+    ]
+   },
+   {
+    "name": "已確認目標",
+    "npc": "利多",
+    "surprise": true,
+    "diff": 6,
+    "level": 80,
+    "elements": [
+     "木",
+     "雷",
+     "暗"
+    ],
+    "cost": {
+     "name": "異輝晶鑰石",
+     "count": 1
+    },
+    "items": [
+     {
+      "name": "鑰晶片",
+      "count": 96
+     },
+     {
+      "name": "尤尼",
+      "count": 1200
+     }
+    ],
+    "gear_sets": [
+     "陷陣勇志",
+     "長空協奏",
+     "星月齊音",
+     "藏鋒破勢",
+     "昂揚巡禮",
+     "摧鋒",
+     "隙間銳影",
+     "愈傷的慈悲",
+     "復奏之章",
+     "行旅磨鋒"
+    ],
+    "gear_pieces": [
+     "雲嘯風吟",
+     "不熄的炎光",
+     "霜雪萬年",
+     "無光低語",
+     "古木之諭",
+     "輝光裂痕",
+     "潮汐聖典",
+     "凌空",
+     "燃鐵之響",
+     "深庭箴言",
+     "洪流之怒"
+    ]
+   }
+  ]
  }
 }
