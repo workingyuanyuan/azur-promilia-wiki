@@ -138,6 +138,7 @@ def main():
     special = build_special()
     kibo_more = build_kibo_more()
     entrust = build_entrust()
+    abyss = build_abyss()
 
     game = {r['title']: r['value'] for r in table('game')['rows']}
     out = {
@@ -149,7 +150,7 @@ def main():
         'gear_smelt': smelt, 'gear_refund_levels_checked': checked,
         'element_stove': stove,
         'home_sell_limit': int(game['HOME_EXCHANGE_SELL_LIMIT']),
-        'eggs': eggs, 'special_forms': special, 'kibo': kibo_more, 'entrust': entrust,
+        'eggs': eggs, 'special_forms': special, 'kibo': kibo_more, 'entrust': entrust, 'abyss': abyss,
     }
     (RECORDS / 'azurdata.json').write_text(json.dumps(out, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     print('azurdata', commit[:10], version['resource_versions']['default_package'], '| smelt', len(smelt),
@@ -157,7 +158,8 @@ def main():
           '| egg pools', len(eggs['pools']), '| affix groups', len(eggs['affix_groups']), '| alt checked', eggs['affix_alt_checked'],
           '| special forms', len(special), '| hatched by eggs', len(eggs['hatched_by']),
           '| codex places', sum(1 for k in kibo_more.values() if k['place']),
-          '| entrusts', len(entrust['material']), len(entrust['weekly']), len(entrust['crisis']))
+          '| entrusts', len(entrust['material']), len(entrust['weekly']), len(entrust['crisis']),
+          '| abyss levels', sum(len(m['levels']) for m in abyss['modes']))
 
 
 TYPES = ['普通', '異色', '閃光', '異色閃光', '星彩', '星彩閃光']
@@ -371,19 +373,10 @@ def build_entrust():
         k = next((v for v in launch['kibo'].values() if str(v['id']) == str(r['id'])), None)
         if k and '、'.join(ELEMENT_CODE[int(x)] for x in str(r['element']).split('|')) != k['element']:
             sys.exit(f"pet {r['id']}: element {r['element']} is not {k['element']}")
-    tw_items = load(TW / 'catalogs' / 'items.json')['items']
     ci = table('common_item')
-    ci_name = {str(r['id']): ci['texts']['zh-CN'].get(str(r['name'])) for r in ci['rows']}
     gear = launch['gear']['items']
     custom = {str(r['id']): str(r['accessoryId']) for r in table('accessory_customed')['rows']}
-
-    def item(id_):
-        t = (tw_items.get(id_) or {}).get('title') or {}
-        if t.get('status') == 'official':
-            return t['value']
-        if not ci_name.get(id_):
-            sys.exit(f'common item {id_}: no name')
-        return s2tw.convert(ci_name[id_])
+    item = item_name
 
     def rewards(s):
         out, sets, pieces = [], [], []
@@ -469,6 +462,110 @@ def build_entrust():
             sys.exit(f"crisis {c_['name']}: key {c_['cost']['name']} against its type")
     return {'stamina_buy': buy, 'material': material, 'keys': keys, 'weekly': [{'name': k, 'stages': v} for k, v in weekly.items()],
             'crisis': crisis}
+
+
+def build_abyss():
+    """日渡塵影 (abbys_*): the modes (abbys_mode: name, 开启条件, 关卡组, 星级奖励组; type 2 汐变圜影 has no fixed
+    levels), each level of the fixed modes (abbys_level: 队伍数量, 星数上限, BOSS预览 joined to enemy.json (name,
+    petId), 推荐属性 by pet.element's codes, one group per team ('|'; '#' joins a team's elements), 关卡环境buff
+    (abbys_buff name and simpleDesc2, the text of the buff pop-up), the three 挑战任务 texts, 关卡首通奖励), the star rewards (abbys_reward), and
+    abbys_direct_pass (汐变圜影: the levels a new period clears at three stars). Unlock conditions are
+    common_condition 13111 AbbysLevelPass#<level>. The help text (introduction.json) gives the story unlock,
+    the 汐变圜影 rules and the character for three stars on 塑流圜影 VII; it is checked, not paraphrased."""
+    import re
+    L, M = table('abbys_level'), table('abbys_mode')
+    lt = L['texts']['zh-CN']
+    en_t = table('enemy')
+    enemy = {r['id']: r for r in en_t['rows']}
+    bt = table('abbys_buff')
+    buff = {r['id']: r for r in bt['rows']}
+    strip = lambda s: re.sub(r'<[^>]+>', '', s)
+
+    def rewards(s):
+        out = []
+        for part in filter(None, s.split('|')):
+            kind, id_, n = part.split('#')
+            out.append({'name': name_currency(id_, None) if kind == '10' else item_name(id_) if kind == '3' else sys.exit(f'abyss reward {part}'),
+                        'count': int(n)})
+        return out
+
+    levels = {r['id']: r for r in L['rows']}
+    modes = []
+    for m in M['rows']:
+        mode = {'name': s2tw.convert(M['texts']['zh-CN'][str(m['name'])]), 'rotating': m['type'] == 2, 'levels': [], 'stars': []}
+        cond = m['condition']
+        if cond:
+            kind, lv = cond.split('#')
+            if kind != '13111':
+                sys.exit(f"abyss mode {m['id']}: condition {cond}")
+            mode['after'] = s2tw.convert(lt[str(levels[int(lv)]['name'])])
+        prev = None
+        for lid in filter(None, m['level'].split('|')):
+            r = levels[int(lid)]
+            want = f'13111#{prev}' if prev else ''
+            if r['condition'] != want or r['mode'] != m['id']:
+                sys.exit(f'abyss level {lid}: condition {r["condition"]}, mode {r["mode"]}')
+            prev = lid
+            teams = [[ELEMENT_CODE[int(x)] for x in g.split('#')] for g in str(r['recommandAttr']).split('|')]
+            if len(teams) != r['team']:
+                sys.exit(f'abyss level {lid}: {len(teams)} element groups for {r["team"]} teams')
+            bosses = []
+            for b in str(r['boss']).split('|'):
+                e = enemy[int(b)]
+                bosses.append({'name': s2tw.convert(en_t['texts']['zh-CN'][str(e['name'])]), 'pet': e.get('petId') or None})
+            b = buff[r['buffId']]
+            task = [s2tw.convert(lt[x]) for x in r['challengeDes'].split('|')]
+            if len(task) != r['star']:
+                sys.exit(f'abyss level {lid}: {len(task)} tasks for {r["star"]} stars')
+            mode['levels'].append({'name': s2tw.convert(lt[str(r['name'])]), 'teams': r['team'], 'elements': teams, 'bosses': bosses,
+                                   'buff': {'name': s2tw.convert(bt['texts']['zh-CN'][str(b['name'])]),
+                                            'text': s2tw.convert(strip(bt['texts']['zh-CN'][str(b['simpleDesc2'])]))},
+                                   'tasks': task, 'first': rewards(r['levelReward'])})
+        if m['reward']:
+            mode['stars'] = [{'stars': x['num'], 'rewards': rewards(x['reward'])}
+                             for x in table('abbys_reward')['rows'] if x['groupId'] == m['reward']]
+        modes.append(mode)
+    # The rotating mode's periods (abbys_time) carry dates and their own levels: time-limited, not read.
+    skip = [{'best': r['highestLevel'], 'skip': r['skipLevel']} for r in table('abbys_direct_pass')['rows']]
+    intro = [v for v in table('introduction')['texts']['zh-CN'].values() if '圜影' in v]
+    help_ = next(v for v in intro if v.startswith('【参与条件】'))
+    for phrase in ('通关主线【第一章·稚嫩的羽翼】后解锁日渡尘影', '恒溯圜影在通关塑流圜影后开启', '汐变圜影会不定时开启，当通关恒溯圜影后可以进入',
+                   '当期的汐变圜影持续时间结束后，将无法再获得通关奖励和星级累计奖励'):
+        if phrase not in help_:
+            sys.exit(f'abyss help text lacks {phrase}')
+    act = next(v for v in intro if '活动规则和奖励' in v)
+    hm = re.search(r'三星通关「日渡尘影」塑流圜影VII后，可领取四星角色-(\S+?)<', act)
+    if not hm or '永久开放' not in act:
+        sys.exit('abyss: the activity text is not what is expected')
+    hero = table('hero')
+    hid = next(str(r['id']) for r in hero['rows'] if hero['texts']['zh-CN'].get(str(r['name'])) == hm.group(1))
+    # Japanese names (JP 1.0.2): the modes by row, the system from its help text.
+    jm = load(AZD / 'JP' / 'tables' / 'abbys_mode.json')
+    for m, r in zip(modes, M['rows']):
+        jr = next(x for x in jm['rows'] if x['id'] == r['id'])
+        m['ja'] = jm['texts']['ja-JP'][str(jr['name'])]
+    jt = load(AZD / 'JP' / 'tables' / 'introduction.json')['texts']['ja-JP'].values()
+    ja = next((mm.group(1) for v in jt for mm in [re.search(r'をクリアすると、(.+?)が解放されます', v)] if mm and '円環' in v), None)
+    if not ja:
+        sys.exit('abyss: no Japanese name in the help text')
+    return {'modes': modes, 'direct_pass': skip, 'chapter': '第一章 稚嫩的羽翼', 'three_star_hero': hid, 'ja': ja}
+
+
+_ITEMS = {}
+
+
+def item_name(id_):
+    """An item's name: the Taiwan client's (星原檔案室, status official), else common_item's mainland name by s2tw."""
+    if not _ITEMS:
+        ci = table('common_item')
+        _ITEMS['tw'] = load(TW / 'catalogs' / 'items.json')['items']
+        _ITEMS['cn'] = {str(r['id']): ci['texts']['zh-CN'].get(str(r['name'])) for r in ci['rows']}
+    t = (_ITEMS['tw'].get(id_) or {}).get('title') or {}
+    if t.get('status') == 'official':
+        return t['value']
+    if not _ITEMS['cn'].get(id_):
+        sys.exit(f'common item {id_}: no name')
+    return s2tw.convert(_ITEMS['cn'][id_])
 
 
 def name_currency(id_, cn_name):

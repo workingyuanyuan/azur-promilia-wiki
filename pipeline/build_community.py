@@ -291,7 +291,7 @@ def teams_page(srcs, claims, chars, name, kibo_name):
                                     [[f"[{s['creator']}]({s['url']})", s['conditions']] for s in srcs])]
     head = front('配隊', by_creators(srcs, lambda who: f"《藍色星原：旅謠》公測 1.0 的玩家配隊：{who}為 {len(mains)} 名主力排的三人隊伍。"),
                  applies(srcs),
-                 '一列的 3 號隊友是擇一，不是同時上場；各來源的條件不同：' + '，'.join(f"{s['creator']}看{s['focus']}" for s in srcs) + '。',
+                 '一列的 3 號隊友是擇一，不是同時上場；各創作者的評估條件不同，從新手開荒到畢業練度都有。',
                  srcs, ['配队', '隊伍搭配', '配隊推薦', 'team comp', 'Azur Promilia teams'])
     return head + '\n' + '\n'.join(body)
 

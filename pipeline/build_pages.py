@@ -1016,6 +1016,73 @@ def entrust_page():
     return head + '\n' + '\n'.join(body)
 
 
+def abyss_page(by_id):
+    """日渡塵影 (records/azurdata.json `abyss`). `by_id`: the launch Kibo by id, for the bosses that are Kibo."""
+    A = AZD['abyss']
+    fixed = [m for m in A['modes'] if not m['rotating']]
+    rot = next(m for m in A['modes'] if m['rotating'])
+
+    def items(xs):
+        return '、'.join(f"{i['name']} ×{i['count']}" for i in xs)
+
+    def boss(b):
+        k = by_id.get(str(b['pet'])) or by_id.get(b['pet'])
+        return kibo_link(k) if k else b['name']
+
+    def elements(l):
+        if len(l['elements']) == 1:
+            return '、'.join(l['elements'][0])
+        return '；'.join(f"第 {i} 隊 {'、'.join(g)}" for i, g in enumerate(l['elements'], 1))
+    hero = OWNERS[A['three_star_hero']][1]
+    body = ['## 模式', '',
+            table(['模式', '關卡數', '出戰隊伍數', '開啟條件'],
+                  [[m['name'], len(m['levels']), '、'.join(str(t) for t in sorted({l['teams'] for l in m['levels']})),
+                    f"通關{m['after']}" if m.get('after') else f"通關主線{A['chapter'].split()[0]}「{A['chapter'].split()[1]}」"] for m in fixed]),
+            f"- 每一關在前一關通關後開啟。",
+            f"- 三星通關{fixed[0]['levels'][-1]['name']}後，可領取四星角色{hero}。", '']
+    for m in fixed:
+        tasks = {tuple(l['tasks']) for l in m['levels']}
+        if len(tasks) != 1:
+            raise SystemExit(f"abyss {m['name']}: star tasks differ by level")
+        body += [f"## {m['name']}", '',
+                 table(['關卡', '首領', '推薦屬性', '環境效果', '首次通關獎勵'],
+                       [[l['name'], '、'.join(boss(b) for b in l['bosses']), elements(l), f"{l['buff']['name']}：{l['buff']['text']}", items(l['first'])]
+                        for l in m['levels']]),
+                 f"- 每關三顆星的條件：{'、'.join(next(iter(tasks)))}。", '']
+    stars = sorted({s_['stars'] for m in fixed for s_ in m['stars']})
+    body += ['## 星級累計獎勵', '',
+             table(['累計星數'] + [m['name'] for m in fixed],
+                   [[n] + [items(next((x['rewards'] for x in m['stars'] if x['stars'] == n), [])) for m in fixed] for n in stars])]
+    body += [f"## {rot['name']}", '',
+             f"- {rot['name']}不定時開啟，通關{rot['after']}後可以進入；每一期的關卡要在該期的時間內挑戰。"]
+    body += [f"- 以往{rot['name']}三星通關的關數最高達 {d['best']} 關時，新一期有 {d['skip']} 關直接三星通關。" for d in A['direct_pass']]
+    body += ['']
+    total = sum(len(m['levels']) for m in fixed)
+    desc = (f"日渡塵影是挑戰首領的關卡：{'、'.join(m['name'] for m in fixed)}各 {len(fixed[0]['levels'])} 關，"
+            f"另有不定時開啟的{rot['name']}，每關最多 3 顆星。")
+    sources = [azd_source('CN/tables/abbys_mode.json', '模式與開啟條件'),
+               azd_source('CN/tables/abbys_level.json', '關卡'),
+               azd_source('CN/tables/abbys_reward.json', '星級累計獎勵'),
+               azd_source('CN/tables/abbys_buff.json', '環境效果'),
+               azd_source('CN/tables/abbys_direct_pass.json', '汐變圜影直接三星通關的關數'),
+               azd_source('CN/tables/enemy.json', '首領'),
+               azd_source('CN/tables/common_condition.json', '開啟條件 13111 AbbysLevelPass'),
+               azd_source('CN/tables/introduction.json', '玩法說明與三星通關的角色'),
+               azd_source('CN/tables/common_item.json', '道具名稱'),
+               azd_source('CN/tables/currency.json', '貨幣名稱'),
+               {'title': f"AzurPromiliaData：JP/tables/abbys_mode.json、JP/tables/introduction.json，日文名稱（日服 PC {ASRC['jp_client']}，資源 {ASRC['jp_package']}；commit {ASRC['commit'][:10]}）",
+                'url': f"{ASRC['repo']}/blob/{ASRC['commit']}/JP/tables/abbys_mode.json"},
+               {'title': f"星原檔案室：道具（台服客戶端資源 {LSRC['tw_package']} 的名稱；{LSRC['read']} 讀取）", 'url': 'https://promilia.wiki/zh-Hant/items'}]
+    head = front('日渡塵影', desc,
+                 f"{AZD_APPLIES}；道具名稱為台服客戶端（資源 {LSRC['tw_package']}）的原文，台服沒有的道具名與關卡、首領、效果的文字為國服文字轉為繁體字",
+                 f"{rot['name']}每一期都有期限，期滿後就領不到該期的通關獎勵與星級累計獎勵。",
+                 sources,
+                 aliases=['日渡尘影', '深淵', '深渊', '圜影'] + [n for m in A['modes'] for n in (m['name'], tw2s.convert(m['name']))]
+                         + [A['ja']] + [m['ja'] for m in A['modes']],
+                 verified='2026-12-11')
+    return head + '\n' + '\n'.join(body)
+
+
 def main():
     chars = load('characters.json')
     kibo = load('kibo.json')
@@ -1065,6 +1132,7 @@ def main():
     if LAUNCH_DATA.get('gear'):
         write('systems/gear.md', gear_page())
     write('systems/entrust.md', entrust_page())
+    write('systems/abyss.md', abyss_page(by_id))
     print('characters with pages:', len(written), 'kibo pages:', pages)
     build_community.main()
 
