@@ -1,7 +1,7 @@
 ---
 title: "奇波蛋"
 description: 奇波蛋在家园的孵化桩孵出奇波，基础孵化 5 小时；光滑的蛋六次孵化之内必定孵出指定的奇波。
-appliesTo: 公测 1.0 的游戏资料（国服 PC 客户端 1.0.0.30，资源 3217420；文字为台服客户端资源 3221745 的原文，台服没有的蛋名由国服文字转为繁体字），由星原档案室解出，2026-12-08 读取；蛋池机率、词条、孵化公式、商店与投食点读自一份玩家整理（Bilibili，2026-12-02）
+appliesTo: 公测 1.0 的游戏资料（国服 PC 客户端 1.0.0.30，资源 3217420；文字为台服客户端资源 3221745 的原文，台服没有的蛋名由国服文字转为繁体字），由星原档案室解出，2026-12-08 读取；蛋池、保底、词条与孵化时间依国服 Android 客户端 1.0.1（资源 3292500）的设定表，AzurPromiliaData commit 9af959edb3，2026-12-11 读取，日服名称依日服 PC 客户端 1.0.2（资源 3075915）的设定表；孵化公式、蛋的种数、商店与投食点读自一份玩家整理（Bilibili，2026-12-02）
 caveat: 光滑的蛋的六次保底每种蛋分开计算；野外与投食点产出的灼华之蛋等六种蛋没有保底；恒光的冰鳞之蛋、金穗之蛋、甘霖之蛋孵不出闪光奇波。
 lastVerified: 2026-12-11
 aliases:
@@ -25,6 +25,13 @@ aliases:
   - "恩贊奇波蛋"
   - "恩赞奇波蛋"
   - "促進孵化"
+  - "閃耀的奇波蛋"
+  - "闪耀的奇波蛋"
+  - "奇特的奇波蛋"
+  - "冰鱗之蛋"
+  - "冰鳞之蛋"
+  - "奇波蛋機率"
+  - "奇波蛋概率"
   - "孵化時間"
   - "孵化时间"
 sources:
@@ -32,6 +39,20 @@ sources:
     url: https://promilia.wiki/zh-Hant/items
   - title: 星原档案室：奇波的家园天赋（国服公测 1.0.0.30，资源 3217420；2026-12-08 读取）
     url: https://promilia.wiki/zh-Hant/pet
+  - title: "AzurPromiliaData：CN/tables/pet_egg.json，奇波蛋的孵化时间、词条数量与种类权重、特殊个体权重（国服 Android 1.0.1，资源 3292500；commit 9af959edb3）"
+    url: https://github.com/X-Zero-L/AzurPromiliaData/blob/9af959edb37ddbd432402ade149afcbf05c15963/CN/tables/pet_egg.json
+  - title: "AzurPromiliaData：CN/tables/egg_affix.json，蛋的词条（国服 Android 1.0.1，资源 3292500；commit 9af959edb3）"
+    url: https://github.com/X-Zero-L/AzurPromiliaData/blob/9af959edb37ddbd432402ade149afcbf05c15963/CN/tables/egg_affix.json
+  - title: "AzurPromiliaData：CN/tables/egg_poolitem.json，各种蛋的蛋池与保底（国服 Android 1.0.1，资源 3292500；commit 9af959edb3）"
+    url: https://github.com/X-Zero-L/AzurPromiliaData/blob/9af959edb37ddbd432402ade149afcbf05c15963/CN/tables/egg_poolitem.json
+  - title: "AzurPromiliaData：CN/tables/egg_pooltype.json，蛋池里的奇波与权重（国服 Android 1.0.1，资源 3292500；commit 9af959edb3）"
+    url: https://github.com/X-Zero-L/AzurPromiliaData/blob/9af959edb37ddbd432402ade149afcbf05c15963/CN/tables/egg_pooltype.json
+  - title: "AzurPromiliaData：CN/tables/egg_prob_list.json，蛋池的抽取机率（国服 Android 1.0.1，资源 3292500；commit 9af959edb3）"
+    url: https://github.com/X-Zero-L/AzurPromiliaData/blob/9af959edb37ddbd432402ade149afcbf05c15963/CN/tables/egg_prob_list.json
+  - title: "AzurPromiliaData：CN/tables/egg_guarantee.json，保底次数（国服 Android 1.0.1，资源 3292500；commit 9af959edb3）"
+    url: https://github.com/X-Zero-L/AzurPromiliaData/blob/9af959edb37ddbd432402ade149afcbf05c15963/CN/tables/egg_guarantee.json
+  - title: "AzurPromiliaData：JP/tables/pet_egg.json，日服的蛋名（日服 PC 1.0.2，资源 3075915；commit 9af959edb3）"
+    url: https://github.com/X-Zero-L/AzurPromiliaData/blob/9af959edb37ddbd432402ade149afcbf05c15963/JP/tables/pet_egg.json
   - title: 【蓝色星原】奇波蛋全攻略：66种奇波蛋、6抽保底与奇波蛋词条全解！（Bilibili，慢慢等，2026-12-02）
     url: https://www.bilibili.com/video/BV1Ko16zxESC/
 ---
@@ -42,7 +63,7 @@ sources:
 | --- | --- |
 | 以奇波命名的蛋（苗鸡蛋、小浮蝶蛋、库库蛋等） | 该种奇波 |
 | 普通的恩赞奇波蛋、稀有的恩赞奇波蛋、普通的丰壤奇波蛋、稀有的丰壤奇波蛋 | 孵出前看不出是哪种奇波 |
-| 健康的恩赞奇波蛋、健康的丰穰奇波蛋 | 天赋更强的奇波 |
+| 健康的恩赞奇波蛋、健康的丰穰奇波蛋 | 资质更强的奇波（必定带资质词条） |
 | 星彩的恩赞奇波蛋、星彩的丰穰奇波蛋 | [星彩奇波](/zh-cn/systems/kibo/#星彩闪光与异色) |
 | 普通奇波蛋·火、水、冰、风、木、地、雷、光、暗 | 该属性的奇波 |
 | 灼华之蛋、炽炎之蛋、宝蓝之蛋、绒雪之蛋、风翼之蛋、雷光之蛋 | 该属性的奇波，有机率孵出指定的奇波（下表） |
@@ -52,15 +73,17 @@ sources:
 
 台服文字的丰穰奇波蛋，普通与稀有两种写作「丰壤」，健康与星彩两种写作「丰穰」。
 
-| 蛋 | 光滑的蛋 | 属性 | 指定的奇波 |
-| --- | --- | --- | --- |
-| 灼华之蛋 | 光滑的灼华之蛋 | 火 | [青华幼狐](/zh-cn/kibo/qinghuayouhu/) |
-| 炽炎之蛋 | 光滑的炽炎之蛋 | 火 | [炽龙仔](/zh-cn/kibo/chilongzai/) |
-| 宝蓝之蛋 | 光滑的宝蓝之蛋 | 水 | [宝蓝雏龙](/zh-cn/kibo/baolanchulong/) |
-| 绒雪之蛋 | 光滑的绒雪之蛋 | 冰 | [雪球](/zh-cn/kibo/xueqiu/) |
-| 风翼之蛋 | 光滑的风翼之蛋 | 风 | [鹰嘴兽](/zh-cn/kibo/yingzuishou/) |
-| 雷光之蛋 | 光滑的雷光之蛋 | 雷 | [导电螳](/zh-cn/kibo/daodiantang/) |
-| — | 光滑的冰鳞之蛋 | — | [玉鳞玄龙](/zh-cn/kibo/yulinxuanlong/) |
+| 蛋 | 光滑的蛋 | 国服 1.0.1 的名称 | 属性 | 指定的奇波 |
+| --- | --- | --- | --- | --- |
+| 灼华之蛋 | 光滑的灼华之蛋 | 闪耀的奇波蛋·火 | 火 | [青华幼狐](/zh-cn/kibo/qinghuayouhu/) |
+| 炽炎之蛋 | 光滑的炽炎之蛋 | 奇特的奇波蛋·火 | 火 | [炽龙仔](/zh-cn/kibo/chilongzai/) |
+| 宝蓝之蛋 | 光滑的宝蓝之蛋 | 闪耀的奇波蛋·水 | 水 | [宝蓝雏龙](/zh-cn/kibo/baolanchulong/) |
+| 绒雪之蛋 | 光滑的绒雪之蛋 | 闪耀的奇波蛋·冰 | 冰 | [雪球](/zh-cn/kibo/xueqiu/) |
+| 风翼之蛋 | 光滑的风翼之蛋 | 闪耀的奇波蛋·风 | 风 | [鹰嘴兽](/zh-cn/kibo/yingzuishou/) |
+| 雷光之蛋 | 光滑的雷光之蛋 | 闪耀的奇波蛋·雷 | 雷 | [导电螳](/zh-cn/kibo/daodiantang/) |
+| — | 光滑的冰鳞之蛋 | 冰鳞之蛋 | — | [玉鳞玄龙](/zh-cn/kibo/yulinxuanlong/) |
+
+这 13 种蛋，国服客户端 1.0.0.30 的名称如前两栏；国服客户端 1.0.1 改为第三栏，野外的蛋与光滑的蛋同名，日服客户端 1.0.2 也不分。
 
 ## 孵化
 
@@ -88,22 +111,59 @@ sources:
 
 ## 蛋池与保底
 
-- 可取得的奇波蛋有 66 种：蓝色 8 种、紫色 31 种、金色 27 种。背包最多放 1000 颗奇波蛋。[^1]
-- 灼华之蛋等六种蛋与七种光滑的蛋，孵出指定奇波的机率都是 16%，其余 84% 孵出副池里的奇波；副池按属性分，灼华之蛋与炽炎之蛋共用一个 10 种火属性奇波的副池，光滑的冰鳞之蛋的副池有 10 种各属性的奇波。[^1]
-- 野外的灼华之蛋等六种蛋没有保底。光滑的蛋每种各自计算孵化次数，孵出指定的奇波后重新计算；野外的蛋与光滑的蛋不共用次数。[^1]
+- 灼华之蛋等六种蛋、对应的光滑的蛋与光滑的冰鳞之蛋，孵化时 16% 孵出指定的奇波，84% 从副池按权重抽出一种。野外的蛋与同名的光滑的蛋，副池相同。
+- 光滑的蛋的保底每种分开计算，触发后可再次触发；灼华之蛋等六种野外的蛋没有保底。
+- 曦光之蛋从[青华幼狐](/zh-cn/kibo/qinghuayouhu/)、[炽龙仔](/zh-cn/kibo/chilongzai/)、[宝蓝雏龙](/zh-cn/kibo/baolanchulong/)、[雪球](/zh-cn/kibo/xueqiu/)、[鹰嘴兽](/zh-cn/kibo/yingzuishou/)、[导电螳](/zh-cn/kibo/daodiantang/)中各以 1/6 的机率孵出一种。
+- 孵化时抽特殊个体的权重，每种奇波蛋都相同：普通 9919、异色 31、闪光 45、异色闪光 5，合计 10000。
+- 光滑的蛋孵出指定的奇波后，保底的次数重新计算；野外的蛋与光滑的蛋不共用次数。[^1]
+- 可取得的奇波蛋有 66 种：蓝色 8 种、紫色 31 种、金色 27 种；背包最多放 1000 颗奇波蛋。[^1]
+
+### 各奇波孵出的机率
+
+| 蛋 | 指定的奇波 | 副池 |
+| --- | --- | --- |
+| 灼华之蛋、光滑的灼华之蛋 | [青华幼狐](/zh-cn/kibo/qinghuayouhu/) 16.00% | [燃喵](/zh-cn/kibo/ranmiao/) 11.14%、[爆爆鲨](/zh-cn/kibo/baobaosha/) 11.14%、[猪勇力](/zh-cn/kibo/zhuyongli/) 8.57%、[笑般若](/zh-cn/kibo/xiaobore/) 8.57%、[滚地犰](/zh-cn/kibo/gundiqiu/) 7.43%、[红宝虫](/zh-cn/kibo/hongbaochong/) 7.43%、[焰羊羊](/zh-cn/kibo/yanyangyang/) 7.43%、[焰翎龙](/zh-cn/kibo/yanlinglong/) 7.43%、[火岩灵](/zh-cn/kibo/huoyanling/) 7.43%、[焰哞哞](/zh-cn/kibo/yanmoumou/) 7.43% |
+| 炽炎之蛋、光滑的炽炎之蛋 | [炽龙仔](/zh-cn/kibo/chilongzai/) 16.00% | [燃喵](/zh-cn/kibo/ranmiao/) 11.14%、[爆爆鲨](/zh-cn/kibo/baobaosha/) 11.14%、[猪勇力](/zh-cn/kibo/zhuyongli/) 8.57%、[笑般若](/zh-cn/kibo/xiaobore/) 8.57%、[滚地犰](/zh-cn/kibo/gundiqiu/) 7.43%、[红宝虫](/zh-cn/kibo/hongbaochong/) 7.43%、[焰羊羊](/zh-cn/kibo/yanyangyang/) 7.43%、[焰翎龙](/zh-cn/kibo/yanlinglong/) 7.43%、[火岩灵](/zh-cn/kibo/huoyanling/) 7.43%、[焰哞哞](/zh-cn/kibo/yanmoumou/) 7.43% |
+| 宝蓝之蛋、光滑的宝蓝之蛋 | [宝蓝雏龙](/zh-cn/kibo/baolanchulong/) 16.00% | [爆爆鲨](/zh-cn/kibo/baobaosha/) 19.76%、[兔耳鳐](/zh-cn/kibo/tueryao/) 13.18%、[河狸仔](/zh-cn/kibo/helizai/) 13.18%、[布鲁达](/zh-cn/kibo/buluda/) 13.18%、[浮云](/zh-cn/kibo/fuyun/) 12.35%、[水岩灵](/zh-cn/kibo/shuiyanling/) 12.35% |
+| 绒雪之蛋、光滑的绒雪之蛋 | [雪球](/zh-cn/kibo/xueqiu/) 16.00% | [蓝宝刺](/zh-cn/kibo/lanbaoci/) 33.60%、[稚牙虎](/zh-cn/kibo/zhiyahu/) 28.00%、[小雪狼](/zh-cn/kibo/xiaoxuelang/) 22.40% |
+| 风翼之蛋、光滑的风翼之蛋 | [鹰嘴兽](/zh-cn/kibo/yingzuishou/) 16.00% | [长尾啾](/zh-cn/kibo/changweijiu/) 16.00%、[小夜蝠](/zh-cn/kibo/xiaoyefu/) 16.00%、[柔风鹰](/zh-cn/kibo/roufengying/) 10.67%、[小浮蝶](/zh-cn/kibo/xiaofudie/) 10.67%、[库库](/zh-cn/kibo/kuku/) 10.67%、[啵啵丁](/zh-cn/kibo/boboding/) 10.00%、[小音浮](/zh-cn/kibo/xiaoyinfu/) 10.00% |
+| 雷光之蛋、光滑的雷光之蛋 | [导电螳](/zh-cn/kibo/daodiantang/) 16.00% | [茸茸鼠](/zh-cn/kibo/rongrongshu/) 17.68%、[雷咚咚](/zh-cn/kibo/leidongdong/) 17.68%、[幼雷爪翼](/zh-cn/kibo/youleizhaoyi/) 14.73%、[猪古力](/zh-cn/kibo/zhuguli/) 11.79%、[呼姆猴](/zh-cn/kibo/humuhou/) 11.05%、[小音浮](/zh-cn/kibo/xiaoyinfu/) 11.05% |
+| 光滑的冰鳞之蛋 | [玉鳞玄龙](/zh-cn/kibo/yulinxuanlong/) 16.00% | [焰哞哞](/zh-cn/kibo/yanmoumou/) 8.40%、[河狸仔](/zh-cn/kibo/helizai/) 8.40%、[小芽狐](/zh-cn/kibo/xiaoyahu/) 8.40%、[笑般若](/zh-cn/kibo/xiaobore/) 8.40%、[幼雷爪翼](/zh-cn/kibo/youleizhaoyi/) 8.40%、[稚牙虎](/zh-cn/kibo/zhiyahu/) 8.40%、[浮云](/zh-cn/kibo/fuyun/) 8.40%、[小夜蝠](/zh-cn/kibo/xiaoyefu/) 8.40%、[小浮蝶](/zh-cn/kibo/xiaofudie/) 8.40%、[库库](/zh-cn/kibo/kuku/) 8.40% |
 
 ## 蛋的词条
 
-野外与投食点产出的蛋可能带词条；光滑的蛋与恒光之蛋不带词条。词条决定孵化时的资质或形态，与奇波孵出后的[因子](/zh-cn/systems/kibo/#因子)是两回事。每种词条分机率档与必定档：[^1]
+词条决定孵化时的资质或形态，与奇波孵出后的[因子](/zh-cn/systems/kibo/#因子)是两回事。
 
-| 词条 | 机率档 | 必定档 | 范围 |
+### 词条数量
+
+| 蛋 | 不带词条 | 1 个 | 2 个 |
 | --- | --- | --- | --- |
-| 资质 | 较可能孵出资质更强的个体 | 必定孵出资质更强的个体 | 只影响初始资质 |
-| 异色 | 较可能孵出异色个体 | 必定孵出异色个体 | 只对有异色的奇波有意义 |
-| 闪光 | 较可能孵出闪光个体 | 必定孵出闪光个体 | 孵出的闪光个体带对应的因子 |
-| 星彩 | 较可能孵出星彩个体 | 必定孵出星彩个体 | 星彩的恩赞奇波蛋也孵出星彩奇波 |
+| 以奇波命名的蛋（苗鸡蛋、小浮蝶蛋、库库蛋等 35 种） | 70% | 30% | — |
+| 普通的恩赞奇波蛋、普通的丰壤奇波蛋 | 90% | 7.5% | 2.5% |
+| 稀有的恩赞奇波蛋、稀有的丰壤奇波蛋、普通奇波蛋·火等 | 80% | 15% | 5% |
+| 灼华之蛋等六种野外的蛋 | 80% | 12% | 8% |
+| 健康的恩赞奇波蛋、健康的丰穰奇波蛋 | — | 必定是资质（必定） | — |
+| 星彩的恩赞奇波蛋、星彩的丰穰奇波蛋 | — | 必定是星彩（必定） | — |
+| 光滑的蛋、恒光之蛋、曦光之蛋、小雪狼蛋、河狸仔蛋、焰哞哞蛋、小芽狐蛋 | 100% | — | — |
 
-游戏内不显示词条出现的机率，也不显示机率档提高多少。[^1]
+稀有的恩赞奇波蛋与稀有的丰壤奇波蛋各有两个道具编号，其中一个不带词条。
+
+### 每抽一个词条时各种的权重
+
+| 词条 | 以有异色的奇波命名的蛋（18 种） | 以没有异色的奇波命名的蛋（17 种） | 其他可带词条的蛋 |
+| --- | --- | --- | --- |
+| 资质（机率） | 50% | 58% | 64% |
+| 资质（必定） | 20% | 22% | 18% |
+| 异色（机率） | 9% | — | — |
+| 异色（必定） | 1% | — | — |
+| 闪光（机率） | 9% | 9% | 8% |
+| 闪光（必定） | 1% | 1% | 1% |
+| 星彩（机率） | 9% | 9% | 8% |
+| 星彩（必定） | 1% | 1% | 1% |
+
+- 异色、闪光、星彩的必定档必定孵出该种个体。
+- 一颗蛋的两个词条不会同组：资质一组，闪光一组，异色与星彩同一组。
+- 资质词条只影响初始资质；闪光词条孵出的闪光个体带对应的因子。游戏内不显示词条出现的机率，也不显示机率档提高多少。[^1]
 
 ## 商店
 

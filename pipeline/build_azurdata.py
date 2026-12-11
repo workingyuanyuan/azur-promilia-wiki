@@ -13,6 +13,16 @@ The script stops when a table is not what it expects. What it reads:
                    enhancement costs below it)
   element stove    apc/home_recipes.json, the recipes whose output is one element particle (currency 700-708)
   weekly sale cap  CN/tables/game.json HOME_EXCHANGE_SELL_LIMIT (the value, without a currency)
+  Kibo eggs        CN/tables/pet_egg.json (hatch time, affix count and kind weights, special-individual weights
+                   0 普通 1 異色 2 閃光 3 異色閃光 as its column comment numbers them), egg_affix.json (kind from
+                   `affixname`, type 1 機率 / 2 必定, mutex group), egg_poolitem.json + egg_pooltype.json
+                   (pools and weights), egg_prob_list.json (rarity rule ‱: which pool a hatch draws from;
+                   kipopool1 神獸 SSR, 2 準神 SR, 3 凡骨 R4-R5, 4 凡骨 R1-R3 by their column comments),
+                   egg_guarantee.json (hatches to the designated Kibo)
+  special forms    CN/tables/pet.json petDailyRefreshProb (the 04:00 refresh) and petOnceRefreshProb (other
+                   refreshes), weights out of 1000000 over 0 普通 1 異色 2 閃光 3 異色閃光 4 星彩 5 星彩閃光 (1-3 as
+                   pet_egg's comment, 4-5 as kibo_area_prob's `kiboSpecialType` comment), and petSpecialWeight
+                   (which 異色 of several)
 """
 import json
 import subprocess
@@ -121,6 +131,9 @@ def main():
         stove.append({'out': name_currency(out, cn_name), 'out_id': out, 'seconds': r['time_seconds'],
                       'from': [{'id': c['id'], 'count': int(c['amount'])} for c in choices]})
 
+    eggs = build_eggs()
+    special = build_special()
+
     game = {r['title']: r['value'] for r in table('game')['rows']}
     out = {
         '_about': 'Written by pipeline/build_azurdata.py from cache/azurdata/ (AzurPromiliaData); do not edit by hand.',
@@ -129,10 +142,144 @@ def main():
         'gear_smelt': smelt, 'gear_refund_levels_checked': checked,
         'element_stove': stove,
         'home_sell_limit': int(game['HOME_EXCHANGE_SELL_LIMIT']),
+        'eggs': eggs, 'special_forms': special,
     }
     (RECORDS / 'azurdata.json').write_text(json.dumps(out, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     print('azurdata', commit[:10], version['resource_versions']['default_package'], '| smelt', len(smelt),
-          '| refund levels checked', checked, '| stove', len(stove), '| sell limit', out['home_sell_limit'])
+          '| refund levels checked', checked, '| stove', len(stove), '| sell limit', out['home_sell_limit'],
+          '| egg pools', len(eggs['pools']), '| affix groups', len(eggs['affix_groups']), '| alt checked', eggs['affix_alt_checked'],
+          '| special forms', len(special))
+
+
+TYPES = ['普通', '異色', '閃光', '異色閃光', '星彩', '星彩閃光']
+
+
+def weights(s, total=None):
+    """`k#w|k#w` -> [(k, w)]; with total, the weights must add up to it."""
+    out = [(int(k), int(w)) for k, w in (p.split('#') for p in filter(None, (s or '').split('|')))]
+    if total is not None and sum(w for _, w in out) != total:
+        sys.exit(f'weights {s}: sum {sum(w for _, w in out)}, not {total}')
+    return out
+
+
+def kibo_names():
+    pets = load(TW / 'catalogs' / 'pet.json')['items']
+    slug = {k['id']: s for s, k in load(RECORDS / 'launch.json')['kibo'].items()}
+    def kibo(id_):
+        t = (pets.get(str(id_)) or {}).get('title')
+        if not t or t.get('status') != 'official':
+            sys.exit(f'kibo {id_}: no Taiwan name')
+        return {'id': str(id_), 'name': t['value'], 'slug': slug.get(str(id_))}
+    return kibo
+
+
+def build_eggs():
+    kibo = kibo_names()
+    items = load(TW / 'catalogs' / 'items.json')['items']
+    eggs_t = table('pet_egg')
+    cn = eggs_t['texts']['zh-CN']
+    def egg_name(id_):
+        t = (items.get(f'egg-{id_}') or {}).get('title') or {}
+        if t.get('status') == 'official':
+            return t['value']
+        return s2tw.convert(cn[str(next(r['name'] for r in eggs_t['rows'] if r['id'] == id_))])
+    rows = eggs_t['rows']
+    hatch = {r['eggTime'] for r in rows}
+    special = {r['petProb'] for r in rows}
+    if len(hatch) != 1 or len(special) != 1:
+        sys.exit(f'eggs: hatch times {hatch}, special weights {special}')
+    special = [{'type': TYPES[k], 'weight': w} for k, w in weights(special.pop(), 10000)]
+
+    aff = table('egg_affix')
+    at = aff['texts']['zh-CN']
+    import re
+    affix = {}
+    for r in aff['rows']:
+        if r['type'] not in (1, 2):
+            sys.exit(f"egg affix {r['id']}: type {r['type']}")
+        affix[r['id']] = {'kind': s2tw.convert(re.sub(r'<[^>]+>', '', at[str(r['affixname'])])),
+                          'sure': r['type'] == 2, 'mutex': r['mutexgroup']}
+    groups = {}
+    for r in rows:
+        key = (r['affixquantityweight'], r['affixweight'])
+        g = groups.setdefault(key, {'count': [{'n': k, 'weight': w} for k, w in weights(r['affixquantityweight'], 10000)],
+                                    'kinds': [], 'eggs': []})
+        if not g['kinds'] and any(c['n'] for c in g['count']):
+            for k, w in weights(r['affixweight'], 10000):
+                if k not in affix:
+                    sys.exit(f'egg {r["id"]}: affix {k} not in egg_affix')
+                g['kinds'].append({**affix[k], 'weight': w})
+        name = egg_name(r['id'])
+        if name not in g['eggs']:
+            g['eggs'].append(name)
+    # An egg named after a Kibo can draw the 異色 affix only when that Kibo has a 異色.
+    pt = {r['id']: r['poolTypeProb'] for r in table('egg_pooltype')['rows']}
+    pi = {r['id']: r for r in table('egg_poolitem')['rows']}
+    has_alt = {r['id']: bool(r.get('petSpecial')) for r in table('pet')['rows']}
+    alt_checked = 0
+    for r in rows:
+        q = pi.get(r['id'])
+        pools = [q[k] for k in ('kipopool1', 'kipopool2', 'kipopool3', 'kipopool4') if q and q[k]]
+        one = weights(pt[pools[0]]) if len(pools) == 1 else []
+        if len(one) != 1 or r['affixquantityweight'] == '0#10000':
+            continue
+        if ('3#' in r['affixweight'] or '|3#' in r['affixweight']) != has_alt[one[0][0]]:
+            sys.exit(f"egg {r['id']}: 異色 affix {r['affixweight']} but Kibo {one[0][0]} 異色 {has_alt[one[0][0]]}")
+        alt_checked += 1
+
+    prob = {r['probList']: r for r in table('egg_prob_list')['rows']}
+    guar = {r['guaranteeId']: r for r in table('egg_guarantee')['rows']}
+    tiers = [('probability_SSR', 'kipopool1'), ('probability_SR', 'kipopool2'),
+             ('probability_R5', 'kipopool3'), ('probability_R4', 'kipopool3'),
+             ('probability_R3', 'kipopool4'), ('probability_R2', 'kipopool4'), ('probability_R1', 'kipopool4')]
+    pooled = []
+    for r in rows:
+        q = pi.get(r['id'])
+        p = prob[r['probList']]
+        draws = [(col, pool, p[col]) for col, pool in tiers if p[col]]
+        if not q or len(draws) < 2 and not any(len(weights(pt[q[pl]])) > 1 for _, pl, _ in draws if q[pl]):
+            continue
+        tiers_out = []
+        for col, pl, chance in draws:
+            if not q[pl]:
+                sys.exit(f"egg {r['id']}: rule {r['probList']} draws {col} but {pl} is empty")
+            ws = weights(pt[q[pl]])
+            tot = sum(w for _, w in ws)
+            tiers_out.append({'chance': chance, 'kibo': [{**kibo(k), 'weight': w, 'of': tot} for k, w in ws]})
+        g = None
+        if q['guaranteegrouprule']:
+            gid = int(q['guaranteegrouprule'])
+            target = weights(q['guaranteegroup4'])
+            if len(target) != 1 or guar[gid]['isRepeatable'] != 1:
+                sys.exit(f"egg {r['id']}: guarantee {q['guaranteegrouprule']} {q['guaranteegroup4']}")
+            g = {'id': gid, 'hatches': guar[gid]['guaranteeCount'], 'kibo': kibo(target[0][0])}
+        pooled.append({'egg': egg_name(r['id']), 'egg_id': str(r['id']), 'tiers': tiers_out, 'guarantee': g})
+    return {'hatch_seconds': hatch.pop(), 'special_weights': special,
+            'affix_groups': list(groups.values()), 'affix_alt_checked': alt_checked, 'pools': pooled}
+
+
+def build_special():
+    kibo = kibo_names()
+    listed = {k['id'] for k in load(RECORDS / 'launch.json')['kibo'].values()}
+    out = []
+    for r in table('pet')['rows']:
+        d, o = r.get('petDailyRefreshProb'), r.get('petOnceRefreshProb')
+        if not d and not o or str(r['id']) not in listed:  # a Kibo outside the catalogue (土灵仔 500182)
+            continue
+        if not d or not o:
+            sys.exit(f"pet {r['id']}: only one of the refresh weights")
+        alt = weights(r.get('petSpecialWeight'))
+        # The weights add up to about 1000000, not always exactly (1000001 occurs): keep each total.
+        dw, ow = weights(d), weights(o)
+        if [k for k, _ in dw] != list(range(6)) or [k for k, _ in ow] != list(range(6)):
+            sys.exit(f"pet {r['id']}: refresh weights {d} / {o}")
+        if any(abs(sum(w for _, w in x) - 1000000) > 10 for x in (dw, ow)):
+            sys.exit(f"pet {r['id']}: refresh weights far from 1000000")
+        out.append({**kibo(r['id']),
+                    'daily': {TYPES[k]: w for k, w in dw if k}, 'daily_total': sum(w for _, w in dw),
+                    'once': {TYPES[k]: w for k, w in ow if k}, 'once_total': sum(w for _, w in ow),
+                    'alt_weights': [w for _, w in alt] if len(alt) > 1 else None})
+    return out
 
 
 def name_currency(id_, cn_name):

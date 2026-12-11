@@ -1,7 +1,7 @@
 ---
 title: "奇波养成"
 description: 奇波有星彩、闪光、异色与专属奇波之分，靠星结卡与奇波蛋取得，以潜能训练、牵绊等级与因子培养。
-appliesTo: 公测 1.0，依官方公测前瞻节目（2026-11-20）；专属奇波的取得、异色、幻彩的星结卡与奇波蛋依公测 1.0 的游戏资料（国服 PC 客户端 1.0.0.30，资源 3217420；文字为台服客户端资源 3221745 的原文），由星原档案室解出，2026-12-08 读取；因子读自两份公测首日的玩家整理（NGA，2026-11-26；Bilibili，2026-11-27）；特殊形态的机率读自一份玩家整理（Bilibili，2026-12-01）
+appliesTo: 公测 1.0，依官方公测前瞻节目（2026-11-20）；专属奇波的取得、异色、幻彩的星结卡与奇波蛋依公测 1.0 的游戏资料（国服 PC 客户端 1.0.0.30，资源 3217420；文字为台服客户端资源 3221745 的原文），由星原档案室解出，2026-12-08 读取；因子读自两份公测首日的玩家整理（NGA，2026-11-26；Bilibili，2026-11-27）；特殊形态的机率与星彩的配色数依国服 Android 客户端 1.0.1（资源 3292500）的设定表，AzurPromiliaData commit 9af959edb3，2026-12-11 读取；特殊形态的外观、探索等级、每日上限与幻彩的星结卡读自一份玩家整理（Bilibili，2026-12-01）
 caveat: 星彩只改外观，属性与天赋与普通个体相同；闪光看的是奇波有没有闪光因子，普通奇波与星彩奇波都可能有。
 lastVerified: 2026-11-28
 aliases:
@@ -73,6 +73,14 @@ sources:
     url: https://www.bilibili.com/video/BV1Wey6z7E8p/?t=918
   - title: 蓝原数据机制导论（NGA 玩家社区，666bj，2026-11-26）：7.3 奇波因子系统
     url: https://bbs.nga.cn/read.php?tid=47985685
+  - title: "AzurPromiliaData：CN/tables/pet.json，野外刷新的特殊形态权重 petDailyRefreshProb、petOnceRefreshProb 与异色权重 petSpecialWeight（国服 Android 1.0.1，资源 3292500；commit 9af959edb3）"
+    url: https://github.com/X-Zero-L/AzurPromiliaData/blob/9af959edb37ddbd432402ade149afcbf05c15963/CN/tables/pet.json
+  - title: "AzurPromiliaData：CN/tables/pet_egg.json，特殊个体类型 0–3 的编号（petProb 栏注解）（国服 Android 1.0.1，资源 3292500；commit 9af959edb3）"
+    url: https://github.com/X-Zero-L/AzurPromiliaData/blob/9af959edb37ddbd432402ade149afcbf05c15963/CN/tables/pet_egg.json
+  - title: "AzurPromiliaData：CN/tables/kibo_area_prob.json，特殊奇波类型 1–5 的编号（kiboSpecialType 栏注解）（国服 Android 1.0.1，资源 3292500；commit 9af959edb3）"
+    url: https://github.com/X-Zero-L/AzurPromiliaData/blob/9af959edb37ddbd432402ade149afcbf05c15963/CN/tables/kibo_area_prob.json
+  - title: "AzurPromiliaData：CN/tables/pet_color.json，星彩的配色（国服 Android 1.0.1，资源 3292500；commit 9af959edb3）"
+    url: https://github.com/X-Zero-L/AzurPromiliaData/blob/9af959edb37ddbd432402ade149afcbf05c15963/CN/tables/pet_color.json
   - title: 【蓝色星原】异色、星彩、闪光有什幺区别？奇波特殊形态概率、保底与刷新机制全解（Bilibili，慢慢等，2026-12-01）
     url: https://www.bilibili.com/video/BV1zn1ezdEVn/
 ---
@@ -151,26 +159,27 @@ sources:
 
 ## 特殊形态的机率
 
-- 特殊形态有五种：异色、星彩、闪光，以及叠加的闪光异色、闪光星彩。[^3]
-- 星彩是 15 种流光配色之一，198 种奇波共用这 15 种，其余 17 种没有星彩。[^3]
-- 异色换成另一套固定配色，没有流光；森彩灵蝶的三种异色以 6:4:3 的权重抽出。[^3]
-- 闪光保留原本的配色，身边环绕金星粒子；只有带闪光的形态带彩色因子，森彩灵蝶的彩色因子有 6 种。[^3]
+- 特殊形态有五种：异色、星彩、闪光，以及叠加的闪光异色、闪光星彩。
+- 野外的奇波每次刷新时按权重抽形态；每天 04:00 那次刷新用另一组权重，各形态的机率约是其他时候的 5 倍。
+- 198 种奇波都可能刷出星彩；46 种有异色的奇波才可能刷出异色与闪光异色；[阿玛尔蒂亚](/zh-cn/kibo/amaerdiya/)、[柯瑞夏](/zh-cn/kibo/keruixia/)、[玉鳞玄龙](/zh-cn/kibo/yulinxuanlong/)不会刷出闪光与闪光星彩。
+- 有三种异色的奇波：[小浮蝶](/zh-cn/kibo/xiaofudie/)、[浮蝶](/zh-cn/kibo/fudie/)、[幻蝶](/zh-cn/kibo/huandie/)的三种异色权重相同，[森彩灵蝶](/zh-cn/kibo/sencailingdie/)的以 6:4:3 抽出。
+- 星彩有 15 种配色，198 种奇波共用；其余 17 种奇波没有星彩。
 
-森彩灵蝶在野外出现各形态的基础机率：[^3]
-
-| 形态 | 每次刷新 | 每日 04:00 刷新 |
-| --- | --- | --- |
-| 异色 | 0.0175% | 0.0875% |
-| 星彩 | 0.0175% | 0.0875% |
-| 闪光 | 0.0116% | 0.0582% |
-| 闪光异色 | 0.0050% | 0.0250% |
-| 闪光星彩 | 0.0050% | 0.0250% |
-
-- 每天 04:00 全地图的奇波统一刷新，当天第一次刷新的机率是平时的 5 倍。[^3]
+- 星彩是带流光的配色；异色换成另一套固定配色，没有流光；闪光保留原本的配色，身边环绕金星粒子。只有带闪光的形态带彩色因子，森彩灵蝶的彩色因子有 6 种。[^3]
 - 地图探索等级 4 提高闪光、等级 6 提高星彩的机率；异色的机率不受探索等级影响。[^3]
 - 一天最多得到 25 只特殊形态的奇波。[^3]
 - 幻彩的星结卡用在没有异色的奇波上，必定变成星彩；用在有异色的奇波上，15 种星彩与异色同权重抽出：只有一种异色的奇波，星彩 93.75%、异色 6.25%；森彩灵蝶一系，星彩 83.33%、异色 16.67%。[^3]
 - 幻彩的星结卡不能用在已是异色、星彩、闪光异色或闪光星彩的奇波上；用在闪光奇波上，变成闪光星彩或闪光异色。[^3]
+
+### 每次刷新出现各形态的机率
+
+| 形态 | 其他时候 | 每天 04:00 |
+| --- | --- | --- |
+| 异色 | 0.0175%–0.0250% | 0.0875%–0.1250% |
+| 星彩 | 0.0150%–0.0250% | 0.0750%–0.1250% |
+| 闪光 | 0.0116%–0.0188% | 0.0582%–0.0938% |
+| 闪光异色 | 0.0050%–0.0188% | 0.0250%–0.0938% |
+| 闪光星彩 | 0.0050%–0.0188% | 0.0250%–0.0938% |
 
 [^1]: [打游戏的老二，公测入坑指南，15:18 起的因子（Bilibili，2026-11-27）](https://www.bilibili.com/video/BV1Wey6z7E8p/?t=918)
 [^2]: [666bj，蓝原数据机制导论 7.3 奇波因子系统（NGA 玩家社区，简体中文，2026-11-26）](https://bbs.nga.cn/read.php?tid=47985685)

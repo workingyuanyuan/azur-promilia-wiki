@@ -387,5 +387,9105 @@
    ]
   }
  ],
- "home_sell_limit": 10000000
+ "home_sell_limit": 10000000,
+ "eggs": {
+  "hatch_seconds": 18000,
+  "special_weights": [
+   {
+    "type": "普通",
+    "weight": 9919
+   },
+   {
+    "type": "異色",
+    "weight": 31
+   },
+   {
+    "type": "閃光",
+    "weight": 45
+   },
+   {
+    "type": "異色閃光",
+    "weight": 5
+   }
+  ],
+  "affix_groups": [
+   {
+    "count": [
+     {
+      "n": 0,
+      "weight": 7000
+     },
+     {
+      "n": 1,
+      "weight": 3000
+     }
+    ],
+    "kinds": [
+     {
+      "kind": "資質",
+      "sure": false,
+      "mutex": 4,
+      "weight": 5000
+     },
+     {
+      "kind": "資質",
+      "sure": true,
+      "mutex": 4,
+      "weight": 2000
+     },
+     {
+      "kind": "異色",
+      "sure": false,
+      "mutex": 3,
+      "weight": 900
+     },
+     {
+      "kind": "異色",
+      "sure": true,
+      "mutex": 3,
+      "weight": 100
+     },
+     {
+      "kind": "閃光",
+      "sure": false,
+      "mutex": 2,
+      "weight": 900
+     },
+     {
+      "kind": "閃光",
+      "sure": true,
+      "mutex": 2,
+      "weight": 100
+     },
+     {
+      "kind": "星彩",
+      "sure": false,
+      "mutex": 3,
+      "weight": 900
+     },
+     {
+      "kind": "星彩",
+      "sure": true,
+      "mutex": 3,
+      "weight": 100
+     }
+    ],
+    "eggs": [
+     "苗雞蛋",
+     "火花雀蛋",
+     "菇嚕嚕蛋",
+     "目絨兔蛋",
+     "木靈苞蛋",
+     "水靈仔蛋",
+     "加多利蛋",
+     "哈加蛋",
+     "葉冠駝蛋",
+     "嘟嚕蛋",
+     "馱馱龍蛋",
+     "小浮蝶蛋",
+     "焰羊羊蛋",
+     "兔耳鰩蛋",
+     "布魯達蛋",
+     "鐵球蜥蛋",
+     "豬古力蛋",
+     "庫庫蛋"
+    ]
+   },
+   {
+    "count": [
+     {
+      "n": 0,
+      "weight": 7000
+     },
+     {
+      "n": 1,
+      "weight": 3000
+     }
+    ],
+    "kinds": [
+     {
+      "kind": "資質",
+      "sure": false,
+      "mutex": 4,
+      "weight": 5800
+     },
+     {
+      "kind": "資質",
+      "sure": true,
+      "mutex": 4,
+      "weight": 2200
+     },
+     {
+      "kind": "閃光",
+      "sure": false,
+      "mutex": 2,
+      "weight": 900
+     },
+     {
+      "kind": "閃光",
+      "sure": true,
+      "mutex": 2,
+      "weight": 100
+     },
+     {
+      "kind": "星彩",
+      "sure": false,
+      "mutex": 3,
+      "weight": 900
+     },
+     {
+      "kind": "星彩",
+      "sure": true,
+      "mutex": 3,
+      "weight": 100
+     }
+    ],
+    "eggs": [
+     "霧黏蛙蛋",
+     "冰靈仔蛋",
+     "風靈仔蛋",
+     "木靈仔蛋",
+     "風靈苞蛋",
+     "火靈仔蛋",
+     "雷靈仔蛋",
+     "雷靈苞蛋",
+     "岩甲蜥蛋",
+     "紅寶蟲蛋",
+     "柔風鷹蛋",
+     "滾地犰蛋",
+     "焰翎龍蛋",
+     "水岩靈蛋",
+     "呼姆猴蛋",
+     "豎耳蝠蛋",
+     "小暮鴞蛋"
+    ]
+   },
+   {
+    "count": [
+     {
+      "n": 0,
+      "weight": 9000
+     },
+     {
+      "n": 1,
+      "weight": 750
+     },
+     {
+      "n": 2,
+      "weight": 250
+     }
+    ],
+    "kinds": [
+     {
+      "kind": "資質",
+      "sure": false,
+      "mutex": 4,
+      "weight": 6400
+     },
+     {
+      "kind": "資質",
+      "sure": true,
+      "mutex": 4,
+      "weight": 1800
+     },
+     {
+      "kind": "閃光",
+      "sure": false,
+      "mutex": 2,
+      "weight": 800
+     },
+     {
+      "kind": "閃光",
+      "sure": true,
+      "mutex": 2,
+      "weight": 100
+     },
+     {
+      "kind": "星彩",
+      "sure": false,
+      "mutex": 3,
+      "weight": 800
+     },
+     {
+      "kind": "星彩",
+      "sure": true,
+      "mutex": 3,
+      "weight": 100
+     }
+    ],
+    "eggs": [
+     "普通的恩贊奇波蛋",
+     "普通的豐壤奇波蛋"
+    ]
+   },
+   {
+    "count": [
+     {
+      "n": 1,
+      "weight": 10000
+     }
+    ],
+    "kinds": [
+     {
+      "kind": "星彩",
+      "sure": true,
+      "mutex": 3,
+      "weight": 10000
+     }
+    ],
+    "eggs": [
+     "星彩的恩贊奇波蛋",
+     "星彩的豐穰奇波蛋"
+    ]
+   },
+   {
+    "count": [
+     {
+      "n": 0,
+      "weight": 10000
+     }
+    ],
+    "kinds": [],
+    "eggs": [
+     "小雪狼蛋",
+     "河狸仔蛋",
+     "焰哞哞蛋",
+     "小芽狐蛋"
+    ]
+   },
+   {
+    "count": [
+     {
+      "n": 0,
+      "weight": 8000
+     },
+     {
+      "n": 1,
+      "weight": 1500
+     },
+     {
+      "n": 2,
+      "weight": 500
+     }
+    ],
+    "kinds": [
+     {
+      "kind": "資質",
+      "sure": false,
+      "mutex": 4,
+      "weight": 6400
+     },
+     {
+      "kind": "資質",
+      "sure": true,
+      "mutex": 4,
+      "weight": 1800
+     },
+     {
+      "kind": "閃光",
+      "sure": false,
+      "mutex": 2,
+      "weight": 800
+     },
+     {
+      "kind": "閃光",
+      "sure": true,
+      "mutex": 2,
+      "weight": 100
+     },
+     {
+      "kind": "星彩",
+      "sure": false,
+      "mutex": 3,
+      "weight": 800
+     },
+     {
+      "kind": "星彩",
+      "sure": true,
+      "mutex": 3,
+      "weight": 100
+     }
+    ],
+    "eggs": [
+     "稀有的恩贊奇波蛋",
+     "普通奇波蛋·火",
+     "普通奇波蛋·水",
+     "普通奇波蛋·冰",
+     "普通奇波蛋·風",
+     "普通奇波蛋·木",
+     "普通奇波蛋·地",
+     "普通奇波蛋·雷",
+     "普通奇波蛋·光",
+     "普通奇波蛋·暗",
+     "稀有的豐壤奇波蛋"
+    ]
+   },
+   {
+    "count": [
+     {
+      "n": 0,
+      "weight": 10000
+     }
+    ],
+    "kinds": [],
+    "eggs": [
+     "稀有的恩贊奇波蛋",
+     "稀有的豐壤奇波蛋",
+     "閃耀的奇波蛋·火",
+     "奇特的奇波蛋·火",
+     "閃耀的奇波蛋·水",
+     "閃耀的奇波蛋·冰",
+     "閃耀的奇波蛋·風",
+     "閃耀的奇波蛋·雷",
+     "恆光的冰鱗之蛋",
+     "恆光的金穗之蛋",
+     "恆光的甘霖之蛋",
+     "恆光的星雲伊歐蛋",
+     "恆光的絨心布里尼蛋",
+     "恆光的青華幼狐蛋",
+     "恆光的熾龍仔蛋",
+     "恆光的寶藍雛龍蛋",
+     "恆光的雪球蛋",
+     "恆光的鷹嘴獸蛋",
+     "恆光的導電螳蛋",
+     "曦光之蛋",
+     "冰鱗之蛋"
+    ]
+   },
+   {
+    "count": [
+     {
+      "n": 1,
+      "weight": 10000
+     }
+    ],
+    "kinds": [
+     {
+      "kind": "資質",
+      "sure": true,
+      "mutex": 4,
+      "weight": 10000
+     }
+    ],
+    "eggs": [
+     "健康的恩贊奇波蛋",
+     "健康的豐穰奇波蛋"
+    ]
+   },
+   {
+    "count": [
+     {
+      "n": 0,
+      "weight": 8000
+     },
+     {
+      "n": 1,
+      "weight": 1200
+     },
+     {
+      "n": 2,
+      "weight": 800
+     }
+    ],
+    "kinds": [
+     {
+      "kind": "資質",
+      "sure": false,
+      "mutex": 4,
+      "weight": 6400
+     },
+     {
+      "kind": "資質",
+      "sure": true,
+      "mutex": 4,
+      "weight": 1800
+     },
+     {
+      "kind": "閃光",
+      "sure": false,
+      "mutex": 2,
+      "weight": 800
+     },
+     {
+      "kind": "閃光",
+      "sure": true,
+      "mutex": 2,
+      "weight": 100
+     },
+     {
+      "kind": "星彩",
+      "sure": false,
+      "mutex": 3,
+      "weight": 800
+     },
+     {
+      "kind": "星彩",
+      "sure": true,
+      "mutex": 3,
+      "weight": 100
+     }
+    ],
+    "eggs": [
+     "閃耀的奇波蛋·火",
+     "奇特的奇波蛋·火",
+     "閃耀的奇波蛋·水",
+     "閃耀的奇波蛋·冰",
+     "閃耀的奇波蛋·風",
+     "閃耀的奇波蛋·雷"
+    ]
+   }
+  ],
+  "affix_alt_checked": 35,
+  "pools": [
+   {
+    "egg": "普通的恩贊奇波蛋",
+    "egg_id": "20101001",
+    "tiers": [
+     {
+      "chance": 10000,
+      "kibo": [
+       {
+        "id": "500896",
+        "name": "蒜絨",
+        "slug": "suanrong",
+        "weight": 356,
+        "of": 10356
+       },
+       {
+        "id": "500173",
+        "name": "雷靈仔",
+        "slug": "leilingzai",
+        "weight": 356,
+        "of": 10356
+       },
+       {
+        "id": "500132",
+        "name": "嘟嚕",
+        "slug": "dulu",
+        "weight": 356,
+        "of": 10356
+       },
+       {
+        "id": "500213",
+        "name": "菇嚕嚕",
+        "slug": "gululu",
+        "weight": 356,
+        "of": 10356
+       },
+       {
+        "id": "500126",
+        "name": "風靈仔",
+        "slug": "fenglingzai",
+        "weight": 356,
+        "of": 10356
+       },
+       {
+        "id": "500147",
+        "name": "木靈仔",
+        "slug": "mulingzai",
+        "weight": 356,
+        "of": 10356
+       },
+       {
+        "id": "500114",
+        "name": "冰靈仔",
+        "slug": "binglingzai",
+        "weight": 356,
+        "of": 10356
+       },
+       {
+        "id": "500002",
+        "name": "水靈仔",
+        "slug": "shuilingzai",
+        "weight": 356,
+        "of": 10356
+       },
+       {
+        "id": "500005",
+        "name": "火靈仔",
+        "slug": "huolingzai",
+        "weight": 356,
+        "of": 10356
+       },
+       {
+        "id": "500164",
+        "name": "雷靈苞",
+        "slug": "leilingbao",
+        "weight": 395,
+        "of": 10356
+       },
+       {
+        "id": "500120",
+        "name": "哈加",
+        "slug": "hajia",
+        "weight": 395,
+        "of": 10356
+       },
+       {
+        "id": "500123",
+        "name": "風靈苞",
+        "slug": "fenglingbao",
+        "weight": 395,
+        "of": 10356
+       },
+       {
+        "id": "500046",
+        "name": "木靈苞",
+        "slug": "mulingbao",
+        "weight": 395,
+        "of": 10356
+       },
+       {
+        "id": "500035",
+        "name": "葉冠駝",
+        "slug": "yeguantuo",
+        "weight": 395,
+        "of": 10356
+       },
+       {
+        "id": "500602",
+        "name": "寶箱怪",
+        "slug": "baoxiangguai",
+        "weight": 712,
+        "of": 10356
+       },
+       {
+        "id": "500023",
+        "name": "苗雞",
+        "slug": "miaoji",
+        "weight": 445,
+        "of": 10356
+       },
+       {
+        "id": "500156",
+        "name": "火花雀",
+        "slug": "huohuaque",
+        "weight": 475,
+        "of": 10356
+       },
+       {
+        "id": "500133",
+        "name": "加多利",
+        "slug": "jiaduoli",
+        "weight": 445,
+        "of": 10356
+       },
+       {
+        "id": "500365",
+        "name": "螢螢",
+        "slug": "yingying",
+        "weight": 712,
+        "of": 10356
+       },
+       {
+        "id": "500093",
+        "name": "目絨兔",
+        "slug": "murongtu",
+        "weight": 445,
+        "of": 10356
+       },
+       {
+        "id": "500206",
+        "name": "馱馱龍",
+        "slug": "tuotuolong",
+        "weight": 475,
+        "of": 10356
+       },
+       {
+        "id": "500095",
+        "name": "霧黏蛙",
+        "slug": "wuzhanwa",
+        "weight": 445,
+        "of": 10356
+       },
+       {
+        "id": "500092",
+        "name": "伶牙狼",
+        "slug": "lingyalang",
+        "weight": 475,
+        "of": 10356
+       },
+       {
+        "id": "500819",
+        "name": "噼啪丁",
+        "slug": "pipading",
+        "weight": 548,
+        "of": 10356
+       }
+      ]
+     }
+    ],
+    "guarantee": null
+   },
+   {
+    "egg": "星彩的恩贊奇波蛋",
+    "egg_id": "20101002",
+    "tiers": [
+     {
+      "chance": 10000,
+      "kibo": [
+       {
+        "id": "500896",
+        "name": "蒜絨",
+        "slug": "suanrong",
+        "weight": 356,
+        "of": 10356
+       },
+       {
+        "id": "500173",
+        "name": "雷靈仔",
+        "slug": "leilingzai",
+        "weight": 356,
+        "of": 10356
+       },
+       {
+        "id": "500132",
+        "name": "嘟嚕",
+        "slug": "dulu",
+        "weight": 356,
+        "of": 10356
+       },
+       {
+        "id": "500213",
+        "name": "菇嚕嚕",
+        "slug": "gululu",
+        "weight": 356,
+        "of": 10356
+       },
+       {
+        "id": "500126",
+        "name": "風靈仔",
+        "slug": "fenglingzai",
+        "weight": 356,
+        "of": 10356
+       },
+       {
+        "id": "500147",
+        "name": "木靈仔",
+        "slug": "mulingzai",
+        "weight": 356,
+        "of": 10356
+       },
+       {
+        "id": "500114",
+        "name": "冰靈仔",
+        "slug": "binglingzai",
+        "weight": 356,
+        "of": 10356
+       },
+       {
+        "id": "500002",
+        "name": "水靈仔",
+        "slug": "shuilingzai",
+        "weight": 356,
+        "of": 10356
+       },
+       {
+        "id": "500005",
+        "name": "火靈仔",
+        "slug": "huolingzai",
+        "weight": 356,
+        "of": 10356
+       },
+       {
+        "id": "500164",
+        "name": "雷靈苞",
+        "slug": "leilingbao",
+        "weight": 395,
+        "of": 10356
+       },
+       {
+        "id": "500120",
+        "name": "哈加",
+        "slug": "hajia",
+        "weight": 395,
+        "of": 10356
+       },
+       {
+        "id": "500123",
+        "name": "風靈苞",
+        "slug": "fenglingbao",
+        "weight": 395,
+        "of": 10356
+       },
+       {
+        "id": "500046",
+        "name": "木靈苞",
+        "slug": "mulingbao",
+        "weight": 395,
+        "of": 10356
+       },
+       {
+        "id": "500035",
+        "name": "葉冠駝",
+        "slug": "yeguantuo",
+        "weight": 395,
+        "of": 10356
+       },
+       {
+        "id": "500602",
+        "name": "寶箱怪",
+        "slug": "baoxiangguai",
+        "weight": 712,
+        "of": 10356
+       },
+       {
+        "id": "500023",
+        "name": "苗雞",
+        "slug": "miaoji",
+        "weight": 445,
+        "of": 10356
+       },
+       {
+        "id": "500156",
+        "name": "火花雀",
+        "slug": "huohuaque",
+        "weight": 475,
+        "of": 10356
+       },
+       {
+        "id": "500133",
+        "name": "加多利",
+        "slug": "jiaduoli",
+        "weight": 445,
+        "of": 10356
+       },
+       {
+        "id": "500365",
+        "name": "螢螢",
+        "slug": "yingying",
+        "weight": 712,
+        "of": 10356
+       },
+       {
+        "id": "500093",
+        "name": "目絨兔",
+        "slug": "murongtu",
+        "weight": 445,
+        "of": 10356
+       },
+       {
+        "id": "500206",
+        "name": "馱馱龍",
+        "slug": "tuotuolong",
+        "weight": 475,
+        "of": 10356
+       },
+       {
+        "id": "500095",
+        "name": "霧黏蛙",
+        "slug": "wuzhanwa",
+        "weight": 445,
+        "of": 10356
+       },
+       {
+        "id": "500092",
+        "name": "伶牙狼",
+        "slug": "lingyalang",
+        "weight": 475,
+        "of": 10356
+       },
+       {
+        "id": "500819",
+        "name": "噼啪丁",
+        "slug": "pipading",
+        "weight": 548,
+        "of": 10356
+       }
+      ]
+     }
+    ],
+    "guarantee": null
+   },
+   {
+    "egg": "普通的豐壤奇波蛋",
+    "egg_id": "20201001",
+    "tiers": [
+     {
+      "chance": 10000,
+      "kibo": [
+       {
+        "id": "500213",
+        "name": "菇嚕嚕",
+        "slug": "gululu",
+        "weight": 307,
+        "of": 4167
+       },
+       {
+        "id": "500120",
+        "name": "哈加",
+        "slug": "hajia",
+        "weight": 341,
+        "of": 4167
+       },
+       {
+        "id": "500602",
+        "name": "寶箱怪",
+        "slug": "baoxiangguai",
+        "weight": 614,
+        "of": 4167
+       },
+       {
+        "id": "500023",
+        "name": "苗雞",
+        "slug": "miaoji",
+        "weight": 384,
+        "of": 4167
+       },
+       {
+        "id": "500365",
+        "name": "螢螢",
+        "slug": "yingying",
+        "weight": 614,
+        "of": 4167
+       },
+       {
+        "id": "500371",
+        "name": "摩空球",
+        "slug": "mokongqiu",
+        "weight": 614,
+        "of": 4167
+       },
+       {
+        "id": "500206",
+        "name": "馱馱龍",
+        "slug": "tuotuolong",
+        "weight": 410,
+        "of": 4167
+       },
+       {
+        "id": "500092",
+        "name": "伶牙狼",
+        "slug": "lingyalang",
+        "weight": 410,
+        "of": 4167
+       },
+       {
+        "id": "500817",
+        "name": "椒雞",
+        "slug": "jiaoji",
+        "weight": 473,
+        "of": 4167
+       }
+      ]
+     }
+    ],
+    "guarantee": null
+   },
+   {
+    "egg": "星彩的豐穰奇波蛋",
+    "egg_id": "20201002",
+    "tiers": [
+     {
+      "chance": 10000,
+      "kibo": [
+       {
+        "id": "500213",
+        "name": "菇嚕嚕",
+        "slug": "gululu",
+        "weight": 307,
+        "of": 4167
+       },
+       {
+        "id": "500120",
+        "name": "哈加",
+        "slug": "hajia",
+        "weight": 341,
+        "of": 4167
+       },
+       {
+        "id": "500602",
+        "name": "寶箱怪",
+        "slug": "baoxiangguai",
+        "weight": 614,
+        "of": 4167
+       },
+       {
+        "id": "500023",
+        "name": "苗雞",
+        "slug": "miaoji",
+        "weight": 384,
+        "of": 4167
+       },
+       {
+        "id": "500365",
+        "name": "螢螢",
+        "slug": "yingying",
+        "weight": 614,
+        "of": 4167
+       },
+       {
+        "id": "500371",
+        "name": "摩空球",
+        "slug": "mokongqiu",
+        "weight": 614,
+        "of": 4167
+       },
+       {
+        "id": "500206",
+        "name": "馱馱龍",
+        "slug": "tuotuolong",
+        "weight": 410,
+        "of": 4167
+       },
+       {
+        "id": "500092",
+        "name": "伶牙狼",
+        "slug": "lingyalang",
+        "weight": 410,
+        "of": 4167
+       },
+       {
+        "id": "500817",
+        "name": "椒雞",
+        "slug": "jiaoji",
+        "weight": 473,
+        "of": 4167
+       }
+      ]
+     }
+    ],
+    "guarantee": null
+   },
+   {
+    "egg": "稀有的恩贊奇波蛋",
+    "egg_id": "30101001",
+    "tiers": [
+     {
+      "chance": 10000,
+      "kibo": [
+       {
+        "id": "500896",
+        "name": "蒜絨",
+        "slug": "suanrong",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500932",
+        "name": "耶羅達",
+        "slug": "yeluoda",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500602",
+        "name": "寶箱怪",
+        "slug": "baoxiangguai",
+        "weight": 612,
+        "of": 15097
+       },
+       {
+        "id": "500023",
+        "name": "苗雞",
+        "slug": "miaoji",
+        "weight": 383,
+        "of": 15097
+       },
+       {
+        "id": "500156",
+        "name": "火花雀",
+        "slug": "huohuaque",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500133",
+        "name": "加多利",
+        "slug": "jiaduoli",
+        "weight": 383,
+        "of": 15097
+       },
+       {
+        "id": "500365",
+        "name": "螢螢",
+        "slug": "yingying",
+        "weight": 612,
+        "of": 15097
+       },
+       {
+        "id": "500093",
+        "name": "目絨兔",
+        "slug": "murongtu",
+        "weight": 383,
+        "of": 15097
+       },
+       {
+        "id": "500206",
+        "name": "馱馱龍",
+        "slug": "tuotuolong",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500095",
+        "name": "霧黏蛙",
+        "slug": "wuzhanwa",
+        "weight": 383,
+        "of": 15097
+       },
+       {
+        "id": "500092",
+        "name": "伶牙狼",
+        "slug": "lingyalang",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500819",
+        "name": "噼啪丁",
+        "slug": "pipading",
+        "weight": 471,
+        "of": 15097
+       },
+       {
+        "id": "500064",
+        "name": "柔風鷹",
+        "slug": "roufengying",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500135",
+        "name": "普隆",
+        "slug": "pulong",
+        "weight": 471,
+        "of": 15097
+       },
+       {
+        "id": "500083",
+        "name": "滾地犰",
+        "slug": "gundiqiu",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500207",
+        "name": "棕木鹿",
+        "slug": "zongmulu",
+        "weight": 612,
+        "of": 15097
+       },
+       {
+        "id": "500020",
+        "name": "小雪狼",
+        "slug": "xiaoxuelang",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500066",
+        "name": "兔耳鰩",
+        "slug": "tueryao",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500138",
+        "name": "紅寶蟲",
+        "slug": "hongbaochong",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500037",
+        "name": "焰羊羊",
+        "slug": "yanyangyang",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500058",
+        "name": "焰翎龍",
+        "slug": "yanlinglong",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500354",
+        "name": "小暮鴞",
+        "slug": "xiaomuxiao",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500368",
+        "name": "小音浮",
+        "slug": "xiaoyinfu",
+        "weight": 383,
+        "of": 15097
+       },
+       {
+        "id": "500051",
+        "name": "岩甲蜥",
+        "slug": "yanjiaxi",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500261",
+        "name": "河狸仔",
+        "slug": "helizai",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500211",
+        "name": "火岩靈",
+        "slug": "huoyanling",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500040",
+        "name": "鐵球蜥",
+        "slug": "tieqiuxi",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500186",
+        "name": "布魯達",
+        "slug": "buluda",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500244",
+        "name": "焰哞哞",
+        "slug": "yanmoumou",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500258",
+        "name": "小芽狐",
+        "slug": "xiaoyahu",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500573",
+        "name": "小夜蝠",
+        "slug": "xiaoyefu",
+        "weight": 612,
+        "of": 15097
+       },
+       {
+        "id": "500043",
+        "name": "小浮蝶",
+        "slug": "xiaofudie",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500057",
+        "name": "豬古力",
+        "slug": "zhuguli",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500319",
+        "name": "笑般若",
+        "slug": "xiaobore",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500167",
+        "name": "幼雷爪翼",
+        "slug": "youleizhaoyi",
+        "weight": 408,
+        "of": 15097
+       }
+      ]
+     }
+    ],
+    "guarantee": null
+   },
+   {
+    "egg": "稀有的恩贊奇波蛋",
+    "egg_id": "30101002",
+    "tiers": [
+     {
+      "chance": 10000,
+      "kibo": [
+       {
+        "id": "500896",
+        "name": "蒜絨",
+        "slug": "suanrong",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500932",
+        "name": "耶羅達",
+        "slug": "yeluoda",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500602",
+        "name": "寶箱怪",
+        "slug": "baoxiangguai",
+        "weight": 612,
+        "of": 15097
+       },
+       {
+        "id": "500023",
+        "name": "苗雞",
+        "slug": "miaoji",
+        "weight": 383,
+        "of": 15097
+       },
+       {
+        "id": "500156",
+        "name": "火花雀",
+        "slug": "huohuaque",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500133",
+        "name": "加多利",
+        "slug": "jiaduoli",
+        "weight": 383,
+        "of": 15097
+       },
+       {
+        "id": "500365",
+        "name": "螢螢",
+        "slug": "yingying",
+        "weight": 612,
+        "of": 15097
+       },
+       {
+        "id": "500093",
+        "name": "目絨兔",
+        "slug": "murongtu",
+        "weight": 383,
+        "of": 15097
+       },
+       {
+        "id": "500206",
+        "name": "馱馱龍",
+        "slug": "tuotuolong",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500095",
+        "name": "霧黏蛙",
+        "slug": "wuzhanwa",
+        "weight": 383,
+        "of": 15097
+       },
+       {
+        "id": "500092",
+        "name": "伶牙狼",
+        "slug": "lingyalang",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500819",
+        "name": "噼啪丁",
+        "slug": "pipading",
+        "weight": 471,
+        "of": 15097
+       },
+       {
+        "id": "500064",
+        "name": "柔風鷹",
+        "slug": "roufengying",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500135",
+        "name": "普隆",
+        "slug": "pulong",
+        "weight": 471,
+        "of": 15097
+       },
+       {
+        "id": "500083",
+        "name": "滾地犰",
+        "slug": "gundiqiu",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500207",
+        "name": "棕木鹿",
+        "slug": "zongmulu",
+        "weight": 612,
+        "of": 15097
+       },
+       {
+        "id": "500020",
+        "name": "小雪狼",
+        "slug": "xiaoxuelang",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500066",
+        "name": "兔耳鰩",
+        "slug": "tueryao",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500138",
+        "name": "紅寶蟲",
+        "slug": "hongbaochong",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500037",
+        "name": "焰羊羊",
+        "slug": "yanyangyang",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500058",
+        "name": "焰翎龍",
+        "slug": "yanlinglong",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500354",
+        "name": "小暮鴞",
+        "slug": "xiaomuxiao",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500368",
+        "name": "小音浮",
+        "slug": "xiaoyinfu",
+        "weight": 383,
+        "of": 15097
+       },
+       {
+        "id": "500051",
+        "name": "岩甲蜥",
+        "slug": "yanjiaxi",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500261",
+        "name": "河狸仔",
+        "slug": "helizai",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500211",
+        "name": "火岩靈",
+        "slug": "huoyanling",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500040",
+        "name": "鐵球蜥",
+        "slug": "tieqiuxi",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500186",
+        "name": "布魯達",
+        "slug": "buluda",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500244",
+        "name": "焰哞哞",
+        "slug": "yanmoumou",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500258",
+        "name": "小芽狐",
+        "slug": "xiaoyahu",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500573",
+        "name": "小夜蝠",
+        "slug": "xiaoyefu",
+        "weight": 612,
+        "of": 15097
+       },
+       {
+        "id": "500043",
+        "name": "小浮蝶",
+        "slug": "xiaofudie",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500057",
+        "name": "豬古力",
+        "slug": "zhuguli",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500319",
+        "name": "笑般若",
+        "slug": "xiaobore",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500167",
+        "name": "幼雷爪翼",
+        "slug": "youleizhaoyi",
+        "weight": 408,
+        "of": 15097
+       }
+      ]
+     }
+    ],
+    "guarantee": null
+   },
+   {
+    "egg": "健康的恩贊奇波蛋",
+    "egg_id": "30101003",
+    "tiers": [
+     {
+      "chance": 10000,
+      "kibo": [
+       {
+        "id": "500896",
+        "name": "蒜絨",
+        "slug": "suanrong",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500932",
+        "name": "耶羅達",
+        "slug": "yeluoda",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500602",
+        "name": "寶箱怪",
+        "slug": "baoxiangguai",
+        "weight": 612,
+        "of": 15097
+       },
+       {
+        "id": "500023",
+        "name": "苗雞",
+        "slug": "miaoji",
+        "weight": 383,
+        "of": 15097
+       },
+       {
+        "id": "500156",
+        "name": "火花雀",
+        "slug": "huohuaque",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500133",
+        "name": "加多利",
+        "slug": "jiaduoli",
+        "weight": 383,
+        "of": 15097
+       },
+       {
+        "id": "500365",
+        "name": "螢螢",
+        "slug": "yingying",
+        "weight": 612,
+        "of": 15097
+       },
+       {
+        "id": "500093",
+        "name": "目絨兔",
+        "slug": "murongtu",
+        "weight": 383,
+        "of": 15097
+       },
+       {
+        "id": "500206",
+        "name": "馱馱龍",
+        "slug": "tuotuolong",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500095",
+        "name": "霧黏蛙",
+        "slug": "wuzhanwa",
+        "weight": 383,
+        "of": 15097
+       },
+       {
+        "id": "500092",
+        "name": "伶牙狼",
+        "slug": "lingyalang",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500819",
+        "name": "噼啪丁",
+        "slug": "pipading",
+        "weight": 471,
+        "of": 15097
+       },
+       {
+        "id": "500064",
+        "name": "柔風鷹",
+        "slug": "roufengying",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500135",
+        "name": "普隆",
+        "slug": "pulong",
+        "weight": 471,
+        "of": 15097
+       },
+       {
+        "id": "500083",
+        "name": "滾地犰",
+        "slug": "gundiqiu",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500207",
+        "name": "棕木鹿",
+        "slug": "zongmulu",
+        "weight": 612,
+        "of": 15097
+       },
+       {
+        "id": "500020",
+        "name": "小雪狼",
+        "slug": "xiaoxuelang",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500066",
+        "name": "兔耳鰩",
+        "slug": "tueryao",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500138",
+        "name": "紅寶蟲",
+        "slug": "hongbaochong",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500037",
+        "name": "焰羊羊",
+        "slug": "yanyangyang",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500058",
+        "name": "焰翎龍",
+        "slug": "yanlinglong",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500354",
+        "name": "小暮鴞",
+        "slug": "xiaomuxiao",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500368",
+        "name": "小音浮",
+        "slug": "xiaoyinfu",
+        "weight": 383,
+        "of": 15097
+       },
+       {
+        "id": "500051",
+        "name": "岩甲蜥",
+        "slug": "yanjiaxi",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500261",
+        "name": "河狸仔",
+        "slug": "helizai",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500211",
+        "name": "火岩靈",
+        "slug": "huoyanling",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500040",
+        "name": "鐵球蜥",
+        "slug": "tieqiuxi",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500186",
+        "name": "布魯達",
+        "slug": "buluda",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500244",
+        "name": "焰哞哞",
+        "slug": "yanmoumou",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500258",
+        "name": "小芽狐",
+        "slug": "xiaoyahu",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500573",
+        "name": "小夜蝠",
+        "slug": "xiaoyefu",
+        "weight": 612,
+        "of": 15097
+       },
+       {
+        "id": "500043",
+        "name": "小浮蝶",
+        "slug": "xiaofudie",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500057",
+        "name": "豬古力",
+        "slug": "zhuguli",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500319",
+        "name": "笑般若",
+        "slug": "xiaobore",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500167",
+        "name": "幼雷爪翼",
+        "slug": "youleizhaoyi",
+        "weight": 408,
+        "of": 15097
+       }
+      ]
+     }
+    ],
+    "guarantee": null
+   },
+   {
+    "egg": "星彩的恩贊奇波蛋",
+    "egg_id": "30101004",
+    "tiers": [
+     {
+      "chance": 10000,
+      "kibo": [
+       {
+        "id": "500896",
+        "name": "蒜絨",
+        "slug": "suanrong",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500932",
+        "name": "耶羅達",
+        "slug": "yeluoda",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500602",
+        "name": "寶箱怪",
+        "slug": "baoxiangguai",
+        "weight": 612,
+        "of": 15097
+       },
+       {
+        "id": "500023",
+        "name": "苗雞",
+        "slug": "miaoji",
+        "weight": 383,
+        "of": 15097
+       },
+       {
+        "id": "500156",
+        "name": "火花雀",
+        "slug": "huohuaque",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500133",
+        "name": "加多利",
+        "slug": "jiaduoli",
+        "weight": 383,
+        "of": 15097
+       },
+       {
+        "id": "500365",
+        "name": "螢螢",
+        "slug": "yingying",
+        "weight": 612,
+        "of": 15097
+       },
+       {
+        "id": "500093",
+        "name": "目絨兔",
+        "slug": "murongtu",
+        "weight": 383,
+        "of": 15097
+       },
+       {
+        "id": "500206",
+        "name": "馱馱龍",
+        "slug": "tuotuolong",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500095",
+        "name": "霧黏蛙",
+        "slug": "wuzhanwa",
+        "weight": 383,
+        "of": 15097
+       },
+       {
+        "id": "500092",
+        "name": "伶牙狼",
+        "slug": "lingyalang",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500819",
+        "name": "噼啪丁",
+        "slug": "pipading",
+        "weight": 471,
+        "of": 15097
+       },
+       {
+        "id": "500064",
+        "name": "柔風鷹",
+        "slug": "roufengying",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500135",
+        "name": "普隆",
+        "slug": "pulong",
+        "weight": 471,
+        "of": 15097
+       },
+       {
+        "id": "500083",
+        "name": "滾地犰",
+        "slug": "gundiqiu",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500207",
+        "name": "棕木鹿",
+        "slug": "zongmulu",
+        "weight": 612,
+        "of": 15097
+       },
+       {
+        "id": "500020",
+        "name": "小雪狼",
+        "slug": "xiaoxuelang",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500066",
+        "name": "兔耳鰩",
+        "slug": "tueryao",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500138",
+        "name": "紅寶蟲",
+        "slug": "hongbaochong",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500037",
+        "name": "焰羊羊",
+        "slug": "yanyangyang",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500058",
+        "name": "焰翎龍",
+        "slug": "yanlinglong",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500354",
+        "name": "小暮鴞",
+        "slug": "xiaomuxiao",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500368",
+        "name": "小音浮",
+        "slug": "xiaoyinfu",
+        "weight": 383,
+        "of": 15097
+       },
+       {
+        "id": "500051",
+        "name": "岩甲蜥",
+        "slug": "yanjiaxi",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500261",
+        "name": "河狸仔",
+        "slug": "helizai",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500211",
+        "name": "火岩靈",
+        "slug": "huoyanling",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500040",
+        "name": "鐵球蜥",
+        "slug": "tieqiuxi",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500186",
+        "name": "布魯達",
+        "slug": "buluda",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500244",
+        "name": "焰哞哞",
+        "slug": "yanmoumou",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500258",
+        "name": "小芽狐",
+        "slug": "xiaoyahu",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500573",
+        "name": "小夜蝠",
+        "slug": "xiaoyefu",
+        "weight": 612,
+        "of": 15097
+       },
+       {
+        "id": "500043",
+        "name": "小浮蝶",
+        "slug": "xiaofudie",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500057",
+        "name": "豬古力",
+        "slug": "zhuguli",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500319",
+        "name": "笑般若",
+        "slug": "xiaobore",
+        "weight": 408,
+        "of": 15097
+       },
+       {
+        "id": "500167",
+        "name": "幼雷爪翼",
+        "slug": "youleizhaoyi",
+        "weight": 408,
+        "of": 15097
+       }
+      ]
+     }
+    ],
+    "guarantee": null
+   },
+   {
+    "egg": "普通奇波蛋·火",
+    "egg_id": "30102001",
+    "tiers": [
+     {
+      "chance": 10000,
+      "kibo": [
+       {
+        "id": "500005",
+        "name": "火靈仔",
+        "slug": "huolingzai",
+        "weight": 968,
+        "of": 10966
+       },
+       {
+        "id": "500156",
+        "name": "火花雀",
+        "slug": "huohuaque",
+        "weight": 1290,
+        "of": 10966
+       },
+       {
+        "id": "500083",
+        "name": "滾地犰",
+        "slug": "gundiqiu",
+        "weight": 1290,
+        "of": 10966
+       },
+       {
+        "id": "500138",
+        "name": "紅寶蟲",
+        "slug": "hongbaochong",
+        "weight": 1290,
+        "of": 10966
+       },
+       {
+        "id": "500037",
+        "name": "焰羊羊",
+        "slug": "yanyangyang",
+        "weight": 1290,
+        "of": 10966
+       },
+       {
+        "id": "500058",
+        "name": "焰翎龍",
+        "slug": "yanlinglong",
+        "weight": 1290,
+        "of": 10966
+       },
+       {
+        "id": "500211",
+        "name": "火岩靈",
+        "slug": "huoyanling",
+        "weight": 1290,
+        "of": 10966
+       },
+       {
+        "id": "500244",
+        "name": "焰哞哞",
+        "slug": "yanmoumou",
+        "weight": 1290,
+        "of": 10966
+       },
+       {
+        "id": "500319",
+        "name": "笑般若",
+        "slug": "xiaobore",
+        "weight": 968,
+        "of": 10966
+       }
+      ]
+     }
+    ],
+    "guarantee": null
+   },
+   {
+    "egg": "普通奇波蛋·水",
+    "egg_id": "30102002",
+    "tiers": [
+     {
+      "chance": 10000,
+      "kibo": [
+       {
+        "id": "500002",
+        "name": "水靈仔",
+        "slug": "shuilingzai",
+        "weight": 2000,
+        "of": 10001
+       },
+       {
+        "id": "500066",
+        "name": "兔耳鰩",
+        "slug": "tueryao",
+        "weight": 2667,
+        "of": 10001
+       },
+       {
+        "id": "500261",
+        "name": "河狸仔",
+        "slug": "helizai",
+        "weight": 2667,
+        "of": 10001
+       },
+       {
+        "id": "500186",
+        "name": "布魯達",
+        "slug": "buluda",
+        "weight": 2667,
+        "of": 10001
+       }
+      ]
+     }
+    ],
+    "guarantee": null
+   },
+   {
+    "egg": "普通奇波蛋·冰",
+    "egg_id": "30102003",
+    "tiers": [
+     {
+      "chance": 10000,
+      "kibo": [
+       {
+        "id": "500114",
+        "name": "冰靈仔",
+        "slug": "binglingzai",
+        "weight": 4286,
+        "of": 10000
+       },
+       {
+        "id": "500020",
+        "name": "小雪狼",
+        "slug": "xiaoxuelang",
+        "weight": 5714,
+        "of": 10000
+       }
+      ]
+     }
+    ],
+    "guarantee": null
+   },
+   {
+    "egg": "普通奇波蛋·風",
+    "egg_id": "30102004",
+    "tiers": [
+     {
+      "chance": 10000,
+      "kibo": [
+       {
+        "id": "500126",
+        "name": "風靈仔",
+        "slug": "fenglingzai",
+        "weight": 955,
+        "of": 10000
+       },
+       {
+        "id": "500120",
+        "name": "哈加",
+        "slug": "hajia",
+        "weight": 1061,
+        "of": 10000
+       },
+       {
+        "id": "500123",
+        "name": "風靈苞",
+        "slug": "fenglingbao",
+        "weight": 1061,
+        "of": 10000
+       },
+       {
+        "id": "500092",
+        "name": "伶牙狼",
+        "slug": "lingyalang",
+        "weight": 1273,
+        "of": 10000
+       },
+       {
+        "id": "500064",
+        "name": "柔風鷹",
+        "slug": "roufengying",
+        "weight": 1273,
+        "of": 10000
+       },
+       {
+        "id": "500368",
+        "name": "小音浮",
+        "slug": "xiaoyinfu",
+        "weight": 1194,
+        "of": 10000
+       },
+       {
+        "id": "500573",
+        "name": "小夜蝠",
+        "slug": "xiaoyefu",
+        "weight": 1910,
+        "of": 10000
+       },
+       {
+        "id": "500043",
+        "name": "小浮蝶",
+        "slug": "xiaofudie",
+        "weight": 1273,
+        "of": 10000
+       }
+      ]
+     }
+    ],
+    "guarantee": null
+   },
+   {
+    "egg": "普通奇波蛋·木",
+    "egg_id": "30102005",
+    "tiers": [
+     {
+      "chance": 10000,
+      "kibo": [
+       {
+        "id": "500896",
+        "name": "蒜絨",
+        "slug": "suanrong",
+        "weight": 1281,
+        "of": 11279
+       },
+       {
+        "id": "500147",
+        "name": "木靈仔",
+        "slug": "mulingzai",
+        "weight": 1281,
+        "of": 11279
+       },
+       {
+        "id": "500046",
+        "name": "木靈苞",
+        "slug": "mulingbao",
+        "weight": 1423,
+        "of": 11279
+       },
+       {
+        "id": "500035",
+        "name": "葉冠駝",
+        "slug": "yeguantuo",
+        "weight": 1423,
+        "of": 11279
+       },
+       {
+        "id": "500023",
+        "name": "苗雞",
+        "slug": "miaoji",
+        "weight": 1601,
+        "of": 11279
+       },
+       {
+        "id": "500207",
+        "name": "棕木鹿",
+        "slug": "zongmulu",
+        "weight": 2562,
+        "of": 11279
+       },
+       {
+        "id": "500258",
+        "name": "小芽狐",
+        "slug": "xiaoyahu",
+        "weight": 1708,
+        "of": 11279
+       }
+      ]
+     }
+    ],
+    "guarantee": null
+   },
+   {
+    "egg": "普通奇波蛋·地",
+    "egg_id": "30102006",
+    "tiers": [
+     {
+      "chance": 10000,
+      "kibo": [
+       {
+        "id": "500132",
+        "name": "嘟嚕",
+        "slug": "dulu",
+        "weight": 956,
+        "of": 9998
+       },
+       {
+        "id": "500133",
+        "name": "加多利",
+        "slug": "jiaduoli",
+        "weight": 1196,
+        "of": 9998
+       },
+       {
+        "id": "500135",
+        "name": "普隆",
+        "slug": "pulong",
+        "weight": 1471,
+        "of": 9998
+       },
+       {
+        "id": "500083",
+        "name": "滾地犰",
+        "slug": "gundiqiu",
+        "weight": 1275,
+        "of": 9998
+       },
+       {
+        "id": "500138",
+        "name": "紅寶蟲",
+        "slug": "hongbaochong",
+        "weight": 1275,
+        "of": 9998
+       },
+       {
+        "id": "500051",
+        "name": "岩甲蜥",
+        "slug": "yanjiaxi",
+        "weight": 1275,
+        "of": 9998
+       },
+       {
+        "id": "500040",
+        "name": "鐵球蜥",
+        "slug": "tieqiuxi",
+        "weight": 1275,
+        "of": 9998
+       },
+       {
+        "id": "500057",
+        "name": "豬古力",
+        "slug": "zhuguli",
+        "weight": 1275,
+        "of": 9998
+       }
+      ]
+     }
+    ],
+    "guarantee": null
+   },
+   {
+    "egg": "普通奇波蛋·雷",
+    "egg_id": "30102007",
+    "tiers": [
+     {
+      "chance": 10000,
+      "kibo": [
+       {
+        "id": "500173",
+        "name": "雷靈仔",
+        "slug": "leilingzai",
+        "weight": 1604,
+        "of": 11999
+       },
+       {
+        "id": "500164",
+        "name": "雷靈苞",
+        "slug": "leilingbao",
+        "weight": 1783,
+        "of": 11999
+       },
+       {
+        "id": "500819",
+        "name": "噼啪丁",
+        "slug": "pipading",
+        "weight": 2468,
+        "of": 11999
+       },
+       {
+        "id": "500368",
+        "name": "小音浮",
+        "slug": "xiaoyinfu",
+        "weight": 2005,
+        "of": 11999
+       },
+       {
+        "id": "500057",
+        "name": "豬古力",
+        "slug": "zhuguli",
+        "weight": 2139,
+        "of": 11999
+       },
+       {
+        "id": "500167",
+        "name": "幼雷爪翼",
+        "slug": "youleizhaoyi",
+        "weight": 2000,
+        "of": 11999
+       }
+      ]
+     }
+    ],
+    "guarantee": null
+   },
+   {
+    "egg": "普通奇波蛋·光",
+    "egg_id": "30102008",
+    "tiers": [
+     {
+      "chance": 10000,
+      "kibo": [
+       {
+        "id": "500932",
+        "name": "耶羅達",
+        "slug": "yeluoda",
+        "weight": 2254,
+        "of": 12255
+       },
+       {
+        "id": "500365",
+        "name": "螢螢",
+        "slug": "yingying",
+        "weight": 3380,
+        "of": 12255
+       },
+       {
+        "id": "500093",
+        "name": "目絨兔",
+        "slug": "murongtu",
+        "weight": 2113,
+        "of": 12255
+       },
+       {
+        "id": "500206",
+        "name": "馱馱龍",
+        "slug": "tuotuolong",
+        "weight": 2254,
+        "of": 12255
+       },
+       {
+        "id": "500043",
+        "name": "小浮蝶",
+        "slug": "xiaofudie",
+        "weight": 2254,
+        "of": 12255
+       }
+      ]
+     }
+    ],
+    "guarantee": null
+   },
+   {
+    "egg": "普通奇波蛋·暗",
+    "egg_id": "30102009",
+    "tiers": [
+     {
+      "chance": 10000,
+      "kibo": [
+       {
+        "id": "500213",
+        "name": "菇嚕嚕",
+        "slug": "gululu",
+        "weight": 1319,
+        "of": 12636
+       },
+       {
+        "id": "500602",
+        "name": "寶箱怪",
+        "slug": "baoxiangguai",
+        "weight": 2637,
+        "of": 12636
+       },
+       {
+        "id": "500095",
+        "name": "霧黏蛙",
+        "slug": "wuzhanwa",
+        "weight": 1648,
+        "of": 12636
+       },
+       {
+        "id": "500354",
+        "name": "小暮鴞",
+        "slug": "xiaomuxiao",
+        "weight": 1758,
+        "of": 12636
+       },
+       {
+        "id": "500573",
+        "name": "小夜蝠",
+        "slug": "xiaoyefu",
+        "weight": 2637,
+        "of": 12636
+       },
+       {
+        "id": "500319",
+        "name": "笑般若",
+        "slug": "xiaobore",
+        "weight": 2637,
+        "of": 12636
+       }
+      ]
+     }
+    ],
+    "guarantee": null
+   },
+   {
+    "egg": "稀有的豐壤奇波蛋",
+    "egg_id": "30201001",
+    "tiers": [
+     {
+      "chance": 10000,
+      "kibo": [
+       {
+        "id": "500602",
+        "name": "寶箱怪",
+        "slug": "baoxiangguai",
+        "weight": 526,
+        "of": 11224
+       },
+       {
+        "id": "500371",
+        "name": "摩空球",
+        "slug": "mokongqiu",
+        "weight": 526,
+        "of": 11224
+       },
+       {
+        "id": "500817",
+        "name": "椒雞",
+        "slug": "jiaoji",
+        "weight": 404,
+        "of": 11224
+       },
+       {
+        "id": "500605",
+        "name": "長尾啾",
+        "slug": "changweijiu",
+        "weight": 526,
+        "of": 11224
+       },
+       {
+        "id": "500557",
+        "name": "小黑小白",
+        "slug": "xiaoheixiaobai",
+        "weight": 438,
+        "of": 11224
+       },
+       {
+        "id": "500129",
+        "name": "呼姆猴",
+        "slug": "humuhou",
+        "weight": 329,
+        "of": 11224
+       },
+       {
+        "id": "500713",
+        "name": "藍寶刺",
+        "slug": "lanbaoci",
+        "weight": 526,
+        "of": 11224
+       },
+       {
+        "id": "500117",
+        "name": "小星喵",
+        "slug": "xiaoxingmiao",
+        "weight": 438,
+        "of": 11224
+       },
+       {
+        "id": "500469",
+        "name": "跳跳稻草人",
+        "slug": "tiaotiaodaocaoren",
+        "weight": 329,
+        "of": 11224
+       },
+       {
+        "id": "500357",
+        "name": "啵啵丁",
+        "slug": "boboding",
+        "weight": 329,
+        "of": 11224
+       },
+       {
+        "id": "500247",
+        "name": "茸茸鼠",
+        "slug": "rongrongshu",
+        "weight": 526,
+        "of": 11224
+       },
+       {
+        "id": "500179",
+        "name": "豎耳蝠",
+        "slug": "shuerfu",
+        "weight": 351,
+        "of": 11224
+       },
+       {
+        "id": "500599",
+        "name": "咩嗷仔",
+        "slug": "mieaozai",
+        "weight": 438,
+        "of": 11224
+       },
+       {
+        "id": "500467",
+        "name": "小岩蹄",
+        "slug": "xiaoyanti",
+        "weight": 351,
+        "of": 11224
+       },
+       {
+        "id": "500815",
+        "name": "幽幽稻草人",
+        "slug": "youyoudaocaoren",
+        "weight": 329,
+        "of": 11224
+       },
+       {
+        "id": "500399",
+        "name": "浮雲",
+        "slug": "fuyun",
+        "weight": 329,
+        "of": 11224
+       },
+       {
+        "id": "500576",
+        "name": "雷咚咚",
+        "slug": "leidongdong",
+        "weight": 526,
+        "of": 11224
+       },
+       {
+        "id": "500254",
+        "name": "稚牙虎",
+        "slug": "zhiyahu",
+        "weight": 438,
+        "of": 11224
+       },
+       {
+        "id": "500419",
+        "name": "粒粒蜥",
+        "slug": "lilixi",
+        "weight": 438,
+        "of": 11224
+       },
+       {
+        "id": "500214",
+        "name": "燃燒喵",
+        "slug": "ranmiao",
+        "weight": 526,
+        "of": 11224
+       },
+       {
+        "id": "500293",
+        "name": "爆爆鯊",
+        "slug": "baobaosha",
+        "weight": 526,
+        "of": 11224
+       },
+       {
+        "id": "500516",
+        "name": "木兜兜",
+        "slug": "mudoudou",
+        "weight": 526,
+        "of": 11224
+       },
+       {
+        "id": "500097",
+        "name": "水岩靈",
+        "slug": "shuiyanling",
+        "weight": 329,
+        "of": 11224
+       },
+       {
+        "id": "500812",
+        "name": "豬勇力",
+        "slug": "zhuyongli",
+        "weight": 404,
+        "of": 11224
+       },
+       {
+        "id": "500319",
+        "name": "笑般若",
+        "slug": "xiaobore",
+        "weight": 408,
+        "of": 11224
+       },
+       {
+        "id": "500167",
+        "name": "幼雷爪翼",
+        "slug": "youleizhaoyi",
+        "weight": 408,
+        "of": 11224
+       }
+      ]
+     }
+    ],
+    "guarantee": null
+   },
+   {
+    "egg": "稀有的豐壤奇波蛋",
+    "egg_id": "30201002",
+    "tiers": [
+     {
+      "chance": 10000,
+      "kibo": [
+       {
+        "id": "500602",
+        "name": "寶箱怪",
+        "slug": "baoxiangguai",
+        "weight": 526,
+        "of": 11224
+       },
+       {
+        "id": "500371",
+        "name": "摩空球",
+        "slug": "mokongqiu",
+        "weight": 526,
+        "of": 11224
+       },
+       {
+        "id": "500817",
+        "name": "椒雞",
+        "slug": "jiaoji",
+        "weight": 404,
+        "of": 11224
+       },
+       {
+        "id": "500605",
+        "name": "長尾啾",
+        "slug": "changweijiu",
+        "weight": 526,
+        "of": 11224
+       },
+       {
+        "id": "500557",
+        "name": "小黑小白",
+        "slug": "xiaoheixiaobai",
+        "weight": 438,
+        "of": 11224
+       },
+       {
+        "id": "500129",
+        "name": "呼姆猴",
+        "slug": "humuhou",
+        "weight": 329,
+        "of": 11224
+       },
+       {
+        "id": "500713",
+        "name": "藍寶刺",
+        "slug": "lanbaoci",
+        "weight": 526,
+        "of": 11224
+       },
+       {
+        "id": "500117",
+        "name": "小星喵",
+        "slug": "xiaoxingmiao",
+        "weight": 438,
+        "of": 11224
+       },
+       {
+        "id": "500469",
+        "name": "跳跳稻草人",
+        "slug": "tiaotiaodaocaoren",
+        "weight": 329,
+        "of": 11224
+       },
+       {
+        "id": "500357",
+        "name": "啵啵丁",
+        "slug": "boboding",
+        "weight": 329,
+        "of": 11224
+       },
+       {
+        "id": "500247",
+        "name": "茸茸鼠",
+        "slug": "rongrongshu",
+        "weight": 526,
+        "of": 11224
+       },
+       {
+        "id": "500179",
+        "name": "豎耳蝠",
+        "slug": "shuerfu",
+        "weight": 351,
+        "of": 11224
+       },
+       {
+        "id": "500599",
+        "name": "咩嗷仔",
+        "slug": "mieaozai",
+        "weight": 438,
+        "of": 11224
+       },
+       {
+        "id": "500467",
+        "name": "小岩蹄",
+        "slug": "xiaoyanti",
+        "weight": 351,
+        "of": 11224
+       },
+       {
+        "id": "500815",
+        "name": "幽幽稻草人",
+        "slug": "youyoudaocaoren",
+        "weight": 329,
+        "of": 11224
+       },
+       {
+        "id": "500399",
+        "name": "浮雲",
+        "slug": "fuyun",
+        "weight": 329,
+        "of": 11224
+       },
+       {
+        "id": "500576",
+        "name": "雷咚咚",
+        "slug": "leidongdong",
+        "weight": 526,
+        "of": 11224
+       },
+       {
+        "id": "500254",
+        "name": "稚牙虎",
+        "slug": "zhiyahu",
+        "weight": 438,
+        "of": 11224
+       },
+       {
+        "id": "500419",
+        "name": "粒粒蜥",
+        "slug": "lilixi",
+        "weight": 438,
+        "of": 11224
+       },
+       {
+        "id": "500214",
+        "name": "燃燒喵",
+        "slug": "ranmiao",
+        "weight": 526,
+        "of": 11224
+       },
+       {
+        "id": "500293",
+        "name": "爆爆鯊",
+        "slug": "baobaosha",
+        "weight": 526,
+        "of": 11224
+       },
+       {
+        "id": "500516",
+        "name": "木兜兜",
+        "slug": "mudoudou",
+        "weight": 526,
+        "of": 11224
+       },
+       {
+        "id": "500097",
+        "name": "水岩靈",
+        "slug": "shuiyanling",
+        "weight": 329,
+        "of": 11224
+       },
+       {
+        "id": "500812",
+        "name": "豬勇力",
+        "slug": "zhuyongli",
+        "weight": 404,
+        "of": 11224
+       },
+       {
+        "id": "500319",
+        "name": "笑般若",
+        "slug": "xiaobore",
+        "weight": 408,
+        "of": 11224
+       },
+       {
+        "id": "500167",
+        "name": "幼雷爪翼",
+        "slug": "youleizhaoyi",
+        "weight": 408,
+        "of": 11224
+       }
+      ]
+     }
+    ],
+    "guarantee": null
+   },
+   {
+    "egg": "健康的豐穰奇波蛋",
+    "egg_id": "30201003",
+    "tiers": [
+     {
+      "chance": 10000,
+      "kibo": [
+       {
+        "id": "500602",
+        "name": "寶箱怪",
+        "slug": "baoxiangguai",
+        "weight": 526,
+        "of": 11224
+       },
+       {
+        "id": "500371",
+        "name": "摩空球",
+        "slug": "mokongqiu",
+        "weight": 526,
+        "of": 11224
+       },
+       {
+        "id": "500817",
+        "name": "椒雞",
+        "slug": "jiaoji",
+        "weight": 404,
+        "of": 11224
+       },
+       {
+        "id": "500605",
+        "name": "長尾啾",
+        "slug": "changweijiu",
+        "weight": 526,
+        "of": 11224
+       },
+       {
+        "id": "500557",
+        "name": "小黑小白",
+        "slug": "xiaoheixiaobai",
+        "weight": 438,
+        "of": 11224
+       },
+       {
+        "id": "500129",
+        "name": "呼姆猴",
+        "slug": "humuhou",
+        "weight": 329,
+        "of": 11224
+       },
+       {
+        "id": "500713",
+        "name": "藍寶刺",
+        "slug": "lanbaoci",
+        "weight": 526,
+        "of": 11224
+       },
+       {
+        "id": "500117",
+        "name": "小星喵",
+        "slug": "xiaoxingmiao",
+        "weight": 438,
+        "of": 11224
+       },
+       {
+        "id": "500469",
+        "name": "跳跳稻草人",
+        "slug": "tiaotiaodaocaoren",
+        "weight": 329,
+        "of": 11224
+       },
+       {
+        "id": "500357",
+        "name": "啵啵丁",
+        "slug": "boboding",
+        "weight": 329,
+        "of": 11224
+       },
+       {
+        "id": "500247",
+        "name": "茸茸鼠",
+        "slug": "rongrongshu",
+        "weight": 526,
+        "of": 11224
+       },
+       {
+        "id": "500179",
+        "name": "豎耳蝠",
+        "slug": "shuerfu",
+        "weight": 351,
+        "of": 11224
+       },
+       {
+        "id": "500599",
+        "name": "咩嗷仔",
+        "slug": "mieaozai",
+        "weight": 438,
+        "of": 11224
+       },
+       {
+        "id": "500467",
+        "name": "小岩蹄",
+        "slug": "xiaoyanti",
+        "weight": 351,
+        "of": 11224
+       },
+       {
+        "id": "500815",
+        "name": "幽幽稻草人",
+        "slug": "youyoudaocaoren",
+        "weight": 329,
+        "of": 11224
+       },
+       {
+        "id": "500399",
+        "name": "浮雲",
+        "slug": "fuyun",
+        "weight": 329,
+        "of": 11224
+       },
+       {
+        "id": "500576",
+        "name": "雷咚咚",
+        "slug": "leidongdong",
+        "weight": 526,
+        "of": 11224
+       },
+       {
+        "id": "500254",
+        "name": "稚牙虎",
+        "slug": "zhiyahu",
+        "weight": 438,
+        "of": 11224
+       },
+       {
+        "id": "500419",
+        "name": "粒粒蜥",
+        "slug": "lilixi",
+        "weight": 438,
+        "of": 11224
+       },
+       {
+        "id": "500214",
+        "name": "燃燒喵",
+        "slug": "ranmiao",
+        "weight": 526,
+        "of": 11224
+       },
+       {
+        "id": "500293",
+        "name": "爆爆鯊",
+        "slug": "baobaosha",
+        "weight": 526,
+        "of": 11224
+       },
+       {
+        "id": "500516",
+        "name": "木兜兜",
+        "slug": "mudoudou",
+        "weight": 526,
+        "of": 11224
+       },
+       {
+        "id": "500097",
+        "name": "水岩靈",
+        "slug": "shuiyanling",
+        "weight": 329,
+        "of": 11224
+       },
+       {
+        "id": "500812",
+        "name": "豬勇力",
+        "slug": "zhuyongli",
+        "weight": 404,
+        "of": 11224
+       },
+       {
+        "id": "500319",
+        "name": "笑般若",
+        "slug": "xiaobore",
+        "weight": 408,
+        "of": 11224
+       },
+       {
+        "id": "500167",
+        "name": "幼雷爪翼",
+        "slug": "youleizhaoyi",
+        "weight": 408,
+        "of": 11224
+       }
+      ]
+     }
+    ],
+    "guarantee": null
+   },
+   {
+    "egg": "星彩的豐穰奇波蛋",
+    "egg_id": "30201004",
+    "tiers": [
+     {
+      "chance": 10000,
+      "kibo": [
+       {
+        "id": "500602",
+        "name": "寶箱怪",
+        "slug": "baoxiangguai",
+        "weight": 526,
+        "of": 11224
+       },
+       {
+        "id": "500371",
+        "name": "摩空球",
+        "slug": "mokongqiu",
+        "weight": 526,
+        "of": 11224
+       },
+       {
+        "id": "500817",
+        "name": "椒雞",
+        "slug": "jiaoji",
+        "weight": 404,
+        "of": 11224
+       },
+       {
+        "id": "500605",
+        "name": "長尾啾",
+        "slug": "changweijiu",
+        "weight": 526,
+        "of": 11224
+       },
+       {
+        "id": "500557",
+        "name": "小黑小白",
+        "slug": "xiaoheixiaobai",
+        "weight": 438,
+        "of": 11224
+       },
+       {
+        "id": "500129",
+        "name": "呼姆猴",
+        "slug": "humuhou",
+        "weight": 329,
+        "of": 11224
+       },
+       {
+        "id": "500713",
+        "name": "藍寶刺",
+        "slug": "lanbaoci",
+        "weight": 526,
+        "of": 11224
+       },
+       {
+        "id": "500117",
+        "name": "小星喵",
+        "slug": "xiaoxingmiao",
+        "weight": 438,
+        "of": 11224
+       },
+       {
+        "id": "500469",
+        "name": "跳跳稻草人",
+        "slug": "tiaotiaodaocaoren",
+        "weight": 329,
+        "of": 11224
+       },
+       {
+        "id": "500357",
+        "name": "啵啵丁",
+        "slug": "boboding",
+        "weight": 329,
+        "of": 11224
+       },
+       {
+        "id": "500247",
+        "name": "茸茸鼠",
+        "slug": "rongrongshu",
+        "weight": 526,
+        "of": 11224
+       },
+       {
+        "id": "500179",
+        "name": "豎耳蝠",
+        "slug": "shuerfu",
+        "weight": 351,
+        "of": 11224
+       },
+       {
+        "id": "500599",
+        "name": "咩嗷仔",
+        "slug": "mieaozai",
+        "weight": 438,
+        "of": 11224
+       },
+       {
+        "id": "500467",
+        "name": "小岩蹄",
+        "slug": "xiaoyanti",
+        "weight": 351,
+        "of": 11224
+       },
+       {
+        "id": "500815",
+        "name": "幽幽稻草人",
+        "slug": "youyoudaocaoren",
+        "weight": 329,
+        "of": 11224
+       },
+       {
+        "id": "500399",
+        "name": "浮雲",
+        "slug": "fuyun",
+        "weight": 329,
+        "of": 11224
+       },
+       {
+        "id": "500576",
+        "name": "雷咚咚",
+        "slug": "leidongdong",
+        "weight": 526,
+        "of": 11224
+       },
+       {
+        "id": "500254",
+        "name": "稚牙虎",
+        "slug": "zhiyahu",
+        "weight": 438,
+        "of": 11224
+       },
+       {
+        "id": "500419",
+        "name": "粒粒蜥",
+        "slug": "lilixi",
+        "weight": 438,
+        "of": 11224
+       },
+       {
+        "id": "500214",
+        "name": "燃燒喵",
+        "slug": "ranmiao",
+        "weight": 526,
+        "of": 11224
+       },
+       {
+        "id": "500293",
+        "name": "爆爆鯊",
+        "slug": "baobaosha",
+        "weight": 526,
+        "of": 11224
+       },
+       {
+        "id": "500516",
+        "name": "木兜兜",
+        "slug": "mudoudou",
+        "weight": 526,
+        "of": 11224
+       },
+       {
+        "id": "500097",
+        "name": "水岩靈",
+        "slug": "shuiyanling",
+        "weight": 329,
+        "of": 11224
+       },
+       {
+        "id": "500812",
+        "name": "豬勇力",
+        "slug": "zhuyongli",
+        "weight": 404,
+        "of": 11224
+       },
+       {
+        "id": "500319",
+        "name": "笑般若",
+        "slug": "xiaobore",
+        "weight": 408,
+        "of": 11224
+       },
+       {
+        "id": "500167",
+        "name": "幼雷爪翼",
+        "slug": "youleizhaoyi",
+        "weight": 408,
+        "of": 11224
+       }
+      ]
+     }
+    ],
+    "guarantee": null
+   },
+   {
+    "egg": "普通奇波蛋·火",
+    "egg_id": "30202001",
+    "tiers": [
+     {
+      "chance": 10000,
+      "kibo": [
+       {
+        "id": "500817",
+        "name": "椒雞",
+        "slug": "jiaoji",
+        "weight": 2174,
+        "of": 12174
+       },
+       {
+        "id": "500214",
+        "name": "燃燒喵",
+        "slug": "ranmiao",
+        "weight": 2826,
+        "of": 12174
+       },
+       {
+        "id": "500293",
+        "name": "爆爆鯊",
+        "slug": "baobaosha",
+        "weight": 2826,
+        "of": 12174
+       },
+       {
+        "id": "500812",
+        "name": "豬勇力",
+        "slug": "zhuyongli",
+        "weight": 2174,
+        "of": 12174
+       },
+       {
+        "id": "500319",
+        "name": "笑般若",
+        "slug": "xiaobore",
+        "weight": 2174,
+        "of": 12174
+       }
+      ]
+     }
+    ],
+    "guarantee": null
+   },
+   {
+    "egg": "普通奇波蛋·水",
+    "egg_id": "30202002",
+    "tiers": [
+     {
+      "chance": 10000,
+      "kibo": [
+       {
+        "id": "500399",
+        "name": "浮雲",
+        "slug": "fuyun",
+        "weight": 2778,
+        "of": 10000
+       },
+       {
+        "id": "500293",
+        "name": "爆爆鯊",
+        "slug": "baobaosha",
+        "weight": 4444,
+        "of": 10000
+       },
+       {
+        "id": "500097",
+        "name": "水岩靈",
+        "slug": "shuiyanling",
+        "weight": 2778,
+        "of": 10000
+       }
+      ]
+     }
+    ],
+    "guarantee": null
+   },
+   {
+    "egg": "普通奇波蛋·冰",
+    "egg_id": "30202003",
+    "tiers": [
+     {
+      "chance": 10000,
+      "kibo": [
+       {
+        "id": "500713",
+        "name": "藍寶刺",
+        "slug": "lanbaoci",
+        "weight": 5455,
+        "of": 10000
+       },
+       {
+        "id": "500254",
+        "name": "稚牙虎",
+        "slug": "zhiyahu",
+        "weight": 4545,
+        "of": 10000
+       }
+      ]
+     }
+    ],
+    "guarantee": null
+   },
+   {
+    "egg": "普通奇波蛋·風",
+    "egg_id": "30202004",
+    "tiers": [
+     {
+      "chance": 10000,
+      "kibo": [
+       {
+        "id": "500120",
+        "name": "哈加",
+        "slug": "hajia",
+        "weight": 1444,
+        "of": 10000
+       },
+       {
+        "id": "500371",
+        "name": "摩空球",
+        "slug": "mokongqiu",
+        "weight": 2599,
+        "of": 10000
+       },
+       {
+        "id": "500092",
+        "name": "伶牙狼",
+        "slug": "lingyalang",
+        "weight": 1733,
+        "of": 10000
+       },
+       {
+        "id": "500605",
+        "name": "長尾啾",
+        "slug": "changweijiu",
+        "weight": 2599,
+        "of": 10000
+       },
+       {
+        "id": "500357",
+        "name": "啵啵丁",
+        "slug": "boboding",
+        "weight": 1625,
+        "of": 10000
+       }
+      ]
+     }
+    ],
+    "guarantee": null
+   },
+   {
+    "egg": "普通奇波蛋·木",
+    "egg_id": "30202005",
+    "tiers": [
+     {
+      "chance": 10000,
+      "kibo": [
+       {
+        "id": "500023",
+        "name": "苗雞",
+        "slug": "miaoji",
+        "weight": 2027,
+        "of": 10000
+       },
+       {
+        "id": "500357",
+        "name": "啵啵丁",
+        "slug": "boboding",
+        "weight": 2027,
+        "of": 10000
+       },
+       {
+        "id": "500419",
+        "name": "粒粒蜥",
+        "slug": "lilixi",
+        "weight": 2703,
+        "of": 10000
+       },
+       {
+        "id": "500516",
+        "name": "木兜兜",
+        "slug": "mudoudou",
+        "weight": 3243,
+        "of": 10000
+       }
+      ]
+     }
+    ],
+    "guarantee": null
+   },
+   {
+    "egg": "普通奇波蛋·地",
+    "egg_id": "30202006",
+    "tiers": [
+     {
+      "chance": 10000,
+      "kibo": [
+       {
+        "id": "500713",
+        "name": "藍寶刺",
+        "slug": "lanbaoci",
+        "weight": 1574,
+        "of": 10000
+       },
+       {
+        "id": "500469",
+        "name": "跳跳稻草人",
+        "slug": "tiaotiaodaocaoren",
+        "weight": 984,
+        "of": 10000
+       },
+       {
+        "id": "500599",
+        "name": "咩嗷仔",
+        "slug": "mieaozai",
+        "weight": 1312,
+        "of": 10000
+       },
+       {
+        "id": "500467",
+        "name": "小岩蹄",
+        "slug": "xiaoyanti",
+        "weight": 1049,
+        "of": 10000
+       },
+       {
+        "id": "500815",
+        "name": "幽幽稻草人",
+        "slug": "youyoudaocaoren",
+        "weight": 984,
+        "of": 10000
+       },
+       {
+        "id": "500576",
+        "name": "雷咚咚",
+        "slug": "leidongdong",
+        "weight": 1574,
+        "of": 10000
+       },
+       {
+        "id": "500419",
+        "name": "粒粒蜥",
+        "slug": "lilixi",
+        "weight": 1312,
+        "of": 10000
+       },
+       {
+        "id": "500812",
+        "name": "豬勇力",
+        "slug": "zhuyongli",
+        "weight": 1211,
+        "of": 10000
+       }
+      ]
+     }
+    ],
+    "guarantee": null
+   },
+   {
+    "egg": "普通奇波蛋·雷",
+    "egg_id": "30202007",
+    "tiers": [
+     {
+      "chance": 10000,
+      "kibo": [
+       {
+        "id": "500129",
+        "name": "呼姆猴",
+        "slug": "humuhou",
+        "weight": 2381,
+        "of": 12381
+       },
+       {
+        "id": "500247",
+        "name": "茸茸鼠",
+        "slug": "rongrongshu",
+        "weight": 3810,
+        "of": 12381
+       },
+       {
+        "id": "500576",
+        "name": "雷咚咚",
+        "slug": "leidongdong",
+        "weight": 3810,
+        "of": 12381
+       },
+       {
+        "id": "500167",
+        "name": "幼雷爪翼",
+        "slug": "youleizhaoyi",
+        "weight": 2380,
+        "of": 12381
+       }
+      ]
+     }
+    ],
+    "guarantee": null
+   },
+   {
+    "egg": "普通奇波蛋·光",
+    "egg_id": "30202008",
+    "tiers": [
+     {
+      "chance": 10000,
+      "kibo": [
+       {
+        "id": "500365",
+        "name": "螢螢",
+        "slug": "yingying",
+        "weight": 4000,
+        "of": 10000
+       },
+       {
+        "id": "500206",
+        "name": "馱馱龍",
+        "slug": "tuotuolong",
+        "weight": 2667,
+        "of": 10000
+       },
+       {
+        "id": "500117",
+        "name": "小星喵",
+        "slug": "xiaoxingmiao",
+        "weight": 3333,
+        "of": 10000
+       }
+      ]
+     }
+    ],
+    "guarantee": null
+   },
+   {
+    "egg": "普通奇波蛋·暗",
+    "egg_id": "30202009",
+    "tiers": [
+     {
+      "chance": 10000,
+      "kibo": [
+       {
+        "id": "500213",
+        "name": "菇嚕嚕",
+        "slug": "gululu",
+        "weight": 1379,
+        "of": 11724
+       },
+       {
+        "id": "500602",
+        "name": "寶箱怪",
+        "slug": "baoxiangguai",
+        "weight": 2759,
+        "of": 11724
+       },
+       {
+        "id": "500557",
+        "name": "小黑小白",
+        "slug": "xiaoheixiaobai",
+        "weight": 2299,
+        "of": 11724
+       },
+       {
+        "id": "500179",
+        "name": "豎耳蝠",
+        "slug": "shuerfu",
+        "weight": 1839,
+        "of": 11724
+       },
+       {
+        "id": "500815",
+        "name": "幽幽稻草人",
+        "slug": "youyoudaocaoren",
+        "weight": 1724,
+        "of": 11724
+       },
+       {
+        "id": "500319",
+        "name": "笑般若",
+        "slug": "xiaobore",
+        "weight": 1724,
+        "of": 11724
+       }
+      ]
+     }
+    ],
+    "guarantee": null
+   },
+   {
+    "egg": "閃耀的奇波蛋·火",
+    "egg_id": "40003001",
+    "tiers": [
+     {
+      "chance": 1600,
+      "kibo": [
+       {
+        "id": "500609",
+        "name": "青華幼狐",
+        "slug": "qinghuayouhu",
+        "weight": 10000,
+        "of": 10000
+       }
+      ]
+     },
+     {
+      "chance": 8400,
+      "kibo": [
+       {
+        "id": "500083",
+        "name": "滾地犰",
+        "slug": "gundiqiu",
+        "weight": 985,
+        "of": 11136
+       },
+       {
+        "id": "500138",
+        "name": "紅寶蟲",
+        "slug": "hongbaochong",
+        "weight": 985,
+        "of": 11136
+       },
+       {
+        "id": "500037",
+        "name": "焰羊羊",
+        "slug": "yanyangyang",
+        "weight": 985,
+        "of": 11136
+       },
+       {
+        "id": "500058",
+        "name": "焰翎龍",
+        "slug": "yanlinglong",
+        "weight": 985,
+        "of": 11136
+       },
+       {
+        "id": "500211",
+        "name": "火岩靈",
+        "slug": "huoyanling",
+        "weight": 985,
+        "of": 11136
+       },
+       {
+        "id": "500214",
+        "name": "燃燒喵",
+        "slug": "ranmiao",
+        "weight": 1477,
+        "of": 11136
+       },
+       {
+        "id": "500244",
+        "name": "焰哞哞",
+        "slug": "yanmoumou",
+        "weight": 985,
+        "of": 11136
+       },
+       {
+        "id": "500293",
+        "name": "爆爆鯊",
+        "slug": "baobaosha",
+        "weight": 1477,
+        "of": 11136
+       },
+       {
+        "id": "500812",
+        "name": "豬勇力",
+        "slug": "zhuyongli",
+        "weight": 1136,
+        "of": 11136
+       },
+       {
+        "id": "500319",
+        "name": "笑般若",
+        "slug": "xiaobore",
+        "weight": 1136,
+        "of": 11136
+       }
+      ]
+     }
+    ],
+    "guarantee": null
+   },
+   {
+    "egg": "奇特的奇波蛋·火",
+    "egg_id": "40003002",
+    "tiers": [
+     {
+      "chance": 1600,
+      "kibo": [
+       {
+        "id": "500764",
+        "name": "熾龍仔",
+        "slug": "chilongzai",
+        "weight": 10000,
+        "of": 10000
+       }
+      ]
+     },
+     {
+      "chance": 8400,
+      "kibo": [
+       {
+        "id": "500083",
+        "name": "滾地犰",
+        "slug": "gundiqiu",
+        "weight": 985,
+        "of": 11136
+       },
+       {
+        "id": "500138",
+        "name": "紅寶蟲",
+        "slug": "hongbaochong",
+        "weight": 985,
+        "of": 11136
+       },
+       {
+        "id": "500037",
+        "name": "焰羊羊",
+        "slug": "yanyangyang",
+        "weight": 985,
+        "of": 11136
+       },
+       {
+        "id": "500058",
+        "name": "焰翎龍",
+        "slug": "yanlinglong",
+        "weight": 985,
+        "of": 11136
+       },
+       {
+        "id": "500211",
+        "name": "火岩靈",
+        "slug": "huoyanling",
+        "weight": 985,
+        "of": 11136
+       },
+       {
+        "id": "500214",
+        "name": "燃燒喵",
+        "slug": "ranmiao",
+        "weight": 1477,
+        "of": 11136
+       },
+       {
+        "id": "500244",
+        "name": "焰哞哞",
+        "slug": "yanmoumou",
+        "weight": 985,
+        "of": 11136
+       },
+       {
+        "id": "500293",
+        "name": "爆爆鯊",
+        "slug": "baobaosha",
+        "weight": 1477,
+        "of": 11136
+       },
+       {
+        "id": "500812",
+        "name": "豬勇力",
+        "slug": "zhuyongli",
+        "weight": 1136,
+        "of": 11136
+       },
+       {
+        "id": "500319",
+        "name": "笑般若",
+        "slug": "xiaobore",
+        "weight": 1136,
+        "of": 11136
+       }
+      ]
+     }
+    ],
+    "guarantee": null
+   },
+   {
+    "egg": "閃耀的奇波蛋·水",
+    "egg_id": "40003003",
+    "tiers": [
+     {
+      "chance": 1600,
+      "kibo": [
+       {
+        "id": "500110",
+        "name": "寶藍雛龍",
+        "slug": "baolanchulong",
+        "weight": 10000,
+        "of": 10000
+       }
+      ]
+     },
+     {
+      "chance": 8400,
+      "kibo": [
+       {
+        "id": "500066",
+        "name": "兔耳鰩",
+        "slug": "tueryao",
+        "weight": 1569,
+        "of": 10002
+       },
+       {
+        "id": "500399",
+        "name": "浮雲",
+        "slug": "fuyun",
+        "weight": 1471,
+        "of": 10002
+       },
+       {
+        "id": "500261",
+        "name": "河狸仔",
+        "slug": "helizai",
+        "weight": 1569,
+        "of": 10002
+       },
+       {
+        "id": "500186",
+        "name": "布魯達",
+        "slug": "buluda",
+        "weight": 1569,
+        "of": 10002
+       },
+       {
+        "id": "500293",
+        "name": "爆爆鯊",
+        "slug": "baobaosha",
+        "weight": 2353,
+        "of": 10002
+       },
+       {
+        "id": "500097",
+        "name": "水岩靈",
+        "slug": "shuiyanling",
+        "weight": 1471,
+        "of": 10002
+       }
+      ]
+     }
+    ],
+    "guarantee": null
+   },
+   {
+    "egg": "閃耀的奇波蛋·冰",
+    "egg_id": "40003004",
+    "tiers": [
+     {
+      "chance": 1600,
+      "kibo": [
+       {
+        "id": "500079",
+        "name": "雪球",
+        "slug": "xueqiu",
+        "weight": 10000,
+        "of": 10000
+       }
+      ]
+     },
+     {
+      "chance": 8400,
+      "kibo": [
+       {
+        "id": "500713",
+        "name": "藍寶刺",
+        "slug": "lanbaoci",
+        "weight": 4000,
+        "of": 10000
+       },
+       {
+        "id": "500020",
+        "name": "小雪狼",
+        "slug": "xiaoxuelang",
+        "weight": 2667,
+        "of": 10000
+       },
+       {
+        "id": "500254",
+        "name": "稚牙虎",
+        "slug": "zhiyahu",
+        "weight": 3333,
+        "of": 10000
+       }
+      ]
+     }
+    ],
+    "guarantee": null
+   },
+   {
+    "egg": "閃耀的奇波蛋·風",
+    "egg_id": "40003005",
+    "tiers": [
+     {
+      "chance": 1600,
+      "kibo": [
+       {
+        "id": "500054",
+        "name": "鷹嘴獸",
+        "slug": "yingzuishou",
+        "weight": 10000,
+        "of": 10000
+       }
+      ]
+     },
+     {
+      "chance": 8400,
+      "kibo": [
+       {
+        "id": "500605",
+        "name": "長尾啾",
+        "slug": "changweijiu",
+        "weight": 1905,
+        "of": 10000
+       },
+       {
+        "id": "500064",
+        "name": "柔風鷹",
+        "slug": "roufengying",
+        "weight": 1270,
+        "of": 10000
+       },
+       {
+        "id": "500357",
+        "name": "啵啵丁",
+        "slug": "boboding",
+        "weight": 1190,
+        "of": 10000
+       },
+       {
+        "id": "500368",
+        "name": "小音浮",
+        "slug": "xiaoyinfu",
+        "weight": 1190,
+        "of": 10000
+       },
+       {
+        "id": "500573",
+        "name": "小夜蝠",
+        "slug": "xiaoyefu",
+        "weight": 1905,
+        "of": 10000
+       },
+       {
+        "id": "500043",
+        "name": "小浮蝶",
+        "slug": "xiaofudie",
+        "weight": 1270,
+        "of": 10000
+       },
+       {
+        "id": "500304",
+        "name": "庫庫",
+        "slug": "kuku",
+        "weight": 1270,
+        "of": 10000
+       }
+      ]
+     }
+    ],
+    "guarantee": null
+   },
+   {
+    "egg": "閃耀的奇波蛋·雷",
+    "egg_id": "40003006",
+    "tiers": [
+     {
+      "chance": 1600,
+      "kibo": [
+       {
+        "id": "500069",
+        "name": "導電螳",
+        "slug": "daodiantang",
+        "weight": 10000,
+        "of": 10000
+       }
+      ]
+     },
+     {
+      "chance": 8400,
+      "kibo": [
+       {
+        "id": "500129",
+        "name": "呼姆猴",
+        "slug": "humuhou",
+        "weight": 1316,
+        "of": 10000
+       },
+       {
+        "id": "500247",
+        "name": "茸茸鼠",
+        "slug": "rongrongshu",
+        "weight": 2105,
+        "of": 10000
+       },
+       {
+        "id": "500368",
+        "name": "小音浮",
+        "slug": "xiaoyinfu",
+        "weight": 1316,
+        "of": 10000
+       },
+       {
+        "id": "500576",
+        "name": "雷咚咚",
+        "slug": "leidongdong",
+        "weight": 2105,
+        "of": 10000
+       },
+       {
+        "id": "500057",
+        "name": "豬古力",
+        "slug": "zhuguli",
+        "weight": 1404,
+        "of": 10000
+       },
+       {
+        "id": "500167",
+        "name": "幼雷爪翼",
+        "slug": "youleizhaoyi",
+        "weight": 1754,
+        "of": 10000
+       }
+      ]
+     }
+    ],
+    "guarantee": null
+   },
+   {
+    "egg": "閃耀的奇波蛋·火",
+    "egg_id": "40003007",
+    "tiers": [
+     {
+      "chance": 1600,
+      "kibo": [
+       {
+        "id": "500609",
+        "name": "青華幼狐",
+        "slug": "qinghuayouhu",
+        "weight": 10000,
+        "of": 10000
+       }
+      ]
+     },
+     {
+      "chance": 8400,
+      "kibo": [
+       {
+        "id": "500083",
+        "name": "滾地犰",
+        "slug": "gundiqiu",
+        "weight": 985,
+        "of": 11136
+       },
+       {
+        "id": "500138",
+        "name": "紅寶蟲",
+        "slug": "hongbaochong",
+        "weight": 985,
+        "of": 11136
+       },
+       {
+        "id": "500037",
+        "name": "焰羊羊",
+        "slug": "yanyangyang",
+        "weight": 985,
+        "of": 11136
+       },
+       {
+        "id": "500058",
+        "name": "焰翎龍",
+        "slug": "yanlinglong",
+        "weight": 985,
+        "of": 11136
+       },
+       {
+        "id": "500211",
+        "name": "火岩靈",
+        "slug": "huoyanling",
+        "weight": 985,
+        "of": 11136
+       },
+       {
+        "id": "500214",
+        "name": "燃燒喵",
+        "slug": "ranmiao",
+        "weight": 1477,
+        "of": 11136
+       },
+       {
+        "id": "500244",
+        "name": "焰哞哞",
+        "slug": "yanmoumou",
+        "weight": 985,
+        "of": 11136
+       },
+       {
+        "id": "500293",
+        "name": "爆爆鯊",
+        "slug": "baobaosha",
+        "weight": 1477,
+        "of": 11136
+       },
+       {
+        "id": "500812",
+        "name": "豬勇力",
+        "slug": "zhuyongli",
+        "weight": 1136,
+        "of": 11136
+       },
+       {
+        "id": "500319",
+        "name": "笑般若",
+        "slug": "xiaobore",
+        "weight": 1136,
+        "of": 11136
+       }
+      ]
+     }
+    ],
+    "guarantee": {
+     "id": 4001,
+     "hatches": 6,
+     "kibo": {
+      "id": "500609",
+      "name": "青華幼狐",
+      "slug": "qinghuayouhu"
+     }
+    }
+   },
+   {
+    "egg": "奇特的奇波蛋·火",
+    "egg_id": "40003008",
+    "tiers": [
+     {
+      "chance": 1600,
+      "kibo": [
+       {
+        "id": "500764",
+        "name": "熾龍仔",
+        "slug": "chilongzai",
+        "weight": 10000,
+        "of": 10000
+       }
+      ]
+     },
+     {
+      "chance": 8400,
+      "kibo": [
+       {
+        "id": "500083",
+        "name": "滾地犰",
+        "slug": "gundiqiu",
+        "weight": 985,
+        "of": 11136
+       },
+       {
+        "id": "500138",
+        "name": "紅寶蟲",
+        "slug": "hongbaochong",
+        "weight": 985,
+        "of": 11136
+       },
+       {
+        "id": "500037",
+        "name": "焰羊羊",
+        "slug": "yanyangyang",
+        "weight": 985,
+        "of": 11136
+       },
+       {
+        "id": "500058",
+        "name": "焰翎龍",
+        "slug": "yanlinglong",
+        "weight": 985,
+        "of": 11136
+       },
+       {
+        "id": "500211",
+        "name": "火岩靈",
+        "slug": "huoyanling",
+        "weight": 985,
+        "of": 11136
+       },
+       {
+        "id": "500214",
+        "name": "燃燒喵",
+        "slug": "ranmiao",
+        "weight": 1477,
+        "of": 11136
+       },
+       {
+        "id": "500244",
+        "name": "焰哞哞",
+        "slug": "yanmoumou",
+        "weight": 985,
+        "of": 11136
+       },
+       {
+        "id": "500293",
+        "name": "爆爆鯊",
+        "slug": "baobaosha",
+        "weight": 1477,
+        "of": 11136
+       },
+       {
+        "id": "500812",
+        "name": "豬勇力",
+        "slug": "zhuyongli",
+        "weight": 1136,
+        "of": 11136
+       },
+       {
+        "id": "500319",
+        "name": "笑般若",
+        "slug": "xiaobore",
+        "weight": 1136,
+        "of": 11136
+       }
+      ]
+     }
+    ],
+    "guarantee": {
+     "id": 4002,
+     "hatches": 6,
+     "kibo": {
+      "id": "500764",
+      "name": "熾龍仔",
+      "slug": "chilongzai"
+     }
+    }
+   },
+   {
+    "egg": "閃耀的奇波蛋·水",
+    "egg_id": "40003009",
+    "tiers": [
+     {
+      "chance": 1600,
+      "kibo": [
+       {
+        "id": "500110",
+        "name": "寶藍雛龍",
+        "slug": "baolanchulong",
+        "weight": 10000,
+        "of": 10000
+       }
+      ]
+     },
+     {
+      "chance": 8400,
+      "kibo": [
+       {
+        "id": "500066",
+        "name": "兔耳鰩",
+        "slug": "tueryao",
+        "weight": 1569,
+        "of": 10002
+       },
+       {
+        "id": "500399",
+        "name": "浮雲",
+        "slug": "fuyun",
+        "weight": 1471,
+        "of": 10002
+       },
+       {
+        "id": "500261",
+        "name": "河狸仔",
+        "slug": "helizai",
+        "weight": 1569,
+        "of": 10002
+       },
+       {
+        "id": "500186",
+        "name": "布魯達",
+        "slug": "buluda",
+        "weight": 1569,
+        "of": 10002
+       },
+       {
+        "id": "500293",
+        "name": "爆爆鯊",
+        "slug": "baobaosha",
+        "weight": 2353,
+        "of": 10002
+       },
+       {
+        "id": "500097",
+        "name": "水岩靈",
+        "slug": "shuiyanling",
+        "weight": 1471,
+        "of": 10002
+       }
+      ]
+     }
+    ],
+    "guarantee": {
+     "id": 4003,
+     "hatches": 6,
+     "kibo": {
+      "id": "500110",
+      "name": "寶藍雛龍",
+      "slug": "baolanchulong"
+     }
+    }
+   },
+   {
+    "egg": "閃耀的奇波蛋·冰",
+    "egg_id": "40003010",
+    "tiers": [
+     {
+      "chance": 1600,
+      "kibo": [
+       {
+        "id": "500079",
+        "name": "雪球",
+        "slug": "xueqiu",
+        "weight": 10000,
+        "of": 10000
+       }
+      ]
+     },
+     {
+      "chance": 8400,
+      "kibo": [
+       {
+        "id": "500713",
+        "name": "藍寶刺",
+        "slug": "lanbaoci",
+        "weight": 4000,
+        "of": 10000
+       },
+       {
+        "id": "500020",
+        "name": "小雪狼",
+        "slug": "xiaoxuelang",
+        "weight": 2667,
+        "of": 10000
+       },
+       {
+        "id": "500254",
+        "name": "稚牙虎",
+        "slug": "zhiyahu",
+        "weight": 3333,
+        "of": 10000
+       }
+      ]
+     }
+    ],
+    "guarantee": {
+     "id": 4004,
+     "hatches": 6,
+     "kibo": {
+      "id": "500079",
+      "name": "雪球",
+      "slug": "xueqiu"
+     }
+    }
+   },
+   {
+    "egg": "閃耀的奇波蛋·風",
+    "egg_id": "40003011",
+    "tiers": [
+     {
+      "chance": 1600,
+      "kibo": [
+       {
+        "id": "500054",
+        "name": "鷹嘴獸",
+        "slug": "yingzuishou",
+        "weight": 10000,
+        "of": 10000
+       }
+      ]
+     },
+     {
+      "chance": 8400,
+      "kibo": [
+       {
+        "id": "500605",
+        "name": "長尾啾",
+        "slug": "changweijiu",
+        "weight": 1905,
+        "of": 10000
+       },
+       {
+        "id": "500064",
+        "name": "柔風鷹",
+        "slug": "roufengying",
+        "weight": 1270,
+        "of": 10000
+       },
+       {
+        "id": "500357",
+        "name": "啵啵丁",
+        "slug": "boboding",
+        "weight": 1190,
+        "of": 10000
+       },
+       {
+        "id": "500368",
+        "name": "小音浮",
+        "slug": "xiaoyinfu",
+        "weight": 1190,
+        "of": 10000
+       },
+       {
+        "id": "500573",
+        "name": "小夜蝠",
+        "slug": "xiaoyefu",
+        "weight": 1905,
+        "of": 10000
+       },
+       {
+        "id": "500043",
+        "name": "小浮蝶",
+        "slug": "xiaofudie",
+        "weight": 1270,
+        "of": 10000
+       },
+       {
+        "id": "500304",
+        "name": "庫庫",
+        "slug": "kuku",
+        "weight": 1270,
+        "of": 10000
+       }
+      ]
+     }
+    ],
+    "guarantee": {
+     "id": 4005,
+     "hatches": 6,
+     "kibo": {
+      "id": "500054",
+      "name": "鷹嘴獸",
+      "slug": "yingzuishou"
+     }
+    }
+   },
+   {
+    "egg": "閃耀的奇波蛋·雷",
+    "egg_id": "40003012",
+    "tiers": [
+     {
+      "chance": 1600,
+      "kibo": [
+       {
+        "id": "500069",
+        "name": "導電螳",
+        "slug": "daodiantang",
+        "weight": 10000,
+        "of": 10000
+       }
+      ]
+     },
+     {
+      "chance": 8400,
+      "kibo": [
+       {
+        "id": "500129",
+        "name": "呼姆猴",
+        "slug": "humuhou",
+        "weight": 1316,
+        "of": 10000
+       },
+       {
+        "id": "500247",
+        "name": "茸茸鼠",
+        "slug": "rongrongshu",
+        "weight": 2105,
+        "of": 10000
+       },
+       {
+        "id": "500368",
+        "name": "小音浮",
+        "slug": "xiaoyinfu",
+        "weight": 1316,
+        "of": 10000
+       },
+       {
+        "id": "500576",
+        "name": "雷咚咚",
+        "slug": "leidongdong",
+        "weight": 2105,
+        "of": 10000
+       },
+       {
+        "id": "500057",
+        "name": "豬古力",
+        "slug": "zhuguli",
+        "weight": 1404,
+        "of": 10000
+       },
+       {
+        "id": "500167",
+        "name": "幼雷爪翼",
+        "slug": "youleizhaoyi",
+        "weight": 1754,
+        "of": 10000
+       }
+      ]
+     }
+    ],
+    "guarantee": {
+     "id": 4006,
+     "hatches": 6,
+     "kibo": {
+      "id": "500069",
+      "name": "導電螳",
+      "slug": "daodiantang"
+     }
+    }
+   },
+   {
+    "egg": "曦光之蛋",
+    "egg_id": "50001201",
+    "tiers": [
+     {
+      "chance": 10000,
+      "kibo": [
+       {
+        "id": "500609",
+        "name": "青華幼狐",
+        "slug": "qinghuayouhu",
+        "weight": 1,
+        "of": 6
+       },
+       {
+        "id": "500764",
+        "name": "熾龍仔",
+        "slug": "chilongzai",
+        "weight": 1,
+        "of": 6
+       },
+       {
+        "id": "500110",
+        "name": "寶藍雛龍",
+        "slug": "baolanchulong",
+        "weight": 1,
+        "of": 6
+       },
+       {
+        "id": "500079",
+        "name": "雪球",
+        "slug": "xueqiu",
+        "weight": 1,
+        "of": 6
+       },
+       {
+        "id": "500054",
+        "name": "鷹嘴獸",
+        "slug": "yingzuishou",
+        "weight": 1,
+        "of": 6
+       },
+       {
+        "id": "500069",
+        "name": "導電螳",
+        "slug": "daodiantang",
+        "weight": 1,
+        "of": 6
+       }
+      ]
+     }
+    ],
+    "guarantee": null
+   },
+   {
+    "egg": "冰鱗之蛋",
+    "egg_id": "50003001",
+    "tiers": [
+     {
+      "chance": 1600,
+      "kibo": [
+       {
+        "id": "500871",
+        "name": "玉鱗玄龍",
+        "slug": "yulinxuanlong",
+        "weight": 10000,
+        "of": 10000
+       }
+      ]
+     },
+     {
+      "chance": 8400,
+      "kibo": [
+       {
+        "id": "500244",
+        "name": "焰哞哞",
+        "slug": "yanmoumou",
+        "weight": 1000,
+        "of": 10000
+       },
+       {
+        "id": "500261",
+        "name": "河狸仔",
+        "slug": "helizai",
+        "weight": 1000,
+        "of": 10000
+       },
+       {
+        "id": "500258",
+        "name": "小芽狐",
+        "slug": "xiaoyahu",
+        "weight": 1000,
+        "of": 10000
+       },
+       {
+        "id": "500319",
+        "name": "笑般若",
+        "slug": "xiaobore",
+        "weight": 1000,
+        "of": 10000
+       },
+       {
+        "id": "500167",
+        "name": "幼雷爪翼",
+        "slug": "youleizhaoyi",
+        "weight": 1000,
+        "of": 10000
+       },
+       {
+        "id": "500254",
+        "name": "稚牙虎",
+        "slug": "zhiyahu",
+        "weight": 1000,
+        "of": 10000
+       },
+       {
+        "id": "500399",
+        "name": "浮雲",
+        "slug": "fuyun",
+        "weight": 1000,
+        "of": 10000
+       },
+       {
+        "id": "500573",
+        "name": "小夜蝠",
+        "slug": "xiaoyefu",
+        "weight": 1000,
+        "of": 10000
+       },
+       {
+        "id": "500043",
+        "name": "小浮蝶",
+        "slug": "xiaofudie",
+        "weight": 1000,
+        "of": 10000
+       },
+       {
+        "id": "500304",
+        "name": "庫庫",
+        "slug": "kuku",
+        "weight": 1000,
+        "of": 10000
+       }
+      ]
+     }
+    ],
+    "guarantee": {
+     "id": 5002,
+     "hatches": 6,
+     "kibo": {
+      "id": "500871",
+      "name": "玉鱗玄龍",
+      "slug": "yulinxuanlong"
+     }
+    }
+   }
+  ]
+ },
+ "special_forms": [
+  {
+   "id": "500001",
+   "name": "迅狼",
+   "slug": "xunlang",
+   "daily": {
+    "異色": 0,
+    "閃光": 750,
+    "異色閃光": 0,
+    "星彩": 1125,
+    "星彩閃光": 322
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 150,
+    "異色閃光": 0,
+    "星彩": 225,
+    "星彩閃光": 64
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500002",
+   "name": "水靈仔",
+   "slug": "shuilingzai",
+   "daily": {
+    "異色": 1250,
+    "閃光": 834,
+    "異色閃光": 358,
+    "星彩": 1250,
+    "星彩閃光": 358
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 250,
+    "閃光": 167,
+    "異色閃光": 72,
+    "星彩": 250,
+    "星彩閃光": 72
+   },
+   "once_total": 1000001,
+   "alt_weights": null
+  },
+  {
+   "id": "500003",
+   "name": "水靈偶",
+   "slug": "shuilingou",
+   "daily": {
+    "異色": 1250,
+    "閃光": 834,
+    "異色閃光": 358,
+    "星彩": 1250,
+    "星彩閃光": 358
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 250,
+    "閃光": 167,
+    "異色閃光": 72,
+    "星彩": 250,
+    "星彩閃光": 72
+   },
+   "once_total": 1000001,
+   "alt_weights": null
+  },
+  {
+   "id": "500004",
+   "name": "汐靈偶",
+   "slug": "xilingou",
+   "daily": {
+    "異色": 1250,
+    "閃光": 834,
+    "異色閃光": 358,
+    "星彩": 1250,
+    "星彩閃光": 358
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 250,
+    "閃光": 167,
+    "異色閃光": 72,
+    "星彩": 250,
+    "星彩閃光": 72
+   },
+   "once_total": 1000001,
+   "alt_weights": null
+  },
+  {
+   "id": "500005",
+   "name": "火靈仔",
+   "slug": "huolingzai",
+   "daily": {
+    "異色": 0,
+    "閃光": 834,
+    "異色閃光": 0,
+    "星彩": 1250,
+    "星彩閃光": 358
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 167,
+    "異色閃光": 0,
+    "星彩": 250,
+    "星彩閃光": 72
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500006",
+   "name": "火靈偶",
+   "slug": "huolingou",
+   "daily": {
+    "異色": 0,
+    "閃光": 834,
+    "異色閃光": 0,
+    "星彩": 1250,
+    "星彩閃光": 358
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 167,
+    "異色閃光": 0,
+    "星彩": 250,
+    "星彩閃光": 72
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500007",
+   "name": "焰靈偶",
+   "slug": "yanlingou",
+   "daily": {
+    "異色": 0,
+    "閃光": 834,
+    "異色閃光": 0,
+    "星彩": 1250,
+    "星彩閃光": 358
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 167,
+    "異色閃光": 0,
+    "星彩": 250,
+    "星彩閃光": 72
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500020",
+   "name": "小雪狼",
+   "slug": "xiaoxuelang",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500021",
+   "name": "冰速狼",
+   "slug": "bingsulang",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500022",
+   "name": "霜刃狼",
+   "slug": "shuangrenlang",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500023",
+   "name": "苗雞",
+   "slug": "miaoji",
+   "daily": {
+    "異色": 1125,
+    "閃光": 750,
+    "異色閃光": 322,
+    "星彩": 1125,
+    "星彩閃光": 322
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 225,
+    "閃光": 150,
+    "異色閃光": 64,
+    "星彩": 225,
+    "星彩閃光": 64
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500024",
+   "name": "菜雞",
+   "slug": "caiji",
+   "daily": {
+    "異色": 1125,
+    "閃光": 750,
+    "異色閃光": 322,
+    "星彩": 1125,
+    "星彩閃光": 322
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 225,
+    "閃光": 150,
+    "異色閃光": 64,
+    "星彩": 225,
+    "星彩閃光": 64
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500025",
+   "name": "拉加野豬",
+   "slug": "lajiayezhu",
+   "daily": {
+    "異色": 1000,
+    "閃光": 666,
+    "異色閃光": 286,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 200,
+    "閃光": 133,
+    "異色閃光": 57,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500026",
+   "name": "碧羽靈龍",
+   "slug": "biyulinglong",
+   "daily": {
+    "異色": 0,
+    "閃光": 582,
+    "異色閃光": 0,
+    "星彩": 875,
+    "星彩閃光": 250
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 116,
+    "異色閃光": 0,
+    "星彩": 175,
+    "星彩閃光": 50
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500035",
+   "name": "葉冠駝",
+   "slug": "yeguantuo",
+   "daily": {
+    "異色": 1188,
+    "閃光": 792,
+    "異色閃光": 340,
+    "星彩": 1188,
+    "星彩閃光": 340
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 238,
+    "閃光": 158,
+    "異色閃光": 68,
+    "星彩": 238,
+    "星彩閃光": 68
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500037",
+   "name": "焰羊羊",
+   "slug": "yanyangyang",
+   "daily": {
+    "異色": 1063,
+    "閃光": 708,
+    "異色閃光": 304,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 213,
+    "閃光": 142,
+    "異色閃光": 61,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000001,
+   "alt_weights": null
+  },
+  {
+   "id": "500038",
+   "name": "尾火羊",
+   "slug": "weihuoyang",
+   "daily": {
+    "異色": 1063,
+    "閃光": 708,
+    "異色閃光": 304,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 213,
+    "閃光": 142,
+    "異色閃光": 61,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000001,
+   "alt_weights": null
+  },
+  {
+   "id": "500039",
+   "name": "炎灼角羊",
+   "slug": "yanzhuojiaoyang",
+   "daily": {
+    "異色": 1063,
+    "閃光": 708,
+    "異色閃光": 304,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 213,
+    "閃光": 142,
+    "異色閃光": 61,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000001,
+   "alt_weights": null
+  },
+  {
+   "id": "500040",
+   "name": "鐵球蜥",
+   "slug": "tieqiuxi",
+   "daily": {
+    "異色": 1000,
+    "閃光": 666,
+    "異色閃光": 286,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 200,
+    "閃光": 133,
+    "異色閃光": 57,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500041",
+   "name": "三角蜥",
+   "slug": "sanjiaoxi",
+   "daily": {
+    "異色": 1000,
+    "閃光": 666,
+    "異色閃光": 286,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 200,
+    "閃光": 133,
+    "異色閃光": 57,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500042",
+   "name": "角鬥蜥",
+   "slug": "juedouxi",
+   "daily": {
+    "異色": 875,
+    "閃光": 582,
+    "異色閃光": 250,
+    "星彩": 875,
+    "星彩閃光": 250
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 175,
+    "閃光": 116,
+    "異色閃光": 50,
+    "星彩": 175,
+    "星彩閃光": 50
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500043",
+   "name": "小浮蝶",
+   "slug": "xiaofudie",
+   "daily": {
+    "異色": 1000,
+    "閃光": 666,
+    "異色閃光": 286,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 200,
+    "閃光": 133,
+    "異色閃光": 57,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": [
+    33,
+    33,
+    33
+   ]
+  },
+  {
+   "id": "500044",
+   "name": "浮蝶",
+   "slug": "fudie",
+   "daily": {
+    "異色": 1000,
+    "閃光": 666,
+    "異色閃光": 286,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 200,
+    "閃光": 133,
+    "異色閃光": 57,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": [
+    33,
+    33,
+    33
+   ]
+  },
+  {
+   "id": "500045",
+   "name": "幻蝶",
+   "slug": "huandie",
+   "daily": {
+    "異色": 1000,
+    "閃光": 666,
+    "異色閃光": 286,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 200,
+    "閃光": 133,
+    "異色閃光": 57,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": [
+    33,
+    33,
+    33
+   ]
+  },
+  {
+   "id": "500046",
+   "name": "木靈苞",
+   "slug": "mulingbao",
+   "daily": {
+    "異色": 1188,
+    "閃光": 792,
+    "異色閃光": 340,
+    "星彩": 1188,
+    "星彩閃光": 340
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 238,
+    "閃光": 158,
+    "異色閃光": 68,
+    "星彩": 238,
+    "星彩閃光": 68
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500047",
+   "name": "木靈朵",
+   "slug": "mulingduo",
+   "daily": {
+    "異色": 1188,
+    "閃光": 792,
+    "異色閃光": 340,
+    "星彩": 1188,
+    "星彩閃光": 340
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 238,
+    "閃光": 158,
+    "異色閃光": 68,
+    "星彩": 238,
+    "星彩閃光": 68
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500048",
+   "name": "蔓音花",
+   "slug": "manyinhua",
+   "daily": {
+    "異色": 1188,
+    "閃光": 792,
+    "異色閃光": 340,
+    "星彩": 1188,
+    "星彩閃光": 340
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 238,
+    "閃光": 158,
+    "異色閃光": 68,
+    "星彩": 238,
+    "星彩閃光": 68
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500051",
+   "name": "岩甲蜥",
+   "slug": "yanjiaxi",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500052",
+   "name": "穿甲蜥",
+   "slug": "chuanjiaxi",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500053",
+   "name": "鑽山蜥",
+   "slug": "zuanshanxi",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500054",
+   "name": "鷹嘴獸",
+   "slug": "yingzuishou",
+   "daily": {
+    "異色": 0,
+    "閃光": 582,
+    "異色閃光": 0,
+    "星彩": 875,
+    "星彩閃光": 250
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 116,
+    "異色閃光": 0,
+    "星彩": 175,
+    "星彩閃光": 50
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500055",
+   "name": "小獅鷲",
+   "slug": "xiaoshijiu",
+   "daily": {
+    "異色": 0,
+    "閃光": 582,
+    "異色閃光": 0,
+    "星彩": 875,
+    "星彩閃光": 250
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 116,
+    "異色閃光": 0,
+    "星彩": 175,
+    "星彩閃光": 50
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500056",
+   "name": "風翼獅鷲",
+   "slug": "fengyishijiu",
+   "daily": {
+    "異色": 0,
+    "閃光": 582,
+    "異色閃光": 0,
+    "星彩": 875,
+    "星彩閃光": 250
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 116,
+    "異色閃光": 0,
+    "星彩": 175,
+    "星彩閃光": 50
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500057",
+   "name": "豬古力",
+   "slug": "zhuguli",
+   "daily": {
+    "異色": 1000,
+    "閃光": 666,
+    "異色閃光": 286,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 200,
+    "閃光": 133,
+    "異色閃光": 57,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500058",
+   "name": "焰翎龍",
+   "slug": "yanlinglong",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500064",
+   "name": "柔風鷹",
+   "slug": "roufengying",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500065",
+   "name": "風剪鷹",
+   "slug": "fengjianying",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500066",
+   "name": "兔耳鰩",
+   "slug": "tueryao",
+   "daily": {
+    "異色": 1063,
+    "閃光": 708,
+    "異色閃光": 304,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 213,
+    "閃光": 142,
+    "異色閃光": 61,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000001,
+   "alt_weights": null
+  },
+  {
+   "id": "500067",
+   "name": "飛鰩",
+   "slug": "feiyao",
+   "daily": {
+    "異色": 1063,
+    "閃光": 708,
+    "異色閃光": 304,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 213,
+    "閃光": 142,
+    "異色閃光": 61,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000001,
+   "alt_weights": null
+  },
+  {
+   "id": "500068",
+   "name": "星鰩",
+   "slug": "staray",
+   "daily": {
+    "異色": 1063,
+    "閃光": 708,
+    "異色閃光": 304,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 213,
+    "閃光": 142,
+    "異色閃光": 61,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000001,
+   "alt_weights": null
+  },
+  {
+   "id": "500069",
+   "name": "導電螳",
+   "slug": "daodiantang",
+   "daily": {
+    "異色": 0,
+    "閃光": 582,
+    "異色閃光": 0,
+    "星彩": 875,
+    "星彩閃光": 250
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 116,
+    "異色閃光": 0,
+    "星彩": 175,
+    "星彩閃光": 50
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500070",
+   "name": "電鋸螳",
+   "slug": "dianjutang",
+   "daily": {
+    "異色": 0,
+    "閃光": 582,
+    "異色閃光": 0,
+    "星彩": 875,
+    "星彩閃光": 250
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 116,
+    "異色閃光": 0,
+    "星彩": 175,
+    "星彩閃光": 50
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500079",
+   "name": "雪球",
+   "slug": "xueqiu",
+   "daily": {
+    "異色": 0,
+    "閃光": 582,
+    "異色閃光": 0,
+    "星彩": 875,
+    "星彩閃光": 250
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 116,
+    "異色閃光": 0,
+    "星彩": 175,
+    "星彩閃光": 50
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500080",
+   "name": "絨耳",
+   "slug": "ronger",
+   "daily": {
+    "異色": 0,
+    "閃光": 582,
+    "異色閃光": 0,
+    "星彩": 875,
+    "星彩閃光": 250
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 116,
+    "異色閃光": 0,
+    "星彩": 175,
+    "星彩閃光": 50
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500081",
+   "name": "碎冰兔",
+   "slug": "suibingtu",
+   "daily": {
+    "異色": 0,
+    "閃光": 582,
+    "異色閃光": 0,
+    "星彩": 875,
+    "星彩閃光": 250
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 116,
+    "異色閃光": 0,
+    "星彩": 175,
+    "星彩閃光": 50
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500082",
+   "name": "雷冠犛",
+   "slug": "leiguanmao",
+   "daily": {
+    "異色": 0,
+    "閃光": 666,
+    "異色閃光": 0,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 133,
+    "異色閃光": 0,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500083",
+   "name": "滾地犰",
+   "slug": "gundiqiu",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500084",
+   "name": "覆甲犰",
+   "slug": "fujiaqiu",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500085",
+   "name": "熔岩犰",
+   "slug": "rongyanqiu",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500092",
+   "name": "伶牙狼",
+   "slug": "lingyalang",
+   "daily": {
+    "異色": 0,
+    "閃光": 750,
+    "異色閃光": 0,
+    "星彩": 1125,
+    "星彩閃光": 322
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 150,
+    "異色閃光": 0,
+    "星彩": 225,
+    "星彩閃光": 64
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500093",
+   "name": "目絨兔",
+   "slug": "murongtu",
+   "daily": {
+    "異色": 1125,
+    "閃光": 750,
+    "異色閃光": 322,
+    "星彩": 1125,
+    "星彩閃光": 322
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 225,
+    "閃光": 150,
+    "異色閃光": 64,
+    "星彩": 225,
+    "星彩閃光": 64
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500095",
+   "name": "霧黏蛙",
+   "slug": "wuzhanwa",
+   "daily": {
+    "異色": 0,
+    "閃光": 750,
+    "異色閃光": 0,
+    "星彩": 1125,
+    "星彩閃光": 322
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 150,
+    "異色閃光": 0,
+    "星彩": 225,
+    "星彩閃光": 64
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500096",
+   "name": "霧球蛙",
+   "slug": "wuqiuwa",
+   "daily": {
+    "異色": 0,
+    "閃光": 750,
+    "異色閃光": 0,
+    "星彩": 1125,
+    "星彩閃光": 322
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 150,
+    "異色閃光": 0,
+    "星彩": 225,
+    "星彩閃光": 64
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500097",
+   "name": "水岩靈",
+   "slug": "shuiyanling",
+   "daily": {
+    "異色": 0,
+    "閃光": 666,
+    "異色閃光": 0,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 133,
+    "異色閃光": 0,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500098",
+   "name": "水岩衛",
+   "slug": "shuiyanwei",
+   "daily": {
+    "異色": 0,
+    "閃光": 666,
+    "異色閃光": 0,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 133,
+    "異色閃光": 0,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500110",
+   "name": "寶藍雛龍",
+   "slug": "baolanchulong",
+   "daily": {
+    "異色": 0,
+    "閃光": 582,
+    "異色閃光": 0,
+    "星彩": 875,
+    "星彩閃光": 250
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 116,
+    "異色閃光": 0,
+    "星彩": 175,
+    "星彩閃光": 50
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500111",
+   "name": "碧空幼龍",
+   "slug": "bikongyoulong",
+   "daily": {
+    "異色": 0,
+    "閃光": 582,
+    "異色閃光": 0,
+    "星彩": 875,
+    "星彩閃光": 250
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 116,
+    "異色閃光": 0,
+    "星彩": 175,
+    "星彩閃光": 50
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500114",
+   "name": "冰靈仔",
+   "slug": "binglingzai",
+   "daily": {
+    "異色": 0,
+    "閃光": 834,
+    "異色閃光": 0,
+    "星彩": 1250,
+    "星彩閃光": 358
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 167,
+    "異色閃光": 0,
+    "星彩": 250,
+    "星彩閃光": 72
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500115",
+   "name": "冰靈偶",
+   "slug": "binglingou",
+   "daily": {
+    "異色": 0,
+    "閃光": 834,
+    "異色閃光": 0,
+    "星彩": 1250,
+    "星彩閃光": 358
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 167,
+    "異色閃光": 0,
+    "星彩": 250,
+    "星彩閃光": 72
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500116",
+   "name": "霜靈偶",
+   "slug": "shuanglingou",
+   "daily": {
+    "異色": 0,
+    "閃光": 834,
+    "異色閃光": 0,
+    "星彩": 1250,
+    "星彩閃光": 358
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 167,
+    "異色閃光": 0,
+    "星彩": 250,
+    "星彩閃光": 72
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500117",
+   "name": "小星喵",
+   "slug": "xiaoxingmiao",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500118",
+   "name": "落星貓",
+   "slug": "luoxingmao",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500120",
+   "name": "哈加",
+   "slug": "hajia",
+   "daily": {
+    "異色": 1188,
+    "閃光": 792,
+    "異色閃光": 340,
+    "星彩": 1188,
+    "星彩閃光": 340
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 238,
+    "閃光": 158,
+    "異色閃光": 68,
+    "星彩": 238,
+    "星彩閃光": 68
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500123",
+   "name": "風靈苞",
+   "slug": "fenglingbao",
+   "daily": {
+    "異色": 0,
+    "閃光": 792,
+    "異色閃光": 0,
+    "星彩": 1188,
+    "星彩閃光": 340
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 158,
+    "異色閃光": 0,
+    "星彩": 238,
+    "星彩閃光": 68
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500124",
+   "name": "風靈朵",
+   "slug": "fenglingduo",
+   "daily": {
+    "異色": 0,
+    "閃光": 792,
+    "異色閃光": 0,
+    "星彩": 1188,
+    "星彩閃光": 340
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 158,
+    "異色閃光": 0,
+    "星彩": 238,
+    "星彩閃光": 68
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500125",
+   "name": "嵐音花",
+   "slug": "lanyinhua",
+   "daily": {
+    "異色": 0,
+    "閃光": 792,
+    "異色閃光": 0,
+    "星彩": 1188,
+    "星彩閃光": 340
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 158,
+    "異色閃光": 0,
+    "星彩": 238,
+    "星彩閃光": 68
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500126",
+   "name": "風靈仔",
+   "slug": "fenglingzai",
+   "daily": {
+    "異色": 0,
+    "閃光": 834,
+    "異色閃光": 0,
+    "星彩": 1250,
+    "星彩閃光": 358
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 167,
+    "異色閃光": 0,
+    "星彩": 250,
+    "星彩閃光": 72
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500127",
+   "name": "風靈偶",
+   "slug": "fenglingou",
+   "daily": {
+    "異色": 0,
+    "閃光": 834,
+    "異色閃光": 0,
+    "星彩": 1250,
+    "星彩閃光": 358
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 167,
+    "異色閃光": 0,
+    "星彩": 250,
+    "星彩閃光": 72
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500128",
+   "name": "嵐靈偶",
+   "slug": "lanlingou",
+   "daily": {
+    "異色": 0,
+    "閃光": 834,
+    "異色閃光": 0,
+    "星彩": 1250,
+    "星彩閃光": 358
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 167,
+    "異色閃光": 0,
+    "星彩": 250,
+    "星彩閃光": 72
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500129",
+   "name": "呼姆猴",
+   "slug": "humuhou",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500130",
+   "name": "環尾猴",
+   "slug": "huanweihou",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500131",
+   "name": "環影猴",
+   "slug": "huanyinghou",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500132",
+   "name": "嘟嚕",
+   "slug": "dulu",
+   "daily": {
+    "異色": 1250,
+    "閃光": 834,
+    "異色閃光": 358,
+    "星彩": 1250,
+    "星彩閃光": 358
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 250,
+    "閃光": 167,
+    "異色閃光": 72,
+    "星彩": 250,
+    "星彩閃光": 72
+   },
+   "once_total": 1000001,
+   "alt_weights": null
+  },
+  {
+   "id": "500133",
+   "name": "加多利",
+   "slug": "jiaduoli",
+   "daily": {
+    "異色": 1125,
+    "閃光": 750,
+    "異色閃光": 322,
+    "星彩": 1125,
+    "星彩閃光": 322
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 225,
+    "閃光": 150,
+    "異色閃光": 64,
+    "星彩": 225,
+    "星彩閃光": 64
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500134",
+   "name": "加杜",
+   "slug": "jiadu",
+   "daily": {
+    "異色": 1125,
+    "閃光": 750,
+    "異色閃光": 322,
+    "星彩": 1125,
+    "星彩閃光": 322
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 225,
+    "閃光": 150,
+    "異色閃光": 64,
+    "星彩": 225,
+    "星彩閃光": 64
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500135",
+   "name": "普隆",
+   "slug": "pulong",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500137",
+   "name": "磐甲獸",
+   "slug": "panjiashou",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500138",
+   "name": "紅寶蟲",
+   "slug": "hongbaochong",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500139",
+   "name": "赤晶甲",
+   "slug": "chijingjia",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500140",
+   "name": "炎晶甲",
+   "slug": "yanjingjia",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500147",
+   "name": "木靈仔",
+   "slug": "mulingzai",
+   "daily": {
+    "異色": 0,
+    "閃光": 834,
+    "異色閃光": 0,
+    "星彩": 1250,
+    "星彩閃光": 358
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 167,
+    "異色閃光": 0,
+    "星彩": 250,
+    "星彩閃光": 72
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500148",
+   "name": "木靈偶",
+   "slug": "mulingou",
+   "daily": {
+    "異色": 0,
+    "閃光": 834,
+    "異色閃光": 0,
+    "星彩": 1250,
+    "星彩閃光": 358
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 167,
+    "異色閃光": 0,
+    "星彩": 250,
+    "星彩閃光": 72
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500149",
+   "name": "蔓靈偶",
+   "slug": "manlingou",
+   "daily": {
+    "異色": 0,
+    "閃光": 834,
+    "異色閃光": 0,
+    "星彩": 1250,
+    "星彩閃光": 358
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 167,
+    "異色閃光": 0,
+    "星彩": 250,
+    "星彩閃光": 72
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500156",
+   "name": "火花雀",
+   "slug": "huohuaque",
+   "daily": {
+    "異色": 1125,
+    "閃光": 750,
+    "異色閃光": 322,
+    "星彩": 1125,
+    "星彩閃光": 322
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 225,
+    "閃光": 150,
+    "異色閃光": 64,
+    "星彩": 225,
+    "星彩閃光": 64
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500157",
+   "name": "焰火雀",
+   "slug": "yanhuoque",
+   "daily": {
+    "異色": 1125,
+    "閃光": 750,
+    "異色閃光": 322,
+    "星彩": 1125,
+    "星彩閃光": 322
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 225,
+    "閃光": 150,
+    "異色閃光": 64,
+    "星彩": 225,
+    "星彩閃光": 64
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500158",
+   "name": "火烈鷹",
+   "slug": "huolieying",
+   "daily": {
+    "異色": 1125,
+    "閃光": 750,
+    "異色閃光": 322,
+    "星彩": 1125,
+    "星彩閃光": 322
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 225,
+    "閃光": 150,
+    "異色閃光": 64,
+    "星彩": 225,
+    "星彩閃光": 64
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500164",
+   "name": "雷靈苞",
+   "slug": "leilingbao",
+   "daily": {
+    "異色": 0,
+    "閃光": 792,
+    "異色閃光": 0,
+    "星彩": 1188,
+    "星彩閃光": 340
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 158,
+    "異色閃光": 0,
+    "星彩": 238,
+    "星彩閃光": 68
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500165",
+   "name": "雷靈朵",
+   "slug": "leilingduo",
+   "daily": {
+    "異色": 0,
+    "閃光": 792,
+    "異色閃光": 0,
+    "星彩": 1188,
+    "星彩閃光": 340
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 158,
+    "異色閃光": 0,
+    "星彩": 238,
+    "星彩閃光": 68
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500166",
+   "name": "電音花",
+   "slug": "dianyinhua",
+   "daily": {
+    "異色": 0,
+    "閃光": 792,
+    "異色閃光": 0,
+    "星彩": 1188,
+    "星彩閃光": 340
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 158,
+    "異色閃光": 0,
+    "星彩": 238,
+    "星彩閃光": 68
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500167",
+   "name": "幼雷爪翼",
+   "slug": "youleizhaoyi",
+   "daily": {
+    "異色": 0,
+    "閃光": 666,
+    "異色閃光": 0,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 133,
+    "異色閃光": 0,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500168",
+   "name": "霆羽獸",
+   "slug": "tingyushou",
+   "daily": {
+    "異色": 0,
+    "閃光": 666,
+    "異色閃光": 0,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 133,
+    "異色閃光": 0,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500173",
+   "name": "雷靈仔",
+   "slug": "leilingzai",
+   "daily": {
+    "異色": 0,
+    "閃光": 834,
+    "異色閃光": 0,
+    "星彩": 1250,
+    "星彩閃光": 358
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 167,
+    "異色閃光": 0,
+    "星彩": 250,
+    "星彩閃光": 72
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500174",
+   "name": "雷靈偶",
+   "slug": "leilingou",
+   "daily": {
+    "異色": 0,
+    "閃光": 834,
+    "異色閃光": 0,
+    "星彩": 1250,
+    "星彩閃光": 358
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 167,
+    "異色閃光": 0,
+    "星彩": 250,
+    "星彩閃光": 72
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500175",
+   "name": "電靈偶",
+   "slug": "dianlingou",
+   "daily": {
+    "異色": 0,
+    "閃光": 834,
+    "異色閃光": 0,
+    "星彩": 1250,
+    "星彩閃光": 358
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 167,
+    "異色閃光": 0,
+    "星彩": 250,
+    "星彩閃光": 72
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500179",
+   "name": "豎耳蝠",
+   "slug": "shuerfu",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500180",
+   "name": "嘻哈蝠",
+   "slug": "xihafu",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500181",
+   "name": "笑面蝠",
+   "slug": "xiaomianfu",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500185",
+   "name": "森彩靈蝶",
+   "slug": "sencailingdie",
+   "daily": {
+    "異色": 875,
+    "閃光": 582,
+    "異色閃光": 250,
+    "星彩": 875,
+    "星彩閃光": 250
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 175,
+    "閃光": 116,
+    "異色閃光": 50,
+    "星彩": 175,
+    "星彩閃光": 50
+   },
+   "once_total": 1000000,
+   "alt_weights": [
+    6,
+    4,
+    3
+   ]
+  },
+  {
+   "id": "500186",
+   "name": "布魯達",
+   "slug": "buluda",
+   "daily": {
+    "異色": 1000,
+    "閃光": 666,
+    "異色閃光": 286,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 200,
+    "閃光": 133,
+    "異色閃光": 57,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500187",
+   "name": "藍羽西格尼",
+   "slug": "lanyuxigeni",
+   "daily": {
+    "異色": 1000,
+    "閃光": 666,
+    "異色閃光": 286,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 200,
+    "閃光": 133,
+    "異色閃光": 57,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500206",
+   "name": "馱馱龍",
+   "slug": "tuotuolong",
+   "daily": {
+    "異色": 1125,
+    "閃光": 750,
+    "異色閃光": 322,
+    "星彩": 1125,
+    "星彩閃光": 322
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 225,
+    "閃光": 150,
+    "異色閃光": 64,
+    "星彩": 225,
+    "星彩閃光": 64
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500207",
+   "name": "棕木鹿",
+   "slug": "zongmulu",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500208",
+   "name": "松野鹿",
+   "slug": "songyelu",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500209",
+   "name": "森境鹿",
+   "slug": "senjinglu",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500211",
+   "name": "火岩靈",
+   "slug": "huoyanling",
+   "daily": {
+    "異色": 0,
+    "閃光": 666,
+    "異色閃光": 0,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 133,
+    "異色閃光": 0,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500212",
+   "name": "火岩衛",
+   "slug": "huoyanwei",
+   "daily": {
+    "異色": 0,
+    "閃光": 666,
+    "異色閃光": 0,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 133,
+    "異色閃光": 0,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500213",
+   "name": "菇嚕嚕",
+   "slug": "gululu",
+   "daily": {
+    "異色": 1250,
+    "閃光": 834,
+    "異色閃光": 358,
+    "星彩": 1250,
+    "星彩閃光": 358
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 250,
+    "閃光": 167,
+    "異色閃光": 72,
+    "星彩": 250,
+    "星彩閃光": 72
+   },
+   "once_total": 1000001,
+   "alt_weights": null
+  },
+  {
+   "id": "500214",
+   "name": "燃燒喵",
+   "slug": "ranmiao",
+   "daily": {
+    "異色": 0,
+    "閃光": 666,
+    "異色閃光": 0,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 133,
+    "異色閃光": 0,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500215",
+   "name": "炎豹",
+   "slug": "yanbao",
+   "daily": {
+    "異色": 0,
+    "閃光": 666,
+    "異色閃光": 0,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 133,
+    "異色閃光": 0,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500216",
+   "name": "烈豹",
+   "slug": "liebao",
+   "daily": {
+    "異色": 0,
+    "閃光": 666,
+    "異色閃光": 0,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 133,
+    "異色閃光": 0,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500220",
+   "name": "星雲伊歐",
+   "slug": "xingyunyiou",
+   "daily": {
+    "異色": 938,
+    "閃光": 938,
+    "異色閃光": 938,
+    "星彩": 938,
+    "星彩閃光": 938
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 188,
+    "閃光": 188,
+    "異色閃光": 188,
+    "星彩": 188,
+    "星彩閃光": 188
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500231",
+   "name": "鐵鬃霸主",
+   "slug": "tiezongbazhu",
+   "daily": {
+    "異色": 1000,
+    "閃光": 666,
+    "異色閃光": 286,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 200,
+    "閃光": 133,
+    "異色閃光": 57,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500244",
+   "name": "焰哞哞",
+   "slug": "yanmoumou",
+   "daily": {
+    "異色": 0,
+    "閃光": 666,
+    "異色閃光": 0,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 133,
+    "異色閃光": 0,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500245",
+   "name": "焰牛牛",
+   "slug": "yanniuniu",
+   "daily": {
+    "異色": 0,
+    "閃光": 666,
+    "異色閃光": 0,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 133,
+    "異色閃光": 0,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500246",
+   "name": "烈焰角牛",
+   "slug": "lieyanjiaoniu",
+   "daily": {
+    "異色": 0,
+    "閃光": 666,
+    "異色閃光": 0,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 133,
+    "異色閃光": 0,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500247",
+   "name": "茸茸鼠",
+   "slug": "rongrongshu",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500248",
+   "name": "球飛鼠",
+   "slug": "qiufeishu",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500249",
+   "name": "絨翼鼠",
+   "slug": "rongyishu",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500254",
+   "name": "稚牙虎",
+   "slug": "zhiyahu",
+   "daily": {
+    "異色": 0,
+    "閃光": 666,
+    "異色閃光": 0,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 133,
+    "異色閃光": 0,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500255",
+   "name": "尖牙虎",
+   "slug": "jianyahu",
+   "daily": {
+    "異色": 0,
+    "閃光": 666,
+    "異色閃光": 0,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 133,
+    "異色閃光": 0,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500256",
+   "name": "利牙虎",
+   "slug": "liyahu",
+   "daily": {
+    "異色": 0,
+    "閃光": 666,
+    "異色閃光": 0,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 133,
+    "異色閃光": 0,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500258",
+   "name": "小芽狐",
+   "slug": "xiaoyahu",
+   "daily": {
+    "異色": 0,
+    "閃光": 666,
+    "異色閃光": 0,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 133,
+    "異色閃光": 0,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500259",
+   "name": "蓬尾狐",
+   "slug": "pengweihu",
+   "daily": {
+    "異色": 0,
+    "閃光": 666,
+    "異色閃光": 0,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 133,
+    "異色閃光": 0,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500260",
+   "name": "蘿冠靈狐",
+   "slug": "luoguanlinghu",
+   "daily": {
+    "異色": 0,
+    "閃光": 666,
+    "異色閃光": 0,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 133,
+    "異色閃光": 0,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500261",
+   "name": "河狸仔",
+   "slug": "helizai",
+   "daily": {
+    "異色": 0,
+    "閃光": 666,
+    "異色閃光": 0,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 133,
+    "異色閃光": 0,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500262",
+   "name": "波河狸",
+   "slug": "boheli",
+   "daily": {
+    "異色": 0,
+    "閃光": 666,
+    "異色閃光": 0,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 133,
+    "異色閃光": 0,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500263",
+   "name": "河狸大師",
+   "slug": "helidashi",
+   "daily": {
+    "異色": 0,
+    "閃光": 666,
+    "異色閃光": 0,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 133,
+    "異色閃光": 0,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500293",
+   "name": "爆爆鯊",
+   "slug": "baobaosha",
+   "daily": {
+    "異色": 0,
+    "閃光": 666,
+    "異色閃光": 0,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 133,
+    "異色閃光": 0,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500294",
+   "name": "烈猛鯊",
+   "slug": "liemengsha",
+   "daily": {
+    "異色": 0,
+    "閃光": 666,
+    "異色閃光": 0,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 133,
+    "異色閃光": 0,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500295",
+   "name": "獵燃狂鯊",
+   "slug": "lierankuangsha",
+   "daily": {
+    "異色": 0,
+    "閃光": 666,
+    "異色閃光": 0,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 133,
+    "異色閃光": 0,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500304",
+   "name": "庫庫",
+   "slug": "kuku",
+   "daily": {
+    "異色": 875,
+    "閃光": 582,
+    "異色閃光": 250,
+    "星彩": 875,
+    "星彩閃光": 250
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 175,
+    "閃光": 116,
+    "異色閃光": 50,
+    "星彩": 175,
+    "星彩閃光": 50
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500305",
+   "name": "庫庫爾",
+   "slug": "kukuer",
+   "daily": {
+    "異色": 875,
+    "閃光": 582,
+    "異色閃光": 250,
+    "星彩": 875,
+    "星彩閃光": 250
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 175,
+    "閃光": 116,
+    "異色閃光": 50,
+    "星彩": 175,
+    "星彩閃光": 50
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500306",
+   "name": "庫庫爾克",
+   "slug": "kukuerke",
+   "daily": {
+    "異色": 875,
+    "閃光": 582,
+    "異色閃光": 250,
+    "星彩": 875,
+    "星彩閃光": 250
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 175,
+    "閃光": 116,
+    "異色閃光": 50,
+    "星彩": 175,
+    "星彩閃光": 50
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500313",
+   "name": "絨心布里尼",
+   "slug": "rongxinbulini",
+   "daily": {
+    "異色": 938,
+    "閃光": 938,
+    "異色閃光": 938,
+    "星彩": 938,
+    "星彩閃光": 938
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 188,
+    "閃光": 188,
+    "異色閃光": 188,
+    "星彩": 188,
+    "星彩閃光": 188
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500319",
+   "name": "笑般若",
+   "slug": "xiaobore",
+   "daily": {
+    "異色": 0,
+    "閃光": 666,
+    "異色閃光": 0,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 133,
+    "異色閃光": 0,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500320",
+   "name": "嗔怨坊",
+   "slug": "chenyuanfang",
+   "daily": {
+    "異色": 0,
+    "閃光": 666,
+    "異色閃光": 0,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 133,
+    "異色閃光": 0,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500321",
+   "name": "獄鬼面",
+   "slug": "yuguimian",
+   "daily": {
+    "異色": 0,
+    "閃光": 666,
+    "異色閃光": 0,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 133,
+    "異色閃光": 0,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500353",
+   "name": "旋風鷹",
+   "slug": "xuanfengying",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500354",
+   "name": "小暮鴞",
+   "slug": "xiaomuxiao",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500355",
+   "name": "夜貓鴞",
+   "slug": "yemaoxiao",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500357",
+   "name": "啵啵丁",
+   "slug": "boboding",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500358",
+   "name": "絨絨雲",
+   "slug": "rongrongyun",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500360",
+   "name": "怯影之翼",
+   "slug": "qieyingzhiyi",
+   "daily": {
+    "異色": 1000,
+    "閃光": 666,
+    "異色閃光": 286,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 200,
+    "閃光": 133,
+    "異色閃光": 57,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 999999,
+   "alt_weights": null
+  },
+  {
+   "id": "500364",
+   "name": "阿瑪爾蒂亞",
+   "slug": "amaerdiya",
+   "daily": {
+    "異色": 0,
+    "閃光": 0,
+    "異色閃光": 0,
+    "星彩": 813,
+    "星彩閃光": 0
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 0,
+    "異色閃光": 0,
+    "星彩": 163,
+    "星彩閃光": 0
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500365",
+   "name": "螢螢",
+   "slug": "yingying",
+   "daily": {
+    "異色": 0,
+    "閃光": 750,
+    "異色閃光": 0,
+    "星彩": 1125,
+    "星彩閃光": 322
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 150,
+    "異色閃光": 0,
+    "星彩": 225,
+    "星彩閃光": 64
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500366",
+   "name": "閃閃螢",
+   "slug": "shanshanying",
+   "daily": {
+    "異色": 0,
+    "閃光": 750,
+    "異色閃光": 0,
+    "星彩": 1125,
+    "星彩閃光": 322
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 150,
+    "異色閃光": 0,
+    "星彩": 225,
+    "星彩閃光": 64
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500367",
+   "name": "晶晶螢",
+   "slug": "jingjingying",
+   "daily": {
+    "異色": 0,
+    "閃光": 750,
+    "異色閃光": 0,
+    "星彩": 1125,
+    "星彩閃光": 322
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 150,
+    "異色閃光": 0,
+    "星彩": 225,
+    "星彩閃光": 64
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500368",
+   "name": "小音浮",
+   "slug": "xiaoyinfu",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500369",
+   "name": "樂樂蛙",
+   "slug": "lelewa",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500370",
+   "name": "音霸蛙",
+   "slug": "yinbawa",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500371",
+   "name": "摩空球",
+   "slug": "mokongqiu",
+   "daily": {
+    "異色": 0,
+    "閃光": 750,
+    "異色閃光": 0,
+    "星彩": 1125,
+    "星彩閃光": 322
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 150,
+    "異色閃光": 0,
+    "星彩": 225,
+    "星彩閃光": 64
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500399",
+   "name": "浮雲",
+   "slug": "fuyun",
+   "daily": {
+    "異色": 0,
+    "閃光": 666,
+    "異色閃光": 0,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 133,
+    "異色閃光": 0,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500419",
+   "name": "粒粒蜥",
+   "slug": "lilixi",
+   "daily": {
+    "異色": 0,
+    "閃光": 666,
+    "異色閃光": 0,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 133,
+    "異色閃光": 0,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500420",
+   "name": "粒扎德",
+   "slug": "lizhade",
+   "daily": {
+    "異色": 0,
+    "閃光": 666,
+    "異色閃光": 0,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 133,
+    "異色閃光": 0,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500421",
+   "name": "粒粒大王",
+   "slug": "lilidawang",
+   "daily": {
+    "異色": 0,
+    "閃光": 666,
+    "異色閃光": 0,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 133,
+    "異色閃光": 0,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500467",
+   "name": "小岩蹄",
+   "slug": "xiaoyanti",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500468",
+   "name": "重岩蹄",
+   "slug": "zhongyanti",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500469",
+   "name": "跳跳稻草人",
+   "slug": "tiaotiaodaocaoren",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500470",
+   "name": "秋日守望者",
+   "slug": "qiurishouwangzhe",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500516",
+   "name": "木兜兜",
+   "slug": "mudoudou",
+   "daily": {
+    "異色": 0,
+    "閃光": 666,
+    "異色閃光": 0,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 133,
+    "異色閃光": 0,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500517",
+   "name": "林蓬蓬",
+   "slug": "linpengpeng",
+   "daily": {
+    "異色": 0,
+    "閃光": 666,
+    "異色閃光": 0,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 133,
+    "異色閃光": 0,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500518",
+   "name": "森浮浮",
+   "slug": "senfufu",
+   "daily": {
+    "異色": 0,
+    "閃光": 666,
+    "異色閃光": 0,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 133,
+    "異色閃光": 0,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500537",
+   "name": "柯瑞夏",
+   "slug": "keruixia",
+   "daily": {
+    "異色": 0,
+    "閃光": 0,
+    "異色閃光": 0,
+    "星彩": 813,
+    "星彩閃光": 0
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 0,
+    "異色閃光": 0,
+    "星彩": 163,
+    "星彩閃光": 0
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500557",
+   "name": "小黑小白",
+   "slug": "xiaoheixiaobai",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500558",
+   "name": "黑白無安",
+   "slug": "heibaiwuan",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500573",
+   "name": "小夜蝠",
+   "slug": "xiaoyefu",
+   "daily": {
+    "異色": 1000,
+    "閃光": 666,
+    "異色閃光": 286,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 200,
+    "閃光": 133,
+    "異色閃光": 57,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 999999,
+   "alt_weights": null
+  },
+  {
+   "id": "500574",
+   "name": "夜蝠",
+   "slug": "yefu",
+   "daily": {
+    "異色": 1000,
+    "閃光": 666,
+    "異色閃光": 286,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 200,
+    "閃光": 133,
+    "異色閃光": 57,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 999999,
+   "alt_weights": null
+  },
+  {
+   "id": "500575",
+   "name": "影蝠",
+   "slug": "yingfu",
+   "daily": {
+    "異色": 1000,
+    "閃光": 666,
+    "異色閃光": 286,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 200,
+    "閃光": 133,
+    "異色閃光": 57,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 999999,
+   "alt_weights": null
+  },
+  {
+   "id": "500576",
+   "name": "雷咚咚",
+   "slug": "leidongdong",
+   "daily": {
+    "異色": 0,
+    "閃光": 666,
+    "異色閃光": 0,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 133,
+    "異色閃光": 0,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500599",
+   "name": "咩嗷仔",
+   "slug": "mieaozai",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500600",
+   "name": "咩嗚狼",
+   "slug": "miewulang",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500601",
+   "name": "羊面悍狼",
+   "slug": "yangmianhanlang",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500602",
+   "name": "寶箱怪",
+   "slug": "baoxiangguai",
+   "daily": {
+    "異色": 0,
+    "閃光": 750,
+    "異色閃光": 0,
+    "星彩": 1125,
+    "星彩閃光": 322
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 150,
+    "異色閃光": 0,
+    "星彩": 225,
+    "星彩閃光": 64
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500605",
+   "name": "長尾啾",
+   "slug": "changweijiu",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500606",
+   "name": "飛信雀",
+   "slug": "feixinque",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500609",
+   "name": "青華幼狐",
+   "slug": "qinghuayouhu",
+   "daily": {
+    "異色": 0,
+    "閃光": 582,
+    "異色閃光": 0,
+    "星彩": 875,
+    "星彩閃光": 250
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 116,
+    "異色閃光": 0,
+    "星彩": 175,
+    "星彩閃光": 50
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500610",
+   "name": "綺華靈狐",
+   "slug": "qihualinghu",
+   "daily": {
+    "異色": 0,
+    "閃光": 582,
+    "異色閃光": 0,
+    "星彩": 875,
+    "星彩閃光": 250
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 116,
+    "異色閃光": 0,
+    "星彩": 175,
+    "星彩閃光": 50
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500611",
+   "name": "夢華九尾",
+   "slug": "menghuajiuwei",
+   "daily": {
+    "異色": 0,
+    "閃光": 582,
+    "異色閃光": 0,
+    "星彩": 875,
+    "星彩閃光": 250
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 116,
+    "異色閃光": 0,
+    "星彩": 175,
+    "星彩閃光": 50
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500713",
+   "name": "藍寶刺",
+   "slug": "lanbaoci",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500714",
+   "name": "藍角刺",
+   "slug": "lanjiaoci",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500715",
+   "name": "藍晶刺",
+   "slug": "lanjingci",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500764",
+   "name": "熾龍仔",
+   "slug": "chilongzai",
+   "daily": {
+    "異色": 0,
+    "閃光": 582,
+    "異色閃光": 0,
+    "星彩": 875,
+    "星彩閃光": 250
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 116,
+    "異色閃光": 0,
+    "星彩": 175,
+    "星彩閃光": 50
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500765",
+   "name": "熾煌龍",
+   "slug": "chihuanglong",
+   "daily": {
+    "異色": 0,
+    "閃光": 582,
+    "異色閃光": 0,
+    "星彩": 875,
+    "星彩閃光": 250
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 116,
+    "異色閃光": 0,
+    "星彩": 175,
+    "星彩閃光": 50
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500766",
+   "name": "燎焰熾龍",
+   "slug": "liaoyanchilong",
+   "daily": {
+    "異色": 0,
+    "閃光": 582,
+    "異色閃光": 0,
+    "星彩": 875,
+    "星彩閃光": 250
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 116,
+    "異色閃光": 0,
+    "星彩": 175,
+    "星彩閃光": 50
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500812",
+   "name": "豬勇力",
+   "slug": "zhuyongli",
+   "daily": {
+    "異色": 0,
+    "閃光": 666,
+    "異色閃光": 0,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 133,
+    "異色閃光": 0,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500813",
+   "name": "灼加野豬",
+   "slug": "zhuojiayezhu",
+   "daily": {
+    "異色": 0,
+    "閃光": 666,
+    "異色閃光": 0,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 133,
+    "異色閃光": 0,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500814",
+   "name": "炎鬃霸主",
+   "slug": "yanzongbazhu",
+   "daily": {
+    "異色": 0,
+    "閃光": 666,
+    "異色閃光": 0,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 133,
+    "異色閃光": 0,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500815",
+   "name": "幽幽稻草人",
+   "slug": "youyoudaocaoren",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500816",
+   "name": "暗夜守望者",
+   "slug": "anyeshouwangzhe",
+   "daily": {
+    "異色": 0,
+    "閃光": 708,
+    "異色閃光": 0,
+    "星彩": 1063,
+    "星彩閃光": 304
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 142,
+    "異色閃光": 0,
+    "星彩": 213,
+    "星彩閃光": 61
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500817",
+   "name": "椒雞",
+   "slug": "jiaoji",
+   "daily": {
+    "異色": 0,
+    "閃光": 750,
+    "異色閃光": 0,
+    "星彩": 1125,
+    "星彩閃光": 322
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 150,
+    "異色閃光": 0,
+    "星彩": 225,
+    "星彩閃光": 64
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500818",
+   "name": "辣雞",
+   "slug": "laji",
+   "daily": {
+    "異色": 0,
+    "閃光": 750,
+    "異色閃光": 0,
+    "星彩": 1125,
+    "星彩閃光": 322
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 150,
+    "異色閃光": 0,
+    "星彩": 225,
+    "星彩閃光": 64
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500819",
+   "name": "噼啪丁",
+   "slug": "pipading",
+   "daily": {
+    "異色": 0,
+    "閃光": 750,
+    "異色閃光": 0,
+    "星彩": 1125,
+    "星彩閃光": 322
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 150,
+    "異色閃光": 0,
+    "星彩": 225,
+    "星彩閃光": 64
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500820",
+   "name": "雷雷雲",
+   "slug": "leileiyun",
+   "daily": {
+    "異色": 0,
+    "閃光": 750,
+    "異色閃光": 0,
+    "星彩": 1125,
+    "星彩閃光": 322
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 150,
+    "異色閃光": 0,
+    "星彩": 225,
+    "星彩閃光": 64
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500871",
+   "name": "玉鱗玄龍",
+   "slug": "yulinxuanlong",
+   "daily": {
+    "異色": 0,
+    "閃光": 0,
+    "異色閃光": 0,
+    "星彩": 750,
+    "星彩閃光": 0
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 0,
+    "異色閃光": 0,
+    "星彩": 150,
+    "星彩閃光": 0
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500896",
+   "name": "蒜絨",
+   "slug": "suanrong",
+   "daily": {
+    "異色": 0,
+    "閃光": 750,
+    "異色閃光": 0,
+    "星彩": 1125,
+    "星彩閃光": 322
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 150,
+    "異色閃光": 0,
+    "星彩": 225,
+    "星彩閃光": 64
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500897",
+   "name": "蒜鳥",
+   "slug": "suanniao",
+   "daily": {
+    "異色": 0,
+    "閃光": 750,
+    "異色閃光": 0,
+    "星彩": 1125,
+    "星彩閃光": 322
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 150,
+    "異色閃光": 0,
+    "星彩": 225,
+    "星彩閃光": 64
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500932",
+   "name": "耶羅達",
+   "slug": "yeluoda",
+   "daily": {
+    "異色": 0,
+    "閃光": 666,
+    "異色閃光": 0,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 133,
+    "異色閃光": 0,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  },
+  {
+   "id": "500933",
+   "name": "黃羽阿爾比",
+   "slug": "huangyuaerbi",
+   "daily": {
+    "異色": 0,
+    "閃光": 666,
+    "異色閃光": 0,
+    "星彩": 1000,
+    "星彩閃光": 286
+   },
+   "daily_total": 1000000,
+   "once": {
+    "異色": 0,
+    "閃光": 133,
+    "異色閃光": 0,
+    "星彩": 200,
+    "星彩閃光": 57
+   },
+   "once_total": 1000000,
+   "alt_weights": null
+  }
+ ]
 }
