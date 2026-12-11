@@ -144,6 +144,8 @@ def main():
     home_level = build_home_level()
     world = build_world_difficulty()
     achievements = build_achievements()
+    unit_levels = build_unit_levels()
+    talent = build_talent()
 
     game = {r['title']: r['value'] for r in table('game')['rows']}
     out = {
@@ -157,7 +159,7 @@ def main():
         'home_sell_limit': int(game['HOME_EXCHANGE_SELL_LIMIT']),
         'eggs': eggs, 'special_forms': special, 'kibo': kibo_more, 'entrust': entrust, 'abyss': abyss, 'player_level': player,
         'favorability': favor, 'home_level': home_level,
-        'world_difficulty': world, 'achievements': achievements,
+        'world_difficulty': world, 'achievements': achievements, 'unit_levels': unit_levels, 'talent': talent,
     }
     (RECORDS / 'azurdata.json').write_text(json.dumps(out, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     print('azurdata', commit[:10], version['resource_versions']['default_package'], '| smelt', len(smelt),
@@ -165,7 +167,7 @@ def main():
           '| egg pools', len(eggs['pools']), '| affix groups', len(eggs['affix_groups']), '| alt checked', eggs['affix_alt_checked'],
           '| special forms', len(special), '| hatched by eggs', len(eggs['hatched_by']),
           '| codex places', sum(1 for k in kibo_more.values() if k['place']),
-          '| home levels', len(home_level), '| achievements', sum(len(g['items']) for t in achievements['tabs'] for g in t['groups']), '| world difficulties', len(world['levels']),
+          '| home levels', len(home_level), '| talent stages', len(talent['stages']), 'runes', len(talent['runes']), '| hero ranks checked', unit_levels['heroes_checked'], '| achievements', sum(len(g['items']) for t in achievements['tabs'] for g in t['groups']), '| world difficulties', len(world['levels']),
           '| favorability heroes', len(favor['heroes']), 'gifts', len(favor['gifts']),
           '| entrusts', len(entrust['material']), len(entrust['weekly']), len(entrust['crisis']),
           '| abyss levels', sum(len(m['levels']) for m in abyss['modes']), '| player levels', len(player['levels']), 'unlocks', len(player['unlocks']))
@@ -700,6 +702,136 @@ def build_favorability():
         for x in likes:
             heroes[x]['likes'].append(name)
     return {'levels': levels, 'heroes': heroes, 'gifts': gifts}
+
+
+def build_talent():
+    """星賜臨階 (talent_rank per character: 星赐临阶等级, RANK提升消耗符文 (five talent_rune ids), RANK提升消耗材料,
+    星赐临阶的等级下限, RANK提升获得特殊属性, 向上突破需要条件; talent_rune: 对应符文道具id, 装配符文消耗金币, 装配符文消耗货币,
+    符文提供的属性, 符文类型, 是否可以直接获得; talent_rune_compose: 材料; talent_rank_reward: 临阶度, 临阶奖励). UI words: 星赐,
+    临阶, 临阶度提升奖励. Each stage's row is shown as the table gives it. The stages are checked to be the same for every
+    released character but for the material item, which is kept per character. Attribute codes are named by battle_info
+    (all flat: isRatio 0). 装配符文消耗金币 is read as 尤尼, as 星原檔案室 does. Left out: 符文升级的技能 (which skill its
+    index names is not given), the compose unlock conditions, which runes each character's stages take, and 2009|2 (the
+    condition of every row)."""
+    bi = table('battle_info')
+    attr = {}
+    for r in bi['rows']:
+        attr[str(r['attrVal'])] = (s2tw.convert(bi['texts']['zh-CN'].get(str(r['name']), '')), r['isRatio'])
+    def attrs(spec, where):
+        out = []
+        for part in filter(None, spec.split('|')):
+            k, v = part.split('#')
+            name, ratio = attr[k]
+            if ratio or not name:
+                sys.exit(f'{where}: attribute {k} is a ratio or has no name')
+            out.append({'name': name, 'value': int(v)})
+        return out
+    def costs(spec, where):
+        out = []
+        for part in filter(None, spec.split('|')):
+            f = part.split('#')
+            if len(f) == 2:
+                f = ['10', *f]
+            kind, id_, n = f
+            if kind == '10':
+                out.append({'name': name_currency(id_, None), 'count': int(n)})
+            elif kind == '3':
+                out.append({'name': item_name(id_), 'count': int(n)})
+            else:
+                sys.exit(f'{where}: cost {part}')
+        return out
+    released = {str(c['id']): c for c in load(RECORDS / 'characters.json')}
+    by_hero = {}
+    for r in table('talent_rank')['rows']:
+        if str(r['heroId']) in released:
+            by_hero.setdefault(str(r['heroId']), []).append(r)
+    sigs, material = set(), {}
+    for h, rows in by_hero.items():
+        rows.sort(key=lambda r: int(r['rank']))
+        if [int(r['rank']) for r in rows] != list(range(1, len(rows) + 1)) or any(r['condition'] != '2009|2' for r in rows):
+            sys.exit(f'talent_rank {h}: stages or condition')
+        mats = set()
+        stages = []
+        for r in rows:
+            parts = [x for x in filter(None, r['rankBreakthroughCoin'].split('|'))]
+            for x in parts:
+                if x.startswith('3#'):
+                    mats.add(x.split('#')[1])
+            stages.append((int(r['rank']), int(r['rankLevelLimit']), '|'.join(x if not x.startswith('3#') else '3#M#' + x.split('#')[2] for x in parts),
+                           r['attribute'], len(r['rankBreakthroughItem'].split('|'))))
+        if len(mats) != 1:
+            sys.exit(f'talent_rank {h}: materials {mats}')
+        material[h] = mats.pop()
+        sigs.add(tuple(stages))
+    if len(sigs) != 1:
+        sys.exit(f'talent_rank: {len(sigs)} stage tables apart from the material')
+    stages = []
+    for rank, lv, cost, at, slots in sigs.pop():
+        if slots != 5:
+            sys.exit(f'talent_rank stage {rank}: {slots} runes')
+        c = costs('|'.join(x for x in cost.split('|') if not x.startswith('3#')), f'talent_rank {rank}')
+        m = next((int(x.split('#')[2]) for x in cost.split('|') if x.startswith('3#')), 0)
+        stages.append({'rank': rank, 'level_min': lv, 'cost': c, 'material_count': m, 'attrs': attrs(at, f'talent_rank {rank}')})
+    chars = sorted(released.values(), key=lambda c: c['id'])
+    materials = [{'id': str(c['id']), 'name': c['name_tw'], 'material': item_name(material[str(c['id'])])}
+                 for c in chars if str(c['id']) in material]
+    rt = table('talent_rune')
+    compose = {str(r['id']): r['items'] for r in table('talent_rune_compose')['rows']}
+    runes = []
+    for r in sorted(rt['rows'], key=lambda r: r['id']):
+        item = str(r['runeItem'])
+        if r['equipRuneCost']:
+            sys.exit(f'talent_rune {r["id"]}: extra cost')
+        runes.append({'id': r['id'], 'name': item_name(item), 'type': s2tw.convert(rt['texts']['zh-CN'][str(r['runeTypeName'])]),
+                      'attrs': attrs(r['runeAttribute'], f'talent_rune {r["id"]}'),
+                      'equip': [{'name': name_currency('2', None), 'count': int(r['equipRuneThroughCoin'])}] + costs(r['equipRuneCoin'], f'talent_rune {r["id"]}'),
+                      'compose': costs(compose[item], f'compose {item}') if item in compose else None,
+                      'drop': bool(r['isDrop'])})
+    rewards = [{'level': r['level'], 'reward': costs(r['item'], f'talent_rank_reward {r["id"]}')}
+               for r in sorted(table('talent_rank_reward')['rows'], key=lambda r: r['level'])]
+    return {'stages': stages, 'materials': materials, 'runes': runes, 'rewards': rewards}
+
+
+def build_unit_levels():
+    """角色與奇波等級. hero_level and pet_level (等级, 经验, 升级条件): a row's experience is what the next level needs,
+    as in player_level (the last row's is not shown); 升级条件 is common_condition 2004 Level for every row and is kept
+    as the table gives it, per row. hero_rank (突破阶级, 向上突破消耗金币, 向上突破需要条件, 等级上限) for the released
+    characters (records/characters.json), checked to be the same for each: the condition is 2009 WorldDifficulty, and
+    the cost is read as 尤尼 because 向上突破消耗道具 names currency 2 (尤尼, whose icon is the gold coin) in every row that
+    costs. Left out: 突破获得特殊属性 and 突破解锁技能 (whether a row's values come with that breakthrough or the next is
+    not stated)."""
+    def levels(name):
+        rows = sorted(table(name)['rows'], key=lambda r: int(r['lv']))
+        if [int(r['lv']) for r in rows] != list(range(1, len(rows) + 1)):
+            sys.exit(f'{name}: levels are not 1..n')
+        out = []
+        for r in rows:
+            kind, _, n = r['condition'].partition('|')
+            if kind != '2004':
+                sys.exit(f'{name} {r["lv"]}: condition {r["condition"]}')
+            out.append({'lv': int(r['lv']), 'exp': int(r['exp']), 'player_level': int(n)})
+        return out
+    released = {str(c['id']) for c in load(RECORDS / 'characters.json')}
+    by_hero = {}
+    for r in table('hero_rank')['rows']:
+        if str(r['heroId']) in released:
+            by_hero.setdefault(str(r['heroId']), []).append(r)
+    sigs = set()
+    for h, rows in by_hero.items():
+        ranks = []
+        for r in sorted(rows, key=lambda r: int(r['rank'])):
+            coin = int(r['rankBreakthroughCoin'])
+            if coin and r['rankBreakthroughItem'] != '10#2#1' or not coin and (r['rankBreakthroughItem'] or r['condition']):
+                sys.exit(f'hero_rank {r["id"]}: item {r["rankBreakthroughItem"]} coin {coin}')
+            kind, _, n = r['condition'].partition('|')
+            if coin and kind != '2009':
+                sys.exit(f'hero_rank {r["id"]}: condition {r["condition"]}')
+            ranks.append((int(r['rank']), int(r['rankLevelLimit']), coin, int(n) if coin else None))
+        sigs.add(tuple(ranks))
+    if len(sigs) != 1:
+        sys.exit(f'hero_rank: {len(sigs)} different breakthrough tables among the released characters')
+    ranks = [{'rank': a, 'cap': b, 'coin': c, 'difficulty': d} for a, b, c, d in sigs.pop()]
+    return {'hero': levels('hero_level'), 'pet': levels('pet_level'), 'ranks': ranks, 'heroes_checked': len(by_hero)}
 
 
 def build_achievements():

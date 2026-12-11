@@ -38,4 +38,6 @@ sources:
 | [家園等級](/systems/home-level/) | 家園各級的經驗、打工與牧場奇波上限、餐桌食物上限與獎勵 |
 | [世界難度](/systems/world-difficulty/) | 7 級世界難度的開放任務、各地圖怪物等級、新增奇波 |
 | [成就](/systems/achievements/) | 456 項成就的名稱、達成條件、成就點數，以及成就點數獎勵 |
+| [角色等級與突破](/systems/character-level/) | 角色各級升級經驗與星識等級條件，突破各階的等級上限、尤尼與世界難度 |
+| [奇波等級](/systems/kibo-level/) | 奇波各級升級經驗與星識等級條件 |
 | [好感度](/systems/favorability/) | 角色好感度各級的經驗、屬性加成與獎勵，禮物與各角色喜愛的禮物 |

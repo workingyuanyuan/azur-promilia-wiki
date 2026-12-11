@@ -1311,6 +1311,63 @@ def achievements_page():
     return head + '\n' + '\n'.join(body)
 
 
+def level_rows(L):
+    """Level rows of hero_level or pet_level, and the ranges of levels that share one 升级条件."""
+    rows = [[x['lv'], x['exp'] if x is not L[-1] else '—', f"星識等級 {x['player_level']} 級"] for x in L]
+    ranges = []
+    for x in L:
+        if ranges and ranges[-1][2] == x['player_level']:
+            ranges[-1][1] = x['lv']
+        else:
+            ranges.append([x['lv'], x['lv'], x['player_level']])
+    return rows, ranges, sum(x['exp'] for x in L[:-1])
+
+
+def character_level_page():
+    """角色等級與突破 (records/azurdata.json `unit_levels`)."""
+    U = AZD['unit_levels']
+    rows, ranges, total = level_rows(U['hero'])
+    R = U['ranks']
+    names = {x['lv']: x['name'] for x in AZD['world_difficulty']['levels']}
+    body = ['## 突破', '',
+            table(['突破階級', '等級上限', '向上突破消耗尤尼', '向上突破需要的世界難度'],
+                  [[r['rank'], r['cap'], r['coin'] or '—', f"[{r['difficulty']} 級（{names[r['difficulty']]}）](/systems/world-difficulty/)" if r['difficulty'] else '—'] for r in R]),
+            '## 各級經驗與升級條件', '',
+            table(['角色等級', '升到下一級所需經驗', '升級條件'], rows),
+            f"- 從 1 級升到 {U['hero'][-1]['lv']} 級共需 {total} 經驗。", '']
+    desc = (f"角色等級最高 {R[-1]['cap']} 級，未突破時上限 {R[0]['cap']} 級，每突破一階上限加 {R[1]['cap'] - R[0]['cap']} 級，共 {R[-1]['rank']} 階。")
+    sources = [azd_source('CN/tables/hero_level.json', '角色等級、升級經驗、升級條件'),
+               azd_source('CN/tables/hero_rank.json', '突破階級、等級上限、突破消耗與條件'),
+               azd_source('CN/tables/common_condition.json', '條件 2004 星識等級、2009 世界難度'),
+               azd_source('CN/tables/world_difficulty.json', '世界難度名稱'),
+               azd_source('CN/tables/currency.json', '貨幣名稱')]
+    head = front('角色等級與突破', desc,
+                 f"{AZD_APPLIES}；全部 {U['heroes_checked']} 名可用角色的突破表相同",
+                 f"角色突破除了尤尼，還要世界難度達到 {R[0]['difficulty']} 到 {R[-2]['difficulty']} 級；角色升級除了經驗，還要星識等級達到升級條件。",
+                 sources,
+                 aliases=['角色等级与突破', '角色突破', '角色升級', '角色升级', '角色等級上限', '角色等级上限', '突破材料', '升級經驗', '升级经验', 'Character level'],
+                 verified='2026-12-12')
+    return head + '\n' + '\n'.join(body)
+
+
+def kibo_level_page():
+    """奇波等級 (records/azurdata.json `unit_levels`)."""
+    U = AZD['unit_levels']
+    rows, ranges, total = level_rows(U['pet'])
+    body = ['## 各級經驗與升級條件', '',
+            table(['奇波等級', '升到下一級所需經驗', '升級條件'], rows), '']
+    desc = f"奇波等級從 1 級到 {U['pet'][-1]['lv']} 級，共需 {total} 經驗，升級條件是星識等級。"
+    gate = '、'.join(f"{a}–{b} 級要星識等級 {n} 級" for a, b, n in ranges if n > 1)
+    sources = [azd_source('CN/tables/pet_level.json', '奇波等級、升級經驗、升級條件'),
+               azd_source('CN/tables/common_condition.json', '條件 2004 星識等級')]
+    head = front('奇波等級', desc, AZD_APPLIES,
+                 f"奇波升級要星識等級達到升級條件：{gate}。",
+                 sources,
+                 aliases=['奇波等级', '奇波升級', '奇波升级', '奇波經驗', '奇波经验', 'Kibo level'],
+                 verified='2026-12-12')
+    return head + '\n' + '\n'.join(body)
+
+
 def main():
     chars = load('characters.json')
     kibo = load('kibo.json')
@@ -1366,6 +1423,8 @@ def main():
     write('systems/home-level.md', home_level_page())
     write('systems/world-difficulty.md', world_difficulty_page(by_id))
     write('systems/achievements.md', achievements_page())
+    write('systems/character-level.md', character_level_page())
+    write('systems/kibo-level.md', kibo_level_page())
     print('characters with pages:', len(written), 'kibo pages:', pages)
     build_community.main()
 
