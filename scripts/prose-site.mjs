@@ -10,7 +10,12 @@
 
 import { readFileSync } from 'node:fs';
 
-const json = (rel) => JSON.parse(readFileSync(new URL(`../${rel}`, import.meta.url), 'utf8'));
+// Each record is read once: skip() runs for every page of every language.
+const records = new Map();
+const json = (rel) => {
+	if (!records.has(rel)) records.set(rel, JSON.parse(readFileSync(new URL(`../${rel}`, import.meta.url), 'utf8')));
+	return records.get(rel);
+};
 const lines = (texts) => texts.flatMap((t) => (t || '').split('\n')).map((s) => s.trim()).filter(Boolean);
 
 export default {
