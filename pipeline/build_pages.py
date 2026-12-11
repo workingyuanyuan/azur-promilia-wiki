@@ -1368,6 +1368,55 @@ def kibo_level_page():
     return head + '\n' + '\n'.join(body)
 
 
+def stargift_page():
+    """星賜臨階 (records/azurdata.json `talent`)."""
+    T = AZD['talent']
+    S = T['stages']
+    items = lambda xs: '、'.join(f"{i['name']} ×{i['count']}" for i in xs) or '—'
+    stats = lambda xs: '、'.join(f"{a['name']} +{a['value']}" for a in xs) or '—'
+    by_mat = {}
+    for m in T['materials']:
+        by_mat.setdefault(m['material'], []).append(OWNERS.get(m['id'], (None, m['name']))[1])
+    first_mat = next(x['rank'] for x in S if x['material_count'])
+    last_mat = max(x['rank'] for x in S if x['material_count'])
+    body = ['## 各階', '',
+            table(['臨階等級', '角色等級下限', '臨階消耗', '臨階材料數量', '臨階獲得的屬性'],
+                  [[x['rank'], x['level_min'], items(x['cost']), x['material_count'] or '—', stats(x['attrs'])] for x in S]),
+            '',
+            '## 臨階材料', '',
+            table(['臨階材料', '角色'], [[m, '、'.join(cs)] for m, cs in by_mat.items()]),
+            '',
+            '## 各階的星賜', '']
+    for L in T['layouts']:
+        body += ['### ' + '、'.join(OWNERS[h][0] for h in L['heroes']), '',
+                 table(['臨階等級', '星賜'], [[n, '、'.join(rs)] for n, rs in enumerate(L['stages'], 1)]), '']
+    body += ['## 臨階度提升獎勵', '',
+            table(['臨階度', '獎勵'], [[r['level'], items(r['reward'])] for r in T['rewards']]),
+            '',
+            '## 星賜', '',
+            table(['星賜', '類型', '屬性', '提升的技能等級', '賦予消耗', '合成材料', '可直接獲得'],
+                  [[r['name'], r['type'], stats(r['attrs']), f"+{r['skill_up']}" if r.get('skill_up') else '—', items(r['equip']),
+                    items(r['compose']) if r['compose'] else '—', '是' if r['drop'] else '否'] for r in T['runes']]),
+            '']
+    paid = [x['rank'] for x in S if x['cost']]
+    desc = (f"星賜臨階是角色的 {len(S)} 階養成，每階有 5 個星賜；第 {paid[0]}–{paid[-1]} 階臨階消耗尤尼，第 {first_mat}–{last_mat} 階另需臨階材料。")
+    sources = [azd_source('CN/tables/talent_rank.json', '各階的星賜數、消耗、材料、角色等級下限、屬性'),
+               azd_source('CN/tables/talent_rune.json', '星賜的類型、屬性、提升的技能等級、賦予消耗、可否直接獲得'),
+               azd_source('CN/tables/talent_rune_compose.json', '星賜的合成材料'),
+               azd_source('CN/tables/talent_rank_reward.json', '臨階度提升獎勵'),
+               azd_source('CN/tables/battle_info.json', '屬性名稱'),
+               azd_source('CN/tables/words.json', '星賜、臨階、臨階度提升獎勵與星賜賦予後無法取下的介面文字'),
+               azd_source('CN/tables/currency.json', '貨幣名稱'),
+               azd_source('CN/tables/common_item.json', '道具名稱')]
+    head = front('星賜臨階', desc,
+                 f"{AZD_APPLIES}；星賜與道具名稱為台服客戶端的名稱，其餘為國服文字轉為繁體字；全部 {len(T['materials'])} 名可用角色各階的消耗、等級下限與屬性相同，臨階材料與各階的星賜依角色不同",
+                 "星賜賦予角色後無法取下。",
+                 sources,
+                 aliases=['星赐临阶', '星賜', '星赐', '臨階', '临阶', '臨階度', '临阶度', '星賜合成', '星赐合成', 'Star gift'],
+                 verified='2026-12-12')
+    return head + '\n' + '\n'.join(body)
+
+
 def main():
     chars = load('characters.json')
     kibo = load('kibo.json')
@@ -1425,6 +1474,7 @@ def main():
     write('systems/achievements.md', achievements_page())
     write('systems/character-level.md', character_level_page())
     write('systems/kibo-level.md', kibo_level_page())
+    write('systems/stargift.md', stargift_page())
     print('characters with pages:', len(written), 'kibo pages:', pages)
     build_community.main()
 

@@ -709,9 +709,10 @@ def build_talent():
     星赐临阶的等级下限, RANK提升获得特殊属性, 向上突破需要条件; talent_rune: 对应符文道具id, 装配符文消耗金币, 装配符文消耗货币,
     符文提供的属性, 符文类型, 是否可以直接获得; talent_rune_compose: 材料; talent_rank_reward: 临阶度, 临阶奖励). UI words: 星赐,
     临阶, 临阶度提升奖励. Each stage's row is shown as the table gives it. The stages are checked to be the same for every
-    released character but for the material item, which is kept per character. Attribute codes are named by battle_info
-    (all flat: isRatio 0). 装配符文消耗金币 is read as 尤尼, as 星原檔案室 does. Left out: 符文升级的技能 (which skill its
-    index names is not given), the compose unlock conditions, which runes each character's stages take, and 2009|2 (the
+    released character but for the material item and the five runes of each stage, both kept per character
+    (the runes as the distinct layouts with their characters). Attribute codes are named by battle_info
+    (all flat: isRatio 0). 装配符文消耗金币 is read as 尤尼, as 星原檔案室 does. Of 符文升级的技能 (x技能，升y级) only y is kept: which
+    skill the index x names is not given, the compose unlock conditions, and 2009|2 (the
     condition of every row)."""
     bi = table('battle_info')
     attr = {}
@@ -786,10 +787,21 @@ def build_talent():
                       'attrs': attrs(r['runeAttribute'], f'talent_rune {r["id"]}'),
                       'equip': [{'name': name_currency('2', None), 'count': int(r['equipRuneThroughCoin'])}] + costs(r['equipRuneCoin'], f'talent_rune {r["id"]}'),
                       'compose': costs(compose[item], f'compose {item}') if item in compose else None,
+                      'skill_up': int(r['runeSkill'].split('#')[1]) if r['runeSkill'] else None,
                       'drop': bool(r['isDrop'])})
+        if (r['runeTypeEngName'] == 'SKILLGIFT') != bool(r['runeSkill']):
+            sys.exit(f'talent_rune {r["id"]}: skill runes and skill levels disagree')
+    rune_name = {str(r['id']): item_name(str(r['runeItem'])) for r in rt['rows']}
+    layouts = {}
+    for c in chars:
+        rows = by_hero.get(str(c['id']))
+        if rows:
+            key = tuple(tuple(rune_name[x] for x in r['rankBreakthroughItem'].split('|')) for r in rows)
+            layouts.setdefault(key, []).append(str(c['id']))
+    layouts = [{'heroes': hs, 'stages': [list(x) for x in key]} for key, hs in layouts.items()]
     rewards = [{'level': r['level'], 'reward': costs(r['item'], f'talent_rank_reward {r["id"]}')}
                for r in sorted(table('talent_rank_reward')['rows'], key=lambda r: r['level'])]
-    return {'stages': stages, 'materials': materials, 'runes': runes, 'rewards': rewards}
+    return {'stages': stages, 'materials': materials, 'layouts': layouts, 'runes': runes, 'rewards': rewards}
 
 
 def build_unit_levels():

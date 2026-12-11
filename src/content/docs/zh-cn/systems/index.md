@@ -40,4 +40,5 @@ sources:
 | [成就](/zh-cn/systems/achievements/) | 456 项成就的名称、达成条件、成就点数，以及成就点数奖励 |
 | [角色等级与突破](/zh-cn/systems/character-level/) | 角色各级升级经验与星识等级条件，突破各阶的等级上限、尤尼与世界难度 |
 | [奇波等级](/zh-cn/systems/kibo-level/) | 奇波各级升级经验与星识等级条件 |
+| [星赐临阶](/zh-cn/systems/stargift/) | 角色养成共 12 阶，每阶赋予 5 个星赐；第 6–11 阶另需悖论的利爪、狂潮的回响或林间的迷梦，星赐共 76 种 |
 | [好感度](/zh-cn/systems/favorability/) | 角色好感度各级的经验、属性加成与奖励，礼物与各角色喜爱的礼物 |
