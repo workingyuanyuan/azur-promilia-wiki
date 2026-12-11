@@ -1273,6 +1273,44 @@ def world_difficulty_page(by_id):
     return head + '\n' + '\n'.join(body)
 
 
+def achievements_page():
+    """成就 (records/azurdata.json `achievements`)."""
+    A = AZD['achievements']
+    esc = lambda t: t.replace('~', '\\~')  # GFM reads ~~ as strikethrough
+    items = [i for t in A['tabs'] for g in t['groups'] for i in g['items']]
+    total = sum(i['points'] for i in items)
+    W = A['awards']
+    steps = {b['points'] - a['points'] for a, b in zip(W, W[1:])} | {W[0]['points']}
+    if len(steps) != 1:
+        raise SystemExit('achievements: award tiers are not evenly spaced')
+    body = ['## 分類', '',
+            table(['分類', '小組', '成就數', '成就點數'],
+                  [[t['name'], '、'.join(g['name'] for g in t['groups']), sum(len(g['items']) for g in t['groups']),
+                    sum(i['points'] for g in t['groups'] for i in g['items'])] for t in A['tabs']]),
+            '', '## 成就點數獎勵', '',
+            table(['累積成就點數', '獎勵'], [[w['points'], '、'.join(f"{i['name']} ×{i['count']}" for i in w['reward'])] for w in W]),
+            '']
+    for t in A['tabs']:
+        body += [f"## {t['name']}", '']
+        for g in t['groups']:
+            body += [f"### {g['name']}", '',
+                     table(['成就', '達成條件', '成就點數'], [[esc(i['name']), esc(i['desc']), i['points']] for i in g['items']]), '']
+    pts = sorted({i['points'] for i in items})
+    desc = f"成就共 {len(items)} 項，分為 {len(A['tabs'])} 類，每項給 {'、'.join(map(str, pts))} 成就點數，合計 {total} 點。"
+    sources = [azd_source('CN/tables/achievement.json', '成就名稱、達成條件、成就點數、所屬小組'),
+               azd_source('CN/tables/achievement_group.json', '分類與小組'),
+               azd_source('CN/tables/achievement_award.json', '成就點數獎勵'),
+               azd_source('CN/tables/currency.json', '貨幣名稱')]
+    head = front('成就', desc,
+                 f"{AZD_APPLIES}；成就名稱與達成條件為國服文字轉為繁體字",
+                 f"單項成就不發獎勵；獎勵依累積的成就點數發放，每 {W[0]['points']} 點一級，最高一級要 {W[-1]['points']} 點，"
+                 f"而全部成就合計 {total} 點。",
+                 sources,
+                 aliases=['成就列表', '成就一覽', '成就一览', '成就點數', '成就点数', '成就獎勵', '成就奖励', 'Achievements'],
+                 verified='2026-12-11')
+    return head + '\n' + '\n'.join(body)
+
+
 def main():
     chars = load('characters.json')
     kibo = load('kibo.json')
@@ -1327,6 +1365,7 @@ def main():
     write('systems/favorability.md', favorability_page())
     write('systems/home-level.md', home_level_page())
     write('systems/world-difficulty.md', world_difficulty_page(by_id))
+    write('systems/achievements.md', achievements_page())
     print('characters with pages:', len(written), 'kibo pages:', pages)
     build_community.main()
 

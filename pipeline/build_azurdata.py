@@ -143,6 +143,7 @@ def main():
     favor = build_favorability()
     home_level = build_home_level()
     world = build_world_difficulty()
+    achievements = build_achievements()
 
     game = {r['title']: r['value'] for r in table('game')['rows']}
     out = {
@@ -156,7 +157,7 @@ def main():
         'home_sell_limit': int(game['HOME_EXCHANGE_SELL_LIMIT']),
         'eggs': eggs, 'special_forms': special, 'kibo': kibo_more, 'entrust': entrust, 'abyss': abyss, 'player_level': player,
         'favorability': favor, 'home_level': home_level,
-        'world_difficulty': world,
+        'world_difficulty': world, 'achievements': achievements,
     }
     (RECORDS / 'azurdata.json').write_text(json.dumps(out, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     print('azurdata', commit[:10], version['resource_versions']['default_package'], '| smelt', len(smelt),
@@ -164,7 +165,7 @@ def main():
           '| egg pools', len(eggs['pools']), '| affix groups', len(eggs['affix_groups']), '| alt checked', eggs['affix_alt_checked'],
           '| special forms', len(special), '| hatched by eggs', len(eggs['hatched_by']),
           '| codex places', sum(1 for k in kibo_more.values() if k['place']),
-          '| home levels', len(home_level), '| world difficulties', len(world['levels']),
+          '| home levels', len(home_level), '| achievements', sum(len(g['items']) for t in achievements['tabs'] for g in t['groups']), '| world difficulties', len(world['levels']),
           '| favorability heroes', len(favor['heroes']), 'gifts', len(favor['gifts']),
           '| entrusts', len(entrust['material']), len(entrust['weekly']), len(entrust['crisis']),
           '| abyss levels', sum(len(m['levels']) for m in abyss['modes']), '| player levels', len(player['levels']), 'unlocks', len(player['unlocks']))
@@ -699,6 +700,45 @@ def build_favorability():
         for x in likes:
             heroes[x]['likes'].append(name)
     return {'levels': levels, 'heroes': heroes, 'gifts': gifts}
+
+
+def build_achievements():
+    """成就 (achievement: 成就名称, 成就描述, 成就点数, 所属成就组; achievement_group: 大组 type 1 with 页签排序,
+    小组 type 2 tied to its 大组 by 成就组关联; achievement_award: 所需成就点数 and 对应奖励). Names and descriptions are the
+    mainland text by s2tw. Every achievement's own 发放奖励 is empty, which the page states. Left out: 成就奖杯等级
+    (one-to-one with the points but for one row), 完成条件 and 计数参数 (the description states the condition), the
+    group reward (marked 废弃), icons, and the GC and PS5 ids."""
+    ach, grp, award = table('achievement'), table('achievement_group'), table('achievement_award')
+    at, gt = ach['texts']['zh-CN'], grp['texts']['zh-CN']
+    if any(r['reward'] for r in ach['rows']) or any(r['nextAchi'] for r in ach['rows']):
+        sys.exit('achievement: an achievement now has its own reward or a next step')
+    big = sorted((r for r in grp['rows'] if r['achiType'] == 1), key=lambda r: r['achiOrder'])
+    small = [r for r in grp['rows'] if r['achiType'] == 2]
+    if len(big) + len(small) != len(grp['rows']) or any(r['achiGroupId'] not in {b['id'] for b in big} for r in small):
+        sys.exit('achievement_group: a group is neither a tab nor tied to one')
+    by_group = {}
+    for r in sorted(ach['rows'], key=lambda r: r['id']):
+        by_group.setdefault(r['groupId'], []).append(
+            {'id': r['id'], 'name': s2tw.convert(at[r['achiName']]), 'desc': s2tw.convert(at[r['achiDesc']]), 'points': r['achPoint']})
+    if set(by_group) - {r['id'] for r in small}:
+        sys.exit(f'achievement: groups {set(by_group) - {r["id"] for r in small}} are no 小组')
+    tabs = [{'name': s2tw.convert(gt[b['achiName']]),
+             'groups': [{'name': s2tw.convert(gt[g['achiName']]), 'items': by_group[g['id']]}
+                        for g in sorted(small, key=lambda g: g['id']) if g['achiGroupId'] == b['id'] and g['id'] in by_group]}
+            for b in big]
+    awards = []
+    for r in sorted(award['rows'], key=lambda r: r['achiPoint']):
+        items = []
+        for part in filter(None, r['reward'].split('|')):
+            kind, id_, n = part.split('#')
+            if kind == '10':
+                items.append({'name': name_currency(id_, None), 'count': int(n)})
+            elif kind == '3':
+                items.append({'name': item_name(id_), 'count': int(n)})
+            else:
+                sys.exit(f'achievement_award {r["id"]}: reward {part}')
+        awards.append({'points': r['achiPoint'], 'reward': items})
+    return {'tabs': tabs, 'awards': awards}
 
 
 def build_home_level():

@@ -80,3 +80,4 @@ The skin took traits from the game's interface in play, studied in frames of lau
 ## Agent test
 
 2026-11-22, site only (12 questions, one Claude Sonnet reader, one run, local): 11 pass, 1 partial, 0 fail with 20 fetches; `tests/agent-eval/results/2026-11-22/scores.md`. The baseline on BWIKI and Bahamut was not run (BWIKI's firewall blocked the address; Bahamut refuses non-browser fetchers); run both after launch.
+2026-12-11, `systems/achievements` 成就 (new, generated): Claude Opus added `build_achievements`. Claude Sonnet checked it against the raw tables with its own script: 1475 cells, 0 mismatches; the description and caveat claims hold. Nothing to adopt.
