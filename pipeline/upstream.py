@@ -416,7 +416,8 @@ def main():
     print(f'{"; ".join(summary)}; {len(differences)} differences, {len(notes)} notes, {len(holding)} held.')
 
     if WRITE:
-        manifest['notices'] = {**known, **{k: v for k, v in notices.items() if k in known or k not in held_ids}}
+        # A held notice keeps what was recorded, known or not, so that its line stays reported (held).
+        manifest['notices'] = {**known, **{k: v for k, v in notices.items() if k not in held_ids}}
         new_prints = {k: v for k, v in new_prints.items() if k not in held_ids}
         manifest['cited'] = {**{k: v for k, v in fingerprints.items() if k in cited}, **new_prints}
         manifest.pop('saddles', None)
