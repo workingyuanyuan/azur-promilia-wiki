@@ -107,6 +107,17 @@ if os.path.exists(launch):
             GAME[one_line(e['text'])] = one_line(e['text_cn'])
 GAME_KEYS = sorted(GAME, key=len, reverse=True)
 
+# Japanese is never converted: the value of a table row labelled 日文配音 (the Japanese voice
+# actors, as BWIKI writes them: 小清水亜美, 長縄まりあ) and 日本語, the language's own name as
+# the Japanese client's settings write it (「日本語」), stay as written. page() stops when a
+# Japanese run (kana with the kanji around it; not the middle dot ・, which Chinese names use too)
+# of a root page is missing from its zh-cn output. A creator's handle that carries kana (黑禮服え,
+# records/community/sources.json) is Chinese and converts, so the check leaves it out.
+JA_KEEP = re.compile(r'(?<=^\| 日文配音 \| )[^|\n]+(?= \|$)|日本語', re.M)
+_sources = os.path.join(records, 'community', 'sources.json')
+CREATORS = sorted({x['creator'] for x in json.load(open(_sources, encoding='utf-8'))['sources']} if os.path.exists(_sources) else (), key=len, reverse=True)
+KANA_RUN = re.compile(r'[\u3005\u4e00-\u9fff\u3041-\u3096\u30a1-\u30fa\u30fc]*[\u3041-\u3096\u30a1-\u30fa\u30fc][\u3005\u4e00-\u9fff\u3041-\u3096\u30a1-\u30fa\u30fc]*')
+
 
 def conv(s):
     for a, b in NAMES + VOC:
@@ -152,6 +163,10 @@ def page(src, rel):
     if '```' in body:
         sys.exit(f'{rel}: code blocks are not handled; keep them unconverted before using them')
     kept = []
+    def keep_ja(m):
+        kept.append(m.group(0))
+        return f'\ue000{len(kept) - 1}\ue001'
+    body = JA_KEEP.sub(keep_ja, body)
     for k in GAME_KEYS:
         if k in body:
             body = body.replace(k, f'\ue000{len(kept)}\ue001')
@@ -161,6 +176,12 @@ def page(src, rel):
     # Internal links are root-relative (/characters/lily/); the Simplified page links its own language.
     # Images under /art/ are shared by both languages and keep their path.
     body = re.sub(r'\]\((/(?!/|art/))', r'](/zh-cn\1', body)
+    checked = m.group(2)
+    for c in CREATORS:
+        checked = checked.replace(c, ' ')
+    for run in sorted(set(KANA_RUN.findall(checked))):
+        if run not in body:
+            sys.exit(f'{rel}: the Japanese text "{run}" was converted; keep it with JA_KEEP')
 
     dst = os.path.join(root, 'zh-cn', rel)
     os.makedirs(os.path.dirname(dst), exist_ok=True)
