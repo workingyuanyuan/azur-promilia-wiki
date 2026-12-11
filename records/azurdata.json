@@ -21385,5 +21385,1750 @@
     "liked": 360
    }
   ]
- }
+ },
+ "home_level": [
+  {
+   "lv": 1,
+   "exp": 300,
+   "worker": 5,
+   "pasture": 12,
+   "food": 0,
+   "reward": []
+  },
+  {
+   "lv": 2,
+   "exp": 400,
+   "worker": 6,
+   "pasture": 12,
+   "food": 300,
+   "reward": [
+    {
+     "name": "閃亮的硬幣",
+     "count": 1000
+    },
+    {
+     "name": "尤尼",
+     "count": 500
+    },
+    {
+     "name": "蜜汁",
+     "count": 100
+    },
+    {
+     "name": "普通小份波波餅",
+     "count": 10
+    }
+   ]
+  },
+  {
+   "lv": 3,
+   "exp": 500,
+   "worker": 7,
+   "pasture": 12,
+   "food": 600,
+   "reward": [
+    {
+     "name": "閃亮的硬幣",
+     "count": 1000
+    },
+    {
+     "name": "尤尼",
+     "count": 500
+    },
+    {
+     "name": "普通小份波波餅",
+     "count": 10
+    }
+   ]
+  },
+  {
+   "lv": 4,
+   "exp": 600,
+   "worker": 8,
+   "pasture": 12,
+   "food": 900,
+   "reward": [
+    {
+     "name": "閃亮的硬幣",
+     "count": 1000
+    },
+    {
+     "name": "尤尼",
+     "count": 500
+    },
+    {
+     "name": "普通小份波波餅",
+     "count": 10
+    }
+   ]
+  },
+  {
+   "lv": 5,
+   "exp": 800,
+   "worker": 9,
+   "pasture": 12,
+   "food": 1900,
+   "reward": [
+    {
+     "name": "閃亮的硬幣",
+     "count": 1000
+    },
+    {
+     "name": "尤尼",
+     "count": 500
+    },
+    {
+     "name": "普通小份波波餅",
+     "count": 10
+    }
+   ]
+  },
+  {
+   "lv": 6,
+   "exp": 1000,
+   "worker": 10,
+   "pasture": 12,
+   "food": 2200,
+   "reward": [
+    {
+     "name": "閃亮的硬幣",
+     "count": 1000
+    },
+    {
+     "name": "尤尼",
+     "count": 500
+    }
+   ]
+  },
+  {
+   "lv": 7,
+   "exp": 1300,
+   "worker": 11,
+   "pasture": 12,
+   "food": 2500,
+   "reward": [
+    {
+     "name": "閃亮的硬幣",
+     "count": 1000
+    },
+    {
+     "name": "尤尼",
+     "count": 500
+    },
+    {
+     "name": "普通金麥種子",
+     "count": 50
+    }
+   ]
+  },
+  {
+   "lv": 8,
+   "exp": 1600,
+   "worker": 12,
+   "pasture": 12,
+   "food": 2800,
+   "reward": [
+    {
+     "name": "閃亮的硬幣",
+     "count": 1000
+    },
+    {
+     "name": "尤尼",
+     "count": 500
+    }
+   ]
+  },
+  {
+   "lv": 9,
+   "exp": 1900,
+   "worker": 13,
+   "pasture": 12,
+   "food": 3100,
+   "reward": [
+    {
+     "name": "閃亮的硬幣",
+     "count": 1000
+    },
+    {
+     "name": "尤尼",
+     "count": 500
+    }
+   ]
+  },
+  {
+   "lv": 10,
+   "exp": 2200,
+   "worker": 14,
+   "pasture": 12,
+   "food": 4100,
+   "reward": [
+    {
+     "name": "閃亮的硬幣",
+     "count": 1000
+    },
+    {
+     "name": "尤尼",
+     "count": 1000
+    },
+    {
+     "name": "普通金麥種子",
+     "count": 50
+    }
+   ]
+  },
+  {
+   "lv": 11,
+   "exp": 2500,
+   "worker": 15,
+   "pasture": 12,
+   "food": 4400,
+   "reward": [
+    {
+     "name": "閃亮的硬幣",
+     "count": 1000
+    },
+    {
+     "name": "尤尼",
+     "count": 1000
+    }
+   ]
+  },
+  {
+   "lv": 12,
+   "exp": 2800,
+   "worker": 16,
+   "pasture": 12,
+   "food": 4700,
+   "reward": [
+    {
+     "name": "閃亮的硬幣",
+     "count": 1000
+    },
+    {
+     "name": "尤尼",
+     "count": 1000
+    },
+    {
+     "name": "普通新月薯種子",
+     "count": 50
+    }
+   ]
+  },
+  {
+   "lv": 13,
+   "exp": 3100,
+   "worker": 17,
+   "pasture": 12,
+   "food": 5000,
+   "reward": [
+    {
+     "name": "閃亮的硬幣",
+     "count": 1000
+    },
+    {
+     "name": "尤尼",
+     "count": 1000
+    }
+   ]
+  },
+  {
+   "lv": 14,
+   "exp": 3400,
+   "worker": 18,
+   "pasture": 12,
+   "food": 5300,
+   "reward": [
+    {
+     "name": "閃亮的硬幣",
+     "count": 1000
+    },
+    {
+     "name": "尤尼",
+     "count": 1000
+    }
+   ]
+  },
+  {
+   "lv": 15,
+   "exp": 3700,
+   "worker": 19,
+   "pasture": 12,
+   "food": 6300,
+   "reward": [
+    {
+     "name": "閃亮的硬幣",
+     "count": 1000
+    },
+    {
+     "name": "尤尼",
+     "count": 1000
+    },
+    {
+     "name": "普通金麥種子",
+     "count": 50
+    }
+   ]
+  },
+  {
+   "lv": 16,
+   "exp": 4000,
+   "worker": 20,
+   "pasture": 12,
+   "food": 6600,
+   "reward": [
+    {
+     "name": "閃亮的硬幣",
+     "count": 1000
+    },
+    {
+     "name": "尤尼",
+     "count": 1000
+    }
+   ]
+  },
+  {
+   "lv": 17,
+   "exp": 4500,
+   "worker": 20,
+   "pasture": 12,
+   "food": 6900,
+   "reward": [
+    {
+     "name": "閃亮的硬幣",
+     "count": 1000
+    },
+    {
+     "name": "尤尼",
+     "count": 1000
+    }
+   ]
+  },
+  {
+   "lv": 18,
+   "exp": 5000,
+   "worker": 21,
+   "pasture": 12,
+   "food": 7200,
+   "reward": [
+    {
+     "name": "閃亮的硬幣",
+     "count": 1000
+    },
+    {
+     "name": "尤尼",
+     "count": 1000
+    },
+    {
+     "name": "普通金麥種子",
+     "count": 50
+    }
+   ]
+  },
+  {
+   "lv": 19,
+   "exp": 5500,
+   "worker": 21,
+   "pasture": 12,
+   "food": 7500,
+   "reward": [
+    {
+     "name": "閃亮的硬幣",
+     "count": 1000
+    },
+    {
+     "name": "尤尼",
+     "count": 1000
+    }
+   ]
+  },
+  {
+   "lv": 20,
+   "exp": 6000,
+   "worker": 22,
+   "pasture": 15,
+   "food": 8500,
+   "reward": [
+    {
+     "name": "純粹憶痕",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 1000
+    },
+    {
+     "name": "普通新月薯種子",
+     "count": 50
+    }
+   ]
+  },
+  {
+   "lv": 21,
+   "exp": 6500,
+   "worker": 22,
+   "pasture": 15,
+   "food": 8800,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 1000
+    }
+   ]
+  },
+  {
+   "lv": 22,
+   "exp": 7000,
+   "worker": 23,
+   "pasture": 15,
+   "food": 9100,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 1000
+    }
+   ]
+  },
+  {
+   "lv": 23,
+   "exp": 7500,
+   "worker": 23,
+   "pasture": 15,
+   "food": 9400,
+   "reward": [
+    {
+     "name": "苗雞玩偶",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 1000
+    },
+    {
+     "name": "普通豐盈玉米種子",
+     "count": 100
+    }
+   ]
+  },
+  {
+   "lv": 24,
+   "exp": 8000,
+   "worker": 24,
+   "pasture": 15,
+   "food": 9700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 1000
+    }
+   ]
+  },
+  {
+   "lv": 25,
+   "exp": 8500,
+   "worker": 24,
+   "pasture": 18,
+   "food": 10700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 1000
+    },
+    {
+     "name": "普通脆心紅蘿蔔種子",
+     "count": 100
+    }
+   ]
+  },
+  {
+   "lv": 26,
+   "exp": 9000,
+   "worker": 25,
+   "pasture": 18,
+   "food": 11200,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 1000
+    }
+   ]
+  },
+  {
+   "lv": 27,
+   "exp": 9500,
+   "worker": 25,
+   "pasture": 18,
+   "food": 11700,
+   "reward": [
+    {
+     "name": "苗雞玩偶",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 1000
+    }
+   ]
+  },
+  {
+   "lv": 28,
+   "exp": 10000,
+   "worker": 26,
+   "pasture": 18,
+   "food": 12200,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 1000
+    }
+   ]
+  },
+  {
+   "lv": 29,
+   "exp": 11000,
+   "worker": 26,
+   "pasture": 18,
+   "food": 12700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 1000
+    }
+   ]
+  },
+  {
+   "lv": 30,
+   "exp": 12000,
+   "worker": 27,
+   "pasture": 21,
+   "food": 13700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 2000
+    }
+   ]
+  },
+  {
+   "lv": 31,
+   "exp": 13000,
+   "worker": 27,
+   "pasture": 21,
+   "food": 14700,
+   "reward": [
+    {
+     "name": "苗雞玩偶",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 2000
+    }
+   ]
+  },
+  {
+   "lv": 32,
+   "exp": 14000,
+   "worker": 28,
+   "pasture": 21,
+   "food": 15700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 2000
+    }
+   ]
+  },
+  {
+   "lv": 33,
+   "exp": 15000,
+   "worker": 28,
+   "pasture": 21,
+   "food": 16700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 2000
+    }
+   ]
+  },
+  {
+   "lv": 34,
+   "exp": 16000,
+   "worker": 29,
+   "pasture": 21,
+   "food": 17700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 2000
+    }
+   ]
+  },
+  {
+   "lv": 35,
+   "exp": 17000,
+   "worker": 29,
+   "pasture": 24,
+   "food": 19700,
+   "reward": [
+    {
+     "name": "苗雞玩偶",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 2000
+    }
+   ]
+  },
+  {
+   "lv": 36,
+   "exp": 18000,
+   "worker": 30,
+   "pasture": 24,
+   "food": 19700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 2000
+    }
+   ]
+  },
+  {
+   "lv": 37,
+   "exp": 19000,
+   "worker": 30,
+   "pasture": 24,
+   "food": 19700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 2000
+    }
+   ]
+  },
+  {
+   "lv": 38,
+   "exp": 20000,
+   "worker": 31,
+   "pasture": 24,
+   "food": 19700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 2000
+    }
+   ]
+  },
+  {
+   "lv": 39,
+   "exp": 22000,
+   "worker": 31,
+   "pasture": 24,
+   "food": 19700,
+   "reward": [
+    {
+     "name": "苗雞玩偶",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 2000
+    }
+   ]
+  },
+  {
+   "lv": 40,
+   "exp": 24000,
+   "worker": 32,
+   "pasture": 27,
+   "food": 21700,
+   "reward": [
+    {
+     "name": "純粹憶痕",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 3000
+    }
+   ]
+  },
+  {
+   "lv": 41,
+   "exp": 26000,
+   "worker": 32,
+   "pasture": 27,
+   "food": 21700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 3000
+    }
+   ]
+  },
+  {
+   "lv": 42,
+   "exp": 28000,
+   "worker": 32,
+   "pasture": 27,
+   "food": 21700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 3000
+    }
+   ]
+  },
+  {
+   "lv": 43,
+   "exp": 30000,
+   "worker": 32,
+   "pasture": 27,
+   "food": 21700,
+   "reward": [
+    {
+     "name": "苗雞玩偶",
+     "count": 2
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 3000
+    }
+   ]
+  },
+  {
+   "lv": 44,
+   "exp": 32000,
+   "worker": 32,
+   "pasture": 27,
+   "food": 21700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 3000
+    }
+   ]
+  },
+  {
+   "lv": 45,
+   "exp": 34000,
+   "worker": 32,
+   "pasture": 28,
+   "food": 23700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 2
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 3000
+    }
+   ]
+  },
+  {
+   "lv": 46,
+   "exp": 36000,
+   "worker": 32,
+   "pasture": 28,
+   "food": 23700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 3000
+    }
+   ]
+  },
+  {
+   "lv": 47,
+   "exp": 38000,
+   "worker": 32,
+   "pasture": 28,
+   "food": 23700,
+   "reward": [
+    {
+     "name": "苗雞玩偶",
+     "count": 2
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 3000
+    }
+   ]
+  },
+  {
+   "lv": 48,
+   "exp": 40000,
+   "worker": 32,
+   "pasture": 28,
+   "food": 23700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 3000
+    }
+   ]
+  },
+  {
+   "lv": 49,
+   "exp": 45000,
+   "worker": 32,
+   "pasture": 28,
+   "food": 23700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 3000
+    }
+   ]
+  },
+  {
+   "lv": 50,
+   "exp": 50000,
+   "worker": 32,
+   "pasture": 29,
+   "food": 25700,
+   "reward": [
+    {
+     "name": "純粹憶痕",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 5000
+    }
+   ]
+  },
+  {
+   "lv": 51,
+   "exp": 55000,
+   "worker": 32,
+   "pasture": 29,
+   "food": 25700,
+   "reward": [
+    {
+     "name": "苗雞玩偶",
+     "count": 2
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 5000
+    }
+   ]
+  },
+  {
+   "lv": 52,
+   "exp": 60000,
+   "worker": 32,
+   "pasture": 29,
+   "food": 25700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 5000
+    }
+   ]
+  },
+  {
+   "lv": 53,
+   "exp": 65000,
+   "worker": 32,
+   "pasture": 29,
+   "food": 25700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 5000
+    }
+   ]
+  },
+  {
+   "lv": 54,
+   "exp": 70000,
+   "worker": 32,
+   "pasture": 29,
+   "food": 25700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 5000
+    }
+   ]
+  },
+  {
+   "lv": 55,
+   "exp": 75000,
+   "worker": 32,
+   "pasture": 30,
+   "food": 25700,
+   "reward": [
+    {
+     "name": "苗雞玩偶",
+     "count": 2
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 5000
+    }
+   ]
+  },
+  {
+   "lv": 56,
+   "exp": 80000,
+   "worker": 32,
+   "pasture": 30,
+   "food": 25700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 5000
+    }
+   ]
+  },
+  {
+   "lv": 57,
+   "exp": 85000,
+   "worker": 32,
+   "pasture": 30,
+   "food": 25700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 5000
+    }
+   ]
+  },
+  {
+   "lv": 58,
+   "exp": 90000,
+   "worker": 32,
+   "pasture": 30,
+   "food": 25700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 5000
+    }
+   ]
+  },
+  {
+   "lv": 59,
+   "exp": 95000,
+   "worker": 32,
+   "pasture": 30,
+   "food": 25700,
+   "reward": [
+    {
+     "name": "苗雞玩偶",
+     "count": 2
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 5000
+    }
+   ]
+  },
+  {
+   "lv": 60,
+   "exp": 100000,
+   "worker": 32,
+   "pasture": 31,
+   "food": 27700,
+   "reward": [
+    {
+     "name": "純粹憶痕",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "lv": 61,
+   "exp": 110000,
+   "worker": 32,
+   "pasture": 31,
+   "food": 27700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 2
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "lv": 62,
+   "exp": 120000,
+   "worker": 32,
+   "pasture": 31,
+   "food": 27700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 2
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "lv": 63,
+   "exp": 130000,
+   "worker": 32,
+   "pasture": 31,
+   "food": 27700,
+   "reward": [
+    {
+     "name": "皮革手帳本",
+     "count": 2
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "lv": 64,
+   "exp": 140000,
+   "worker": 32,
+   "pasture": 31,
+   "food": 27700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 2
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "lv": 65,
+   "exp": 150000,
+   "worker": 32,
+   "pasture": 32,
+   "food": 27700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 2
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "lv": 66,
+   "exp": 160000,
+   "worker": 32,
+   "pasture": 32,
+   "food": 27700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 2
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "lv": 67,
+   "exp": 170000,
+   "worker": 32,
+   "pasture": 32,
+   "food": 27700,
+   "reward": [
+    {
+     "name": "皮革手帳本",
+     "count": 2
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "lv": 68,
+   "exp": 180000,
+   "worker": 32,
+   "pasture": 32,
+   "food": 27700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 2
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "lv": 69,
+   "exp": 190000,
+   "worker": 32,
+   "pasture": 32,
+   "food": 27700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 2
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "lv": 70,
+   "exp": 200000,
+   "worker": 32,
+   "pasture": 33,
+   "food": 27700,
+   "reward": [
+    {
+     "name": "純粹憶痕",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "lv": 71,
+   "exp": 220000,
+   "worker": 32,
+   "pasture": 33,
+   "food": 27700,
+   "reward": [
+    {
+     "name": "皮革手帳本",
+     "count": 2
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "lv": 72,
+   "exp": 240000,
+   "worker": 32,
+   "pasture": 33,
+   "food": 27700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 2
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "lv": 73,
+   "exp": 260000,
+   "worker": 32,
+   "pasture": 33,
+   "food": 27700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 2
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "lv": 74,
+   "exp": 280000,
+   "worker": 32,
+   "pasture": 33,
+   "food": 27700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 2
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "lv": 75,
+   "exp": 300000,
+   "worker": 32,
+   "pasture": 33,
+   "food": 29700,
+   "reward": [
+    {
+     "name": "皮革手帳本",
+     "count": 2
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "lv": 76,
+   "exp": 320000,
+   "worker": 32,
+   "pasture": 33,
+   "food": 29700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 2
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "lv": 77,
+   "exp": 340000,
+   "worker": 32,
+   "pasture": 33,
+   "food": 29700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 2
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "lv": 78,
+   "exp": 360000,
+   "worker": 32,
+   "pasture": 33,
+   "food": 29700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 2
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "lv": 79,
+   "exp": 380000,
+   "worker": 32,
+   "pasture": 33,
+   "food": 29700,
+   "reward": [
+    {
+     "name": "皮革手帳本",
+     "count": 2
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "lv": 80,
+   "exp": 400000,
+   "worker": 32,
+   "pasture": 34,
+   "food": 29700,
+   "reward": [
+    {
+     "name": "純粹憶痕",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 20000
+    }
+   ]
+  },
+  {
+   "lv": 81,
+   "exp": 450000,
+   "worker": 32,
+   "pasture": 34,
+   "food": 29700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 3
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 20000
+    }
+   ]
+  },
+  {
+   "lv": 82,
+   "exp": 500000,
+   "worker": 32,
+   "pasture": 34,
+   "food": 29700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 3
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 20000
+    }
+   ]
+  },
+  {
+   "lv": 83,
+   "exp": 550000,
+   "worker": 32,
+   "pasture": 34,
+   "food": 29700,
+   "reward": [
+    {
+     "name": "水晶飾品套裝",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 20000
+    }
+   ]
+  },
+  {
+   "lv": 84,
+   "exp": 600000,
+   "worker": 32,
+   "pasture": 34,
+   "food": 29700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 3
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 20000
+    }
+   ]
+  },
+  {
+   "lv": 85,
+   "exp": 650000,
+   "worker": 32,
+   "pasture": 34,
+   "food": 29700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 3
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 20000
+    }
+   ]
+  },
+  {
+   "lv": 86,
+   "exp": 700000,
+   "worker": 32,
+   "pasture": 34,
+   "food": 29700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 3
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 20000
+    }
+   ]
+  },
+  {
+   "lv": 87,
+   "exp": 750000,
+   "worker": 32,
+   "pasture": 34,
+   "food": 29700,
+   "reward": [
+    {
+     "name": "水晶飾品套裝",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 20000
+    }
+   ]
+  },
+  {
+   "lv": 88,
+   "exp": 800000,
+   "worker": 32,
+   "pasture": 34,
+   "food": 29700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 3
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 20000
+    }
+   ]
+  },
+  {
+   "lv": 89,
+   "exp": 900000,
+   "worker": 32,
+   "pasture": 34,
+   "food": 29700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 3
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 20000
+    }
+   ]
+  },
+  {
+   "lv": 90,
+   "exp": 1000000,
+   "worker": 32,
+   "pasture": 35,
+   "food": 29700,
+   "reward": [
+    {
+     "name": "純粹憶痕",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 20000
+    }
+   ]
+  },
+  {
+   "lv": 91,
+   "exp": 1100000,
+   "worker": 32,
+   "pasture": 35,
+   "food": 29700,
+   "reward": [
+    {
+     "name": "水晶飾品套裝",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 20000
+    }
+   ]
+  },
+  {
+   "lv": 92,
+   "exp": 1200000,
+   "worker": 32,
+   "pasture": 35,
+   "food": 29700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 3
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 20000
+    }
+   ]
+  },
+  {
+   "lv": 93,
+   "exp": 1300000,
+   "worker": 32,
+   "pasture": 35,
+   "food": 29700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 3
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 20000
+    }
+   ]
+  },
+  {
+   "lv": 94,
+   "exp": 1400000,
+   "worker": 32,
+   "pasture": 35,
+   "food": 29700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 3
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 20000
+    }
+   ]
+  },
+  {
+   "lv": 95,
+   "exp": 1500000,
+   "worker": 32,
+   "pasture": 35,
+   "food": 29700,
+   "reward": [
+    {
+     "name": "水晶飾品套裝",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 20000
+    }
+   ]
+  },
+  {
+   "lv": 96,
+   "exp": 1600000,
+   "worker": 32,
+   "pasture": 35,
+   "food": 29700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 3
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 20000
+    }
+   ]
+  },
+  {
+   "lv": 97,
+   "exp": 1700000,
+   "worker": 32,
+   "pasture": 35,
+   "food": 29700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 3
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 20000
+    }
+   ]
+  },
+  {
+   "lv": 98,
+   "exp": 1800000,
+   "worker": 32,
+   "pasture": 35,
+   "food": 29700,
+   "reward": [
+    {
+     "name": "追憶的絲緒",
+     "count": 3
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 20000
+    }
+   ]
+  },
+  {
+   "lv": 99,
+   "exp": 1900000,
+   "worker": 32,
+   "pasture": 35,
+   "food": 29700,
+   "reward": [
+    {
+     "name": "水晶飾品套裝",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 20000
+    }
+   ]
+  },
+  {
+   "lv": 100,
+   "exp": 2000000,
+   "worker": 32,
+   "pasture": 36,
+   "food": 31700,
+   "reward": [
+    {
+     "name": "純粹憶痕",
+     "count": 1
+    },
+    {
+     "name": "閃亮的硬幣",
+     "count": 20000
+    }
+   ]
+  }
+ ]
 }

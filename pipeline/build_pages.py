@@ -778,7 +778,7 @@ def housing_page(kibo):
         table(['等級', '屬性傷害增幅', '最大生命值（活力圖騰）', f"升到下一級的{permit['currency']}"], level_rows),
         f"- 一座圖騰從 1 級升到 {len(tot[0]['levels'])} 級共 {coins} {permit['currency']}。", '',
         '## 家園等級', '',
-        '- 家園等級提高後，作物的品質、可派駐奇波的數量上限、田地數量上限與奇波餐桌的食物上限都隨之提高。',
+        '- 家園等級提高後，作物的品質、可派駐奇波的數量上限、田地數量上限與奇波餐桌的食物上限都隨之提高；各級的經驗、上限與獎勵見[家園等級](/systems/home-level/)。',
         f"- 擴建家園要把{permit['name']}交給栗栗花；{permit['name']}在「{permit['shop']}」以 {permit['price']} {permit['currency']}購買，"
         f"星識等級 {permit['unlock_level']} 級起可買。", '',
         '## 大地圖的設施', '',
@@ -1182,6 +1182,37 @@ def favorability_page():
     return head + '\n' + '\n'.join(body)
 
 
+def home_level_page():
+    """家園等級 (records/azurdata.json `home_level`)."""
+    L = AZD['home_level']
+    total = sum(x['exp'] for x in L[:-1])
+    names = list(dict.fromkeys(i['name'] for x in L for i in x['reward']))
+    sums = {n: sum(i['count'] for x in L for i in x['reward'] if i['name'] == n) for n in names}
+    body = ['## 各級經驗、上限與獎勵', '',
+            table(['家園等級', '升到下一級所需經驗', '家園打工奇波上限', '家園牧場奇波上限', '奇波餐桌食物上限', '升到這一級的獎勵'],
+                  [[x['lv'], x['exp'] if x is not L[-1] else '—', x['worker'], x['pasture'], x['food'],
+                    '、'.join(f"{i['name']} ×{i['count']}" for i in x['reward']) or '—'] for x in L]),
+            f"- 從 1 級升到 {L[-1]['lv']} 級沿途共得" + '、'.join(f"{n} {c}" for n, c in sums.items()) + '。', '']
+    first, last = L[0], L[-1]
+    desc = (f"家園等級從 1 級升到 {last['lv']} 級共需 {total} 經驗；家園打工奇波上限由 {first['worker']} 隻增至 "
+            f"{max(x['worker'] for x in L)} 隻。")
+    cap_at = next(x['lv'] for x in L if x['worker'] == max(y['worker'] for y in L))
+    for k in ('pasture', 'food'):
+        if L[-2][k] >= L[-1][k]:
+            raise SystemExit(f'home level: {k} does not rise at the last level')
+    sources = [azd_source('CN/tables/home_level.json', '家園等級、升級經驗、各項上限、等級獎勵'),
+               azd_source('CN/tables/currency.json', '貨幣名稱'),
+               azd_source('CN/tables/common_item.json', '道具名稱')]
+    head = front('家園等級', desc,
+                 f"{AZD_APPLIES}；道具名稱為台服客戶端的名稱，無台服名稱者為國服文字轉為繁體字",
+                 f"家園打工奇波上限到 {cap_at} 級就到頂；家園牧場奇波上限與奇波餐桌食物上限要到 {last['lv']} 級才到頂。",
+                 sources,
+                 aliases=['家园等级', '家園升級', '家园升级', '家園經驗', '家园经验', '家園打工奇波上限', '家园打工奇波上限', '家園牧場奇波上限', '家园牧场奇波上限',
+                          '奇波餐桌食物上限', 'Home level'],
+                 verified='2026-12-11')
+    return head + '\n' + '\n'.join(body)
+
+
 def main():
     chars = load('characters.json')
     kibo = load('kibo.json')
@@ -1234,6 +1265,7 @@ def main():
     write('systems/abyss.md', abyss_page(by_id))
     write('systems/player-level.md', player_level_page())
     write('systems/favorability.md', favorability_page())
+    write('systems/home-level.md', home_level_page())
     print('characters with pages:', len(written), 'kibo pages:', pages)
     build_community.main()
 

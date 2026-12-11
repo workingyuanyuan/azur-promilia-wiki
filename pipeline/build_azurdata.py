@@ -141,6 +141,7 @@ def main():
     abyss = build_abyss()
     player = build_player_level()
     favor = build_favorability()
+    home_level = build_home_level()
 
     game = {r['title']: r['value'] for r in table('game')['rows']}
     out = {
@@ -153,7 +154,7 @@ def main():
         'element_stove': stove,
         'home_sell_limit': int(game['HOME_EXCHANGE_SELL_LIMIT']),
         'eggs': eggs, 'special_forms': special, 'kibo': kibo_more, 'entrust': entrust, 'abyss': abyss, 'player_level': player,
-        'favorability': favor,
+        'favorability': favor, 'home_level': home_level,
     }
     (RECORDS / 'azurdata.json').write_text(json.dumps(out, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     print('azurdata', commit[:10], version['resource_versions']['default_package'], '| smelt', len(smelt),
@@ -161,6 +162,7 @@ def main():
           '| egg pools', len(eggs['pools']), '| affix groups', len(eggs['affix_groups']), '| alt checked', eggs['affix_alt_checked'],
           '| special forms', len(special), '| hatched by eggs', len(eggs['hatched_by']),
           '| codex places', sum(1 for k in kibo_more.values() if k['place']),
+          '| home levels', len(home_level),
           '| favorability heroes', len(favor['heroes']), 'gifts', len(favor['gifts']),
           '| entrusts', len(entrust['material']), len(entrust['weekly']), len(entrust['crisis']),
           '| abyss levels', sum(len(m['levels']) for m in abyss['modes']), '| player levels', len(player['levels']), 'unlocks', len(player['unlocks']))
@@ -695,6 +697,33 @@ def build_favorability():
         for x in likes:
             heroes[x]['likes'].append(name)
     return {'levels': levels, 'heroes': heroes, 'gifts': gifts}
+
+
+def build_home_level():
+    """家園等級 (home_level: 家园等级, 升级需要经验值, 等级奖励 level_reward, 打工齐波上限, 牧场放养齐波上限, 餐桌食物上限).
+    Level 1 has no reward, so a row's reward is read as the reward for reaching that level, and its experience as
+    what the next level needs, as in player_level. 野外派遣齐波上限 is 0 at every level and is left out; so are
+    家园扩建任务 (one row, level 30, task 家园扩建·一, whose effect the table does not give), the display columns and
+    显示作物解锁星级 (仅用于前端显示)."""
+    rows = sorted(table('home_level')['rows'], key=lambda r: r['id'])
+    if [r['id'] for r in rows] != list(range(1, len(rows) + 1)) or rows[0]['level_reward']:
+        sys.exit('home_level: levels are not 1..n, or level 1 has a reward')
+    if any(r['dispatch_worker_max'] for r in rows):
+        sys.exit('home_level: 野外派遣齐波上限 is no longer 0')
+    out = []
+    for r in rows:
+        items = []
+        for part in filter(None, r['level_reward'].split('|')):
+            kind, id_, n = part.split('#')
+            if kind == '10':
+                items.append({'name': name_currency(id_, None), 'count': int(n)})
+            elif kind == '3':
+                items.append({'name': item_name(id_), 'count': int(n)})
+            else:
+                sys.exit(f'home level {r["id"]}: reward {part}')
+        out.append({'lv': r['id'], 'exp': r['exp'], 'worker': r['worker_max'], 'pasture': r['pasture_woker_max'],
+                    'food': r['table_food_max'], 'reward': items})
+    return out
 
 
 _ITEMS = {}
