@@ -1388,8 +1388,7 @@ def lingzi_level_page():
             '## 升到各等級上限的總經驗', '',
             table(['等級上限', 'R 靈子', 'SR 靈子', 'SSR 靈子'], caps),
             '## 升到下一級所需的經驗', '',
-            table(['靈子等級', 'R 靈子', 'SR 靈子', 'SSR 靈子'], rows),
-            f"- 從 1 級升到 {top} 級共需 " + '、'.join(f"{r} 靈子 {total[r]}" for r in rar) + ' 經驗。', '']
+            table(['靈子等級', 'R 靈子', 'SR 靈子', 'SSR 靈子'], rows)]
     desc = f"靈子等級最高 {top} 級，有 {len(R)} 個突破階級；從 1 級升到 {top} 級，SSR 靈子共需 {total['SSR']} 經驗。"
     lv = [x['player_level'] for x in R if x['player_level']]
     sources = [azd_source('CN/tables/soulessence_level.json', '靈子等級、稀有度、升級經驗與總經驗'),
