@@ -146,6 +146,7 @@ def main():
     achievements = build_achievements()
     unit_levels = build_unit_levels()
     talent = build_talent()
+    home_tech = build_home_tech()
 
     game = {r['title']: r['value'] for r in table('game')['rows']}
     out = {
@@ -159,7 +160,7 @@ def main():
         'home_sell_limit': int(game['HOME_EXCHANGE_SELL_LIMIT']),
         'eggs': eggs, 'special_forms': special, 'kibo': kibo_more, 'entrust': entrust, 'abyss': abyss, 'player_level': player,
         'favorability': favor, 'home_level': home_level,
-        'world_difficulty': world, 'achievements': achievements, 'unit_levels': unit_levels, 'talent': talent,
+        'world_difficulty': world, 'achievements': achievements, 'unit_levels': unit_levels, 'talent': talent, 'home_tech': home_tech,
     }
     (RECORDS / 'azurdata.json').write_text(json.dumps(out, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     print('azurdata', commit[:10], version['resource_versions']['default_package'], '| smelt', len(smelt),
@@ -167,7 +168,7 @@ def main():
           '| egg pools', len(eggs['pools']), '| affix groups', len(eggs['affix_groups']), '| alt checked', eggs['affix_alt_checked'],
           '| special forms', len(special), '| hatched by eggs', len(eggs['hatched_by']),
           '| codex places', sum(1 for k in kibo_more.values() if k['place']),
-          '| home levels', len(home_level), '| talent stages', len(talent['stages']), 'runes', len(talent['runes']), '| hero ranks checked', unit_levels['heroes_checked'], '| achievements', sum(len(g['items']) for t in achievements['tabs'] for g in t['groups']), '| world difficulties', len(world['levels']),
+          '| home levels', len(home_level), '| home tech nodes', sum(len(c['nodes']) for c in home_tech['categories']), '| talent stages', len(talent['stages']), 'runes', len(talent['runes']), '| hero ranks checked', unit_levels['heroes_checked'], '| achievements', sum(len(g['items']) for t in achievements['tabs'] for g in t['groups']), '| world difficulties', len(world['levels']),
           '| favorability heroes', len(favor['heroes']), 'gifts', len(favor['gifts']),
           '| entrusts', len(entrust['material']), len(entrust['weekly']), len(entrust['crisis']),
           '| abyss levels', sum(len(m['levels']) for m in abyss['modes']), '| player levels', len(player['levels']), 'unlocks', len(player['unlocks']))
@@ -702,6 +703,62 @@ def build_favorability():
         for x in likes:
             heroes[x]['likes'].append(name)
     return {'levels': levels, 'heroes': heroes, 'gifts': gifts}
+
+
+def build_home_tech():
+    """家園心得 (UI 家园心得, 心得点, 熟练度; tables home_technology*). home_technology per node: 名称, 所需消耗科技点,
+    解锁条件 (2004 星識等級), 建筑解锁/升级后新增的生产物品 (products recipe ids, named by their 产出道具: items and saddles
+    by item_name, facilities by home_building's name), 升级效果描述
+    (the <color> tags dropped); home_technology_tree: 科技类型 (category), 前置科技种类ID, 是否自动解锁; home_technology_type:
+    类型名称, 每日可获得经验上限; home_technology_level (play_level, 奖励科技点) is
+    kept in the records but not shown: whether play_level is the player's level or a category's 熟练度 is not stated. system_unlock 702 家园心得 gives when it opens. Left out: seven nodes named only by a
+    number with no effect text (19050 … 29060), the effect text of 工业's root (it says 测试配置), the buff columns, and
+    which pool the points go to (each category names its own currency, 201 202 204, whose names do not match it)."""
+    import re
+    ht, tree, typ = table('home_technology'), table('home_technology_tree'), table('home_technology_type')
+    tx, tt = ht['texts']['zh-CN'], typ['texts']['zh-CN']
+    tr = {r['id']: r for r in tree['rows']}
+    prod = {str(r['id']): r['rewardId'] for r in table('products')['rows']}
+    hb = table('home_building')
+    building = {str(r['id']): s2tw.convert(hb['texts']['zh-CN'][str(r['name'])]) for r in hb['rows']}
+    def named(spec):
+        kind, id_, _ = spec.split('#')
+        if kind == '10':
+            return name_currency(id_, None)
+        if kind in ('3', '25'):  # 25 is a saddle (reward_type: mount_saddle), an item in the Taiwan catalog
+            return item_name(id_)
+        if kind == '13':  # reward_type: home_building
+            return building[id_]
+        sys.exit(f'product {spec}')
+    placeholder = {r['type'] for r in ht['rows'] if tx[str(r['objName'])].isdigit() and not tx.get(str(r['effectDescription']))}
+    node_name = {r['type']: s2tw.convert(tx[str(r['objName'])]) for r in ht['rows']}
+    if any(r['level'] != 1 for r in ht['rows']) or len({r['type'] for r in ht['rows']}) != len(ht['rows']):
+        sys.exit('home_technology: a node has more than one level')
+    cats = []
+    for t in sorted(typ['rows'], key=lambda r: r['categroy']):
+        nodes = []
+        for r in sorted((r for r in ht['rows'] if tr[r['type']]['category'] == t['categroy']), key=lambda r: r['id']):
+            if r['type'] in placeholder:
+                continue
+            node = tr[r['type']]
+            pre = [int(x) for x in filter(None, str(node['pretechnologyTypeId']).split('|'))]
+            if any(x in placeholder for x in pre):
+                sys.exit(f'home_technology {r["id"]}: a placeholder prerequisite')
+            cond = r['unlockCondi1']
+            if cond and not cond.startswith('2004#'):
+                sys.exit(f'home_technology {r["id"]}: condition {cond}')
+            effect = re.sub(r'</?color[^>]*>', '', tx.get(str(r['effectDescription']), ''))
+            if '测试' in effect:
+                effect = ''
+            if re.search(r'[<>]', effect):
+                sys.exit(f'home_technology {r["id"]}: markup left in {effect}')
+            products = list(dict.fromkeys(named(prod[x]) for x in filter(None, str(r['newTechnologyProduct']).split('|'))))
+            nodes.append({'name': node_name[r['type']], 'level': int(cond.split('#')[1]) if cond else None,
+                          'pre': [node_name[x] for x in pre], 'point': r['point'], 'auto': bool(node['isAutoUnlock']),
+                          'effect': s2tw.convert(effect), 'products': products})
+        cats.append({'name': s2tw.convert(tt[str(t['technologyName'])]), 'daily_exp': t['expUpperLimit'], 'nodes': nodes})
+    pts = [{'level': r['id'], 'points': r['technologyCount']} for r in sorted(table('home_technology_level')['rows'], key=lambda r: r['id'])]
+    return {'categories': cats, 'points': pts, 'left_out': len(placeholder)}
 
 
 def build_talent():

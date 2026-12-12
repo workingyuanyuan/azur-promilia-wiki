@@ -36,6 +36,7 @@ sources:
 | [日渡尘影](/zh-cn/systems/abyss/) | 塑流圜影与恒溯圜影各关的首领、推荐属性、环境效果、三颗星的条件与奖励，汐变圜影的开放规则 |
 | [星识等级](/zh-cn/systems/player-level/) | 各级升级经验与奖励、原初之流上限，依星识等级开放的功能 |
 | [家园等级](/zh-cn/systems/home-level/) | 家园各级的经验、打工与牧场奇波上限、餐桌食物上限与奖励 |
+| [家园心得](/zh-cn/systems/home-tech/) | 工业、农牧、冒险三类共 92 个心得，各有星识等级条件、前置心得与效果 |
 | [世界难度](/zh-cn/systems/world-difficulty/) | 7 级世界难度的开放任务、各地图怪物等级、新增奇波 |
 | [成就](/zh-cn/systems/achievements/) | 456 项成就的名称、达成条件、成就点数，以及成就点数奖励 |
 | [角色等级与突破](/zh-cn/systems/character-level/) | 角色各级升级经验与星识等级条件，突破各阶的等级上限、尤尼与世界难度 |

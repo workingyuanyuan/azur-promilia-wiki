@@ -1417,6 +1417,45 @@ def stargift_page():
     return head + '\n' + '\n'.join(body)
 
 
+def home_tech_page():
+    """家園心得 (records/azurdata.json `home_tech`)."""
+    H = AZD['home_tech']
+    u = next(x for x in AZD['player_level']['unlocks'] if x['name'] == '家園心得')
+    if len(u['tasks']) != 1:
+        raise SystemExit('home tech: the unlock no longer names one task')
+    task = u['tasks'][0]
+    nodes = [n for c in H['categories'] for n in c['nodes']]
+    pts = sorted({n['point'] for n in nodes if n['level']})
+    if pts != [1]:
+        raise SystemExit(f'home tech: points {pts}')
+    body = ['## 類別', '',
+            table(['類別', '心得數', '每日可獲得經驗上限'], [[c['name'], len(c['nodes']), c['daily_exp']] for c in H['categories']]), '']
+    for c in H['categories']:
+        body += [f"## {c['name']}", '',
+                 table(['心得', '星識等級', '前置心得', '心得點', '自動解鎖', '效果', '新增的生產物'],
+                       [[n['name'], n['level'] or '—', '、'.join(n['pre']) or '—', n['point'], '是' if n['auto'] else '否',
+                         n['effect'] or '—', '、'.join(n['products']) or '—'] for n in c['nodes']]), '']
+    desc = f"家園心得是家園的技能樹，分{'、'.join(c['name'] for c in H['categories'])}三類，共 {len(nodes)} 個心得。"
+    when = f"完成任務「{task['name']}」" if task['whole'] else f"任務「{task['name']}」進行到指定步驟"
+    sources = [azd_source('CN/tables/home_technology.json', '心得名稱、心得點、開放條件、效果、新增的生產物'),
+               azd_source('CN/tables/home_technology_tree.json', '類別、前置心得、自動解鎖'),
+               azd_source('CN/tables/home_technology_type.json', '類別名稱與每日可獲得經驗上限'),
+               azd_source('CN/tables/products.json', '生產物的配方與產出'),
+               azd_source('CN/tables/home_building.json', '家園設施名稱'),
+               azd_source('CN/tables/system_unlock.json', '家園心得的開放條件'),
+               azd_source('CN/tables/common_condition.json', '條件 2004 星識等級'),
+               azd_source('CN/tables/words.json', '心得、心得點、學習的介面文字'),
+               azd_source('CN/tables/common_item.json', '道具名稱'),
+               azd_source('CN/tables/currency.json', '貨幣名稱')]
+    head = front('家園心得', desc,
+                 f"{AZD_APPLIES}；道具與鞍具名稱為台服客戶端的名稱，其餘為國服文字轉為繁體字",
+                 f"家園心得要星識等級 {u['level']} 級且{when}才開放；各心得另有自己的星識等級條件與前置心得。",
+                 sources,
+                 aliases=['家园心得', '家園科技', '家园科技', '心得點', '心得点', '家園技能樹', '家园技能树', 'Home technology'],
+                 verified='2026-12-12')
+    return head + '\n' + '\n'.join(body)
+
+
 def main():
     chars = load('characters.json')
     kibo = load('kibo.json')
@@ -1475,6 +1514,7 @@ def main():
     write('systems/character-level.md', character_level_page())
     write('systems/kibo-level.md', kibo_level_page())
     write('systems/stargift.md', stargift_page())
+    write('systems/home-tech.md', home_tech_page())
     print('characters with pages:', len(written), 'kibo pages:', pages)
     build_community.main()
 
