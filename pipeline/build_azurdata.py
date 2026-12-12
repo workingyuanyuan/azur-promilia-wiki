@@ -3,6 +3,7 @@ pipeline/fetch_azurdata.py) at the commit pinned there: the mainland Android cli
 
 Usage (in the site folder), after fetch_azurdata.py and build_launch.py:
   uv run -q --with opencc-python-reimplemented python3 -I pipeline/build_azurdata.py
+  uv run -q --with opencc-python-reimplemented python3 -I pipeline/build_azurdata.py --only lingzi_levels   # one key, no Taiwan tables
 
 The repository has no Taiwan text: names are the Taiwan client's where 星原檔案室's Taiwan tables
 (cache/promilia/i18n/zh-Hant/) give one for the same item id, else the mainland name by OpenCC s2tw.
@@ -25,6 +26,7 @@ The script stops when a table is not what it expects. What it reads:
                    (which 異色 of several)
   Kibo             JP/tables/pet.json `name` (Japanese name), CN pet `exploreNotice` (the codex's place for a
                    Kibo not yet found), and per Kibo the eggs that hatch it, from the egg tables above
+  靈子 levels      CN/tables/soulessence_level.json, soulessence_rank.json (build_lingzi_levels)
 """
 import json
 import subprocess
@@ -50,7 +52,25 @@ def table(name):
     return load(AZD / 'CN' / 'tables' / f'{name}.json')
 
 
+ONLY = {'lingzi_levels': lambda: build_lingzi_levels()}
+
+
+def only(key):
+    """Rebuild one key of records/azurdata.json from the cache at the commit it was built from, without the rest
+    (which needs 星原檔案室's Taiwan tables): `--only lingzi_levels`. A full run writes the same value."""
+    commit = subprocess.run(['git', '-C', str(AZD), 'rev-parse', 'HEAD'], check=True, capture_output=True, text=True).stdout.strip()
+    out = load(RECORDS / 'azurdata.json')
+    if out['source']['commit'] != commit:
+        sys.exit(f"--only: records/azurdata.json is from {out['source']['commit'][:10]}, the cache at {commit[:10]}: run in full")
+    out.pop(key, None)
+    out[key] = ONLY[key]()
+    (RECORDS / 'azurdata.json').write_text(json.dumps(out, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    print('azurdata', commit[:10], '| only', key)
+
+
 def main():
+    if len(sys.argv) == 3 and sys.argv[1] == '--only' and sys.argv[2] in ONLY:
+        return only(sys.argv[2])
     commit = subprocess.run(['git', '-C', str(AZD), 'rev-parse', 'HEAD'], check=True, capture_output=True, text=True).stdout.strip()
     version = load(AZD / 'CN' / 'version.json')
     jp_version = load(AZD / 'JP' / 'version.json')
@@ -162,7 +182,7 @@ def main():
         'eggs': eggs, 'special_forms': special, 'kibo': kibo_more, 'entrust': entrust, 'abyss': abyss, 'player_level': player,
         'favorability': favor, 'home_level': home_level,
         'world_difficulty': world, 'achievements': achievements, 'unit_levels': unit_levels, 'talent': talent, 'home_tech': home_tech,
-        'gacha': gacha,
+        'gacha': gacha, 'lingzi_levels': build_lingzi_levels(),
     }
     (RECORDS / 'azurdata.json').write_text(json.dumps(out, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     print('azurdata', commit[:10], version['resource_versions']['default_package'], '| smelt', len(smelt),
@@ -903,6 +923,59 @@ def build_unit_levels():
         sys.exit(f'hero_rank: {len(sigs)} different breakthrough tables among the released characters')
     ranks = [{'rank': a, 'cap': b, 'coin': c, 'difficulty': d} for a, b, c, d in sigs.pop()]
     return {'hero': levels('hero_level'), 'pet': levels('pet_level'), 'ranks': ranks, 'heroes_checked': len(by_hero)}
+
+
+LINGZI_RARITY = {2: 'R', 3: 'SR', 4: 'SSR'}
+
+
+def build_lingzi_levels():
+    """靈子等級與突破. soulessence_level (等级, 稀有度, 经验, 总经验) per rarity: a row's 经验 is what the next level
+    needs, which 总经验 confirms (总经验 of level n+1 is that of n plus 经验 of n, checked for every row); the rarity
+    codes 2/3/4 are read as R/SR/SSR by joining soulessence.rarity to records/launch.json `lingzi` for every 靈子.
+    soulessence_rank (突破阶级, 等级上限, 突破消耗金币, 突破所需条件, 突破所需道具) for every 靈子, checked to be the same
+    for all: 突破所需道具 is empty in every row, the condition is common_condition 2004 Level (星識等級) where the row
+    costs and '0' where it does not, and the cost is read as 尤尼 like the other 金币 columns. Left out: soulessence
+    reishiExp, decomposed and gradeItem (what each gives is not stated, or names items without Taiwan text here),
+    soulessence_grade and soulessence_value."""
+    launch = load(RECORDS / 'launch.json')['lingzi']
+    souls = table('soulessence')['rows']
+    if {str(r['id']) for r in souls} != set(launch):
+        sys.exit('soulessence: not the 靈子 of records/launch.json')
+    for r in souls:
+        if LINGZI_RARITY.get(r['rarity']) != launch[str(r['id'])]['rarity']:
+            sys.exit(f"soulessence {r['id']}: rarity {r['rarity']} is {launch[str(r['id'])]['rarity']} in the launch data")
+    levels = {}
+    for code, rarity in LINGZI_RARITY.items():
+        rows = sorted((r for r in table('soulessence_level')['rows'] if r['rarity'] == code), key=lambda r: r['lv'])
+        if [r['lv'] for r in rows] != list(range(1, len(rows) + 1)) or rows[0]['exp_all'] != 0 or rows[-1]['exp'] != 0:
+            sys.exit(f'soulessence_level {rarity}: levels are not 1..n from 0, or the last row has experience')
+        for a, b in zip(rows, rows[1:]):
+            if b['exp_all'] != a['exp_all'] + a['exp']:
+                sys.exit(f"soulessence_level {rarity} {b['lv']}: total {b['exp_all']} is not {a['exp_all']} + {a['exp']}")
+        levels[rarity] = [{'lv': r['lv'], 'exp': r['exp'], 'total': r['exp_all']} for r in rows]
+    by_soul = {}
+    for r in table('soulessence_rank')['rows']:
+        by_soul.setdefault(r['relatedId'], []).append(r)
+    if set(by_soul) != {r['id'] for r in souls}:
+        sys.exit('soulessence_rank: not one table per 靈子')
+    sigs = set()
+    for sid, rows in by_soul.items():
+        ranks = []
+        for r in sorted(rows, key=lambda r: r['rank']):
+            coin = int(r['rankUpCoin'])
+            if r['rankUpItem'] or r['rankUpAttribute'] or r['rankUpAttributeAll']:
+                sys.exit(f"soulessence_rank {r['id']}: item or attribute {r['rankUpItem']!r} {r['rankUpAttribute']!r}")
+            kind, _, n = r['condition'].partition('|')
+            if coin and (kind != '2004' or not n.isdigit()) or not coin and r['condition'] != '0':
+                sys.exit(f"soulessence_rank {r['id']}: condition {r['condition']} with cost {coin}")
+            ranks.append((r['rank'], r['rankLevelLimit'], coin, int(n) if coin else None))
+        sigs.add(tuple(ranks))
+    if len(sigs) != 1:
+        sys.exit(f'soulessence_rank: {len(sigs)} different breakthrough tables')
+    ranks = [{'rank': a, 'cap': b, 'coin': c, 'player_level': d} for a, b, c, d in sigs.pop()]
+    if ranks[-1]['cap'] != len(levels['SSR']):
+        sys.exit(f"soulessence_rank: last cap {ranks[-1]['cap']}, levels {len(levels['SSR'])}")
+    return {'levels': levels, 'ranks': ranks, 'checked': len(by_soul)}
 
 
 def build_gacha():

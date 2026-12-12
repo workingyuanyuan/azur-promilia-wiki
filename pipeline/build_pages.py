@@ -1370,6 +1370,41 @@ def kibo_level_page():
     return head + '\n' + '\n'.join(body)
 
 
+def lingzi_level_page():
+    """靈子等級與突破 (records/azurdata.json `lingzi_levels`)."""
+    Z = AZD['lingzi_levels']
+    L, R = Z['levels'], Z['ranks']
+    rar = ['R', 'SR', 'SSR']
+    top = R[-1]['cap']
+    if any(len(L[r]) != top for r in rar):
+        raise SystemExit('lingzi levels: not one row per level up to the last cap')
+    total = {r: L[r][-1]['total'] for r in rar}
+    rows = [[n + 1] + [L[r][n]['exp'] if n + 1 < top else '—' for r in rar] for n in range(top)]
+    caps = [[x['cap']] + [L[r][x['cap'] - 1]['total'] for r in rar] for x in R]
+    body = ['## 突破', '',
+            table(['突破階級', '等級上限', '突破消耗尤尼', '突破所需的星識等級'],
+                  [[x['rank'], x['cap'], x['coin'] or '—',
+                    f"[{x['player_level']} 級](/systems/player-level/)" if x['player_level'] else '—'] for x in R]),
+            '## 升到各等級上限的總經驗', '',
+            table(['等級上限', 'R 靈子', 'SR 靈子', 'SSR 靈子'], caps),
+            '## 升到下一級所需的經驗', '',
+            table(['靈子等級', 'R 靈子', 'SR 靈子', 'SSR 靈子'], rows)]
+    desc = f"靈子等級最高 {top} 級，有 {len(R)} 個突破階級；從 1 級升到 {top} 級，SSR 靈子共需 {total['SSR']} 經驗。"
+    lv = [x['player_level'] for x in R if x['player_level']]
+    sources = [azd_source('CN/tables/soulessence_level.json', '靈子等級、稀有度、升級經驗與總經驗'),
+               azd_source('CN/tables/soulessence_rank.json', '突破階級、等級上限、突破消耗與條件'),
+               azd_source('CN/tables/soulessence.json', '靈子的稀有度'),
+               azd_source('CN/tables/common_condition.json', '條件 2004 星識等級'),
+               azd_source('CN/tables/currency.json', '貨幣名稱')]
+    head = front('靈子等級與突破', desc,
+                 f"{AZD_APPLIES}；全部 {Z['checked']} 種靈子的突破表相同",
+                 f"靈子突破除了尤尼，還要星識等級達到 {min(lv)} 到 {max(lv)} 級；升級所需經驗依稀有度 R、SR、SSR 而不同。",
+                 sources,
+                 aliases=['灵子等级与突破', '靈子突破', '灵子突破', '靈子升級', '灵子升级', '靈子經驗', '灵子经验', '靈子等級上限', '灵子等级上限', 'Lingzi level'],
+                 verified='2026-12-12')
+    return head + '\n' + '\n'.join(body)
+
+
 def stargift_page():
     """星賜臨階 (records/azurdata.json `talent`)."""
     T = AZD['talent']
@@ -1575,6 +1610,7 @@ def main():
     write('systems/character-level.md', character_level_page())
     write('systems/kibo-level.md', kibo_level_page())
     write('systems/stargift.md', stargift_page())
+    write('systems/lingzi-level.md', lingzi_level_page())
     write('systems/home-tech.md', home_tech_page())
     write('systems/banners.md', banners_page())
     print('characters with pages:', len(written), 'kibo pages:', pages)
