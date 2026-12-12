@@ -31,7 +31,7 @@ One line for each difference, then the notes, then a count. A line reads `kind: 
 
 | Line | Meaning | What to do |
 | --- | --- | --- |
-| `new banner notice` | A notice whose title has 觀測 (卡池, 祈願): a new banner | Add it to `systems/gacha` and to the characters it offers (類型), in both languages through the script |
+| `new banner notice` | A notice of any type whose title has 觀測 (卡池, 祈願): a new banner | A limited banner: add an entry to `records/banners.json` (its `_about` says what each field holds; dates from the notice only), then `build_pages.py` and `to-zh-cn.py`: `systems/banners` lists it and a 弦定觀測 rate-up becomes 限定 on its character page. A rate notice or a new kind of banner: update `systems/gacha` |
 | `new update notice` | A version, update or maintenance notice | Read it; update what it changes. A new version: see "After launch" below |
 | `community section may be old` | Follows each `new update notice`: the pages of 社群攻略 (`/community/`) hold the guides of the version named in `records/community/sources.json` | If the notice is a new game version: the daily watch (`pnpm scout watch`, `../COMMUNITY.md`) lists tier lists and team guides of that version as they appear; with sources for it, rewrite the section for the new version (new records in `records/community/`, the older claims stay there, the pages show the newest only), then `build_pages.py` and `to-zh-cn.py`. A maintenance notice: nothing to do |
 | `new notice to classify` | A notice that matches no known kind (FAQ, fairness, rewards) | Read it. If a page should rest on it, update or write the page; if it is a new kind of banner or update title, add the word to `KINDS` in `pipeline/upstream.py`; if notices of its kind are never needed, add a word to `NOTE_TITLE` |

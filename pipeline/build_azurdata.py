@@ -147,6 +147,7 @@ def main():
     unit_levels = build_unit_levels()
     talent = build_talent()
     home_tech = build_home_tech()
+    gacha = build_gacha()
 
     game = {r['title']: r['value'] for r in table('game')['rows']}
     out = {
@@ -161,6 +162,7 @@ def main():
         'eggs': eggs, 'special_forms': special, 'kibo': kibo_more, 'entrust': entrust, 'abyss': abyss, 'player_level': player,
         'favorability': favor, 'home_level': home_level,
         'world_difficulty': world, 'achievements': achievements, 'unit_levels': unit_levels, 'talent': talent, 'home_tech': home_tech,
+        'gacha': gacha,
     }
     (RECORDS / 'azurdata.json').write_text(json.dumps(out, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     print('azurdata', commit[:10], version['resource_versions']['default_package'], '| smelt', len(smelt),
@@ -168,7 +170,7 @@ def main():
           '| egg pools', len(eggs['pools']), '| affix groups', len(eggs['affix_groups']), '| alt checked', eggs['affix_alt_checked'],
           '| special forms', len(special), '| hatched by eggs', len(eggs['hatched_by']),
           '| codex places', sum(1 for k in kibo_more.values() if k['place']),
-          '| home levels', len(home_level), '| home tech nodes', sum(len(c['nodes']) for c in home_tech['categories']), '| talent stages', len(talent['stages']), 'runes', len(talent['runes']), '| hero ranks checked', unit_levels['heroes_checked'], '| achievements', sum(len(g['items']) for t in achievements['tabs'] for g in t['groups']), '| world difficulties', len(world['levels']),
+          '| home levels', len(home_level), '| gacha', len(gacha), '| home tech nodes', sum(len(c['nodes']) for c in home_tech['categories']), '| talent stages', len(talent['stages']), 'runes', len(talent['runes']), '| hero ranks checked', unit_levels['heroes_checked'], '| achievements', sum(len(g['items']) for t in achievements['tabs'] for g in t['groups']), '| world difficulties', len(world['levels']),
           '| favorability heroes', len(favor['heroes']), 'gifts', len(favor['gifts']),
           '| entrusts', len(entrust['material']), len(entrust['weekly']), len(entrust['crisis']),
           '| abyss levels', sum(len(m['levels']) for m in abyss['modes']), '| player levels', len(player['levels']), 'unlocks', len(player['unlocks']))
@@ -901,6 +903,35 @@ def build_unit_levels():
         sys.exit(f'hero_rank: {len(sigs)} different breakthrough tables among the released characters')
     ranks = [{'rank': a, 'cap': b, 'coin': c, 'difficulty': d} for a, b, c, d in sigs.pop()]
     return {'hero': levels('hero_level'), 'pet': levels('pet_level'), 'ranks': ranks, 'heroes_checked': len(by_hero)}
+
+
+def build_gacha():
+    """The pools of the client (gacha: 卡池ID, 卡池类型, 卡池名字; gacha_type: 卡池类型中文名; gacha_pool: UP五星角色,
+    UP五星灵子, UP四星角色, UP四星灵子), to check records/banners.json against: per gachaId the mainland names and the
+    rate-up ids, kind 1 a character, 9 a 靈子. 开始结束时间 is an id into common_timelimit, which the repository lacks,
+    so no date is read here."""
+    g, gt, gp = table('gacha'), table('gacha_type'), table('gacha_pool')
+    names, types = g['texts']['zh-CN'], {r['id']: gt['texts']['zh-CN'][r['name']] for r in gt['rows']}
+    pool = {r['gachaId']: r for r in gp['rows']}
+    kinds = {'1': 'character', '9': 'lingzi'}
+
+    def ups(s):
+        out = []
+        for part in filter(None, s.split('|')):
+            kind, id_, n = part.split('#')
+            if kind not in kinds or n != '1':
+                sys.exit(f'gacha_pool: rate-up {part}')
+            out.append({'kind': kinds[kind], 'id': id_})
+        return out
+    out = {}
+    for r in sorted(g['rows'], key=lambda r: r['gachaId']):
+        p = pool.get(r['gachaId'])
+        if not p or r['gachaType'] not in types:
+            sys.exit(f"gacha {r['gachaId']}: no pool row or no type")
+        out[str(r['gachaId'])] = {'name_cn': names[r['gachaName']], 'type_cn': types[r['gachaType']],
+                                  'up5': ups(p['UP_hero_SSR']) + ups(p['UP_soulessence_SSR']),
+                                  'up4': ups(p['UP_hero_SR']) + ups(p['UP_soulessence_SR'])}
+    return out
 
 
 def build_achievements():

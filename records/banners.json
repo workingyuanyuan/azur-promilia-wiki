@@ -1,0 +1,29 @@
+{
+ "_about": "The limited banners (弦定觀測, 羈點觀測) of the Taiwan / Hong Kong / Macau service, one entry per banner, entered by hand from its banner notice on the Taiwan official site: the name, the rate-up names as the notice spells them (with the client ids they resolve to), and the period as the notice gives it (UTC+8; `opens` and `closes` keep the notice's wording, its date written YYYY-MM-DD). `client` is the gachaId of the mainland client's gacha table where it has the banner; pipeline/build_pages.py checks the rate-up ids against records/azurdata.json `gacha` there, and every name against the character records and the launch 靈子. A rate-up with no id (a character or 靈子 not in the client yet) is written as plain text. Writes systems/banners.",
+ "banners": [
+  {
+   "notice": "912432571017728000",
+   "notice_title": "《藍色星原：旅謠》弦定觀測「桃箋為契」公告",
+   "notice_date": "2026-11-24",
+   "name": "桃箋為契",
+   "type": "弦定觀測",
+   "client": "1001",
+   "up5": [{"name": "塗山小玉", "kind": "character", "id": "101010"}],
+   "up4": [{"name": "楓糖", "kind": "character", "id": "199008"}, {"name": "艾妮絲", "kind": "character", "id": "112002"}],
+   "opens": "2026-11-26 開服後",
+   "closes": "2026-12-17 03:59"
+  },
+  {
+   "notice": "912435329720520704",
+   "notice_title": "《藍色星原：旅謠》羈點觀測「緋影入懷」公告",
+   "notice_date": "2026-11-25",
+   "name": "緋影入懷",
+   "type": "羈點觀測",
+   "client": "2001",
+   "up5": [{"name": "花之舞", "kind": "lingzi", "id": "10122"}],
+   "up4": [{"name": "摺紙寄情", "kind": "lingzi", "id": "10121", "limited": true}, {"name": "未來之星", "kind": "lingzi", "id": "10200"}, {"name": "一點都不痛", "kind": "lingzi", "id": "10175"}],
+   "opens": "2026-11-26 開服後",
+   "closes": "2026-12-17 03:59"
+  }
+ ]
+}

@@ -3,7 +3,8 @@
 Pages: characters/index, characters/<slug> (for characters with restated text in
 records/text/characters/<slug>.json), kibo/index, kibo/work, kibo/elements, kibo/riding,
 kibo/<slug> (the Kibo of records/launch.json, joined to records/kibo.json by id),
-systems/lingzi, systems/elements, systems/housing (records/housing.json), systems/entrust (records/azurdata.json).
+systems/lingzi, systems/elements, systems/housing (records/housing.json), systems/entrust and the other
+system pages that main() writes (records/azurdata.json), systems/banners (records/banners.json).
 Simplified Chinese is written from these by scripts/to-zh-cn.py; never edit either by hand.
 
 Usage: uv run --with opencc-python-reimplemented python3 -I pipeline/build_pages.py
@@ -257,28 +258,29 @@ def kibo_link(k):
 
 # ---------------------------------------------------------------- characters
 
-# The standard pool of 恆常觀測 and the limited characters of 弦定觀測, as systems/gacha.md
-# lists them from the official rate notices.
+# The standard pool of 恆常觀測, as systems/gacha.md lists it from the official rate notice, and the
+# limited characters: the rate-up 五星 of each 弦定觀測 banner in records/banners.json.
 POOL_SOURCES = [
     {'title': '《藍色星原：旅謠》「恆常觀測」玩法機率公告（台港澳官方網站，2026-11-26）：常駐角色',
      'url': 'https://azurpromilia.jimi-global.com/home/news/detail/898706509226184704'},
     {'title': '《藍色星原：旅謠》「弦定觀測」玩法機率公告（台港澳官方網站，2026-11-26）：限定角色',
      'url': 'https://azurpromilia.jimi-global.com/home/news/detail/841385703681167360'},
 ]
+BANNERS = load('banners.json')['banners']
+NOTICE = 'https://azurpromilia.jimi-global.com/home/news/detail/'
 
 
 def pools():
-    """slug -> 常駐 or 限定, from the pool lists of systems/gacha.md."""
+    """character id -> 常駐 or 限定: the pool list of systems/gacha.md, and the banners' 弦定觀測 rate-ups."""
     text = (DOCS / 'systems' / 'gacha.md').read_text(encoding='utf-8')
-    def section(h):
-        return text.split(f'\n## {h}\n', 1)[1].split('\n## ', 1)[0]
-    out = {s: '常駐' for s in re.findall(r'/characters/([a-z-]+)/', section('常駐角色'))}
-    for row in section('公測首期限定卡池').splitlines():
-        cells = row.split('|')
-        if len(cells) > 4 and cells[2].strip() == '弦定觀測':
-            out.update({s: '限定' for s in re.findall(r'五星角色\[[^]]+\]\(/characters/([a-z-]+)/\)', cells[3])})
+    section = text.split('\n## 常駐角色\n', 1)[1].split('\n## ', 1)[0]
+    by_slug = {c['slug']: c['id'] for c in load('characters.json')}
+    out = {by_slug[s]: '常駐' for s in re.findall(r'/characters/([a-z-]+)/', section)}
+    for b in BANNERS:
+        if b['type'] == '弦定觀測':
+            out.update({u['id']: '限定' for u in b['up5'] if u.get('id')})
     if list(out.values()).count('常駐') != 20 or '限定' not in out.values():
-        sys.exit(f'pool lists of systems/gacha.md: {out}')
+        sys.exit(f'pool lists of systems/gacha.md and records/banners.json: {out}')
     return out
 
 
@@ -290,7 +292,7 @@ def launch_character(c):
     L = LAUNCH_DATA['characters'].get(c['slug'])
     if not L:
         return c, None
-    t = POOLS.get(c['slug'])
+    t = POOLS.get(c['id'])
     if t and c['type'] != t:
         sys.exit(f"{c['slug']}: BWIKI 類型 {c['type']}, pool lists {t}")
     return {**c, **{k: L[k] for k in ('element', 'weapon', 'faction', 'race', 'rarity', 'class', 'name_en')}, 'type': t}, L
@@ -1456,6 +1458,65 @@ def home_tech_page():
     return head + '\n' + '\n'.join(body)
 
 
+BANNER_TYPES = {'弦定觀測': '弦定观测', '羈點觀測': '羁点观测'}
+
+
+def banners_page():
+    """卡池列表 (records/banners.json), checked against the client's pools (records/azurdata.json `gacha`), the
+    character records and the launch 靈子."""
+    chars = {c['id']: c for c in load('characters.json')}
+    lingzi = LAUNCH_DATA['lingzi']
+
+    def who(u):
+        if not u.get('id'):
+            return u['name']
+        if u['kind'] == 'character':
+            c = chars.get(u['id'])
+            if not c or c['name_tw'] != u['name']:
+                sys.exit(f"banners: character {u['id']} is {c and c['name_tw']}, the notice {u['name']}")
+            name = OWNERS[u['id']][1]
+        else:
+            x = lingzi.get(u['id'])
+            if not x or x['name'] != u['name']:
+                sys.exit(f"banners: 靈子 {u['id']} is {x and x['name']}, the notice {u['name']}")
+            name = u['name']
+        return name + ('（限定）' if u.get('limited') else '')
+    rows, sources, checked = [], [], 0
+    for b in sorted(BANNERS, key=lambda b: (b['opens'], list(BANNER_TYPES).index(b['type']))):
+        if b['type'] not in BANNER_TYPES:
+            sys.exit(f"banners: type {b['type']}")
+        g = AZD['gacha'].get(b.get('client') or '')
+        if b.get('client'):
+            if not g or g['type_cn'] != BANNER_TYPES[b['type']] or g['name_cn'] != tw2s.convert(b['name']):
+                sys.exit(f"banners: {b['name']} is not client pool {b['client']} ({g})")
+            for k in ('up5', 'up4'):
+                if [(u['kind'], u['id']) for u in g[k]] != [(u['kind'], u.get('id')) for u in b[k]]:
+                    sys.exit(f"banners: {b['name']} {k} differs from client pool {b['client']}")
+            checked += 1
+        url = NOTICE + b['notice']
+        rows.append([b['name'], f"[{b['type']}](/systems/gacha/)", '、'.join(map(who, b['up5'])), '、'.join(map(who, b['up4'])),
+                     b['opens'], b['closes'], f"[{b['notice_date']}]({url})"])
+        sources.append({'title': f"{b['notice_title']}（台港澳官方網站，{b['notice_date']}）", 'url': url})
+    sources += [azd_source('CN/tables/gacha.json', '卡池名稱與類型，用於核對'),
+                azd_source('CN/tables/gacha_pool.json', '各卡池的機率提升角色與靈子，用於核對'),
+                azd_source('CN/tables/gacha_type.json', '卡池類型名稱，用於核對')]
+    count = {t: sum(b['type'] == t for b in BANNERS) for t in BANNER_TYPES}
+    first = min(b['opens'][:10] for b in BANNERS)
+    desc = (f"《藍色星原：旅謠》的限定卡池共 {len(BANNERS)} 期：弦定觀測（限定角色）{count['弦定觀測']} 期、"
+            f"羈點觀測（限定靈子）{count['羈點觀測']} 期，{first} 起。")
+    body = ['## 限定卡池', '',
+            table(['卡池', '類型', '機率提升的五星', '機率提升的四星', '開始', '結束', '公告'], rows)]
+    head = front('卡池列表', desc,
+                 f"台港澳服；名稱、機率提升的角色與靈子、期間取自台港澳官網的卡池公告，"
+                 f"{checked} 期的機率提升名單另對照{AZD_APPLIES}",
+                 '每期在結束日的 03:59（UTC+8）關閉；還沒抽到限定五星的保底抽數，會繼承到之後的同類限定卡池。',
+                 sources,
+                 aliases=['歷次觀測', '历次观测', '卡池歷史', '卡池历史', '限定卡池', 'UP 卡池', '弦定觀測', '羈點觀測',
+                          '桃箋為契', '緋影入懷', 'Azur Promilia banners'],
+                 verified='2026-12-12')
+    return head + '\n' + '\n'.join(body)
+
+
 def main():
     chars = load('characters.json')
     kibo = load('kibo.json')
@@ -1515,6 +1576,7 @@ def main():
     write('systems/kibo-level.md', kibo_level_page())
     write('systems/stargift.md', stargift_page())
     write('systems/home-tech.md', home_tech_page())
+    write('systems/banners.md', banners_page())
     print('characters with pages:', len(written), 'kibo pages:', pages)
     build_community.main()
 

@@ -12,7 +12,7 @@ the pages.
 
 Watched:
   1. The notice list of the Taiwan official site (the announcement API that the site's news page
-     calls, every page of it). A new banner (觀測) or update notice is a difference, and so is a
+     calls, every page of it). A new banner (觀測, of any notice type) or update notice is a difference, and so is a
      notice that matches no known kind; activities, pre-download and other previews are notes.
   2. The text of every cited notice: a SHA-256 in the manifest.
   3. The BWIKI pages that the character records were built from (`source.revid` in
@@ -170,6 +170,9 @@ def day(ms):
 
 
 def kind_of(n):
+    # A banner title counts whatever the notice's type, so that a banner posted as an activity is not a note.
+    if KINDS[0][1].search(n['title']):
+        return KINDS[0][0]
     if n['type'] != 'notice':
         return None
     for kind, pattern in KINDS:
