@@ -6799,6 +6799,681 @@
     "luruka"
    ],
    "reply": 321954866241
+  },
+  {
+   "source": "baixing-2026-12-05",
+   "kind": "tier",
+   "subject": "tushan-xiaoyu",
+   "value": "夯",
+   "at": 13
+  },
+  {
+   "source": "baixing-2026-12-05",
+   "kind": "tier",
+   "subject": "maple",
+   "value": "人上人",
+   "at": 36
+  },
+  {
+   "source": "baixing-2026-12-05",
+   "kind": "tier",
+   "subject": "starborn",
+   "value": "夯",
+   "at": 47
+  },
+  {
+   "source": "baixing-2026-12-05",
+   "kind": "tier",
+   "subject": "metsa",
+   "value": "人上人",
+   "at": 60
+  },
+  {
+   "source": "baixing-2026-12-05",
+   "kind": "tier",
+   "subject": "lily",
+   "value": "NPC",
+   "at": 82
+  },
+  {
+   "source": "baixing-2026-12-05",
+   "kind": "tier",
+   "subject": "ruby",
+   "value": "夯",
+   "at": 95
+  },
+  {
+   "source": "baixing-2026-12-05",
+   "kind": "tier",
+   "subject": "luruka",
+   "value": "夯",
+   "at": 130
+  },
+  {
+   "source": "baixing-2026-12-05",
+   "kind": "tier",
+   "subject": "faridah",
+   "value": "人上人",
+   "at": 149
+  },
+  {
+   "source": "baixing-2026-12-05",
+   "kind": "tier",
+   "subject": "lan-xiangzi",
+   "value": "頂級",
+   "at": 176
+  },
+  {
+   "source": "baixing-2026-12-05",
+   "kind": "tier",
+   "subject": "cathbelle",
+   "value": "頂級",
+   "at": 194
+  },
+  {
+   "source": "baixing-2026-12-05",
+   "kind": "tier",
+   "subject": "shalle",
+   "value": "頂級",
+   "at": 219
+  },
+  {
+   "source": "baixing-2026-12-05",
+   "kind": "tier",
+   "subject": "abyy",
+   "value": "人上人",
+   "at": 239
+  },
+  {
+   "source": "baixing-2026-12-05",
+   "kind": "tier",
+   "subject": "anais",
+   "value": "NPC",
+   "at": 271
+  },
+  {
+   "source": "baixing-2026-12-05",
+   "kind": "tier",
+   "subject": "morwyn-halkon",
+   "value": "頂級",
+   "at": 282
+  },
+  {
+   "source": "baixing-2026-12-05",
+   "kind": "tier",
+   "subject": "mitty",
+   "value": "NPC",
+   "at": 297
+  },
+  {
+   "source": "baixing-2026-12-05",
+   "kind": "tier",
+   "subject": "pei-pei",
+   "value": "頂級",
+   "at": 303
+  },
+  {
+   "source": "baixing-2026-12-05",
+   "kind": "tier",
+   "subject": "nono",
+   "value": "NPC",
+   "at": 314
+  },
+  {
+   "source": "baixing-2026-12-05",
+   "kind": "tier",
+   "subject": "pengpeng",
+   "value": "拉完了",
+   "at": 324
+  },
+  {
+   "source": "baixing-2026-12-05",
+   "kind": "tier",
+   "subject": "terara",
+   "value": "NPC",
+   "at": 335
+  },
+  {
+   "source": "baixing-2026-12-05",
+   "kind": "tier",
+   "subject": "han-youyou",
+   "value": "NPC",
+   "at": 349
+  },
+  {
+   "source": "baixing-2026-12-05",
+   "kind": "tier",
+   "subject": "symphoria-tarandelion",
+   "value": "拉完了",
+   "at": 354
+  },
+  {
+   "source": "baixing-2026-12-05",
+   "kind": "tier",
+   "subject": "kataru",
+   "value": "拉完了",
+   "at": 357
+  },
+  {
+   "source": "baixing-2026-12-05",
+   "kind": "team",
+   "subject": "tushan-xiaoyu",
+   "second": [
+    "maple"
+   ],
+   "third": [
+    "starborn",
+    "metsa",
+    "lily"
+   ],
+   "label": "",
+   "at": 34
+  },
+  {
+   "source": "baixing-2026-12-05",
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "starborn"
+   ],
+   "third": [
+    "luruka",
+    "faridah"
+   ],
+   "label": "",
+   "at": 124
+  },
+  {
+   "source": "baixing-2026-12-05",
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "lan-xiangzi"
+   ],
+   "third": [
+    "cathbelle"
+   ],
+   "label": "",
+   "at": 173
+  },
+  {
+   "source": "baixing-2026-12-05",
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "starborn"
+   ],
+   "third": [
+    "lan-xiangzi"
+   ],
+   "label": "",
+   "at": 212
+  },
+  {
+   "source": "baixing-2026-12-05",
+   "kind": "team",
+   "subject": "shalle",
+   "second": [
+    "abyy"
+   ],
+   "third": [
+    "luruka"
+   ],
+   "label": "",
+   "at": 237
+  },
+  {
+   "source": "baixing-2026-12-05",
+   "kind": "team",
+   "subject": "morwyn-halkon",
+   "second": [
+    "mitty"
+   ],
+   "third": [
+    "starborn",
+    "cathbelle"
+   ],
+   "label": "",
+   "at": 287
+  },
+  {
+   "source": "baixing-2026-12-05",
+   "kind": "team",
+   "subject": "pei-pei",
+   "second": [
+    "nono"
+   ],
+   "third": [
+    "pengpeng"
+   ],
+   "label": "",
+   "at": 312
+  },
+  {
+   "source": "baixing-2026-12-05",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "隊伍",
+   "text": "第三人的優先順序是星臨者、米砂、莉莉",
+   "at": 44
+  },
+  {
+   "source": "baixing-2026-12-05",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "不要把星臨者換成米蒂；紅寶石帶米蒂或寒悠悠等於帶了個滾木",
+   "at": 167
+  },
+  {
+   "source": "baixing-2026-12-05",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "抽取",
+   "text": "沒有 1 定弦不建議玩夏兒，因為 1 定弦的提升巨大",
+   "at": 234
+  },
+  {
+   "source": "baixing-2026-12-05",
+   "kind": "play",
+   "subject": "terara",
+   "topic": "抽取",
+   "text": "除了喜歡她的玩家，不建議任何人玩忒拉拉，因為常駐角色組成的隊伍都比她強一大截",
+   "at": 343
+  },
+  {
+   "source": "laolin-2026-12-10-ruby-cathbelle",
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "cathbelle"
+   ],
+   "third": [
+    "starborn",
+    "luruka",
+    "lan-xiangzi"
+   ],
+   "label": "",
+   "member_kibo": [
+    [
+     "liaoyanchilong"
+    ],
+    [
+     "menghuajiuwei"
+    ],
+    [
+     "heibaiwuan"
+    ]
+   ],
+   "at": 90
+  },
+  {
+   "source": "laolin-2026-12-10-ruby-cathbelle",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "破壞位帶姬瑟貝露，因為她切人後仍會在場上合軸打出重擊破盾，每次重擊都為主 C 爭取幾秒輸出時間",
+   "at": 21
+  },
+  {
+   "source": "laolin-2026-12-10-ruby-cathbelle",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "隊伍裡要有角色或奇波提供雷印記或暗印記，因為姬瑟貝露的重擊消耗的是這兩種印記",
+   "at": 78
+  },
+  {
+   "source": "laolin-2026-12-10-ruby-cathbelle",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "靈子",
+   "text": "首選月下秘儀；沒有就用捕捉「閃亮」、點滴積累或利箭鋒芒，都沒有就用惡作劇前奏",
+   "at": 116
+  },
+  {
+   "source": "laolin-2026-12-10-ruby-cathbelle",
+   "kind": "gear",
+   "subject": "ruby",
+   "stage": "推薦",
+   "set": "藏鋒破勢",
+   "pieces": {
+    "武器": "曠野烈陽"
+   },
+   "at": 129
+  },
+  {
+   "source": "laolin-2026-12-10-ruby-cathbelle",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "奇波",
+   "text": "帶燎焰熾龍，並給牠刷輸出相關的奇波因子",
+   "at": 165
+  },
+  {
+   "source": "laolin-2026-12-10-ruby-cathbelle",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "循環",
+   "text": "長軸把紅寶石的入場技排在姬瑟貝露的常規技能之後，入場時就吃得到雷印記，子彈不缺",
+   "at": 189
+  },
+  {
+   "source": "laolin-2026-12-10-ruby-cathbelle",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "循環",
+   "text": "短軸：姬瑟貝露放常規技能後長按左鍵，出現重擊蓄力動作就切星臨者放常規技能、大招與黑白無安特技；再切姬瑟貝露，用大招打斷入場技，大招動畫時放夢華九尾特技並長按左鍵；出現蓄力動作就切紅寶石觸發入場技，動畫時長按左鍵白拿一枚火印記；切回姬瑟貝露放常規技能長按蓄力，再切紅寶石放大招與燎焰熾龍特技，正好合軸到姬瑟貝露的蓄力重擊破盾，敵人倒地後紅寶石站場輸出；練度高時這一波約 20 秒就能打死首領",
+   "at": 199
+  },
+  {
+   "source": "laolin-2026-12-10-ruby-cathbelle",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "循環",
+   "text": "長軸：第一輪同短軸，敵人起身後長按左鍵再白拿一枚火印記；第二輪在首領狂暴化階段放常規技能補子彈、繼續站場輸出，狂暴化結束後再白拿一枚火印記，切姬瑟貝露觸發入場技並長按蓄力，切星臨者放黑白無安特技與常規技能，再切回姬瑟貝露放夢華九尾特技與常規技能後長按蓄力，切紅寶石觸發入場技，再切回姬瑟貝露平 A 到出現旋轉動作後長按蓄力重擊，由她觸發奇波合擊破盾，紅寶石放奇波特技後站場輸出；第三輪與第一輪差不多",
+   "at": 266
+  },
+  {
+   "source": "laolin-2026-12-10-ruby-cathbelle",
+   "kind": "play",
+   "subject": "cathbelle",
+   "topic": "操作",
+   "text": "放技能時預輸入長按左鍵，一看到重擊蓄力的抬手動作就可以切人，姬瑟貝露會在場上合軸打出後續重擊",
+   "team_of": "ruby",
+   "at": 25
+  },
+  {
+   "source": "laolin-2026-12-10-ruby-cathbelle",
+   "kind": "play",
+   "subject": "cathbelle",
+   "topic": "操作",
+   "text": "長軸第二輪破盾後，敵人倒地時身上應有四層乘勝追擊，層數少了表示前面的重擊少打或打空了",
+   "team_of": "ruby",
+   "at": 364
+  },
+  {
+   "source": "laolin-2026-12-10-ruby-cathbelle",
+   "kind": "play",
+   "subject": "cathbelle",
+   "topic": "靈子",
+   "text": "帶破壞大王；沒有就用汁石就是力量過渡，或任何副詞條有破韌值加成的靈子",
+   "team_of": "ruby",
+   "at": 133
+  },
+  {
+   "source": "laolin-2026-12-10-ruby-cathbelle",
+   "kind": "gear",
+   "subject": "cathbelle",
+   "stage": "推薦",
+   "set": "摧鋒",
+   "pieces": {
+    "武器": "迅霆斷嶽"
+   },
+   "at": 142
+  },
+  {
+   "source": "laolin-2026-12-10-ruby-cathbelle",
+   "kind": "play",
+   "subject": "cathbelle",
+   "topic": "奇波",
+   "text": "帶夢華九尾，並給牠刷超限強度相關的奇波因子",
+   "team_of": "ruby",
+   "at": 171
+  },
+  {
+   "source": "laolin-2026-12-10-ruby-cathbelle",
+   "kind": "play",
+   "subject": "starborn",
+   "topic": "靈子",
+   "text": "帶今日風平浪靜",
+   "team_of": "ruby",
+   "at": 153
+  },
+  {
+   "source": "laolin-2026-12-10-ruby-cathbelle",
+   "kind": "play",
+   "subject": "starborn",
+   "topic": "裝備",
+   "text": "4 件套選行旅磨鋒，紫色品質過渡就夠；武器帶任意副詞條有能量回復的就行",
+   "team_of": "ruby",
+   "at": 157
+  },
+  {
+   "source": "laolin-2026-12-10-ruby-cathbelle",
+   "kind": "play",
+   "subject": "starborn",
+   "topic": "奇波",
+   "text": "帶黑白無安，因為作者認為牠的奇波特技對直傷隊的提升很高，並懷疑這是乘算加成的 bug；記得給牠刷暴擊率相關的奇波因子",
+   "team_of": "ruby",
+   "at": 178
+  },
+  {
+   "source": "longsha-2026-12-09-peipei",
+   "kind": "team",
+   "subject": "pei-pei",
+   "second": [
+    "nono"
+   ],
+   "third": [
+    "luruka"
+   ],
+   "label": "",
+   "member_kibo": [
+    [
+     "juedouxi"
+    ],
+    [
+     "panjiashou"
+    ],
+    [
+     "heibaiwuan",
+     "luoguanlinghu"
+    ]
+   ],
+   "at": 112
+  },
+  {
+   "source": "longsha-2026-12-09-peipei",
+   "kind": "team",
+   "subject": "pei-pei",
+   "second": [
+    "nono"
+   ],
+   "third": [
+    "starborn",
+    "anais"
+   ],
+   "label": "",
+   "at": 132
+  },
+  {
+   "source": "longsha-2026-12-09-peipei",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "操作",
+   "text": "連招首選 1 普攻接 3 重擊，因為作者比較四套連招後，這套的傷害性價比最高，接上大招約 10 秒，放得進架勢破壞的 11 秒",
+   "at": 71
+  },
+  {
+   "source": "longsha-2026-12-09-peipei",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "操作",
+   "text": "熟練後若時間充裕、又沒有星決技，用傷害最高但最花時間的 4 重擊；2 普攻 2 重擊和 3 普攻 1 重擊浪費輸出與時間，只在清小怪時用",
+   "at": 90
+  },
+  {
+   "source": "longsha-2026-12-09-peipei",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "隊伍",
+   "text": "有 6 定弦諾諾就直接組佩佩、諾諾、璐璐卡；第二人用諾諾而不用阿比，因為阿比沒有大招時不如諾諾；諾諾 2 定弦也很不錯",
+   "at": 116
+  },
+  {
+   "source": "longsha-2026-12-09-peipei",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "隊伍",
+   "text": "沒有璐璐卡時用星臨者或艾妮絲代替，優先星臨者；佩佩、諾諾、星臨者是最低配置、性價比最高的一隊",
+   "at": 132
+  },
+  {
+   "source": "longsha-2026-12-09-peipei",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "隊伍",
+   "text": "不建議帶芃芃，因為她的操作流程過於繁瑣",
+   "at": 142
+  },
+  {
+   "source": "longsha-2026-12-09-peipei",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "奇波",
+   "text": "帶角鬥蜥而不帶柯瑞夏，因為柯瑞夏的增益只有 7.5 秒，蓋不住佩佩的整套流程，角鬥蜥的增益有 16 秒，培養好後本身的傷害占比也高；柯瑞夏的復活和治療只在開荒或需要奶時有用",
+   "at": 193
+  },
+  {
+   "source": "longsha-2026-12-09-peipei",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "奇波",
+   "text": "別帶秋日守望者，不如柯瑞夏或角鬥蜥",
+   "at": 162
+  },
+  {
+   "source": "longsha-2026-12-09-peipei",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "靈子",
+   "text": "帶專屬靈子修行中",
+   "at": 355
+  },
+  {
+   "source": "longsha-2026-12-09-peipei",
+   "kind": "gear",
+   "subject": "pei-pei",
+   "stage": "畢業",
+   "set": "昂揚巡禮",
+   "pieces": {
+    "武器": "峰折川斷"
+   },
+   "at": 355
+  },
+  {
+   "source": "longsha-2026-12-09-peipei",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "裝備",
+   "text": "武器選地屬性傷害增幅的屬性",
+   "at": 355
+  },
+  {
+   "source": "longsha-2026-12-09-peipei",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "裝備",
+   "text": "不要帶藏鋒破勢，因為它要暴擊才吃得滿套裝效果，佩佩的暴擊不高；有璐璐卡幫忙時也頂多追上昂揚巡禮",
+   "at": 407
+  },
+  {
+   "source": "longsha-2026-12-09-peipei",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "裝備",
+   "text": "不要帶散件，因為 2+2 或 2+1+1 的組合連藏鋒破勢 4 件都比不過",
+   "at": 452
+  },
+  {
+   "source": "longsha-2026-12-09-peipei",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "抽取",
+   "text": "有 1 定弦或 2 定弦就可以放心培養：1 定弦性價比最高，2 定弦最強，但實戰中不一定覆蓋得了全程；4 定弦和 6 定弦也都是很大的數值提升",
+   "at": 528
+  },
+  {
+   "source": "longsha-2026-12-09-peipei",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "循環",
+   "text": "照實戰演示的 4 重擊流程打：佩佩放星鳴技拿地印記，切諾諾放磐甲獸的奇波特技並用星鳴技接派生錘，缺印記就切回佩佩讓星攜技入場再補一個；諾諾用星決技接派生錘吃掉印記，還有印記就再補一發三級錘；架勢槽不多時切璐璐卡補增益，再切佩佩消耗星攜技，最後切回諾諾觸發奇波合擊，然後打輸出流程",
+   "at": 658
+  },
+  {
+   "source": "longsha-2026-12-09-peipei",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "循環",
+   "text": "諾諾沒有破壞大王時，直接在佩佩放星鳴技時用奇波合擊取消星鳴技，再開始打輸出流程",
+   "at": 658
+  },
+  {
+   "source": "longsha-2026-12-09-peipei",
+   "kind": "play",
+   "subject": "nono",
+   "topic": "奇波",
+   "text": "帶磐甲獸，因為牠的特性把防禦力轉成攻擊力增益，還提供地印記與破韌；不想養或沒資源時帶流光燼滅星喵",
+   "team_of": "pei-pei",
+   "at": 241
+  },
+  {
+   "source": "longsha-2026-12-09-peipei",
+   "kind": "play",
+   "subject": "nono",
+   "topic": "靈子",
+   "text": "帶破壞大王；其次汁石就是力量或今日風平浪靜，都沒有就帶 3 星的森境之靈",
+   "team_of": "pei-pei",
+   "at": 480
+  },
+  {
+   "source": "longsha-2026-12-09-peipei",
+   "kind": "gear",
+   "subject": "nono",
+   "stage": "推薦",
+   "set": "隙間銳影",
+   "pieces": {
+    "武器": "深庭箴言"
+   },
+   "at": 490
+  },
+  {
+   "source": "longsha-2026-12-09-peipei",
+   "kind": "play",
+   "subject": "nono",
+   "topic": "裝備",
+   "text": "缺破韌效率時帶隙間銳影，破韌溢出時改帶摧鋒給隊友加增益",
+   "team_of": "pei-pei",
+   "at": 495
+  },
+  {
+   "source": "longsha-2026-12-09-peipei",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "靈子",
+   "text": "帶專屬靈子喚靈，或 4 星的暗中觀察、藥草大豐收，這兩個到 2 星以上就能無縫替代喚靈；都沒有就帶今日風平浪靜",
+   "team_of": "pei-pei",
+   "at": 498
+  },
+  {
+   "source": "longsha-2026-12-09-peipei",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "裝備",
+   "text": "套裝選摧鋒、愈傷的慈悲或行旅磨鋒，諾諾帶了摧鋒時改帶行旅磨鋒或愈傷的慈悲；武器選潮汐聖典",
+   "team_of": "pei-pei",
+   "at": 514
+  },
+  {
+   "source": "longsha-2026-12-09-peipei",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "奇波",
+   "text": "帶黑白無安或蘿冠靈狐；作者懷疑黑白無安的爆傷加成是 bug，保險起見養蘿冠靈狐，要一步到位就選黑白無安",
+   "team_of": "pei-pei",
+   "at": 274
   }
  ]
 }

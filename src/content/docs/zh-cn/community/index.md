@@ -1,9 +1,9 @@
 ---
 title: "社群攻略"
-description: "《蓝色星原：旅谣》公测 1.0 攻略：强度榜、配队、伤害计算、家园配置与角色养成，出自 11 位 Bilibili、YouTube 创作者。"
-appliesTo: "公测 1.0；26 部 Bilibili 视频、1 部 YouTube 视频（2026-11-26 至 2026-12-07 发布，2026-11-27、2026-11-28、2026-11-30、2026-12-01、2026-12-02、2026-12-09、2026-12-10 读取）"
+description: "《蓝色星原：旅谣》公测 1.0 攻略：强度榜、配队、伤害计算、家园配置与角色养成，出自 13 位 Bilibili、YouTube 创作者。"
+appliesTo: "公测 1.0；29 部 Bilibili 视频、1 部 YouTube 视频（2026-11-26 至 2026-12-10 发布，2026-11-27、2026-11-28、2026-11-30、2026-12-01、2026-12-02、2026-12-09、2026-12-10、2026-12-12 读取）"
 caveat: "每项评价都是具名创作者的看法，各有自己的梯度与评估条件，不是游戏资料。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-12
 aliases:
   - "攻略"
   - "Azur Promilia guides"
@@ -62,17 +62,23 @@ sources:
     url: https://www.bilibili.com/video/BV1Et1Kz7Esr/
   - title: "【蓝色星原】米砂全方位角色攻略（Bilibili，问号七月三，2026-12-03）"
     url: https://www.bilibili.com/video/BV1TvkCz4EBB/
+  - title: "【蓝色星原】全角色强度榜（内含配队攻略）（Bilibili，白星去尘，2026-12-05）"
+    url: https://www.bilibili.com/video/BV1QKkYziE1E/
+  - title: "【蓝色星原】红宝石+姬瑟贝露最新版攻略！实战循环轴教学+灵子/装备/奇波推荐（Bilibili，牢林丶，2026-12-10）"
+    url: https://www.bilibili.com/video/BV1E9C6z6En6/
+  - title: "研究佩佩一周半，做出了全网最齐全的佩佩攻略，攻略包括连招教学/阵容搭配/奇波选择/装备灵子/弦优先级/实战轴演示，没人看，下次就不做这类视频了【蓝色星原旅谣】（Bilibili，龙煞_在蓝色星原养老，2026-12-09）"
+    url: https://www.bilibili.com/video/BV1ogCizWEXT/
 ---
 
 ## 主题
 
 | 主题 | 内容 |
 | --- | --- |
-| [强度榜](/zh-cn/community/tier-list/) | 叫我棉被、春风满马、丸子、带侠虎、树池来了的 5 份公测 1.0 强度榜，22 名角色在各榜的梯度 |
-| [配队](/zh-cn/community/teams/) | 叫我棉被、春风满马、泷泷泷ii、打游戏的老二、牢林丶、树池来了、黑礼服え、带侠虎、未来可惜r、问号七月三为 8 名主力排的三人队伍 |
+| [强度榜](/zh-cn/community/tier-list/) | 叫我棉被、春风满马、丸子、带侠虎、树池来了、白星去尘的 6 份公测 1.0 强度榜，22 名角色在各榜的梯度 |
+| [配队](/zh-cn/community/teams/) | 叫我棉被、春风满马、泷泷泷ii、打游戏的老二、牢林丶、树池来了、黑礼服え、带侠虎、未来可惜r、问号七月三、白星去尘、龙煞_在蓝色星原养老为 8 名主力排的三人队伍 |
 | [伤害计算](/zh-cn/community/damage/) | 泷泷泷ii、叫我棉被、黑礼服え为 4 名主力算出的队伍伤害，与灵子、队友、奇波、定弦的伤害比 |
 | [家园配置](/zh-cn/community/housing/) | 春风满马、打游戏的老二、黑礼服え、丸子的家园设施建设先后、各工作与设施的奇波、经营建议 |
-| [角色养成](/zh-cn/community/builds/) | 叫我棉被、牢林丶、泷泷泷ii、树池来了、黑礼服え、带侠虎、未来可惜r、问号七月三为角色选的装备、灵子、奇波、定弦与操作循环 |
+| [角色养成](/zh-cn/community/builds/) | 叫我棉被、牢林丶、泷泷泷ii、树池来了、黑礼服え、带侠虎、未来可惜r、问号七月三、白星去尘、龙煞_在蓝色星原养老为角色选的装备、灵子、奇波、定弦与操作循环 |
 
 ## 来源
 
@@ -105,3 +111,6 @@ sources:
 | 丸子 | Bilibili | [最新蓝色星原家园焚决！一键搞定饱食度、家园币、奇波罢工等问题，全阶段均可抄！含商店兑换优先级推荐](https://www.bilibili.com/video/BV1yq1zzJED4/) | 2026-12-02 | 公测 1.0 |
 | 未来可惜r | Bilibili | [[蓝色星原]深渊低配二队推荐，阿比直伤体系，无需五星专武，无需练常驻主c！](https://www.bilibili.com/video/BV1Et1Kz7Esr/) | 2026-11-28 | 公测 1.0 |
 | 问号七月三 | Bilibili | [【蓝色星原】米砂全方位角色攻略](https://www.bilibili.com/video/BV1TvkCz4EBB/) | 2026-12-03 | 公测 1.0 |
+| 白星去尘 | Bilibili | [【蓝色星原】全角色强度榜（内含配队攻略）](https://www.bilibili.com/video/BV1QKkYziE1E/) | 2026-12-05 | 公测 1.0 |
+| 牢林丶 | Bilibili | [【蓝色星原】红宝石+姬瑟贝露最新版攻略！实战循环轴教学+灵子/装备/奇波推荐](https://www.bilibili.com/video/BV1E9C6z6En6/) | 2026-12-10 | 公测 1.0 |
+| 龙煞_在蓝色星原养老 | Bilibili | [研究佩佩一周半，做出了全网最齐全的佩佩攻略，攻略包括连招教学/阵容搭配/奇波选择/装备灵子/弦优先级/实战轴演示，没人看，下次就不做这类视频了【蓝色星原旅谣】](https://www.bilibili.com/video/BV1ogCizWEXT/) | 2026-12-09 | 公测 1.0 |
