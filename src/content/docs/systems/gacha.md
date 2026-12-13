@@ -32,6 +32,8 @@ sources:
     url: https://azurpromilia.jimi-global.com/home/news/detail/912432571017728000
   - title: 《藍色星原：旅謠》羈點觀測「緋影入懷」公告（台港澳官方網站，2026-11-25）
     url: https://azurpromilia.jimi-global.com/home/news/detail/912435329720520704
+  - title: 《藍色星原：旅謠》近期問題修復說明（台港澳官方網站，2026-12-11）
+    url: https://azurpromilia.jimi-global.com/home/news/detail/919660804607971328
   - title: 【攻略】公測前瞻懶人包：抽卡保底機制（巴哈姆特哈啦板，整理官方公測前瞻直播）
     url: https://forum.gamer.com.tw/C.php?bsn=79865&snA=551
   - title: 《蓝色星原：旅谣》「旅迹测试」正式开启（游民星空，2026-09-17）
@@ -89,6 +91,7 @@ sources:
 | [佩佩](/characters/pei-pei/) | 五星角色 | 完成任務「小小俠客養成記」 |
 | 修行中 | 五星靈子 | 完成任務「小小俠客養成記」 |
 | 自選一個 | 五星靈子 | 完成任務「星之旅錄·啟程」 |
+| 自選一位恆常觀測的五星角色 | 五星角色 | 道具「旅伴邀約·星輝」，2026-12-11 18:00 至 2027-01-05 維護更新前發放；限該次維護前註冊並解鎖遊戲內信箱者，信件有效 30 天 |
 
 ## 會不會歪
 
