@@ -7474,6 +7474,823 @@
    "text": "帶黑白無安或蘿冠靈狐；作者懷疑黑白無安的爆傷加成是 bug，保險起見養蘿冠靈狐，要一步到位就選黑白無安",
    "team_of": "pei-pei",
    "at": 274
+  },
+  {
+   "source": "laolin-2026-12-12-ruby-lanxiangzi",
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "cathbelle"
+   ],
+   "third": [
+    "lan-xiangzi"
+   ],
+   "label": "",
+   "member_kibo": [
+    [
+     "liaoyanchilong"
+    ],
+    [
+     "menghuajiuwei"
+    ],
+    [
+     "heibaiwuan"
+    ]
+   ],
+   "at": 250
+  },
+  {
+   "source": "laolin-2026-12-12-ruby-lanxiangzi",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "三號位帶專武的蘭香子上限比星臨者高，但操作較複雜：每輪產出的印記剛好全部用完",
+   "at": 18
+  },
+  {
+   "source": "laolin-2026-12-12-ruby-lanxiangzi",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "蘭香子沒有專武或想要操作簡單時，改用上一期紅寶石、姬瑟貝露、星臨者的隊伍",
+   "at": 27
+  },
+  {
+   "source": "laolin-2026-12-12-ruby-lanxiangzi",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "循環",
+   "text": "大招沒吃到雷印記不必在意：只吃火印記的 5 秒無限子彈加上之後的 12 發，已涵蓋敵人破盾倒地的整段時間，常規技能也能補子彈",
+   "at": 65
+  },
+  {
+   "source": "laolin-2026-12-12-ruby-lanxiangzi",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "循環",
+   "text": "隊伍沒帶給雷印記的奇波時，讓姬瑟貝露放常規技能後長按左鍵合軸，切紅寶石觸發入場技，入場技會先吃到雷印記補滿 12 發子彈",
+   "at": 86
+  },
+  {
+   "source": "laolin-2026-12-12-ruby-lanxiangzi",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "循環",
+   "text": "短軸 9 到 10 秒打出 6 層乘勝追擊並破盾，有大招就能照做；長軸建議放慢速度，把第二輪循環完整打一遍",
+   "reply": 326772399648
+  },
+  {
+   "source": "laolin-2026-12-12-ruby-lanxiangzi",
+   "kind": "play",
+   "subject": "cathbelle",
+   "topic": "操作",
+   "text": "放常規技能、入場技或大招的動畫時一直長按左鍵，出現蓄力動作就切人，她會合軸放出重擊；有沒有蓄滿看敵人身上的乘勝追擊層數",
+   "team_of": "ruby",
+   "at": 127
+  },
+  {
+   "source": "laolin-2026-12-12-ruby-lanxiangzi",
+   "kind": "play",
+   "subject": "lan-xiangzi",
+   "topic": "奇波",
+   "text": "黑白無安修正後仍帶：作者說牠給 9.5% 暴擊率與 15% 暴擊傷害，又提供暗印記給姬瑟貝露消耗，整體收益仍高於霆羽獸",
+   "team_of": "ruby",
+   "at": 145
+  },
+  {
+   "source": "laolin-2026-12-12-ruby-lanxiangzi",
+   "kind": "play",
+   "subject": "cathbelle",
+   "topic": "操作",
+   "text": "擔心破韌值不夠對不上軸時，首領最後一段韌性條可用奇波合擊打掉，容錯很大；作者的姬瑟貝露 80 級、破韌值 1135",
+   "team_of": "ruby",
+   "at": 156
+  },
+  {
+   "source": "laolin-2026-12-12-ruby-lanxiangzi",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "靈子",
+   "text": "首選月下秘儀；沒有就用捕捉「閃亮」、點滴積累或利箭鋒芒，都沒有就用惡作劇前奏",
+   "at": 173
+  },
+  {
+   "source": "laolin-2026-12-12-ruby-lanxiangzi",
+   "kind": "gear",
+   "subject": "ruby",
+   "stage": "推薦",
+   "set": "藏鋒破勢",
+   "pieces": {
+    "武器": "曠野烈陽"
+   },
+   "at": 186
+  },
+  {
+   "source": "laolin-2026-12-12-ruby-lanxiangzi",
+   "kind": "play",
+   "subject": "cathbelle",
+   "topic": "靈子",
+   "text": "帶破壞大王；沒有就用汁石就是力量過渡，或任何副詞條有破韌值加成的靈子",
+   "team_of": "ruby",
+   "at": 190
+  },
+  {
+   "source": "laolin-2026-12-12-ruby-lanxiangzi",
+   "kind": "gear",
+   "subject": "cathbelle",
+   "stage": "推薦",
+   "set": "摧鋒",
+   "pieces": {
+    "武器": "迅霆斷嶽"
+   },
+   "at": 200
+  },
+  {
+   "source": "laolin-2026-12-12-ruby-lanxiangzi",
+   "kind": "play",
+   "subject": "cathbelle",
+   "topic": "裝備",
+   "text": "手飾可以先用紫色的鳴霆餘燼，加破韌值",
+   "team_of": "ruby",
+   "at": 204
+  },
+  {
+   "source": "laolin-2026-12-12-ruby-lanxiangzi",
+   "kind": "play",
+   "subject": "cathbelle",
+   "topic": "操作",
+   "text": "盡量提高姬瑟貝露的等級：一是提高容錯，二是作者說大招給的攻擊力加成與大招等級有關",
+   "team_of": "ruby",
+   "at": 208
+  },
+  {
+   "source": "laolin-2026-12-12-ruby-lanxiangzi",
+   "kind": "play",
+   "subject": "lan-xiangzi",
+   "topic": "靈子",
+   "text": "帶一夢千約；沒有就用今日風平浪靜",
+   "team_of": "ruby",
+   "at": 215
+  },
+  {
+   "source": "laolin-2026-12-12-ruby-lanxiangzi",
+   "kind": "play",
+   "subject": "lan-xiangzi",
+   "topic": "裝備",
+   "text": "直傷隊帶行旅磨鋒 4 件套：作者認為它的 25% 全屬性傷害加成，比硬疊超限強度吃滿被動的 4 件套收益與性價比更高，他 70 級的蘭香子已有接近 600 超限強度",
+   "team_of": "ruby",
+   "at": 219
+  },
+  {
+   "source": "laolin-2026-12-12-ruby-lanxiangzi",
+   "kind": "play",
+   "subject": "lan-xiangzi",
+   "topic": "裝備",
+   "text": "之後追求破盾效率可換隙間銳影 4 件套；武器帶任何副詞條有能量回復的就行",
+   "team_of": "ruby",
+   "at": 242
+  },
+  {
+   "source": "laolin-2026-12-12-ruby-lanxiangzi",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "奇波",
+   "text": "帶燎焰熾龍，並給牠刷輸出相關的奇波因子",
+   "at": 251
+  },
+  {
+   "source": "laolin-2026-12-12-ruby-lanxiangzi",
+   "kind": "play",
+   "subject": "cathbelle",
+   "topic": "奇波",
+   "text": "帶夢華九尾，並給牠刷超限強度相關的奇波因子；也可帶高練度的角鬥蜥，但長軸要記得常切紅寶石用重擊白拿火印記，操作較繁瑣",
+   "team_of": "ruby",
+   "at": 257
+  },
+  {
+   "source": "laolin-2026-12-12-ruby-lanxiangzi",
+   "kind": "play",
+   "subject": "lan-xiangzi",
+   "topic": "奇波",
+   "text": "帶黑白無安，並給牠刷暴擊率相關的奇波因子",
+   "team_of": "ruby",
+   "at": 274
+  },
+  {
+   "source": "laolin-2026-12-12-ruby-lanxiangzi",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "循環",
+   "text": "短軸（深淵 3-7 下半）：姬瑟貝露放常規技能後長按左鍵，出現蓄力動作就切蘭香子放大招、常規技能與黑白無安特技；切姬瑟貝露放大招後長按左鍵，出現蓄力動作就切紅寶石觸發入場技，動畫時長按左鍵白拿一枚火印記；再切姬瑟貝露放夢華九尾特技與常規技能後長按左鍵，出現蓄力動作就切紅寶石放燎焰熾龍特技與大招，正好合軸到姬瑟貝露的蓄力重擊破盾；約 10 秒掛上 6 層乘勝追擊並破盾，紅寶石大招後站場輸出，練度高的約 16 秒擊殺首領",
+   "at": 285
+  },
+  {
+   "source": "laolin-2026-12-12-ruby-lanxiangzi",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "循環",
+   "text": "姬瑟貝露帶破壞大王又怕沒吃到加成時，可等敵人倒地再放紅寶石的燎焰熾龍特技與大招；姬瑟貝露練度低時，讓她蓄力重擊後打出奇波合擊破盾再切紅寶石；沒帶破壞大王就讓紅寶石先放奇波合擊破盾再輸出",
+   "at": 326
+  },
+  {
+   "source": "laolin-2026-12-12-ruby-lanxiangzi",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "循環",
+   "text": "長軸：第一輪與短軸相近，但蘭香子依序放常規技能、大招與黑白無安特技；敵人起身後長按左鍵白拿一枚火印記；第二輪在首領狂暴化時放常規技能補子彈並站場輸出，狂暴化結束後白拿一枚火印記，切姬瑟貝露觸發入場技並長按蓄力，切紅寶石觸發入場技；切回姬瑟貝露放常規技能長按蓄力，再切紅寶石放常規技能補子彈；切蘭香子放常規技能，切回姬瑟貝露連點普攻到出現旋轉動作後長按左鍵並放夢華九尾特技，出現蓄力動作就切蘭香子放黑白無安特技，兩顆暗印記都給姬瑟貝露合軸打出重擊第三型；切紅寶石時敵人破盾倒地，放燎焰熾龍特技站場輸出，沒子彈就放常規技能；第三輪與第一輪差不多，蘭香子大招能量不夠就站場普攻幾下；三輪破盾約一分半",
+   "at": 361
+  },
+  {
+   "source": "laolin-2026-12-12-ruby-lanxiangzi",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "循環",
+   "text": "長軸第二輪用紅寶石的常規技能補子彈，不要等姬瑟貝露合軸重擊後再切紅寶石用入場技吃雷印記：這一輪只有四個雷或暗印記，蘭香子與姬瑟貝露的產出剛好只夠姬瑟貝露消耗，少一個就少一層乘勝追擊",
+   "at": 435
+  },
+  {
+   "source": "laolin-2026-12-12-ruby-lanxiangzi",
+   "kind": "play",
+   "subject": "cathbelle",
+   "topic": "操作",
+   "text": "長軸第二輪切紅寶石時敵人應已破盾倒地、身上有四層乘勝追擊，層數少了表示前面的重擊少打或打空了",
+   "team_of": "ruby",
+   "at": 481
+  },
+  {
+   "source": "akucool-2026-11-27",
+   "kind": "team",
+   "subject": "tushan-xiaoyu",
+   "second": [
+    "maple"
+   ],
+   "third": [
+    "starborn"
+   ],
+   "label": "小玉隊伍一",
+   "member_kibo": [
+    [
+     "sencailingdie"
+    ],
+    [
+     "mokongqiu"
+    ],
+    [
+     "yinbawa"
+    ]
+   ],
+   "reply": 326165428176
+  },
+  {
+   "source": "akucool-2026-11-27",
+   "kind": "team",
+   "subject": "tushan-xiaoyu",
+   "second": [
+    "starborn"
+   ],
+   "third": [
+    "metsa"
+   ],
+   "label": "小玉隊伍二",
+   "member_kibo": [
+    [
+     "sencailingdie"
+    ],
+    [
+     "rongxinbulini"
+    ],
+    [
+     "yinbawa"
+    ]
+   ],
+   "reply": 326165428176
+  },
+  {
+   "source": "akucool-2026-11-27",
+   "kind": "team",
+   "subject": "tushan-xiaoyu",
+   "second": [
+    "maple"
+   ],
+   "third": [
+    "lily"
+   ],
+   "label": "小玉隊伍三",
+   "member_kibo": [
+    [
+     "sencailingdie"
+    ],
+    [
+     "rongxinbulini"
+    ],
+    [
+     "yinbawa"
+    ]
+   ],
+   "reply": 326165428176
+  },
+  {
+   "source": "akucool-2026-11-27",
+   "kind": "team",
+   "subject": "shalle",
+   "second": [
+    "abyy"
+   ],
+   "third": [
+    "luruka"
+   ],
+   "label": "夏兒直傷隊",
+   "member_kibo": [
+    [
+     "huangyuaerbi"
+    ],
+    [
+     "amaerdiya",
+     "helidashi"
+    ],
+    [
+     "heibaiwuan",
+     "amaerdiya",
+     "luoguanlinghu"
+    ]
+   ],
+   "reply": 325265660816
+  },
+  {
+   "source": "akucool-2026-11-27",
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "faridah"
+   ],
+   "third": [
+    "starborn"
+   ],
+   "label": "紅寶石隊伍一",
+   "member_kibo": [
+    [
+     "liaoyanchilong"
+    ],
+    [
+     "menghuajiuwei"
+    ],
+    [
+     "tingyushou"
+    ]
+   ],
+   "reply": 326164296704
+  },
+  {
+   "source": "akucool-2026-11-27",
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "faridah"
+   ],
+   "third": [
+    "mitty"
+   ],
+   "label": "紅寶石隊伍二",
+   "member_kibo": [
+    [
+     "liaoyanchilong"
+    ],
+    [
+     "tingyushou"
+    ],
+    [
+     "menghuajiuwei"
+    ]
+   ],
+   "reply": 326164296704
+  },
+  {
+   "source": "akucool-2026-11-27",
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "cathbelle"
+   ],
+   "third": [
+    "lan-xiangzi"
+   ],
+   "label": "紅寶石隊伍三",
+   "member_kibo": [
+    [
+     "liaoyanchilong"
+    ],
+    [
+     "tingyushou"
+    ],
+    [
+     "menghuajiuwei"
+    ]
+   ],
+   "reply": 326164296704
+  },
+  {
+   "source": "akucool-2026-11-27",
+   "kind": "team",
+   "subject": "morwyn-halkon",
+   "second": [
+    "starborn"
+   ],
+   "third": [
+    "mitty"
+   ],
+   "label": "末音超限隊",
+   "member_kibo": [
+    [
+     "dianjutang"
+    ],
+    [
+     "yinbawa"
+    ],
+    [
+     "tiezongbazhu"
+    ]
+   ],
+   "reply": 326164591888
+  },
+  {
+   "source": "akucool-2026-11-27",
+   "kind": "gear",
+   "subject": "tushan-xiaoyu",
+   "stage": "推薦",
+   "set": "長空協奏",
+   "pieces": {},
+   "reply": 326165428176
+  },
+  {
+   "source": "akucool-2026-11-27",
+   "kind": "gear",
+   "subject": "maple",
+   "stage": "推薦",
+   "set": "陷陣勇志",
+   "pieces": {},
+   "reply": 326165428176
+  },
+  {
+   "source": "akucool-2026-11-27",
+   "kind": "gear",
+   "subject": "starborn",
+   "stage": "推薦",
+   "set": "行旅磨鋒",
+   "pieces": {},
+   "reply": 326165428176
+  },
+  {
+   "source": "akucool-2026-11-27",
+   "kind": "gear",
+   "subject": "starborn",
+   "stage": "推薦",
+   "set": "陷陣勇志",
+   "pieces": {},
+   "reply": 326165428176
+  },
+  {
+   "source": "akucool-2026-11-27",
+   "kind": "gear",
+   "subject": "metsa",
+   "stage": "推薦",
+   "set": "愈傷的慈悲",
+   "pieces": {},
+   "reply": 326165428176
+  },
+  {
+   "source": "akucool-2026-11-27",
+   "kind": "gear",
+   "subject": "lily",
+   "stage": "推薦",
+   "set": "行旅磨鋒",
+   "pieces": {},
+   "reply": 326165428176
+  },
+  {
+   "source": "akucool-2026-11-27",
+   "kind": "gear",
+   "subject": "shalle",
+   "stage": "推薦",
+   "set": "藏鋒破勢",
+   "pieces": {},
+   "reply": 325265660816
+  },
+  {
+   "source": "akucool-2026-11-27",
+   "kind": "gear",
+   "subject": "abyy",
+   "stage": "推薦",
+   "set": "隙間銳影",
+   "pieces": {},
+   "reply": 325265660816
+  },
+  {
+   "source": "akucool-2026-11-27",
+   "kind": "gear",
+   "subject": "luruka",
+   "stage": "推薦",
+   "set": "愈傷的慈悲",
+   "pieces": {},
+   "reply": 325265660816
+  },
+  {
+   "source": "akucool-2026-11-27",
+   "kind": "gear",
+   "subject": "ruby",
+   "stage": "推薦",
+   "set": "藏鋒破勢",
+   "pieces": {},
+   "reply": 326164296704
+  },
+  {
+   "source": "akucool-2026-11-27",
+   "kind": "gear",
+   "subject": "faridah",
+   "stage": "推薦",
+   "set": "摧鋒",
+   "pieces": {},
+   "reply": 326164296704
+  },
+  {
+   "source": "akucool-2026-11-27",
+   "kind": "gear",
+   "subject": "mitty",
+   "stage": "推薦",
+   "set": "陷陣勇志",
+   "pieces": {},
+   "reply": 326164296704
+  },
+  {
+   "source": "akucool-2026-11-27",
+   "kind": "gear",
+   "subject": "cathbelle",
+   "stage": "推薦",
+   "set": "摧鋒",
+   "pieces": {},
+   "reply": 326164296704
+  },
+  {
+   "source": "akucool-2026-11-27",
+   "kind": "gear",
+   "subject": "lan-xiangzi",
+   "stage": "推薦",
+   "set": "陷陣勇志",
+   "pieces": {},
+   "reply": 326164296704
+  },
+  {
+   "source": "akucool-2026-11-27",
+   "kind": "gear",
+   "subject": "morwyn-halkon",
+   "stage": "推薦",
+   "set": "星月齊音",
+   "pieces": {},
+   "reply": 326164591888
+  },
+  {
+   "source": "akucool-2026-11-27",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "配隊公式是紅寶石加一位破壞角色加一位賦予或增幅角色；推薦紅寶石、姬瑟貝露、蘭香子，紅寶石、法蘭塔、星臨者，以及紅寶石、法蘭塔、米蒂三隊",
+   "reply": 326164296704
+  },
+  {
+   "source": "akucool-2026-11-27",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "隊伍",
+   "text": "配隊公式是夏兒加一位破壞角色加一位賦予或增幅角色；公測最強的是夏兒、阿比、璐璐卡",
+   "reply": 325265660816
+  },
+  {
+   "source": "akucool-2026-11-27",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "奇波",
+   "text": "隊友可選楓糖、莉莉、米砂、星臨者、艾妮絲；奇波由一位隊友帶音霸蛙、另一位帶絨心布里尼是通用解",
+   "reply": 326165428176
+  },
+  {
+   "source": "akucool-2026-11-27",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "隊伍",
+   "text": "必帶米蒂充能，並由星臨者掛風球",
+   "reply": 326164591888
+  },
+  {
+   "source": "xiangguoli-2026-12-05-morwyn",
+   "kind": "team",
+   "subject": "morwyn-halkon",
+   "second": [
+    "mitty"
+   ],
+   "third": [
+    "starborn"
+   ],
+   "label": "",
+   "member_kibo": [
+    [
+     "dianjutang"
+    ],
+    [
+     "keruixia",
+     "tingyushou"
+    ],
+    [
+     "yinbawa"
+    ]
+   ],
+   "at": 63
+  },
+  {
+   "source": "xiangguoli-2026-12-05-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "隊伍",
+   "text": "星臨者可以換成莉莉或蘭香子，並帶給兩個風球的奇波",
+   "at": 65
+  },
+  {
+   "source": "xiangguoli-2026-12-05-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "奇波",
+   "text": "沒有電鋸螳可以直接用電音花等給雷球的奇波替代",
+   "at": 70
+  },
+  {
+   "source": "xiangguoli-2026-12-05-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "隊伍",
+   "text": "末音站場時間長，又是吃印記的大戶，隊友就選能給她印記、給完就能下場的輔助",
+   "at": 85
+  },
+  {
+   "source": "xiangguoli-2026-12-05-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "隊伍",
+   "text": "米蒂一人就能基本餵飽末音的雷印記，再配一位給風印記的輔助就能打出整套傷害",
+   "at": 103
+  },
+  {
+   "source": "xiangguoli-2026-12-05-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "隊伍",
+   "text": "沒有米蒂可以用星臨者給雷球",
+   "reply": 322363243329
+  },
+  {
+   "source": "xiangguoli-2026-12-05-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "隊伍",
+   "text": "米砂可以帶，但她是風系輔助，末音只有大招和部分普攻吃得到加成，增益稀釋嚴重；有塗山小玉時把米砂給小玉最好",
+   "reply": 322323654481
+  },
+  {
+   "source": "xiangguoli-2026-12-05-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "奇波",
+   "text": "奇波都選提供印記或增傷 buff 的，因為她的輸出主要是超限傷害，又非常需要印記",
+   "at": 115
+  },
+  {
+   "source": "xiangguoli-2026-12-05-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "循環",
+   "text": "清小怪：米蒂起手放星鳴技、蓄力重擊與奇波技能後切末音，用星鳴技接三下普攻（作者稱為追加）清場；星鳴技用完可放星決技補傷害，並刷新星鳴技的冷卻",
+   "at": 142
+  },
+  {
+   "source": "xiangguoli-2026-12-05-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "循環",
+   "text": "高難戰鬥：米蒂與星臨者上場攢夠印記後切末音，依序入場觸發追加、奇波技能、星鳴技、追加、星鳴技、追加、星決技、星鳴技、追加，打完切回其他角色重新攢印記",
+   "at": 165
+  },
+  {
+   "source": "xiangguoli-2026-12-05-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "操作",
+   "text": "星鳴技接追加後普攻連段直接從第四段開始，再普攻兩下就完成一次吃印記與產印記；璀璨效果還在時繼續五段普攻可再完成一輪，打血多的目標時每次星鳴技後都接普攻吃滿璀璨",
+   "at": 206
+  },
+  {
+   "source": "xiangguoli-2026-12-05-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "循環",
+   "text": "首領長循環：開場由隊友攢滿雷印記與足夠的風印記再切末音；入場接追加後放奇波技能，再補兩次星鳴技加追加，此時應剩 3 雷 2 風；放星決技刷新一次星鳴技冷卻，再打一輪星鳴技加追加；印記用完就切輔助補印記再登場，星決技還沒好就打兩套星鳴技加追加結束循環",
+   "at": 236
+  },
+  {
+   "source": "xiangguoli-2026-12-05-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "操作",
+   "text": "給印記的攻擊不能省，不然還沒放星決技印記就用完了；也不要為了省印記不用追加，作者說輸出接近一半靠追加打出",
+   "at": 280
+  },
+  {
+   "source": "xiangguoli-2026-12-05-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "操作",
+   "text": "追加打到一半觸發的奇波合擊先不管，追加打完再用，趕不上就放棄：作者認為合擊對超限主 C 的收益遠不如追加多打一個印記、多得一個印記",
+   "at": 295
+  },
+  {
+   "source": "xiangguoli-2026-12-05-morwyn",
+   "kind": "play",
+   "subject": "mitty",
+   "topic": "奇波",
+   "text": "帶給雷印記的奇波，如霆羽獸、電音花：沒有大招時米蒂的星鳴技、重擊加離場只給 3 個雷印記，對末音遠遠不夠；也可帶柯瑞夏、鐵鬃霸主，補治療的同時給 buff 拉高單輪輸出",
+   "team_of": "morwyn-halkon",
+   "at": 328
+  },
+  {
+   "source": "xiangguoli-2026-12-05-morwyn",
+   "kind": "gear",
+   "subject": "morwyn-halkon",
+   "stage": "推薦",
+   "set": "星月齊音",
+   "pieces": {},
+   "at": 388
+  },
+  {
+   "source": "xiangguoli-2026-12-05-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "裝備",
+   "text": "武器推薦雷殛作為畢業武器",
+   "at": 406
+  },
+  {
+   "source": "xiangguoli-2026-12-05-morwyn",
+   "kind": "gear",
+   "subject": "morwyn-halkon",
+   "stage": "過渡",
+   "set": "長空協奏",
+   "pieces": {},
+   "at": 402
+  },
+  {
+   "source": "xiangguoli-2026-12-05-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "裝備",
+   "text": "推薦星月齊音，作者的理由是它給超限強度，也給超限傷害、超限會心率與防禦穿透；它只有金裝，前期取得難，可先用有紫裝的長空協奏過渡",
+   "at": 388
+  },
+  {
+   "source": "xiangguoli-2026-12-05-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "裝備",
+   "text": "2+1+1 的散件能多給攻擊力、收益可觀，但要刷的套裝分散、畢業難度大增，所以常態推薦仍是 4 件套",
+   "reply": 322303083649
+  },
+  {
+   "source": "xiangguoli-2026-12-05-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "裝備",
+   "text": "輔助位可選行旅磨鋒或陷陣勇志 4 件套增傷，或復奏之章 4 件套加快技能輪轉，武器選對應屬性的充能武器；陷陣勇志的 buff 只能存在一個，輔助角色要穿不同的輔助套裝",
+   "at": 413
+  },
+  {
+   "source": "xiangguoli-2026-12-05-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "靈子",
+   "text": "首推廚房的秘密，作者說它在放星鳴技後提高超限強度、可疊三層，最適配末音；下位可換星晚的追憶、點滴積累等增傷靈子",
+   "at": 434
+  },
+  {
+   "source": "xiangguoli-2026-12-05-morwyn",
+   "kind": "play",
+   "subject": "mitty",
+   "topic": "靈子",
+   "text": "首選飛行試驗；次選與星臨者相同，可用今日風平浪靜、夜棲鴞語等增傷靈子，也可選星之意志等加快輪轉的靈子",
+   "team_of": "morwyn-halkon",
+   "at": 448
+  },
+  {
+   "source": "xiangguoli-2026-12-05-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "抽取",
+   "text": "末音沒有拆在定弦裡的機制，0+0 就能玩得順；每個定弦都是平穩的提升，6 定弦多一個放技能得超限強度的被動，作者說傷害再上一層樓",
+   "at": 462
   }
  ]
 }
