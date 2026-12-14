@@ -1,0 +1,4 @@
+{
+  "new update notice: 920744010300133376": "a change to pipeline/build_pages.py: kibo/riding says the mount wheel has the 鞍具製造 entry, which this notice adds with the 2026-12-17 update; the sentence and the page's sources are written by kibo_riding(), so the page should give that date and cite the notice",
+  "community section may be old: 920744010300133376": "the same notice as the held new update notice line, released with it; the 2026-12-17 update is within version 1.0 (the team's letter of 2026-12-07 lists its changes as the current version's and 1.1 apart), so the community section needs nothing for it"
+}
