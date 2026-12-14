@@ -15,7 +15,11 @@ export default defineConfig({
 	base: BASE || undefined,
 	trailingSlash: 'always',
 	// Content links are written without the sub-path; this adds it in the HTML.
-	markdown: { processor: satteri({ hastPlugins: [hastBase, hastFootnotes] }) },
+	markdown: {
+		processor: satteri({ hastPlugins: [hastBase, hastFootnotes] }),
+		// Straight quotes stay as the sources give them (STACK.md, pitfalls).
+		smartypants: false,
+	},
 	integrations: [
 		// Added here so that it takes options; Starlight then leaves its own copy out.
 		sitemap(sitemapOptions()),

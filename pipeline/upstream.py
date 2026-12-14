@@ -412,8 +412,12 @@ def main():
     # 6. AzurPromiliaData (records/azurdata.json, pipeline/build_azurdata.py).
     azd = json.loads((ROOT / 'records' / 'azurdata.json').read_text(encoding='utf-8'))['source']
     from urllib.request import Request, urlopen  # a bare `import urllib` here would shadow the module above
-    req = Request('https://api.github.com/repos/X-Zero-L/AzurPromiliaData/commits/main',
-                  headers={'User-Agent': UA, 'Accept': 'application/vnd.github+json'})
+    # Without a token GitHub allows 60 requests an hour per address, which runners share (HTTP 403 on
+    # 2026-12-13); the workflow passes its token.
+    gh_headers = {'User-Agent': UA, 'Accept': 'application/vnd.github+json'}
+    if os.environ.get('GITHUB_TOKEN'):
+        gh_headers['Authorization'] = f"Bearer {os.environ['GITHUB_TOKEN']}"
+    req = Request('https://api.github.com/repos/X-Zero-L/AzurPromiliaData/commits/main', headers=gh_headers)
     try:
         with urlopen(req, timeout=60) as r:
             head = json.load(r)

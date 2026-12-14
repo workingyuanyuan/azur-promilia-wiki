@@ -48,7 +48,7 @@ One line for each difference, then the notes, then a count. A line reads `kind: 
 | `note: bwiki entry gone` | A known category member without a page here left the category | Nothing is due |
 | `note: not read: BWIKI` | The run skipped BWIKI (`UPSTREAM_SKIP_BWIKI`); exit 0 then says nothing about BWIKI | Run `pnpm upstream` on a computer |
 
-`check not made` with exit 2 is not a report: fix the cause it names and run again. "HTTP 567" is BWIKI's firewall: wait a few minutes. "the notice list changed while it was read" or "gave N distinct notices … not the M it states" means a notice was added or removed between two pages, or the form of the list changed; "API error" or "has no members" means BWIKI answered without the data asked for. "cites … at revision A, the record at B" means a page was not rebuilt after its record changed: rebuild the pages.
+`check not made` with exit 2 is not a report: fix the cause it names and run again. "HTTP 567" is BWIKI's firewall: wait a few minutes. "AzurPromiliaData: HTTP Error 403: rate limit exceeded" is GitHub's limit for a run without `GITHUB_TOKEN` (60 requests an hour per address): set it, as the workflow does. "the notice list changed while it was read" or "gave N distinct notices … not the M it states" means a notice was added or removed between two pages, or the form of the list changed; "API error" or "has no members" means BWIKI answered without the data asked for. "cites … at revision A, the record at B" means a page was not rebuilt after its record changed: rebuild the pages.
 
 ## After launch (2026-11-26)
 
