@@ -8787,6 +8787,1141 @@
     "pengpeng"
    ],
    "label": ""
+  },
+  {
+   "source": "juju-2026-12-14-ruby",
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "cathbelle",
+    "faridah",
+    "abyy"
+   ],
+   "third": [
+    "luruka"
+   ],
+   "label": "最優解",
+   "at": 263
+  },
+  {
+   "source": "juju-2026-12-14-ruby",
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "cathbelle",
+    "faridah",
+    "abyy"
+   ],
+   "third": [
+    "starborn"
+   ],
+   "label": "推薦",
+   "at": 263
+  },
+  {
+   "source": "juju-2026-12-14-ruby",
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "cathbelle",
+    "faridah",
+    "abyy"
+   ],
+   "third": [
+    "lan-xiangzi",
+    "anais"
+   ],
+   "label": "備選",
+   "at": 263
+  },
+  {
+   "source": "juju-2026-12-14-ruby",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "隊伍",
+   "text": "選璐璐卡當輔助，因為她給的是暴擊率、暴擊傷害與減抗，不是屬性傷害，加成都讓紅寶石的直傷發揮出來；作者說紅寶石的超限傷害不到 5%，可以忽略",
+   "at": 43,
+   "team_of": "ruby"
+  },
+  {
+   "source": "juju-2026-12-14-ruby",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "操作",
+   "text": "實戰中重擊只蓄到第二段（共三段，星鳴技能加快蓄力），給敵人掛上 24 秒的減抗，看到上方出現黃色的減抗標記再放其他技能，不然容易落空",
+   "at": 59,
+   "team_of": "ruby"
+  },
+  {
+   "source": "juju-2026-12-14-ruby",
+   "kind": "play",
+   "subject": "cathbelle",
+   "topic": "操作",
+   "text": "破韌手選姬瑟貝露：她蓄力攻擊時只要出現抬手動作就能切下一位角色，重擊仍會完整打出，省下輸出的時間",
+   "at": 82,
+   "team_of": "ruby"
+  },
+  {
+   "source": "juju-2026-12-14-ruby",
+   "kind": "play",
+   "subject": "cathbelle",
+   "topic": "隊伍",
+   "text": "選姬瑟貝露當擊破手：作者說她蓄力攻擊消耗一枚暗或雷印記，疊一層 10% 的直傷增傷，最多 6 層，條件是首領韌性清零倒下，正好對口",
+   "at": 101,
+   "team_of": "ruby"
+  },
+  {
+   "source": "juju-2026-12-14-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "這隊很吃印記，作者算出：姬瑟貝露疊滿 6 層增傷要吃 6 個雷或暗印記，紅寶石星決技後的 10 秒無限子彈還要一個雷印記和一個火印記，一輪至少要 7 個雷或暗印記與 1 個火印記",
+   "at": 125
+  },
+  {
+   "source": "juju-2026-12-14-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "奇波",
+   "text": "奇波要帶兩隻提供暗或雷印記的：作者說帶星臨者的話印記綽綽有餘，但星臨者不能拆開兩個用",
+   "at": 159
+  },
+  {
+   "source": "juju-2026-12-14-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "奇波",
+   "text": "兩位輔助的奇波，第一推薦霆羽獸，拿到雷印記的同時還能造成一定傷害；另一隻推薦黑白無安，除了提供暗印記，特性還能提高暴擊率",
+   "at": 173
+  },
+  {
+   "source": "juju-2026-12-14-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "奇波",
+   "text": "姬瑟貝露與璐璐卡帶霆羽獸和黑白無安；不要帶「火狐狸」，不然印記不夠",
+   "reply": 323146182337
+  },
+  {
+   "source": "juju-2026-12-14-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "奇波",
+   "text": "輔助是星臨者時印記夠用，可以考慮帶夢華九尾，打出不錯的火屬性傷害，也提供火印記",
+   "at": 187
+  },
+  {
+   "source": "juju-2026-12-14-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "奇波",
+   "text": "紅寶石自己帶燎焰熾龍：輸出高，還給紅寶石與自己暴擊率和暴擊傷害；紅寶石重擊就能拿到一枚火印記，作者說因此能省下一個奇波位",
+   "at": 196
+  },
+  {
+   "source": "juju-2026-12-14-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "破韌手有姬瑟貝露就用她，沒有可以考慮法蘭塔或阿比；輔助的第一梯隊是璐璐卡與星臨者，其次是蘭香子與艾妮絲",
+   "at": 268
+  },
+  {
+   "source": "juju-2026-12-14-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "不推薦寒悠悠與米蒂：她們是超限輔助，紅寶石吃的是直傷，她們只剩補印記的作用，一場戰鬥下來印記溢出，增傷反而跟不上",
+   "at": 280
+  },
+  {
+   "source": "juju-2026-12-14-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "1 定弦的法蘭塔與 0 定弦的姬瑟貝露之間選姬瑟貝露",
+   "reply": 323146502193
+  },
+  {
+   "source": "juju-2026-12-14-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "靈子",
+   "text": "首推專武月下秘儀，對暴擊率與暴擊傷害的提升很大；備選廚房的秘密或猛攻對決；都沒有時，平民玩家可選四星的狩獵姿態或惡作劇前奏",
+   "at": 294
+  },
+  {
+   "source": "juju-2026-12-14-ruby",
+   "kind": "gear",
+   "subject": "ruby",
+   "stage": "推薦",
+   "set": "藏鋒破勢",
+   "pieces": {
+    "武器": "曠野烈陽"
+   },
+   "at": 306
+  },
+  {
+   "source": "juju-2026-12-14-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "循環",
+   "text": "深淵長軸第一輪：姬瑟貝露先放星鳴技、奇波技能與重擊，切璐璐卡放星鳴技、重擊蓄到第二段、再放星鳴技與星決技；切姬瑟貝露放星決技，打斷她自己的星攜技；切紅寶石自動放星攜技，重擊一發補火印記；切姬瑟貝露放星鳴技接重擊，再放奇波技能補一枚雷印記；最後切紅寶石開星決技，前半段把韌性磨破，核爆正好打在韌性清零倒地的首領身上，接著是 10 秒的無限子彈",
+   "at": 346
+  },
+  {
+   "source": "juju-2026-12-14-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "循環",
+   "text": "首領即將起飛時一定要放星鳴技補子彈，起飛後打不到牠，也就補不了子彈；作者說很多玩家以為子彈被吞，其實是沒打中，或是哪一步少了一枚火印記",
+   "at": 394
+  },
+  {
+   "source": "juju-2026-12-14-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "循環",
+   "text": "姬瑟貝露的增傷疊不滿 6 層時檢查換人：作者說多半是璐璐卡放奇波技能後切了紅寶石，紅寶石的星攜技會吃掉一個雷印記，姬瑟貝露就少一層",
+   "at": 420
+  },
+  {
+   "source": "juju-2026-12-14-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "循環",
+   "text": "破韌傷害不足、紅寶石的核爆沒能在韌性條清零時爆炸時，在姬瑟貝露開星決技後再放一段重擊補充傷害",
+   "at": 452
+  },
+  {
+   "source": "juju-2026-12-14-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "循環",
+   "text": "打中了卻沒補到子彈，就檢查是不是少了一枚火印記：沒消耗到火印記就不會補子彈",
+   "at": 493
+  },
+  {
+   "source": "juju-2026-12-14-ruby",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "循環",
+   "text": "深淵長軸第二輪（作者標明僅供參考、要靈活變通）：首領起飛前放星鳴技補子彈，把 12 發打完，首領狂暴時子彈也打得出傷害；落地後切璐璐卡放奇波技能、星鳴技與重擊第二段；切姬瑟貝露，星攜技結束後放星鳴技、奇波技能接重擊；切紅寶石重擊補火印記；這一輪破韌壓力大，要觸發合擊：切姬瑟貝露普攻兩下再重擊，觸發合擊後切紅寶石放星鳴技，清空 12 發慢慢磨，打完重擊補一枚火印記；切璐璐卡放星鳴技、奇波技能、重擊第二段與星鳴技，切姬瑟貝露放星鳴技接重擊，星決技好了就放，繼續磨韌性；切紅寶石觸發合擊把韌性清零，放星鳴技再放星決技收尾",
+   "at": 508
+  },
+  {
+   "source": "juju-2026-12-14-ruby",
+   "kind": "play",
+   "subject": "cathbelle",
+   "topic": "操作",
+   "text": "起手的重擊在放星鳴技或星決技時就提前按住左鍵蓄力",
+   "reply": 323146559265,
+   "team_of": "ruby"
+  },
+  {
+   "source": "juju-2026-12-14-ruby",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "抽取",
+   "text": "已有紅寶石、姬瑟貝露與蘭香子時，自選選璐璐卡",
+   "reply": 323146586545,
+   "team_of": "ruby"
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "team",
+   "subject": "tushan-xiaoyu",
+   "second": [
+    "maple"
+   ],
+   "third": [
+    "starborn"
+   ],
+   "label": "基礎隊",
+   "at": 112,
+   "member_kibo": [
+    [
+     "sencailingdie"
+    ],
+    [
+     "mokongqiu"
+    ],
+    [
+     "yinbawa"
+    ]
+   ]
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "靈子",
+   "text": "用專武花之舞、大月卡猛攻對決，以及四星低配摺紙寄情",
+   "at": 122
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "play",
+   "subject": "maple",
+   "topic": "靈子",
+   "text": "用專屬的未來之星，或活動靈子今日風平浪靜",
+   "at": 130,
+   "team_of": "tushan-xiaoyu"
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "play",
+   "subject": "starborn",
+   "topic": "靈子",
+   "text": "用大月卡夜棲鴞語或專武",
+   "at": 136,
+   "team_of": "tushan-xiaoyu"
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "gear",
+   "subject": "tushan-xiaoyu",
+   "stage": "推薦",
+   "set": "長空協奏",
+   "pieces": {
+    "武器": "雲嘯風吟",
+    "上裝": "星雲同聲",
+    "下裝": "心之迴響",
+    "耳環": "翠華響",
+    "戒指": "琉璃捲雲"
+   },
+   "at": 141
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "gear",
+   "subject": "maple",
+   "stage": "推薦",
+   "set": "陷陣勇志",
+   "pieces": {
+    "武器": "輝光裂痕",
+    "上裝": "歸律之詩",
+    "下裝": "歸律之音",
+    "耳環": "光之頌歌",
+    "戒指": "光之禱告"
+   },
+   "at": 147
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "gear",
+   "subject": "starborn",
+   "stage": "推薦",
+   "set": "行旅磨鋒",
+   "pieces": {
+    "武器": "無瑕重刃",
+    "上裝": "戰風盈身",
+    "下裝": "戰意徵痕",
+    "耳環": "負嶽之印",
+    "戒指": "磐途遺痕"
+   },
+   "at": 152
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "奇波",
+   "text": "閃光的詞條不必過度追求，優先選自己喜歡的角色與奇波",
+   "at": 165
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "隊伍",
+   "text": "選塗山小玉、楓糖、星臨者：靠小玉的高持有率、陪跑池的楓糖與人手一隻的星臨者，幾乎剛進遊戲就能湊齊；低定弦下輸出與手感正常，高金環境的長線作戰輸出有短板，但仍能以較低的操作要求通過遊戲內所有主流副本",
+   "at": 177
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "play",
+   "subject": "maple",
+   "topic": "奇波",
+   "text": "摩空球要到二圖中後期才出現，前期可以用音霸蛙替代",
+   "at": 190,
+   "team_of": "tushan-xiaoyu"
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "team",
+   "subject": "tushan-xiaoyu",
+   "second": [
+    "lily"
+   ],
+   "third": [
+    "starborn"
+   ],
+   "label": "莉莉替楓糖",
+   "at": 223
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "team",
+   "subject": "tushan-xiaoyu",
+   "second": [
+    "maple"
+   ],
+   "third": [
+    "lily"
+   ],
+   "label": "莉莉替星臨者",
+   "at": 223
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "play",
+   "subject": "lily",
+   "topic": "隊伍",
+   "text": "莉莉可替換楓糖或星臨者，效果類似，有些情況更好；造價稍高，莉莉比星臨者更難高定弦；奇波基本不變，加入馱馱龍或絨心布里尼替換",
+   "at": 223,
+   "team_of": "tushan-xiaoyu"
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "play",
+   "subject": "lily",
+   "topic": "裝備",
+   "text": "莉莉可帶陷陣勇志、行旅磨鋒或復奏之章",
+   "at": 223,
+   "team_of": "tushan-xiaoyu"
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "team",
+   "subject": "tushan-xiaoyu",
+   "second": [
+    "starborn"
+   ],
+   "third": [
+    "metsa"
+   ],
+   "label": "米砂入隊",
+   "at": 246
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "隊伍",
+   "text": "米砂入隊時把楓糖或莉莉換成米砂、保留星臨者；星臨者帶絨心布里尼與陷陣勇志，米砂帶音霸蛙，套裝用行旅磨鋒、復奏之章或愈傷的慈悲，依自己的需求與掉落搭配",
+   "at": 246,
+   "team_of": "tushan-xiaoyu"
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "cathbelle"
+   ],
+   "third": [
+    "lan-xiangzi"
+   ],
+   "label": "",
+   "at": 309,
+   "member_kibo": [
+    [
+     "liaoyanchilong"
+    ],
+    [
+     "tingyushou",
+     "dianyinhua"
+    ],
+    [
+     "menghuajiuwei"
+    ]
+   ]
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "選紅寶石、姬瑟貝露、蘭香子：紅寶石自身暴擊率相對較高，理論上對璐璐卡的需求沒那麼大，所以可以把璐璐卡分給其他隊伍，同時維持自身的總傷",
+   "at": 324
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "靈子",
+   "text": "用專屬的月下秘儀或大月卡猛攻對決，四星推薦惡作劇前奏",
+   "at": 336
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "play",
+   "subject": "lan-xiangzi",
+   "topic": "靈子",
+   "text": "用專屬的一夢千約，沒有就有啥帶啥",
+   "at": 344,
+   "team_of": "ruby"
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "play",
+   "subject": "cathbelle",
+   "topic": "靈子",
+   "text": "用專屬的徹底清理！或大月卡破壞大王，作用不同但實戰差距較小；四星備選女僕的療養日",
+   "at": 350,
+   "team_of": "ruby"
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "gear",
+   "subject": "ruby",
+   "stage": "推薦",
+   "set": "藏鋒破勢",
+   "pieces": {
+    "武器": "曠野烈陽",
+    "上裝": "勇者的銳意",
+    "下裝": "勇者的篇章",
+    "耳環": "耀陽的征途",
+    "戒指": "灼熱的長路"
+   },
+   "at": 361
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "gear",
+   "subject": "cathbelle",
+   "stage": "推薦",
+   "set": "摧鋒",
+   "pieces": {
+    "武器": "迅霆斷嶽",
+    "上裝": "破阻長歌",
+    "下裝": "破風之鋒",
+    "耳環": "落雷的裁決",
+    "戒指": "驚霆的判罰"
+   },
+   "at": 366
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "gear",
+   "subject": "lan-xiangzi",
+   "stage": "推薦",
+   "set": "行旅磨鋒",
+   "pieces": {
+    "武器": "迅霆斷嶽",
+    "上裝": "戰風盈身",
+    "下裝": "戰意徵痕",
+    "耳環": "負嶽之印",
+    "戒指": "磐途遺痕"
+   },
+   "at": 370
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "play",
+   "subject": "lan-xiangzi",
+   "topic": "裝備",
+   "text": "武器用任意充能武器即可，優先湊齊行旅磨鋒四件套",
+   "at": 370,
+   "team_of": "ruby"
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "奇波",
+   "text": "帶燎焰熾龍，作者說基本鎖死，幾乎沒有替代",
+   "at": 373
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "play",
+   "subject": "cathbelle",
+   "topic": "奇波",
+   "text": "帶霆羽獸拿雷印記與增益；因為不好取得，下位替代是電音花",
+   "at": 380,
+   "team_of": "ruby"
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "play",
+   "subject": "lan-xiangzi",
+   "topic": "奇波",
+   "text": "帶夢華九尾，任何提供火印記與增幅的奇波也都可以",
+   "at": 390,
+   "team_of": "ruby"
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "cathbelle"
+   ],
+   "third": [
+    "luruka"
+   ],
+   "label": "先換輔助：璐璐卡替蘭香子",
+   "at": 403
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "abyy",
+    "faridah"
+   ],
+   "third": [
+    "luruka"
+   ],
+   "label": "再換破韌：阿比或法蘭塔替姬瑟貝露",
+   "at": 416
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "靈子",
+   "text": "璐璐卡提供高額暴擊加成；帶專屬的喚靈，或任何能提供增益的靈子；武器潮汐聖典，愈傷的慈悲四件套",
+   "at": 405,
+   "team_of": "ruby"
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "play",
+   "subject": "faridah",
+   "topic": "靈子",
+   "text": "法蘭塔的靈子用專屬的碧空之下或大月卡破壞大王，也可選四星的歸來；武器雲嘯風吟，摧鋒四件套",
+   "at": 425,
+   "team_of": "ruby"
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "靈子",
+   "text": "阿比的靈子首推破壞大王，其次是專武充能時間；武器潮汐聖典，隙間銳影四件套",
+   "at": 432,
+   "team_of": "ruby"
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "其他配隊多少會搶人，例如破韌角色加星臨者會和塗山小玉隊搶星臨者、和佩佩隊與夏兒隊搶阿比或璐璐卡；可依情況平級替換，但盡量保持紅寶石加破韌角色加通用輔助的思路",
+   "at": 441
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "抽取",
+   "text": "不推薦玩低金夏兒：低定弦又沒專武時，手感與傷害的差距較明顯；作者說這有一定的個人偏見，他認為夏兒強度正常甚至偏高",
+   "at": 463
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "team",
+   "subject": "shalle",
+   "second": [
+    "abyy"
+   ],
+   "third": [
+    "luruka"
+   ],
+   "label": "",
+   "at": 487,
+   "member_kibo": [
+    [
+     "amaerdiya"
+    ],
+    [
+     "luoguanlinghu"
+    ],
+    [
+     "rongxinbulini"
+    ]
+   ]
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "隊伍",
+   "text": "夏兒配阿比與璐璐卡，即主 C 加破韌角色加通用輔助：璐璐卡提供大量暴擊，適合直傷占比高的角色；破韌選阿比可提供水印記",
+   "at": 490
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "靈子",
+   "text": "用大月卡碧水激浪，其次專武羽夜的思念，四星備選陪伴或此身為槍",
+   "at": 504
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "靈子",
+   "text": "帶破壞大王",
+   "at": 513,
+   "team_of": "shalle"
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "靈子",
+   "text": "帶專屬的喚靈",
+   "at": 514,
+   "team_of": "shalle"
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "gear",
+   "subject": "abyy",
+   "stage": "推薦",
+   "set": "隙間銳影",
+   "pieces": {
+    "武器": "潮汐聖典",
+    "上裝": "青霄決意",
+    "下裝": "青霄奏鳴",
+    "耳環": "深葬之淵",
+    "戒指": "沉溺之崖"
+   },
+   "at": 517
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "gear",
+   "subject": "luruka",
+   "stage": "推薦",
+   "set": "愈傷的慈悲",
+   "pieces": {
+    "武器": "潮汐聖典",
+    "上裝": "樹海之蔭",
+    "下裝": "朝露之嬉",
+    "耳環": "湧泉之禮",
+    "戒指": "漣漪不息"
+   },
+   "at": 519
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "gear",
+   "subject": "shalle",
+   "stage": "推薦",
+   "set": "藏鋒破勢",
+   "pieces": {
+    "武器": "破曉之光",
+    "上裝": "勇者的銳意",
+    "下裝": "勇者的篇章",
+    "耳環": "曙光墜臨",
+    "戒指": "晨星將升"
+   },
+   "at": 521
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "奇波",
+   "text": "帶阿瑪爾蒂亞，作者說夏兒百分百綁定牠，強度高、取得方式穩定；拿到之前，任何提供水屬性增傷的奇波都能暫用",
+   "at": 524
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "奇波",
+   "text": "帶蘿冠靈狐進一步補暴擊",
+   "at": 535,
+   "team_of": "shalle"
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "奇波",
+   "text": "帶絨心布里尼",
+   "at": 538,
+   "team_of": "shalle"
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "team",
+   "subject": "shalle",
+   "second": [
+    "cathbelle"
+   ],
+   "third": [
+    "lan-xiangzi"
+   ],
+   "label": "",
+   "at": 541
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "隊伍",
+   "text": "同樣的思路可換成姬瑟貝露與蘭香子，裝備幾乎不變，奇波給姬瑟貝露帶馱馱龍、蘭香子換黑白無安；其他破韌加輔助的隊伍手感與傷害較低，也可搭星臨者，但會和其他隊伍衝突",
+   "at": 541
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "team",
+   "subject": "pei-pei",
+   "second": [
+    "abyy"
+   ],
+   "third": [
+    "luruka"
+   ],
+   "label": "夏兒換成佩佩",
+   "at": 568
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "team",
+   "subject": "pei-pei",
+   "second": [
+    "cathbelle"
+   ],
+   "third": [
+    "lan-xiangzi"
+   ],
+   "label": "夏兒換成佩佩",
+   "at": 568
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "隊伍",
+   "text": "夏兒的配隊基本都能直接平替給佩佩",
+   "at": 571
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "靈子",
+   "text": "用專武修行中，並帶專寵角鬥蜥",
+   "at": 583
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "gear",
+   "subject": "pei-pei",
+   "stage": "推薦",
+   "set": "昂揚巡禮",
+   "pieces": {
+    "武器": "峰折川斷"
+   },
+   "at": 588
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "隊伍",
+   "text": "只推薦末音、米蒂、蘭香子一隊，作者說末音的配隊相對尷尬；蘭香子的位置可換成其他通用輔助，但在作者有限的測試裡蘭香子效果較好",
+   "at": 652
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "team",
+   "subject": "morwyn-halkon",
+   "second": [
+    "mitty"
+   ],
+   "third": [
+    "lan-xiangzi"
+   ],
+   "label": "",
+   "at": 661,
+   "member_kibo": [
+    [
+     "dianjutang",
+     "dianyinhua"
+    ],
+    [
+     "tingyushou",
+     "kukuerke"
+    ],
+    [
+     "lajiayezhu"
+    ]
+   ]
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "靈子",
+   "text": "末音帶專武廚房的秘密，米蒂帶大月卡夜棲鴞語，蘭香子帶專武一夢千約；沒有就有啥用啥，能提供對應加成即可",
+   "at": 672
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "奇波",
+   "text": "帶電鋸螳，作者說末音幾乎綁定牠，和「火龍」「水龍」一樣幾乎無可替代；拿到之前先用其他提供雷屬性增傷的奇波替代，電音花是不錯的選擇",
+   "at": 686
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "裝備",
+   "text": "用星月齊音，優先湊齊四件套；作者在影片中更正，拉表時把末音的裝備拉錯了，實測後選了這套",
+   "at": 622
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "gear",
+   "subject": "morwyn-halkon",
+   "stage": "推薦",
+   "set": "星月齊音",
+   "pieces": {
+    "武器": "雷殛",
+    "上裝": "巡星之風",
+    "下裝": "齊律之履",
+    "耳環": "逐霆獵響",
+    "戒指": "雷羽疾歌"
+   },
+   "at": 622
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "gear",
+   "subject": "mitty",
+   "stage": "推薦",
+   "set": "陷陣勇志",
+   "pieces": {
+    "武器": "迅霆斷嶽",
+    "上裝": "歸律之詩",
+    "下裝": "歸律之音",
+    "耳環": "裂隙",
+    "戒指": "碎星"
+   },
+   "at": 622
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "play",
+   "subject": "mitty",
+   "topic": "奇波",
+   "text": "主選霆羽獸，還沒拿到時先用庫庫爾克過渡",
+   "at": 704,
+   "team_of": "morwyn-halkon"
+  },
+  {
+   "source": "lanzhe-2026-12-13-teams",
+   "kind": "play",
+   "subject": "lan-xiangzi",
+   "topic": "奇波",
+   "text": "帶拉加野豬",
+   "at": 714,
+   "team_of": "morwyn-halkon"
+  },
+  {
+   "source": "wenhao-2026-12-13-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "操作",
+   "text": "累積緣結值就一直按住普攻鍵連續重擊：作者說這是小玉拿特殊能量成本最低的方法，沒有冷卻也沒有前置條件，能量滿了會自己進入強化狀態；用追加攻擊或格擋反擊打滿時，要再手動打一個重擊才會進入",
+   "at": 302
+  },
+  {
+   "source": "wenhao-2026-12-13-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "操作",
+   "text": "強化狀態下，強化普攻與強化追加攻擊的抗打斷提升，但不等於霸體，首領的個別技能還是要躲",
+   "at": 399
+  },
+  {
+   "source": "wenhao-2026-12-13-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "操作",
+   "text": "放大招前要確保印記足夠，每少一個就少一段超限傷害；作者說大招會消耗 3 個風印記與 3 個光印記",
+   "at": 440
+  },
+  {
+   "source": "wenhao-2026-12-13-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "操作",
+   "text": "放完大招一定要再點一下普攻鍵，打出強化追加攻擊",
+   "at": 463
+  },
+  {
+   "source": "wenhao-2026-12-13-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "循環",
+   "text": "塗山小玉、楓糖、米砂一隊的循環：米砂開大起手，放星鳴技（可邊移動邊放，傷害跳出後閃避向前，讓米砂靠近敵人），放重擊聚怪並掛減防，再放奇波技能；切楓糖，有大招就開，沒有就打一個重擊，放兩次星鳴技，再放奇波技能；切小玉，入場自動放星攜技，放森彩靈蝶的奇波技能，放星鳴技時按住普攻打出追加攻擊拿 40 點能量，再按住普攻連打兩個重擊進入強化狀態後開大；大招後打強化追加攻擊，連點普攻打三段強化普攻與一段強化追加攻擊，最後放星鳴技再打一次強化追加攻擊，切回米砂開始第二輪",
+   "at": 552
+  },
+  {
+   "source": "wenhao-2026-12-13-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "靈子",
+   "text": "首選專武花之舞，作者說它的觸發條件簡單，基本能全程保持；下位替代是大月卡猛攻對決或摺紙寄情，但都和專武有差距；摺紙寄情給的是風屬性傷害提升，隊伍有米砂時收益會降低非常多",
+   "at": 647
+  },
+  {
+   "source": "wenhao-2026-12-13-xiaoyu",
+   "kind": "gear",
+   "subject": "tushan-xiaoyu",
+   "stage": "推薦",
+   "set": "長空協奏",
+   "pieces": {
+    "武器": "雲嘯風吟",
+    "上裝": "星雲同聲",
+    "下裝": "心之迴響",
+    "耳環": "翠華響",
+    "戒指": "琉璃捲雲"
+   },
+   "at": 682
+  },
+  {
+   "source": "wenhao-2026-12-13-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "裝備",
+   "text": "45 級後家園的鍛造鋪能做金色裝備，但除非用可定向的製作圖譜，否則不要在鍛造鋪刷裝備：出金率很低，會浪費大量材料，尤其是前期缺的元素微粒；金色裝備等 50 級後去裝備副本與危機討伐打，作者說 50 級副本必出金色裝備",
+   "at": 694
+  },
+  {
+   "source": "wenhao-2026-12-13-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "奇波",
+   "text": "帶森彩靈蝶，抓牠的幼體小浮蝶、浮蝶或幻蝶；作者說牠的技能提升小玉的超限強度，幅度和奇波自身的超限強度有關，所以潛能培養優先提升超限強度，有加超限強度的奇波因子也優先保留",
+   "at": 732
+  },
+  {
+   "source": "wenhao-2026-12-13-xiaoyu",
+   "kind": "team",
+   "subject": "tushan-xiaoyu",
+   "second": [
+    "maple"
+   ],
+   "third": [
+    "starborn"
+   ],
+   "label": "",
+   "at": 780,
+   "member_kibo": [
+    [
+     "sencailingdie"
+    ],
+    [
+     "yinbawa"
+    ],
+    [
+     "yinbawa"
+    ]
+   ]
+  },
+  {
+   "source": "wenhao-2026-12-13-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "隊伍",
+   "text": "塗山小玉、楓糖、星臨者一隊帶兩隻音霸蛙：楓糖給小玉產光印記，星臨者與音霸蛙產風印記",
+   "at": 780
+  },
+  {
+   "source": "wenhao-2026-12-13-xiaoyu",
+   "kind": "team",
+   "subject": "tushan-xiaoyu",
+   "second": [
+    "starborn"
+   ],
+   "third": [
+    "metsa"
+   ],
+   "label": "",
+   "at": 792,
+   "member_kibo": [
+    [
+     "sencailingdie"
+    ],
+    [
+     "rongxinbulini"
+    ],
+    [
+     "yinbawa"
+    ]
+   ]
+  },
+  {
+   "source": "wenhao-2026-12-13-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "隊伍",
+   "text": "塗山小玉、星臨者、米砂一隊：星臨者帶絨心布里尼，米砂帶音霸蛙；絨心布里尼與星臨者產光印記，米砂補風印記",
+   "at": 792
+  },
+  {
+   "source": "wenhao-2026-12-13-xiaoyu",
+   "kind": "team",
+   "subject": "tushan-xiaoyu",
+   "second": [
+    "maple"
+   ],
+   "third": [
+    "metsa"
+   ],
+   "label": "",
+   "at": 805,
+   "member_kibo": [
+    [
+     "sencailingdie"
+    ],
+    [
+     "yinbawa"
+    ],
+    [
+     "yinbawa"
+    ]
+   ]
+  },
+  {
+   "source": "wenhao-2026-12-13-xiaoyu",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "裝備",
+   "text": "小玉隊的米砂帶治療套而不是充能套：作者自做一套充能裝備測試，隊裡即使有角色帶充能套，小玉仍只能打三輪兩次大招；米砂放棄治療套，全隊整場少 15% 攻擊力，換來的只是小玉沒大招那一輪米砂多開一次大",
+   "at": 815,
+   "team_of": "tushan-xiaoyu"
+  },
+  {
+   "source": "wenhao-2026-12-13-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "奇波",
+   "text": "練度不夠時，可試著把塗山小玉、楓糖、米砂隊的一隻音霸蛙換成路邊抓的擊破奇波，搶在首領狂暴前把韌性打空，利用癱瘓時受到 150% 傷害的易傷一套爆發帶走；作者說這只是他的嘗試與思路，還要更多測試",
+   "at": 886
+  },
+  {
+   "source": "wenhao-2026-12-13-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "循環",
+   "text": "試著破韌開大：作者以 0+1 的小玉、只帶兩件 +10 飾品，在深淵單血條首領上試過，首領出現約 50 秒時快破韌，先把小玉打進強化狀態再破韌開大，風屬性超限傷害約 21.7 萬，同樣增益不破韌約 14.5 萬，1 分 30 秒打完；作者說這提高的是小玉強度的下限，不是上限",
+   "at": 963
   }
  ]
 }

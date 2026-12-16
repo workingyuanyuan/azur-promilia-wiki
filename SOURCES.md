@@ -47,6 +47,31 @@ What each source allows, how it is read, what was found in it, and what each par
 - Read on 2026-12-12 by the unattended watch (`pnpm scout read` for each, with the pinned comment and the creator's replies): 牢林丶's 紅寶石 and 姬瑟貝露 guide (`BV1E9C6z6En6`), 龍煞_在藍色星原養老's 佩佩 guide (`BV1ogCizWEXT`, most advice also written on chalkboard slides) and 白星去塵's tier list (`BV1QKkYziE1E`, cards named by the subtitle as each is placed), all with burned-in Simplified subtitles, read by OCR (RapidOCR, one frame a second) and on the frames; local speech recognition (Qwen3-ASR) was too poor on the tier list's fast narration to use. Gemini could not be reached from the run (agy's quota spent, no Vertex or API key in the sandbox); Claude Sonnet checked every record against frames cut at its second, how many in `reviews/work-log.md`. Leads for the fact pages, not yet checked against game data: 姬瑟貝露's charged 重擊 consumes a 雷印記 or 暗印記 (two after her 星決技), deals 超限 damage and adds 乘勝追擊, and a full charge cuts her 常規技能 cooldown by 3 s (`BV1E9C6z6En6` 0:44–1:18); her 星決技's attack bonus grows with its level (2:25); 黑白無安's 15% 暴擊傷害 multiplies the team's 暴擊傷害 by 1.15 instead of adding 15 points, which both creators suspect is a bug (`BV1ogCizWEXT` 5:15, `BV1E9C6z6En6` 2:58); 磐甲獸's defence-to-attack buff also reaches 角鬥蜥 (slide at `BV1ogCizWEXT` 2:36); 柯瑞夏's buff lasts 7.5 s and 角鬥蜥's 16 s (3:08); 佩佩's combos measured without crits: 1 普攻 3 重擊 6.11 s for 12,169, 4 重擊 7.11 s for 12,970, 2 普攻 2 重擊 about 6 s for 8,833, 3 普攻 1 重擊 5 s for 5,572 (0:42–1:09).
 - Read on 2026-12-14 by the unattended watch (`pnpm scout read` for each, with the pinned comment and the creator's replies): 牢林丶's 紅寶石, 姬瑟貝露 and 蘭香子 guide (`BV15oCfzHEtN`) and 橡果栗攻略隊's 末音 guide (`BV1sHkYzxEp5`), both with burned-in Simplified subtitles read by OCR (RapidOCR, one frame a second) and on the frames, and 阿酷Cool's team charts (`BV1kN1nzbEyQ`), read from the images the creator posted as comments; the creator reposted three of the four charts on 2026-12-06, and those versions are used. The videos were fetched without the Bilibili cookie file (its download failed with HTTP 403). 牢林丶's pinned comment points to a newer video on 紅寶石 with 蘭香子 (`BV1tWC1ziEsi`), not read. Claude Sonnet checked every record; how many in `reviews/work-log.md`. Leads for the fact pages, not yet checked against game data: 蘭香子's 常規技能 and 星決技 together stack only two layers of her passive, which the creator cannot tell apart from a bug (`BV15oCfzHEtN` 0:48–0:57, reply `326768203472`); 黑白無安 gives 9.5% 暴擊率 and 15% 暴擊傷害 (same video); 星月齊音 gives 超限會心率 and 防禦穿透 besides 超限強度 (`BV1sHkYzxEp5` 6:28); only one 陷陣勇志 buff can be active (6:53); 末音's 6 定弦 shows 26.42% on screen (7:42); 電鋸螳 and 霆羽獸 are said to come only from eggs (same video).
 - Read on 2026-12-16 by the unattended watch (`pnpm scout read` for each, with the pinned comment and the creator's replies): 橡果栗攻略隊's guide to the 5-star supports 米砂, 蘭香子 and 璐璐卡 (`BV1gkCvzCECP`) and the same group's review of every character (`BV14q1XzoE9m`, a card per character, no tier chart), both with burned-in Simplified subtitles read by OCR (RapidOCR, one frame a second) and on the frames; the gear cards on screen give the weapon and set names. The videos were fetched logged out (yt-dlp stream addresses, ranged curl from the Bilibili mirror). Claude Sonnet checked every record; how many in `reviews/work-log.md`. Leads for the fact pages, not yet checked against game data: 米砂's last normal attack, 星鳴技 and 星決技 drop 蝶生之種 (blue, 星決技 energy for the team) and 靈木之種 (green, healing), her 重擊 pulls them back, and each one raises the team's 風 and 木 damage, up to four stacks (`BV1gkCvzCECP` 0:38–1:23); 蘭香子's 木棺 is raised by normal attacks and her 星決技, keeps producing 冰 marks, and her passive's all-element damage bonus grows with 超限強度 (2:53–3:21, 4:08); 璐璐卡's 星鳴技 crit bonus does not stack (5:03).
+- Read on 2026-12-17 by the unattended watch (`pnpm scout read` for each, with the pinned comment and the creator's replies). The three guides:
+  - 居居汪's 紅寶石 team guide (`BV1h2CUz7EPd`)
+  - 藍哲穢土轉生版's team guide for 塗山小玉, 紅寶石, 夏兒, 末音 and 佩佩 (`BV1WdC2zYExe`, a slide card per member with 靈子, Kibo and gear)
+  - 問號七月三's 塗山小玉 guide (`BV1mPCyz8EPw`)
+
+  How they were read:
+  - The burned-in Simplified subtitles and the cards were read by OCR (RapidOCR, one frame a second) and on the frames.
+  - The 末音 part of `BV1WdC2zYExe` (from 10:18) has no captions. It was read by local speech recognition (Qwen3-ASR and whisper, which agreed), with the names taken from its slide.
+  - The videos were fetched from the playurl API with the logged-in cookie jar, read only, and the Bilibili mirror hosts.
+  - Claude Sonnet checked every record; the counts are in `reviews/work-log.md`.
+
+  Leads for the fact pages, not yet checked against game data:
+  - 塗山小玉:
+    - Her 星決技 has a delay before 強化, so the passive's 25% 超限強度 is missed. The creator calls this an acknowledged bug (`BV1mPCyz8EPw` ~8:41).
+    - Her 星鳴技 and 星決技 pull enemies together, which the skill text does not say.
+    - Her 星決技 consumes 3 風 and 3 光 marks.
+    - Her 重擊 gives 5 緣結值 a hit.
+  - 癱瘓 gives 150% damage taken, which also applies to 超限.
+  - 姬瑟貝露's charged attack consumes a 暗 or 雷 mark for a 10% direct-damage bonus, up to 6 stacks, while the boss is down (`BV1h2CUz7EPd`).
+  - 紅寶石:
+    - Her 星決技 passive consumes 1 火 and 1 雷 for 10 s of unlimited bullets.
+    - Her 星鳴技 consumes 火 for 12 bullets.
+    - Her 重擊 gives 1 火.
+  - 璐璐卡's 重擊 has three charge levels, and the second applies a 24-second resistance debuff.
+  - The 鍛造鋪 makes gold gear from level 45 (`BV1WdC2zYExe`).
 
 ## What the pages rest on
 

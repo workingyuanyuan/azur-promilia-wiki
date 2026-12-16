@@ -1,9 +1,9 @@
 ---
 title: "配隊"
-description: "《藍色星原：旅謠》公測 1.0 的玩家配隊：14 位創作者為 8 名主力排的三人隊伍。"
-appliesTo: "公測 1.0；24 部 Bilibili 影片（2026-11-26 至 2026-12-12 發布，2026-11-27、2026-11-28、2026-12-01、2026-12-02、2026-12-09、2026-12-10、2026-12-12、2026-12-14、2026-12-16 讀取）"
+description: "《藍色星原：旅謠》公測 1.0 的玩家配隊：16 位創作者為 8 名主力排的三人隊伍。"
+appliesTo: "公測 1.0；27 部 Bilibili 影片（2026-11-26 至 2026-12-14 發布，2026-11-27、2026-11-28、2026-12-01、2026-12-02、2026-12-09、2026-12-10、2026-12-12、2026-12-14、2026-12-16、2026-12-17 讀取）"
 caveat: "一列的 3 號隊友是擇一，不是同時上場；各創作者的評估條件不同，從新手開荒到畢業練度都有。"
-lastVerified: 2026-12-16
+lastVerified: 2026-12-17
 aliases:
   - "配队"
   - "隊伍搭配"
@@ -59,36 +59,48 @@ sources:
     url: https://www.bilibili.com/video/BV1gkCvzCECP/
   - title: "【蓝色星原】全角色强度简评，不懂练什么就看这个！（Bilibili，橡果栗攻略隊，2026-11-30）"
     url: https://www.bilibili.com/video/BV14q1XzoE9m/
+  - title: "【蓝色星原】红宝石+璐璐卡+女仆最强T0配队外加深渊长轴手法！实测有效！还有红宝石角色养成一图流！（Bilibili，居居汪，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1h2CUz7EPd/
+  - title: "【蓝色星原】1.0版本5C15队新手向详解附一图流（修正版）（Bilibili，藍哲穢土轉生版，2026-12-13）"
+    url: https://www.bilibili.com/video/BV1WdC2zYExe/
+  - title: "【蓝色星原】涂山小玉全方位角色攻略（Bilibili，問號七月三，2026-12-13）"
+    url: https://www.bilibili.com/video/BV1mPCyz8EPw/
 ---
 
 ## 兩份以上都列出的隊伍
 
 | 主力 | 隊友 | 列出的創作者 |
 | --- | --- | --- |
-| [佩佩](/characters/pei-pei/) | [阿比](/characters/abyy/)、[璐璐卡](/characters/luruka/) | [叫我棉被](https://www.bilibili.com/video/BV1A4ymzKEmY/)、[帶俠虎](https://www.bilibili.com/video/BV13216zAEq2/) |
+| [佩佩](/characters/pei-pei/) | [蘭香子](/characters/lan-xiangzi/)、[姬瑟貝露](/characters/cathbelle/) | [叫我棉被](https://www.bilibili.com/video/BV1A4ymzKEmY/)、[藍哲穢土轉生版](https://www.bilibili.com/video/BV1WdC2zYExe/) |
+| [佩佩](/characters/pei-pei/) | [阿比](/characters/abyy/)、[璐璐卡](/characters/luruka/) | 叫我棉被、[帶俠虎](https://www.bilibili.com/video/BV13216zAEq2/)、藍哲穢土轉生版 |
 | [佩佩](/characters/pei-pei/) | [諾諾](/characters/nono/)、[艾妮絲](/characters/anais/) | [春風滿馬](https://www.bilibili.com/video/BV11R17ztEXK/)、[龍煞_在藍色星原養老](https://www.bilibili.com/video/BV1ogCizWEXT/)、[橡果栗攻略隊](https://www.bilibili.com/video/BV14q1XzoE9m/) |
 | [佩佩](/characters/pei-pei/) | [諾諾](/characters/nono/)、[芃芃](/characters/pengpeng/) | 叫我棉被、春風滿馬、帶俠虎、[白星去塵](https://www.bilibili.com/video/BV1QKkYziE1E/)、橡果栗攻略隊 |
-| [塗山小玉](/characters/tushan-xiaoyu/) | [楓糖](/characters/maple/)、[星臨者](/characters/starborn/) | 叫我棉被、春風滿馬、[瀧瀧瀧ii](https://www.bilibili.com/video/BV1KH1HzqECe/)、[黑禮服え](https://www.bilibili.com/video/BV1oi1JzEEsY/)、白星去塵、[阿酷Cool](https://www.bilibili.com/video/BV1kN1nzbEyQ/) |
-| [塗山小玉](/characters/tushan-xiaoyu/) | [星臨者](/characters/starborn/)、[米砂](/characters/metsa/) | [叫我棉被](https://www.bilibili.com/video/BV1VQ1WzRER9/)、[打遊戲的老二](https://www.bilibili.com/video/BV1Wey6z7E8p/)、帶俠虎、[問號七月三](https://www.bilibili.com/video/BV1TvkCz4EBB/)、阿酷Cool |
-| [塗山小玉](/characters/tushan-xiaoyu/) | [莉莉](/characters/lily/)、[星臨者](/characters/starborn/) | 瀧瀧瀧ii、帶俠虎 |
+| [塗山小玉](/characters/tushan-xiaoyu/) | [楓糖](/characters/maple/)、[星臨者](/characters/starborn/) | 叫我棉被、春風滿馬、[瀧瀧瀧ii](https://www.bilibili.com/video/BV1KH1HzqECe/)、[黑禮服え](https://www.bilibili.com/video/BV1oi1JzEEsY/)、白星去塵、[阿酷Cool](https://www.bilibili.com/video/BV1kN1nzbEyQ/)、藍哲穢土轉生版、[問號七月三](https://www.bilibili.com/video/BV1mPCyz8EPw/) |
+| [塗山小玉](/characters/tushan-xiaoyu/) | [星臨者](/characters/starborn/)、[米砂](/characters/metsa/) | [叫我棉被](https://www.bilibili.com/video/BV1VQ1WzRER9/)、[打遊戲的老二](https://www.bilibili.com/video/BV1Wey6z7E8p/)、帶俠虎、[問號七月三](https://www.bilibili.com/video/BV1TvkCz4EBB/)、阿酷Cool、藍哲穢土轉生版 |
+| [塗山小玉](/characters/tushan-xiaoyu/) | [莉莉](/characters/lily/)、[星臨者](/characters/starborn/) | 瀧瀧瀧ii、帶俠虎、藍哲穢土轉生版 |
 | [塗山小玉](/characters/tushan-xiaoyu/) | [楓糖](/characters/maple/)、[米砂](/characters/metsa/) | 叫我棉被、瀧瀧瀧ii、打遊戲的老二、黑禮服え、問號七月三、白星去塵 |
-| [塗山小玉](/characters/tushan-xiaoyu/) | [楓糖](/characters/maple/)、[莉莉](/characters/lily/) | 叫我棉被、春風滿馬、瀧瀧瀧ii、[牢林丶](https://www.bilibili.com/video/BV1oY1Qz6Emz/)、黑禮服え、帶俠虎、白星去塵、阿酷Cool、橡果栗攻略隊 |
-| [夏兒](/characters/shalle/) | [阿比](/characters/abyy/)、[璐璐卡](/characters/luruka/) | 叫我棉被、春風滿馬、[樹池來了](https://www.bilibili.com/video/BV1Tg1SzUEq6/)、帶俠虎、白星去塵、阿酷Cool、橡果栗攻略隊 |
+| [塗山小玉](/characters/tushan-xiaoyu/) | [楓糖](/characters/maple/)、[莉莉](/characters/lily/) | 叫我棉被、春風滿馬、瀧瀧瀧ii、[牢林丶](https://www.bilibili.com/video/BV1oY1Qz6Emz/)、黑禮服え、帶俠虎、白星去塵、阿酷Cool、橡果栗攻略隊、藍哲穢土轉生版 |
+| [夏兒](/characters/shalle/) | [姬瑟貝露](/characters/cathbelle/)、[蘭香子](/characters/lan-xiangzi/) | 叫我棉被、藍哲穢土轉生版 |
+| [夏兒](/characters/shalle/) | [阿比](/characters/abyy/)、[璐璐卡](/characters/luruka/) | 叫我棉被、春風滿馬、[樹池來了](https://www.bilibili.com/video/BV1Tg1SzUEq6/)、帶俠虎、白星去塵、阿酷Cool、橡果栗攻略隊、藍哲穢土轉生版 |
 | [夏兒](/characters/shalle/) | [諾諾](/characters/nono/)、[芃芃](/characters/pengpeng/) | 叫我棉被、橡果栗攻略隊 |
 | [末音](/characters/morwyn-halkon/) | [米蒂](/characters/mitty/)、[卡塔露](/characters/kataru/) | 叫我棉被、[樹池來了](https://www.bilibili.com/video/BV1hz1szQEc2/) |
 | [末音](/characters/morwyn-halkon/) | [米蒂](/characters/mitty/)、[星臨者](/characters/starborn/) | 叫我棉被、春風滿馬、瀧瀧瀧ii、樹池來了、帶俠虎、白星去塵、阿酷Cool、[橡果栗攻略隊](https://www.bilibili.com/video/BV1sHkYzxEp5/) |
 | [末音](/characters/morwyn-halkon/) | [米蒂](/characters/mitty/)、[米砂](/characters/metsa/) | 叫我棉被、橡果栗攻略隊 |
 | [末音](/characters/morwyn-halkon/) | [米蒂](/characters/mitty/)、[莉莉](/characters/lily/) | 春風滿馬、橡果栗攻略隊 |
-| [末音](/characters/morwyn-halkon/) | [米蒂](/characters/mitty/)、[蘭香子](/characters/lan-xiangzi/) | 叫我棉被、[瀧瀧瀧ii](https://www.bilibili.com/video/BV1gd1yzkEUy/#reply321763462945)、橡果栗攻略隊 |
-| [紅寶石](/characters/ruby/) | [姬瑟貝露](/characters/cathbelle/)、[星臨者](/characters/starborn/) | [黑禮服え](https://www.bilibili.com/video/BV1tNCAzUERS/#reply326133720384)、[牢林丶](https://www.bilibili.com/video/BV1E9C6z6En6/) |
-| [紅寶石](/characters/ruby/) | [姬瑟貝露](/characters/cathbelle/)、[璐璐卡](/characters/luruka/) | 黑禮服え、牢林丶 |
+| [末音](/characters/morwyn-halkon/) | [米蒂](/characters/mitty/)、[蘭香子](/characters/lan-xiangzi/) | 叫我棉被、[瀧瀧瀧ii](https://www.bilibili.com/video/BV1gd1yzkEUy/#reply321763462945)、橡果栗攻略隊、藍哲穢土轉生版 |
+| [紅寶石](/characters/ruby/) | [姬瑟貝露](/characters/cathbelle/)、[星臨者](/characters/starborn/) | [黑禮服え](https://www.bilibili.com/video/BV1tNCAzUERS/#reply326133720384)、[牢林丶](https://www.bilibili.com/video/BV1E9C6z6En6/)、[居居汪](https://www.bilibili.com/video/BV1h2CUz7EPd/) |
+| [紅寶石](/characters/ruby/) | [姬瑟貝露](/characters/cathbelle/)、[璐璐卡](/characters/luruka/) | 黑禮服え、牢林丶、居居汪、藍哲穢土轉生版 |
 | [紅寶石](/characters/ruby/) | [米蒂](/characters/mitty/)、[姬瑟貝露](/characters/cathbelle/) | 春風滿馬、帶俠虎、橡果栗攻略隊 |
-| [紅寶石](/characters/ruby/) | [姬瑟貝露](/characters/cathbelle/)、[蘭香子](/characters/lan-xiangzi/) | 叫我棉被、黑禮服え、白星去塵、牢林丶、阿酷Cool |
+| [紅寶石](/characters/ruby/) | [姬瑟貝露](/characters/cathbelle/)、[蘭香子](/characters/lan-xiangzi/) | 叫我棉被、黑禮服え、白星去塵、牢林丶、阿酷Cool、居居汪、藍哲穢土轉生版 |
 | [紅寶石](/characters/ruby/) | [寒悠悠](/characters/han-youyou/)、[璐璐卡](/characters/luruka/) | 叫我棉被、春風滿馬 |
 | [紅寶石](/characters/ruby/) | [寒悠悠](/characters/han-youyou/)、[艾妮絲](/characters/anais/) | 叫我棉被、[樹池來了](https://www.bilibili.com/video/BV1YG1GzQEHc/) |
-| [紅寶石](/characters/ruby/) | [法蘭塔](/characters/faridah/)、[星臨者](/characters/starborn/) | 叫我棉被、黑禮服え、[牢林丶](https://www.bilibili.com/video/BV15Rk8zKEi4/)、白星去塵、阿酷Cool |
+| [紅寶石](/characters/ruby/) | [法蘭塔](/characters/faridah/)、[星臨者](/characters/starborn/) | 叫我棉被、黑禮服え、[牢林丶](https://www.bilibili.com/video/BV15Rk8zKEi4/)、白星去塵、阿酷Cool、居居汪 |
+| [紅寶石](/characters/ruby/) | [阿比](/characters/abyy/)、[星臨者](/characters/starborn/) | 黑禮服え、居居汪 |
+| [紅寶石](/characters/ruby/) | [法蘭塔](/characters/faridah/)、[璐璐卡](/characters/luruka/) | 黑禮服え、居居汪、藍哲穢土轉生版 |
 | [紅寶石](/characters/ruby/) | [法蘭塔](/characters/faridah/)、[米蒂](/characters/mitty/) | 叫我棉被、春風滿馬、帶俠虎、阿酷Cool、橡果栗攻略隊 |
-| [紅寶石](/characters/ruby/) | [阿比](/characters/abyy/)、[璐璐卡](/characters/luruka/) | 叫我棉被、黑禮服え |
+| [紅寶石](/characters/ruby/) | [法蘭塔](/characters/faridah/)、[蘭香子](/characters/lan-xiangzi/) | 黑禮服え、居居汪 |
+| [紅寶石](/characters/ruby/) | [阿比](/characters/abyy/)、[璐璐卡](/characters/luruka/) | 叫我棉被、黑禮服え、居居汪、藍哲穢土轉生版 |
+| [紅寶石](/characters/ruby/) | [阿比](/characters/abyy/)、[蘭香子](/characters/lan-xiangzi/) | 黑禮服え、居居汪 |
 | [忒拉拉](/characters/terara/) | [寒悠悠](/characters/han-youyou/)、[星臨者](/characters/starborn/) | 春風滿馬、瀧瀧瀧ii、打遊戲的老二、帶俠虎 |
 | [忒拉拉](/characters/terara/) | [寒悠悠](/characters/han-youyou/)、[艾妮絲](/characters/anais/) | 叫我棉被、春風滿馬、橡果栗攻略隊 |
 | [西芙莉雅](/characters/symphoria-tarandelion/) | [莉莉](/characters/lily/)、[米砂](/characters/metsa/) | 春風滿馬、橡果栗攻略隊 |
@@ -110,6 +122,8 @@ sources:
 | 龍煞_在藍色星原養老 | [諾諾](/characters/nono/) | [星臨者](/characters/starborn/)、[艾妮絲](/characters/anais/) | — |
 | [橡果栗攻略隊](https://www.bilibili.com/video/BV14q1XzoE9m/) | [諾諾](/characters/nono/) | [芃芃](/characters/pengpeng/) | — |
 | 橡果栗攻略隊（免費隊） | [諾諾](/characters/nono/) | [艾妮絲](/characters/anais/) | — |
+| [藍哲穢土轉生版](https://www.bilibili.com/video/BV1WdC2zYExe/)（夏兒換成佩佩） | [阿比](/characters/abyy/) | [璐璐卡](/characters/luruka/) | — |
+| 藍哲穢土轉生版（夏兒換成佩佩） | [姬瑟貝露](/characters/cathbelle/) | [蘭香子](/characters/lan-xiangzi/) | — |
 
 ## 塗山小玉
 
@@ -141,6 +155,13 @@ sources:
 | 阿酷Cool（小玉隊伍二） | [星臨者](/characters/starborn/) | [米砂](/characters/metsa/) | [森彩靈蝶](/kibo/sencailingdie/)；[絨心布里尼](/kibo/rongxinbulini/)；[音霸蛙](/kibo/yinbawa/) |
 | 阿酷Cool（小玉隊伍三） | [楓糖](/characters/maple/) | [莉莉](/characters/lily/) | [森彩靈蝶](/kibo/sencailingdie/)；[絨心布里尼](/kibo/rongxinbulini/)；[音霸蛙](/kibo/yinbawa/) |
 | [橡果栗攻略隊](https://www.bilibili.com/video/BV14q1XzoE9m/)（低成本） | [莉莉](/characters/lily/) | [楓糖](/characters/maple/) | — |
+| [藍哲穢土轉生版](https://www.bilibili.com/video/BV1WdC2zYExe/)（基礎隊） | [楓糖](/characters/maple/) | [星臨者](/characters/starborn/) | [森彩靈蝶](/kibo/sencailingdie/)；[摩空球](/kibo/mokongqiu/)；[音霸蛙](/kibo/yinbawa/) |
+| 藍哲穢土轉生版（莉莉替楓糖） | [莉莉](/characters/lily/) | [星臨者](/characters/starborn/) | — |
+| 藍哲穢土轉生版（莉莉替星臨者） | [楓糖](/characters/maple/) | [莉莉](/characters/lily/) | — |
+| 藍哲穢土轉生版（米砂入隊） | [星臨者](/characters/starborn/) | [米砂](/characters/metsa/) | — |
+| [問號七月三](https://www.bilibili.com/video/BV1mPCyz8EPw/) | [楓糖](/characters/maple/) | [星臨者](/characters/starborn/) | [森彩靈蝶](/kibo/sencailingdie/)；[音霸蛙](/kibo/yinbawa/)；[音霸蛙](/kibo/yinbawa/) |
+| 問號七月三 | [星臨者](/characters/starborn/) | [米砂](/characters/metsa/) | [森彩靈蝶](/kibo/sencailingdie/)；[絨心布里尼](/kibo/rongxinbulini/)；[音霸蛙](/kibo/yinbawa/) |
+| 問號七月三 | [楓糖](/characters/maple/) | [米砂](/characters/metsa/) | [森彩靈蝶](/kibo/sencailingdie/)；[音霸蛙](/kibo/yinbawa/)；[音霸蛙](/kibo/yinbawa/) |
 
 ## 夏兒
 
@@ -160,6 +181,8 @@ sources:
 | [橡果栗攻略隊](https://www.bilibili.com/video/BV14q1XzoE9m/) | [阿比](/characters/abyy/) | [璐璐卡](/characters/luruka/) | — |
 | 橡果栗攻略隊 | [璐璐卡](/characters/luruka/) | [蘭香子](/characters/lan-xiangzi/) | — |
 | 橡果栗攻略隊 | [諾諾](/characters/nono/) | [芃芃](/characters/pengpeng/) | — |
+| [藍哲穢土轉生版](https://www.bilibili.com/video/BV1WdC2zYExe/) | [阿比](/characters/abyy/) | [璐璐卡](/characters/luruka/) | [阿瑪爾蒂亞](/kibo/amaerdiya/)；[蘿冠靈狐](/kibo/luoguanlinghu/)；[絨心布里尼](/kibo/rongxinbulini/) |
+| 藍哲穢土轉生版 | [姬瑟貝露](/characters/cathbelle/) | [蘭香子](/characters/lan-xiangzi/) | — |
 
 ## 末音
 
@@ -179,6 +202,7 @@ sources:
 | [橡果栗攻略隊](https://www.bilibili.com/video/BV14q1XzoE9m/) | [米蒂](/characters/mitty/) | [莉莉](/characters/lily/)、[星臨者](/characters/starborn/) | — |
 | 橡果栗攻略隊（有米砂時） | [米砂](/characters/metsa/) | [米蒂](/characters/mitty/) | — |
 | 橡果栗攻略隊（單體超限） | [米蒂](/characters/mitty/) | [蘭香子](/characters/lan-xiangzi/) | — |
+| [藍哲穢土轉生版](https://www.bilibili.com/video/BV1WdC2zYExe/) | [米蒂](/characters/mitty/) | [蘭香子](/characters/lan-xiangzi/) | [電鋸螳](/kibo/dianjutang/)或[電音花](/kibo/dianyinhua/)；[霆羽獸](/kibo/tingyushou/)或[庫庫爾克](/kibo/kukuerke/)；[拉加野豬](/kibo/lajiayezhu/) |
 
 ## 紅寶石
 
@@ -208,6 +232,12 @@ sources:
 | 阿酷Cool（紅寶石隊伍三） | [姬瑟貝露](/characters/cathbelle/) | [蘭香子](/characters/lan-xiangzi/) | [燎焰熾龍](/kibo/liaoyanchilong/)；[霆羽獸](/kibo/tingyushou/)；[夢華九尾](/kibo/menghuajiuwei/) |
 | [橡果栗攻略隊](https://www.bilibili.com/video/BV1gkCvzCECP/) | [蘭香子](/characters/lan-xiangzi/) | [璐璐卡](/characters/luruka/) | [熾煌龍](/kibo/chihuanglong/)；[霆羽獸](/kibo/tingyushou/)；[電音花](/kibo/dianyinhua/) |
 | [橡果栗攻略隊](https://www.bilibili.com/video/BV14q1XzoE9m/) | [姬瑟貝露](/characters/cathbelle/)、[法蘭塔](/characters/faridah/) | [米蒂](/characters/mitty/) | — |
+| [居居汪](https://www.bilibili.com/video/BV1h2CUz7EPd/)（最優解） | [姬瑟貝露](/characters/cathbelle/)、[法蘭塔](/characters/faridah/)、[阿比](/characters/abyy/) | [璐璐卡](/characters/luruka/) | — |
+| 居居汪（推薦） | [姬瑟貝露](/characters/cathbelle/)、[法蘭塔](/characters/faridah/)、[阿比](/characters/abyy/) | [星臨者](/characters/starborn/) | — |
+| 居居汪（備選） | [姬瑟貝露](/characters/cathbelle/)、[法蘭塔](/characters/faridah/)、[阿比](/characters/abyy/) | [蘭香子](/characters/lan-xiangzi/)、[艾妮絲](/characters/anais/) | — |
+| [藍哲穢土轉生版](https://www.bilibili.com/video/BV1WdC2zYExe/) | [姬瑟貝露](/characters/cathbelle/) | [蘭香子](/characters/lan-xiangzi/) | [燎焰熾龍](/kibo/liaoyanchilong/)；[霆羽獸](/kibo/tingyushou/)或[電音花](/kibo/dianyinhua/)；[夢華九尾](/kibo/menghuajiuwei/) |
+| 藍哲穢土轉生版（先換輔助：璐璐卡替蘭香子） | [姬瑟貝露](/characters/cathbelle/) | [璐璐卡](/characters/luruka/) | — |
+| 藍哲穢土轉生版（再換破韌：阿比或法蘭塔替姬瑟貝露） | [阿比](/characters/abyy/)、[法蘭塔](/characters/faridah/) | [璐璐卡](/characters/luruka/) | — |
 
 ## 阿比
 
@@ -263,3 +293,6 @@ sources:
 | [橡果栗攻略隊](https://www.bilibili.com/video/BV1sHkYzxEp5/) | 末音一人的攻略：配隊、奇波、清小怪與高難戰鬥的循環、裝備、靈子與定弦；作者以米蒂、末音、星臨者為推薦配隊，並說末音 0+0 就能玩得順 |
 | [橡果栗攻略隊](https://www.bilibili.com/video/BV1gkCvzCECP/) | 米砂、蘭香子與璐璐卡三位五星輔助的玩法、配隊與配裝；配裝是作者給的參考，紅寶石、蘭香子、璐璐卡一隊沿用作者紅寶石攻略的同款配隊 |
 | [橡果栗攻略隊](https://www.bilibili.com/video/BV14q1XzoE9m/) | 1.0 開服上半的 22 名角色逐一簡評，著眼開服前期資源不多，該練誰、配誰；影片沒有梯度表，作者說測試仍需時間精進 |
+| [居居汪](https://www.bilibili.com/video/BV1h2CUz7EPd/) | 紅寶石、璐璐卡、姬瑟貝露一隊的攻略：隊友的選擇、奇波、靈子、裝備與深淵長軸的兩輪循環，配隊與養成一圖流在 4:23 到 5:15；影片把姬瑟貝露叫作女僕；作者回覆觀眾對姬瑟貝露的提問時說自己的是一命（作者留言）；第二輪循環作者標明僅供參考、要靈活變通 |
+| [藍哲穢土轉生版](https://www.bilibili.com/video/BV1WdC2zYExe/) | 塗山小玉、紅寶石、夏兒、末音、佩佩五位主 C 的新手向配隊：各隊員的靈子、奇波與裝備建議（換人路線上的隊員只給部分項目），以及塗山小玉與紅寶石換人的路線；作者說所有配隊不分優先級，影片不講手法（置頂留言）；技能、裝備與靈子的參數取自 2026-12-11（影片簡介） |
+| [問號七月三](https://www.bilibili.com/video/BV1mPCyz8EPw/) | 塗山小玉一人的攻略：技能機制、以塗山小玉、楓糖、米砂一隊示範的循環、靈子、裝備、奇波與三支配隊，以及用擊破奇波搶在首領狂暴前破韌的嘗試；影片把星臨者叫作主角 |

@@ -1,9 +1,9 @@
 ---
 title: "社群攻略"
-description: "《蓝色星原：旅谣》公测 1.0 攻略：强度榜、配队、伤害计算、家园配置与角色养成，出自 15 位 Bilibili、YouTube 创作者。"
-appliesTo: "公测 1.0；34 部 Bilibili 视频、1 部 YouTube 视频（2026-11-26 至 2026-12-12 发布，2026-11-27、2026-11-28、2026-11-30、2026-12-01、2026-12-02、2026-12-09、2026-12-10、2026-12-12、2026-12-14、2026-12-16 读取）"
+description: "《蓝色星原：旅谣》公测 1.0 攻略：强度榜、配队、伤害计算、家园配置与角色养成，出自 17 位 Bilibili、YouTube 创作者。"
+appliesTo: "公测 1.0；37 部 Bilibili 视频、1 部 YouTube 视频（2026-11-26 至 2026-12-14 发布，2026-11-27、2026-11-28、2026-11-30、2026-12-01、2026-12-02、2026-12-09、2026-12-10、2026-12-12、2026-12-14、2026-12-16、2026-12-17 读取）"
 caveat: "每项评价都是具名创作者的看法，各有自己的梯度与评估条件，不是游戏资料。"
-lastVerified: 2026-12-16
+lastVerified: 2026-12-17
 aliases:
   - "攻略"
   - "Azur Promilia guides"
@@ -78,6 +78,12 @@ sources:
     url: https://www.bilibili.com/video/BV1gkCvzCECP/
   - title: "【蓝色星原】全角色强度简评，不懂练什幺就看这个！（Bilibili，橡果栗攻略队，2026-11-30）"
     url: https://www.bilibili.com/video/BV14q1XzoE9m/
+  - title: "【蓝色星原】红宝石+璐璐卡+女仆最强T0配队外加深渊长轴手法！实测有效！还有红宝石角色养成一图流！（Bilibili，居居汪，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1h2CUz7EPd/
+  - title: "【蓝色星原】1.0版本5C15队新手向详解附一图流（修正版）（Bilibili，蓝哲秽土转生版，2026-12-13）"
+    url: https://www.bilibili.com/video/BV1WdC2zYExe/
+  - title: "【蓝色星原】涂山小玉全方位角色攻略（Bilibili，问号七月三，2026-12-13）"
+    url: https://www.bilibili.com/video/BV1mPCyz8EPw/
 ---
 
 ## 主题
@@ -85,10 +91,10 @@ sources:
 | 主题 | 内容 |
 | --- | --- |
 | [强度榜](/zh-cn/community/tier-list/) | 叫我棉被、春风满马、丸子、带侠虎、树池来了、白星去尘的 6 份公测 1.0 强度榜，22 名角色在各榜的梯度 |
-| [配队](/zh-cn/community/teams/) | 叫我棉被、春风满马、泷泷泷ii、打游戏的老二、牢林丶、树池来了、黑礼服え、带侠虎、未来可惜r、问号七月三、白星去尘、龙煞_在蓝色星原养老、阿酷Cool、橡果栗攻略队为 8 名主力排的三人队伍 |
+| [配队](/zh-cn/community/teams/) | 叫我棉被、春风满马、泷泷泷ii、打游戏的老二、牢林丶、树池来了、黑礼服え、带侠虎、未来可惜r、问号七月三、白星去尘、龙煞_在蓝色星原养老、阿酷Cool、橡果栗攻略队、居居汪、蓝哲秽土转生版为 8 名主力排的三人队伍 |
 | [伤害计算](/zh-cn/community/damage/) | 泷泷泷ii、叫我棉被、黑礼服え为 4 名主力算出的队伍伤害，与灵子、队友、奇波、定弦的伤害比 |
 | [家园配置](/zh-cn/community/housing/) | 春风满马、打游戏的老二、黑礼服え、丸子的家园设施建设先后、各工作与设施的奇波、经营建议 |
-| [角色养成](/zh-cn/community/builds/) | 叫我棉被、牢林丶、泷泷泷ii、树池来了、黑礼服え、带侠虎、未来可惜r、问号七月三、白星去尘、龙煞_在蓝色星原养老、阿酷Cool、橡果栗攻略队为角色选的装备、灵子、奇波、定弦与操作循环 |
+| [角色养成](/zh-cn/community/builds/) | 叫我棉被、牢林丶、泷泷泷ii、树池来了、黑礼服え、带侠虎、未来可惜r、问号七月三、白星去尘、龙煞_在蓝色星原养老、阿酷Cool、橡果栗攻略队、居居汪、蓝哲秽土转生版为角色选的装备、灵子、奇波、定弦与操作循环 |
 
 ## 来源
 
@@ -129,3 +135,6 @@ sources:
 | 橡果栗攻略队 | Bilibili | [【蓝色星原】末音保姆级轮椅攻略，开服的五星雷系少女你玩了吗？](https://www.bilibili.com/video/BV1sHkYzxEp5/) | 2026-12-05 | 公测 1.0 |
 | 橡果栗攻略队 | Bilibili | [【蓝色星原】全五星辅助解析攻略，有谁不喜欢被大姐姐狠狠保护呢？](https://www.bilibili.com/video/BV1gkCvzCECP/) | 2026-12-09 | 公测 1.0 |
 | 橡果栗攻略队 | Bilibili | [【蓝色星原】全角色强度简评，不懂练什幺就看这个！](https://www.bilibili.com/video/BV14q1XzoE9m/) | 2026-11-30 | 公测 1.0 |
+| 居居汪 | Bilibili | [【蓝色星原】红宝石+璐璐卡+女仆最强T0配队外加深渊长轴手法！实测有效！还有红宝石角色养成一图流！](https://www.bilibili.com/video/BV1h2CUz7EPd/) | 2026-12-14 | 公测 1.0 |
+| 蓝哲秽土转生版 | Bilibili | [【蓝色星原】1.0版本5C15队新手向详解附一图流（修正版）](https://www.bilibili.com/video/BV1WdC2zYExe/) | 2026-12-13 | 公测 1.0 |
+| 问号七月三 | Bilibili | [【蓝色星原】涂山小玉全方位角色攻略](https://www.bilibili.com/video/BV1mPCyz8EPw/) | 2026-12-13 | 公测 1.0 |

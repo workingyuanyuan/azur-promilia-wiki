@@ -1786,6 +1786,57 @@
    "title": "",
    "reason": "角色與奇波的養成材料與資源整理（90–100 級經驗與臨階資源、世界等級）：社群攻略沒有養成資源的頁面，待決定是否收",
    "held": true
+  },
+  {
+   "id": "BV1asUNz3Ec2",
+   "published": "2026-12-15",
+   "decided": "2026-12-17 04:18",
+   "creator": "",
+   "title": "",
+   "reason": "不是攻略：韓服源千代 30 秒的角色演示"
+  },
+  {
+   "id": "nga:48107715",
+   "published": "2026-12-15",
+   "decided": "2026-12-17 04:18",
+   "creator": "",
+   "title": "",
+   "reason": "NGA 論壇貼文：claims.json 的定位只有影片秒數（at）與 Bilibili／YouTube 留言（reply），要先在 pipeline/build_community.py 加上論壇樓層的定位與連結",
+   "held": true
+  },
+  {
+   "id": "nga:48108425",
+   "published": "2026-12-15",
+   "decided": "2026-12-17 04:18",
+   "creator": "",
+   "title": "",
+   "reason": "不是攻略：玩家詢問塗山小玉星決技後操作的求助帖"
+  },
+  {
+   "id": "nga:48108828",
+   "published": "2026-12-15",
+   "decided": "2026-12-17 04:18",
+   "creator": "",
+   "title": "",
+   "reason": "NGA 論壇貼文：claims.json 的定位只有影片秒數（at）與 Bilibili／YouTube 留言（reply），要先在 pipeline/build_community.py 加上論壇樓層的定位與連結；奇波養成也要社群攻略有奇波的頁面",
+   "held": true
+  },
+  {
+   "id": "nga:48111040",
+   "published": "2026-12-15",
+   "decided": "2026-12-17 04:18",
+   "creator": "",
+   "title": "",
+   "reason": "NGA 論壇貼文：claims.json 的定位只有影片秒數（at）與 Bilibili／YouTube 留言（reply），要先在 pipeline/build_community.py 加上論壇樓層的定位與連結",
+   "held": true
+  },
+  {
+   "id": "nga:48111156",
+   "published": "2026-12-15",
+   "decided": "2026-12-17 04:18",
+   "creator": "",
+   "title": "",
+   "reason": "不是攻略：對養成與玩法設計的意見帖（破事氵）"
   }
  ]
 }
