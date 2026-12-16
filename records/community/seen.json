@@ -18,6 +18,14 @@
    "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略，公測後已有同類攻略；作者公測後的末音攻略已是來源 shuchi-2026-11-27-morwyn"
   },
   {
+   "id": "BV1kAWv6hEnf",
+   "published": "2026-11-13",
+   "decided": "2026-12-14 04:02",
+   "creator": "",
+   "title": "",
+   "reason": "不是攻略：公測前的 Bilibili 預熱活動"
+  },
+  {
    "id": "BV1Nbs26TEtj",
    "published": "2026-11-18",
    "decided": "2026-12-02 11:11",
@@ -32,6 +40,14 @@
    "creator": "丸子",
    "title": "蓝色星原4星角色攻略(公测版)",
    "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略，公測後已有同類攻略"
+  },
+  {
+   "id": "BV16LyxzPEFo",
+   "published": "2026-11-20",
+   "decided": "2026-12-14 04:02",
+   "creator": "",
+   "title": "",
+   "reason": "不是攻略：直播切片"
   },
   {
    "id": "BV1CEypzeEWs",
@@ -144,6 +160,22 @@
    "creator": "龙煞_在蓝色星原养老",
    "title": "【蓝色星原入坑指南】第一期",
    "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略，公測後已有同類攻略"
+  },
+  {
+   "id": "BV11Zy3zMEdv",
+   "published": "2026-11-22",
+   "decided": "2026-12-14 04:02",
+   "creator": "",
+   "title": "",
+   "reason": "不是攻略：公測前的消息、前瞻整理或氪金內容"
+  },
+  {
+   "id": "BV15TyLzfELr",
+   "published": "2026-11-22",
+   "decided": "2026-12-14 04:02",
+   "creator": "",
+   "title": "",
+   "reason": "不是攻略：公測前的消息、前瞻整理或氪金內容"
   },
   {
    "id": "BV15ZygzJEfS",
@@ -370,12 +402,44 @@
    "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略，公測後已有同類攻略"
   },
   {
+   "id": "BV1AGyzzCEkx",
+   "published": "2026-11-25",
+   "decided": "2026-12-14 04:02",
+   "creator": "",
+   "title": "",
+   "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略"
+  },
+  {
    "id": "BV1AmyZzaENZ",
    "published": "2026-11-25",
    "decided": "2026-12-02 11:11",
    "creator": "丸子",
    "title": "蓝色星原奇波攻略(公测版)",
    "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略，公測後已有同類攻略"
+  },
+  {
+   "id": "BV1KKyzzmEeZ",
+   "published": "2026-11-25",
+   "decided": "2026-12-14 04:02",
+   "creator": "",
+   "title": "",
+   "reason": "不是攻略：兌換碼彙整（有時限的內容）"
+  },
+  {
+   "id": "BV1NMyzzjEQN",
+   "published": "2026-11-25",
+   "decided": "2026-12-14 04:02",
+   "creator": "",
+   "title": "",
+   "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略"
+  },
+  {
+   "id": "BV1UAyzzSEFh",
+   "published": "2026-11-25",
+   "decided": "2026-12-14 04:02",
+   "creator": "",
+   "title": "",
+   "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略；內容是名詞解釋，不是攻略"
   },
   {
    "id": "BV1ZjyqzwEeZ",
@@ -840,6 +904,15 @@
    "reason": "已收來源的另一份上傳：同一部影片的 Bilibili 版 BV1Wey6z7E8p 已是來源 laoer-2026-11-27"
   },
   {
+   "id": "BV18g1MzqESs",
+   "published": "2026-11-28",
+   "decided": "2026-12-14 04:02",
+   "creator": "",
+   "title": "",
+   "reason": "開荒跑圖的移動技巧：社群攻略沒有開荒流程的頁面，要先在 pipeline/build_community.py 加頁",
+   "held": true
+  },
+  {
    "id": "BV1Bt1PzzELv",
    "published": "2026-11-28",
    "decided": "2026-12-02 11:11",
@@ -847,6 +920,14 @@
    "title": "公测开荒攻略：8个高频问题解答第二期",
    "reason": "新手開荒流程、資源規劃與問答：社群攻略沒有開荒流程的頁面，待決定是否收",
    "held": true
+  },
+  {
+   "id": "BV1Gb1uz5E8h",
+   "published": "2026-11-28",
+   "decided": "2026-12-14 04:02",
+   "creator": "",
+   "title": "",
+   "reason": "奇波的棲息地：遊戲資料，是奇波頁的線索，不是社群攻略的內容"
   },
   {
    "id": "BV1NQ1szyEjH",
@@ -923,6 +1004,15 @@
    "creator": "牛英俊游戏家",
    "title": "蓝色星原旅谣二代UP：源千代保姆级养成攻略！萌新必看系列！",
    "reason": "源千代上線前依前瞻資料做的分析、抽卡規劃與推測；社群攻略收作者實際玩過的攻略"
+  },
+  {
+   "id": "BV1191LznEYq",
+   "published": "2026-11-29",
+   "decided": "2026-12-14 04:02",
+   "creator": "",
+   "title": "",
+   "reason": "每週、每月的例行事項：社群攻略沒有開荒流程的頁面，要先在 pipeline/build_community.py 加頁",
+   "held": true
   },
   {
    "id": "BV13k1LzfEwq",
@@ -1166,6 +1256,15 @@
    "held": true
   },
   {
+   "id": "BV1sT1ezvEpJ",
+   "published": "2026-12-01",
+   "decided": "2026-12-14 04:02",
+   "creator": "",
+   "title": "",
+   "reason": "坐騎（騎乘奇波）的推薦：社群攻略沒有奇波的頁面，要先在 pipeline/build_community.py 加頁",
+   "held": true
+  },
+  {
    "id": "BV1zn1ezdEVn",
    "published": "2026-12-01",
    "decided": "2026-12-09 05:10",
@@ -1273,6 +1372,22 @@
    "reason": "源千代上線前的資源規劃與對其他攻略的評論；社群攻略收作者實際玩過的攻略"
   },
   {
+   "id": "BV15DkxzpEAn",
+   "published": "2026-12-05",
+   "decided": "2026-12-14 04:02",
+   "creator": "",
+   "title": "",
+   "reason": "角色好感度的清單與提升方法：遊戲資料，systems/favorability 已從客戶端表格寫成"
+  },
+  {
+   "id": "BV1BLkezEEBp",
+   "published": "2026-12-05",
+   "decided": "2026-12-14 04:02",
+   "creator": "",
+   "title": "",
+   "reason": "不是攻略：徵集觀眾問題的雜談"
+  },
+  {
    "id": "BV1DSkYzTELE",
    "published": "2026-12-05",
    "decided": "2026-12-10 04:37",
@@ -1288,6 +1403,14 @@
    "creator": "川咲櫻_Offical",
    "title": "【蓝色星原】源千代前瞻，带你解析具体机制与数值、配装与配队",
    "reason": "源千代上線前依前瞻資料做的分析、抽卡規劃與推測；社群攻略收作者實際玩過的攻略"
+  },
+  {
+   "id": "BV1wVk4zBE1w",
+   "published": "2026-12-05",
+   "decided": "2026-12-14 04:02",
+   "creator": "",
+   "title": "",
+   "reason": "不是玩法攻略：地圖收集、跟跑路線"
   },
   {
    "id": "BV11DCczuErZ",
@@ -1338,6 +1461,14 @@
    "reason": "源千代上線前依前瞻資料做的分析、抽卡規劃與推測；社群攻略收作者實際玩過的攻略"
   },
   {
+   "id": "BV15GkDzxESK",
+   "published": "2026-12-07",
+   "decided": "2026-12-14 04:02",
+   "creator": "",
+   "title": "",
+   "reason": "不是攻略：心得、評論或雜談"
+  },
+  {
    "id": "BV1EVkRz3EiH",
    "published": "2026-12-07",
    "decided": "2026-12-09 05:09",
@@ -1368,6 +1499,14 @@
    "creator": "冬兔冬兔",
    "title": "【蓝色星原】库库尔克解锁无限聚怪！突发奇想或许是上限最高的因子",
    "reason": "奇波因子效果的發現：遊戲機制是事實頁的線索，不是社群攻略的內容"
+  },
+  {
+   "id": "BV1EkCFzdELs",
+   "published": "2026-12-08",
+   "decided": "2026-12-14 04:02",
+   "creator": "",
+   "title": "",
+   "reason": "稀有奇波的取得方法：遊戲機制是奇波頁的線索，不是社群攻略的內容"
   },
   {
    "id": "BV1UrkfzqEwj",
@@ -1421,6 +1560,23 @@
    "reason": "不是攻略：心得、評論或雜談"
   },
   {
+   "id": "BV15HC7zPEkZ",
+   "published": "2026-12-10",
+   "decided": "2026-12-14 04:02",
+   "creator": "",
+   "title": "",
+   "reason": "奇波的抓取、選蛋與養成攻略：社群攻略沒有奇波的頁面，要先在 pipeline/build_community.py 加頁",
+   "held": true
+  },
+  {
+   "id": "BV15WCJz6Edy",
+   "published": "2026-12-10",
+   "decided": "2026-12-14 04:02",
+   "creator": "",
+   "title": "",
+   "reason": "不是玩法攻略：地圖收集、跟跑路線"
+  },
+  {
    "id": "BV1QCCqzSEcs",
    "published": "2026-12-10",
    "decided": "2026-12-12 12:18",
@@ -1429,12 +1585,172 @@
    "reason": "裝備刷取的機制是 systems/gear 的線索，不是社群攻略的內容；另半部是源千代上線前的畢業推測，社群攻略收作者實際玩過的攻略"
   },
   {
+   "id": "BV1nUC7z1Eju",
+   "published": "2026-12-10",
+   "decided": "2026-12-14 04:02",
+   "creator": "",
+   "title": "",
+   "reason": "源千代上線前依前瞻資料做的分析與推測；社群攻略收作者實際玩過的攻略"
+  },
+  {
    "id": "BV1yZCjzSERJ",
    "published": "2026-12-10",
    "decided": "2026-12-12 12:18",
    "creator": "",
    "title": "",
    "reason": "源千代上線前依前瞻資料做的分析、抽卡規劃與推測；社群攻略收作者實際玩過的攻略"
+  },
+  {
+   "id": "BV11hCoz8EYq",
+   "published": "2026-12-11",
+   "decided": "2026-12-14 04:02",
+   "creator": "",
+   "title": "",
+   "reason": "抽取與自選的規劃：社群攻略沒有抽取規劃的頁面，要先在 pipeline/build_community.py 加頁",
+   "held": true
+  },
+  {
+   "id": "BV13WC4z9EDj",
+   "published": "2026-12-11",
+   "decided": "2026-12-14 04:02",
+   "creator": "",
+   "title": "",
+   "reason": "不是攻略：官方調整公告與補償的整理與評論"
+  },
+  {
+   "id": "BV14VCtzJEqo",
+   "published": "2026-12-11",
+   "decided": "2026-12-14 04:02",
+   "creator": "",
+   "title": "",
+   "reason": "不是攻略：官方調整公告與補償的整理與評論"
+  },
+  {
+   "id": "BV1B9C4zAEwM",
+   "published": "2026-12-11",
+   "decided": "2026-12-14 04:02",
+   "creator": "",
+   "title": "",
+   "reason": "抽取與自選的規劃：社群攻略沒有抽取規劃的頁面，要先在 pipeline/build_community.py 加頁",
+   "held": true
+  },
+  {
+   "id": "BV1EmCsz8EYA",
+   "published": "2026-12-11",
+   "decided": "2026-12-14 04:02",
+   "creator": "",
+   "title": "",
+   "reason": "講養成系統的規則與材料：遊戲機制是事實頁的線索，不是社群攻略的內容"
+  },
+  {
+   "id": "BV1fUC4ziEsL",
+   "published": "2026-12-11",
+   "decided": "2026-12-14 04:02",
+   "creator": "",
+   "title": "",
+   "reason": "抽取與自選的規劃：社群攻略沒有抽取規劃的頁面，要先在 pipeline/build_community.py 加頁",
+   "held": true
+  },
+  {
+   "id": "BV1hnCozMEJx",
+   "published": "2026-12-11",
+   "decided": "2026-12-14 04:02",
+   "creator": "",
+   "title": "",
+   "reason": "奇波工種評分與世界等級的規則：遊戲機制是 systems/housing 與 systems/world-difficulty 的線索，不是社群攻略的內容"
+  },
+  {
+   "id": "yt:NqW7qjnr6nI",
+   "published": "2026-12-11",
+   "decided": "2026-12-14 04:02",
+   "creator": "",
+   "title": "",
+   "reason": "BV1EmCsz8EYA 的 YouTube 版；講養成系統的規則與材料：遊戲機制是事實頁的線索，不是社群攻略的內容"
+  },
+  {
+   "id": "BV1QeyNz8EH2",
+   "published": "2026-12-12",
+   "decided": "2026-12-14 04:02",
+   "creator": "",
+   "title": "",
+   "reason": "抽取與自選的規劃：社群攻略沒有抽取規劃的頁面，要先在 pipeline/build_community.py 加頁",
+   "held": true
+  },
+  {
+   "id": "BV1V5CozGEHt",
+   "published": "2026-12-12",
+   "decided": "2026-12-14 04:02",
+   "creator": "",
+   "title": "",
+   "reason": "抽取與自選的規劃：社群攻略沒有抽取規劃的頁面，要先在 pipeline/build_community.py 加頁",
+   "held": true
+  },
+  {
+   "id": "nga:48091138",
+   "published": "2026-12-12",
+   "decided": "2026-12-14 04:02",
+   "creator": "",
+   "title": "",
+   "reason": "NGA 論壇貼文：claims.json 的定位只有影片秒數（at）與 Bilibili／YouTube 留言（reply），要先在 pipeline/build_community.py 加上論壇樓層的定位與連結；奇波特技的傷害排名也要社群攻略有奇波的頁面",
+   "held": true
+  },
+  {
+   "id": "nga:48091204",
+   "published": "2026-12-12",
+   "decided": "2026-12-14 04:02",
+   "creator": "",
+   "title": "",
+   "reason": "不是攻略：商城禮包的氪金收益計算"
+  },
+  {
+   "id": "nga:48091657",
+   "published": "2026-12-12",
+   "decided": "2026-12-14 04:02",
+   "creator": "",
+   "title": "",
+   "reason": "NGA 論壇貼文：claims.json 的定位只有影片秒數（at）與 Bilibili／YouTube 留言（reply），要先在 pipeline/build_community.py 加上論壇樓層的定位與連結；奇波特技的傷害排名也要社群攻略有奇波的頁面",
+   "held": true
+  },
+  {
+   "id": "nga:48092501",
+   "published": "2026-12-12",
+   "decided": "2026-12-14 04:02",
+   "creator": "",
+   "title": "",
+   "reason": "不是攻略：心得、評論或雜談"
+  },
+  {
+   "id": "nga:48092717",
+   "published": "2026-12-12",
+   "decided": "2026-12-14 04:02",
+   "creator": "",
+   "title": "",
+   "reason": "不是攻略：心得、評論或雜談"
+  },
+  {
+   "id": "nga:48092779",
+   "published": "2026-12-12",
+   "decided": "2026-12-14 04:02",
+   "creator": "",
+   "title": "",
+   "reason": "NGA 論壇貼文：claims.json 的定位只有影片秒數（at）與 Bilibili／YouTube 留言（reply），要先在 pipeline/build_community.py 加上論壇樓層的定位與連結",
+   "held": true
+  },
+  {
+   "id": "nga:48093433",
+   "published": "2026-12-12",
+   "decided": "2026-12-14 04:02",
+   "creator": "",
+   "title": "",
+   "reason": "火超限效果的數值 bug 研究：遊戲機制是事實頁（systems/combat）的線索，不是社群攻略的內容"
+  },
+  {
+   "id": "nga:48093699",
+   "published": "2026-12-12",
+   "decided": "2026-12-14 04:02",
+   "creator": "",
+   "title": "",
+   "reason": "料理的 buff 機制與效果整理：遊戲機制是事實頁（systems/housing）的線索，不是社群攻略的內容"
   }
  ]
 }
