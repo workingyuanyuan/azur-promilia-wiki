@@ -1461,6 +1461,15 @@
    "reason": "源千代上線前依前瞻資料做的分析、抽卡規劃與推測；社群攻略收作者實際玩過的攻略"
   },
   {
+   "id": "BV142kSzVEHV",
+   "published": "2026-12-07",
+   "decided": "2026-12-16 18:43",
+   "creator": "",
+   "title": "",
+   "reason": "影片標題含「目前」，pipeline/check_prose.py 會在 community/index 的來源表把它當成本站的措辭；要先讓 check_prose.py 略過來源標題。紀錄已寫好並核對（未來可惜r，14 筆），見該次報告",
+   "held": true
+  },
+  {
    "id": "BV15GkDzxESK",
    "published": "2026-12-07",
    "decided": "2026-12-14 04:02",
@@ -1643,6 +1652,15 @@
    "reason": "講養成系統的規則與材料：遊戲機制是事實頁的線索，不是社群攻略的內容"
   },
   {
+   "id": "BV1JbCtzuEVY",
+   "published": "2026-12-11",
+   "decided": "2026-12-16 18:37",
+   "creator": "",
+   "title": "",
+   "reason": "抽取與自選的規劃：社群攻略沒有抽取規劃的頁面，要先在 pipeline/build_community.py 加頁",
+   "held": true
+  },
+  {
    "id": "BV1fUC4ziEsL",
    "published": "2026-12-11",
    "decided": "2026-12-14 04:02",
@@ -1751,6 +1769,23 @@
    "creator": "",
    "title": "",
    "reason": "料理的 buff 機制與效果整理：遊戲機制是事實頁（systems/housing）的線索，不是社群攻略的內容"
+  },
+  {
+   "id": "BV1FLCkzLEkg",
+   "published": "2026-12-13",
+   "decided": "2026-12-16 18:37",
+   "creator": "",
+   "title": "",
+   "reason": "不是攻略：佩佩從 0+1 抽到 6+1 的抽卡實錄"
+  },
+  {
+   "id": "BV1tyCyzAEoZ",
+   "published": "2026-12-13",
+   "decided": "2026-12-16 18:37",
+   "creator": "",
+   "title": "",
+   "reason": "角色與奇波的養成材料與資源整理（90–100 級經驗與臨階資源、世界等級）：社群攻略沒有養成資源的頁面，待決定是否收",
+   "held": true
   }
  ]
 }

@@ -8291,6 +8291,502 @@
    "topic": "抽取",
    "text": "末音沒有拆在定弦裡的機制，0+0 就能玩得順；每個定弦都是平穩的提升，6 定弦多一個放技能得超限強度的被動，作者說傷害再上一層樓",
    "at": 462
+  },
+  {
+   "source": "xiangguoli-2026-12-09-supports",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "操作",
+   "text": "長按普攻放重擊，把普攻最後一段、星鳴技與星決技掉在地上的綠球和藍球吸回來，為全隊回復生命與星決技能量",
+   "at": 60
+  },
+  {
+   "source": "xiangguoli-2026-12-09-supports",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "隊伍",
+   "text": "米砂的聚怪能解決末音把怪打散的問題，也能補末音消耗的風印記；但米砂給的是風、木增傷，末音只有星決技與普攻的直傷吃得到",
+   "at": 104,
+   "team_of": "morwyn-halkon"
+  },
+  {
+   "source": "xiangguoli-2026-12-09-supports",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "隊伍",
+   "text": "有塗山小玉時把米砂放進塗山小玉的隊伍，因為她給塗山小玉的增傷遠大於給末音的",
+   "at": 128
+  },
+  {
+   "source": "xiangguoli-2026-12-09-supports",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "裝備",
+   "text": "以能量回復與生命上限為主：能量回復讓她更常放星決技，在對得上軸的前提下盡量提高增益覆蓋率；生命上限提高她的增益與回血",
+   "at": 139
+  },
+  {
+   "source": "xiangguoli-2026-12-09-supports",
+   "at": 158,
+   "kind": "gear",
+   "subject": "metsa",
+   "stage": "參考",
+   "set": "復奏之章",
+   "pieces": {
+    "武器": "古木之諭"
+   }
+  },
+  {
+   "source": "xiangguoli-2026-12-09-supports",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "裝備",
+   "text": "優先升級能提高生命值的裝備",
+   "at": 162
+  },
+  {
+   "source": "xiangguoli-2026-12-09-supports",
+   "kind": "play",
+   "subject": "lan-xiangzi",
+   "topic": "操作",
+   "text": "以 4 段普攻後離場，或直接放星決技，把星鳴技召喚的木棺升到滿級",
+   "at": 182
+  },
+  {
+   "source": "xiangguoli-2026-12-09-supports",
+   "kind": "play",
+   "subject": "lan-xiangzi",
+   "topic": "隊伍",
+   "text": "不知道主 C 要配哪位輔助時，把蘭香子放進隊伍；作者說她是開服最泛用的輔助",
+   "at": 229
+  },
+  {
+   "source": "xiangguoli-2026-12-09-supports",
+   "at": 240,
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "lan-xiangzi"
+   ],
+   "third": [
+    "luruka"
+   ],
+   "label": "",
+   "member_kibo": [
+    [
+     "chihuanglong"
+    ],
+    [
+     "tingyushou"
+    ],
+    [
+     "dianyinhua"
+    ]
+   ]
+  },
+  {
+   "source": "xiangguoli-2026-12-09-supports",
+   "kind": "play",
+   "subject": "lan-xiangzi",
+   "topic": "裝備",
+   "text": "蘭香子的增傷隨超限強度提高，配裝以能量回復與超限強度為主，優先升級能提高超限強度的裝備",
+   "at": 248
+  },
+  {
+   "source": "xiangguoli-2026-12-09-supports",
+   "at": 258,
+   "kind": "gear",
+   "subject": "lan-xiangzi",
+   "stage": "畢業",
+   "set": "陷陣勇志",
+   "pieces": {
+    "武器": "霜雪萬年"
+   }
+  },
+  {
+   "source": "xiangguoli-2026-12-09-supports",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "循環",
+   "text": "參考技能順序為星鳴技、重擊、星鳴技、星決技，放出奇波技能後直接下場",
+   "at": 295
+  },
+  {
+   "source": "xiangguoli-2026-12-09-supports",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "操作",
+   "text": "星鳴技的暴擊加成不疊加；放兩次星鳴技是為了召喚兩隻智慧之靈並提供水印記",
+   "at": 302
+  },
+  {
+   "source": "xiangguoli-2026-12-09-supports",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "循環",
+   "text": "要極限壓縮出場時間時，可以只按星鳴技、重擊、星決技、Q 後直接下場（星鳴技只放一次）",
+   "at": 311,
+   "team_of": "ruby"
+  },
+  {
+   "source": "xiangguoli-2026-12-09-supports",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "隊伍",
+   "text": "想玩直傷隊就放璐璐卡試試；除了夏兒、阿比、璐璐卡一隊，也可以配紅寶石的直傷隊",
+   "at": 330
+  },
+  {
+   "source": "xiangguoli-2026-12-09-supports",
+   "at": 343,
+   "kind": "gear",
+   "subject": "luruka",
+   "stage": "畢業",
+   "set": "愈傷的慈悲",
+   "pieces": {
+    "武器": "潮汐聖典"
+   }
+  },
+  {
+   "source": "xiangguoli-2026-12-09-supports",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "裝備",
+   "text": "璐璐卡的輔助強度隨生命上限提高；強化時優先有生命值主屬性與豐體、雄髮等生命值詞條的裝備",
+   "at": 350
+  },
+  {
+   "source": "xiangguoli-2026-11-30-review",
+   "at": 112,
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "cathbelle",
+    "faridah"
+   ],
+   "third": [
+    "mitty"
+   ],
+   "label": ""
+  },
+  {
+   "source": "xiangguoli-2026-11-30-review",
+   "at": 142,
+   "kind": "team",
+   "subject": "morwyn-halkon",
+   "second": [
+    "mitty"
+   ],
+   "third": [
+    "lily",
+    "starborn"
+   ],
+   "label": ""
+  },
+  {
+   "source": "xiangguoli-2026-11-30-review",
+   "at": 155,
+   "kind": "team",
+   "subject": "morwyn-halkon",
+   "second": [
+    "metsa"
+   ],
+   "third": [
+    "mitty"
+   ],
+   "label": "有米砂時"
+  },
+  {
+   "source": "xiangguoli-2026-11-30-review",
+   "at": 200,
+   "kind": "team",
+   "subject": "shalle",
+   "second": [
+    "abyy"
+   ],
+   "third": [
+    "luruka"
+   ],
+   "label": ""
+  },
+  {
+   "source": "xiangguoli-2026-11-30-review",
+   "kind": "play",
+   "subject": "anais",
+   "topic": "隊伍",
+   "text": "三位五星門檻太高時，把璐璐卡換成艾妮絲，省一個五星，換來治療與重擊增傷",
+   "at": 213,
+   "team_of": "shalle"
+  },
+  {
+   "source": "xiangguoli-2026-11-30-review",
+   "at": 241,
+   "kind": "team",
+   "subject": "pei-pei",
+   "second": [
+    "nono"
+   ],
+   "third": [
+    "pengpeng"
+   ],
+   "label": ""
+  },
+  {
+   "source": "xiangguoli-2026-11-30-review",
+   "at": 451,
+   "kind": "team",
+   "subject": "pei-pei",
+   "second": [
+    "nono"
+   ],
+   "third": [
+    "anais"
+   ],
+   "label": "免費隊"
+  },
+  {
+   "source": "xiangguoli-2026-11-30-review",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "隊伍",
+   "text": "對開荒預算比較緊、資源規劃較明確的玩家，佩佩當二隊輸出足以撐到後續",
+   "at": 246
+  },
+  {
+   "source": "xiangguoli-2026-11-30-review",
+   "at": 268,
+   "kind": "team",
+   "subject": "terara",
+   "second": [
+    "han-youyou"
+   ],
+   "third": [
+    "anais"
+   ],
+   "label": "四星隊"
+  },
+  {
+   "source": "xiangguoli-2026-11-30-review",
+   "kind": "play",
+   "subject": "terara",
+   "topic": "隊伍",
+   "text": "寒悠悠、艾妮絲之外，也可以上星臨者複製印記，或加入卡塔露站場；主線、材料本和開荒過渡都能用",
+   "at": 271
+  },
+  {
+   "source": "xiangguoli-2026-11-30-review",
+   "at": 295,
+   "kind": "team",
+   "subject": "symphoria-tarandelion",
+   "second": [
+    "lily"
+   ],
+   "third": [
+    "metsa"
+   ],
+   "label": ""
+  },
+  {
+   "source": "xiangguoli-2026-11-30-review",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "隊伍",
+   "text": "阿比可以當傭兵插入紅寶石的掃射隊與佩佩的地光重擊隊，主 C 屬性不搭也吃得到足額增傷",
+   "at": 350
+  },
+  {
+   "source": "xiangguoli-2026-11-30-review",
+   "kind": "play",
+   "subject": "cathbelle",
+   "topic": "隊伍",
+   "text": "在首領倒地階段，紅寶石整段掃射都吃得到姬瑟貝露的增傷",
+   "at": 398,
+   "team_of": "ruby"
+  },
+  {
+   "source": "xiangguoli-2026-11-30-review",
+   "kind": "play",
+   "subject": "faridah",
+   "topic": "操作",
+   "text": "入場技後要在恰當的時機攻擊才打得出追擊",
+   "at": 420
+  },
+  {
+   "source": "xiangguoli-2026-11-30-review",
+   "kind": "play",
+   "subject": "nono",
+   "topic": "隊伍",
+   "text": "諾諾是四星唯一的地屬性破壞，能和佩佩、艾妮絲組成免費隊；從現成陣容裡選她最省資源",
+   "at": 443
+  },
+  {
+   "source": "xiangguoli-2026-11-30-review",
+   "kind": "play",
+   "subject": "starborn",
+   "topic": "隊伍",
+   "text": "星臨者複製隊裡已有的屬性印記，超限隊與夏兒、佩佩、紅寶石隊都吃得到他的增幅；兩隊還缺一位輔助時，用他常能省下一個養成名額",
+   "at": 485
+  },
+  {
+   "source": "xiangguoli-2026-11-30-review",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "隊伍",
+   "text": "塗山小玉的風光超限隊與西芙莉雅的風木超限隊都吃滿米砂的收益，末音隊也可以借她的風印記與治療",
+   "at": 536
+  },
+  {
+   "source": "xiangguoli-2026-11-30-review",
+   "kind": "play",
+   "subject": "lan-xiangzi",
+   "topic": "隊伍",
+   "text": "末音、紅寶石、佩佩與忒拉拉都能靠蘭香子提高整場傷害",
+   "at": 560
+  },
+  {
+   "source": "xiangguoli-2026-11-30-review",
+   "kind": "play",
+   "subject": "lan-xiangzi",
+   "topic": "隊伍",
+   "text": "1.0 上半能完整用到冰、暗資源的隊伍較少，但她能當插件插入幾乎任何已成型主 C 的隊伍",
+   "at": 573
+  },
+  {
+   "source": "xiangguoli-2026-11-30-review",
+   "at": 565,
+   "kind": "team",
+   "subject": "shalle",
+   "second": [
+    "luruka"
+   ],
+   "third": [
+    "lan-xiangzi"
+   ],
+   "label": ""
+  },
+  {
+   "source": "xiangguoli-2026-11-30-review",
+   "at": 569,
+   "kind": "team",
+   "subject": "morwyn-halkon",
+   "second": [
+    "mitty"
+   ],
+   "third": [
+    "lan-xiangzi"
+   ],
+   "label": "單體超限"
+  },
+  {
+   "source": "xiangguoli-2026-11-30-review",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "隊伍",
+   "text": "夏兒需要璐璐卡提供水印記；想玩直傷隊時都可以把璐璐卡放進去",
+   "at": 602
+  },
+  {
+   "source": "xiangguoli-2026-11-30-review",
+   "kind": "play",
+   "subject": "lily",
+   "topic": "隊伍",
+   "text": "莉莉的自動防反配塗山小玉的反擊加成很值得考慮；塗山小玉、莉莉、楓糖一隊造價低，還能讓星臨者去二隊",
+   "at": 623,
+   "team_of": "tushan-xiaoyu"
+  },
+  {
+   "source": "xiangguoli-2026-11-30-review",
+   "at": 635,
+   "kind": "team",
+   "subject": "tushan-xiaoyu",
+   "second": [
+    "lily"
+   ],
+   "third": [
+    "maple"
+   ],
+   "label": "低成本"
+  },
+  {
+   "source": "xiangguoli-2026-11-30-review",
+   "kind": "play",
+   "subject": "maple",
+   "topic": "隊伍",
+   "text": "沒有絨心布里尼時，楓糖能解決塗山小玉隊光印記不足的問題",
+   "at": 649,
+   "team_of": "tushan-xiaoyu"
+  },
+  {
+   "source": "xiangguoli-2026-11-30-review",
+   "kind": "play",
+   "subject": "anais",
+   "topic": "隊伍",
+   "text": "給夏兒或佩佩時，光印記與重擊增益都用得上；塗山小玉、末音、紅寶石與忒拉拉隊用她主要是為了生存，已經站得穩時換一位專屬增益輔助提升更多",
+   "at": 678
+  },
+  {
+   "source": "xiangguoli-2026-11-30-review",
+   "kind": "play",
+   "subject": "han-youyou",
+   "topic": "隊伍",
+   "text": "寒悠悠在紅寶石隊的定位有些尷尬：紅寶石要的火印記奇波就能滿足，她的超限強度增幅在直傷占比高的紅寶石隊會被稀釋，但她是低成本的火屬性增傷輔助",
+   "at": 706,
+   "team_of": "ruby"
+  },
+  {
+   "source": "xiangguoli-2026-11-30-review",
+   "kind": "play",
+   "subject": "han-youyou",
+   "topic": "隊伍",
+   "text": "最好的崗位是給紅寶石供火與火屬性增益，穩定提升掃射傷害",
+   "at": 729,
+   "team_of": "ruby"
+  },
+  {
+   "source": "xiangguoli-2026-11-30-review",
+   "kind": "play",
+   "subject": "han-youyou",
+   "topic": "隊伍",
+   "text": "和忒拉拉同隊時全隊超限強度也不錯，兩位四星就能撐起火風隊的傷害",
+   "at": 736,
+   "team_of": "terara"
+  },
+  {
+   "source": "xiangguoli-2026-11-30-review",
+   "kind": "play",
+   "subject": "mitty",
+   "topic": "隊伍",
+   "text": "末音的雷屬性超限隊與姬瑟貝露、法蘭塔的雷屬性破壞隊都用米蒂；只要隊伍要打雷印記超限就放她",
+   "at": 749
+  },
+  {
+   "source": "xiangguoli-2026-11-30-review",
+   "kind": "play",
+   "subject": "kataru",
+   "topic": "隊伍",
+   "text": "卡塔露的護盾很高，加上防禦提升攻擊與降低技能冷卻的特性，適合長時間站場的主 C，尤其是面對攻擊密集的首領",
+   "at": 781
+  },
+  {
+   "source": "xiangguoli-2026-11-30-review",
+   "kind": "play",
+   "subject": "pengpeng",
+   "topic": "隊伍",
+   "text": "可以和佩佩、諾諾組隊，或和諾諾一起進夏兒隊，提高諾諾的破勢效率",
+   "at": 816
+  },
+  {
+   "source": "xiangguoli-2026-11-30-review",
+   "at": 816,
+   "kind": "team",
+   "subject": "shalle",
+   "second": [
+    "nono"
+   ],
+   "third": [
+    "pengpeng"
+   ],
+   "label": ""
   }
  ]
 }

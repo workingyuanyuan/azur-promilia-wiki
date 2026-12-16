@@ -1,9 +1,9 @@
 ---
 title: "社群攻略"
 description: "《藍色星原：旅謠》公測 1.0 攻略：強度榜、配隊、傷害計算、家園配置與角色養成，出自 15 位 Bilibili、YouTube 創作者。"
-appliesTo: "公測 1.0；32 部 Bilibili 影片、1 部 YouTube 影片（2026-11-26 至 2026-12-12 發布，2026-11-27、2026-11-28、2026-11-30、2026-12-01、2026-12-02、2026-12-09、2026-12-10、2026-12-12、2026-12-14 讀取）"
+appliesTo: "公測 1.0；34 部 Bilibili 影片、1 部 YouTube 影片（2026-11-26 至 2026-12-12 發布，2026-11-27、2026-11-28、2026-11-30、2026-12-01、2026-12-02、2026-12-09、2026-12-10、2026-12-12、2026-12-14、2026-12-16 讀取）"
 caveat: "每項評價都是具名創作者的看法，各有自己的梯度與評估條件，不是遊戲資料。"
-lastVerified: 2026-12-14
+lastVerified: 2026-12-16
 aliases:
   - "攻略"
   - "Azur Promilia guides"
@@ -74,6 +74,10 @@ sources:
     url: https://www.bilibili.com/video/BV1kN1nzbEyQ/
   - title: "【蓝色星原】末音保姆级轮椅攻略，开服的五星雷系少女你玩了吗？（Bilibili，橡果栗攻略隊，2026-12-05）"
     url: https://www.bilibili.com/video/BV1sHkYzxEp5/
+  - title: "【蓝色星原】全五星辅助解析攻略，有谁不喜欢被大姐姐狠狠保护呢？（Bilibili，橡果栗攻略隊，2026-12-09）"
+    url: https://www.bilibili.com/video/BV1gkCvzCECP/
+  - title: "【蓝色星原】全角色强度简评，不懂练什么就看这个！（Bilibili，橡果栗攻略隊，2026-11-30）"
+    url: https://www.bilibili.com/video/BV14q1XzoE9m/
 ---
 
 ## 主題
@@ -123,3 +127,5 @@ sources:
 | 牢林丶 | Bilibili | [【蓝色星原】红宝石最强配队！姬瑟贝露+兰香子攻略，实战循环轴教学+灵子/装备/奇波推荐](https://www.bilibili.com/video/BV15oCfzHEtN/) | 2026-12-12 | 公測 1.0 |
 | 阿酷Cool | Bilibili | [【蓝色星原】公测伤害天花板！小玉/夏儿/红宝石/末音强势阵容推荐，保姆级养成奇波灵子配队实战教学  米砂 璐璐卡 阿比 法兰塔 姬瑟贝露 兰香子 米蒂 枫糖](https://www.bilibili.com/video/BV1kN1nzbEyQ/) | 2026-11-27 | 公測 1.0 |
 | 橡果栗攻略隊 | Bilibili | [【蓝色星原】末音保姆级轮椅攻略，开服的五星雷系少女你玩了吗？](https://www.bilibili.com/video/BV1sHkYzxEp5/) | 2026-12-05 | 公測 1.0 |
+| 橡果栗攻略隊 | Bilibili | [【蓝色星原】全五星辅助解析攻略，有谁不喜欢被大姐姐狠狠保护呢？](https://www.bilibili.com/video/BV1gkCvzCECP/) | 2026-12-09 | 公測 1.0 |
+| 橡果栗攻略隊 | Bilibili | [【蓝色星原】全角色强度简评，不懂练什么就看这个！](https://www.bilibili.com/video/BV14q1XzoE9m/) | 2026-11-30 | 公測 1.0 |
