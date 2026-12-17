@@ -1,9 +1,9 @@
 ---
 title: "社群攻略"
-description: "《藍色星原：旅謠》公測 1.0 攻略：強度榜、配隊、傷害計算、家園配置與角色養成，出自 15 位 Bilibili、YouTube 創作者。"
-appliesTo: "公測 1.0；32 部 Bilibili 影片、1 部 YouTube 影片（2026-11-26 至 2026-12-12 發布，2026-11-27、2026-11-28、2026-11-30、2026-12-01、2026-12-02、2026-12-09、2026-12-10、2026-12-12、2026-12-14 讀取）"
+description: "《藍色星原：旅謠》公測 1.0 攻略：強度榜、配隊、傷害計算、家園配置與角色養成，出自 18 位 Bilibili、YouTube 創作者。"
+appliesTo: "公測 1.0；39 部 Bilibili 影片、1 部 YouTube 影片（2026-11-26 至 2026-12-16 發布，2026-11-27、2026-11-28、2026-11-30、2026-12-01、2026-12-02、2026-12-09、2026-12-10、2026-12-12、2026-12-14、2026-12-16、2026-12-17、2026-12-18 讀取）"
 caveat: "每項評價都是具名創作者的看法，各有自己的梯度與評估條件，不是遊戲資料。"
-lastVerified: 2026-12-14
+lastVerified: 2026-12-18
 aliases:
   - "攻略"
   - "Azur Promilia guides"
@@ -74,6 +74,20 @@ sources:
     url: https://www.bilibili.com/video/BV1kN1nzbEyQ/
   - title: "【蓝色星原】末音保姆级轮椅攻略，开服的五星雷系少女你玩了吗？（Bilibili，橡果栗攻略隊，2026-12-05）"
     url: https://www.bilibili.com/video/BV1sHkYzxEp5/
+  - title: "【蓝色星原】全五星辅助解析攻略，有谁不喜欢被大姐姐狠狠保护呢？（Bilibili，橡果栗攻略隊，2026-12-09）"
+    url: https://www.bilibili.com/video/BV1gkCvzCECP/
+  - title: "【蓝色星原】全角色强度简评，不懂练什么就看这个！（Bilibili，橡果栗攻略隊，2026-11-30）"
+    url: https://www.bilibili.com/video/BV14q1XzoE9m/
+  - title: "【蓝色星原】红宝石+璐璐卡+女仆最强T0配队外加深渊长轴手法！实测有效！还有红宝石角色养成一图流！（Bilibili，居居汪，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1h2CUz7EPd/
+  - title: "【蓝色星原】1.0版本5C15队新手向详解附一图流（修正版）（Bilibili，藍哲穢土轉生版，2026-12-13）"
+    url: https://www.bilibili.com/video/BV1WdC2zYExe/
+  - title: "【蓝色星原】涂山小玉全方位角色攻略（Bilibili，問號七月三，2026-12-13）"
+    url: https://www.bilibili.com/video/BV1mPCyz8EPw/
+  - title: "耗时2周半，全角色阵容推荐【含阵容/灵子/奇波/武器/装备】【蓝色星原旅谣】总算赶在源千代之前做好啦 就做这一次 没人看就不做了这系列了  太累了（Bilibili，龍煞_在藍色星原養老，2026-12-16）"
+    url: https://www.bilibili.com/video/BV1qtmUzNEhf/
+  - title: "【蓝色星原】公测输出角色配队配装一图流攻略（Bilibili，花舞組Official，2026-12-03）"
+    url: https://www.bilibili.com/video/BV1j1kqzxEmd/
 ---
 
 ## 主題
@@ -81,10 +95,10 @@ sources:
 | 主題 | 內容 |
 | --- | --- |
 | [強度榜](/community/tier-list/) | 叫我棉被、春風滿馬、丸子、帶俠虎、樹池來了、白星去塵的 6 份公測 1.0 強度榜，22 名角色在各榜的梯度 |
-| [配隊](/community/teams/) | 叫我棉被、春風滿馬、瀧瀧瀧ii、打遊戲的老二、牢林丶、樹池來了、黑禮服え、帶俠虎、未來可惜r、問號七月三、白星去塵、龍煞_在藍色星原養老、阿酷Cool、橡果栗攻略隊為 8 名主力排的三人隊伍 |
+| [配隊](/community/teams/) | 叫我棉被、春風滿馬、瀧瀧瀧ii、打遊戲的老二、牢林丶、樹池來了、黑禮服え、帶俠虎、未來可惜r、問號七月三、白星去塵、龍煞_在藍色星原養老、阿酷Cool、橡果栗攻略隊、居居汪、藍哲穢土轉生版、花舞組Official為 8 名主力排的三人隊伍 |
 | [傷害計算](/community/damage/) | 瀧瀧瀧ii、叫我棉被、黑禮服え為 4 名主力算出的隊伍傷害，與靈子、隊友、奇波、定弦的傷害比 |
 | [家園配置](/community/housing/) | 春風滿馬、打遊戲的老二、黑禮服え、丸子的家園設施建設先後、各工作與設施的奇波、經營建議 |
-| [角色養成](/community/builds/) | 叫我棉被、牢林丶、瀧瀧瀧ii、樹池來了、黑禮服え、帶俠虎、未來可惜r、問號七月三、白星去塵、龍煞_在藍色星原養老、阿酷Cool、橡果栗攻略隊為角色選的裝備、靈子、奇波、定弦與操作循環 |
+| [角色養成](/community/builds/) | 叫我棉被、牢林丶、瀧瀧瀧ii、樹池來了、黑禮服え、帶俠虎、未來可惜r、問號七月三、白星去塵、龍煞_在藍色星原養老、阿酷Cool、橡果栗攻略隊、居居汪、藍哲穢土轉生版、花舞組Official為角色選的裝備、靈子、奇波、定弦與操作循環 |
 
 ## 來源
 
@@ -123,3 +137,10 @@ sources:
 | 牢林丶 | Bilibili | [【蓝色星原】红宝石最强配队！姬瑟贝露+兰香子攻略，实战循环轴教学+灵子/装备/奇波推荐](https://www.bilibili.com/video/BV15oCfzHEtN/) | 2026-12-12 | 公測 1.0 |
 | 阿酷Cool | Bilibili | [【蓝色星原】公测伤害天花板！小玉/夏儿/红宝石/末音强势阵容推荐，保姆级养成奇波灵子配队实战教学  米砂 璐璐卡 阿比 法兰塔 姬瑟贝露 兰香子 米蒂 枫糖](https://www.bilibili.com/video/BV1kN1nzbEyQ/) | 2026-11-27 | 公測 1.0 |
 | 橡果栗攻略隊 | Bilibili | [【蓝色星原】末音保姆级轮椅攻略，开服的五星雷系少女你玩了吗？](https://www.bilibili.com/video/BV1sHkYzxEp5/) | 2026-12-05 | 公測 1.0 |
+| 橡果栗攻略隊 | Bilibili | [【蓝色星原】全五星辅助解析攻略，有谁不喜欢被大姐姐狠狠保护呢？](https://www.bilibili.com/video/BV1gkCvzCECP/) | 2026-12-09 | 公測 1.0 |
+| 橡果栗攻略隊 | Bilibili | [【蓝色星原】全角色强度简评，不懂练什么就看这个！](https://www.bilibili.com/video/BV14q1XzoE9m/) | 2026-11-30 | 公測 1.0 |
+| 居居汪 | Bilibili | [【蓝色星原】红宝石+璐璐卡+女仆最强T0配队外加深渊长轴手法！实测有效！还有红宝石角色养成一图流！](https://www.bilibili.com/video/BV1h2CUz7EPd/) | 2026-12-14 | 公測 1.0 |
+| 藍哲穢土轉生版 | Bilibili | [【蓝色星原】1.0版本5C15队新手向详解附一图流（修正版）](https://www.bilibili.com/video/BV1WdC2zYExe/) | 2026-12-13 | 公測 1.0 |
+| 問號七月三 | Bilibili | [【蓝色星原】涂山小玉全方位角色攻略](https://www.bilibili.com/video/BV1mPCyz8EPw/) | 2026-12-13 | 公測 1.0 |
+| 龍煞_在藍色星原養老 | Bilibili | [耗时2周半，全角色阵容推荐【含阵容/灵子/奇波/武器/装备】【蓝色星原旅谣】总算赶在源千代之前做好啦 就做这一次 没人看就不做了这系列了  太累了](https://www.bilibili.com/video/BV1qtmUzNEhf/) | 2026-12-16 | 公測 1.0 |
+| 花舞組Official | Bilibili | [【蓝色星原】公测输出角色配队配装一图流攻略](https://www.bilibili.com/video/BV1j1kqzxEmd/) | 2026-12-03 | 公測 1.0 |

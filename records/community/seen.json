@@ -106,6 +106,14 @@
    "reason": "不是攻略：心得、評論或雜談"
   },
   {
+   "id": "BV1jHyxzFEaZ",
+   "published": "2026-11-20",
+   "decided": "2026-12-18 05:04",
+   "creator": "",
+   "title": "",
+   "reason": "不是攻略：前瞻直播的新角色與獎勵消息"
+  },
+  {
    "id": "BV1qEyxzwErM",
    "published": "2026-11-20",
    "decided": "2026-12-12 12:18",
@@ -1461,6 +1469,15 @@
    "reason": "源千代上線前依前瞻資料做的分析、抽卡規劃與推測；社群攻略收作者實際玩過的攻略"
   },
   {
+   "id": "BV142kSzVEHV",
+   "published": "2026-12-07",
+   "decided": "2026-12-16 18:43",
+   "creator": "",
+   "title": "",
+   "reason": "影片標題含「目前」，pipeline/check_prose.py 會在 community/index 的來源表把它當成本站的措辭；要先讓 check_prose.py 略過來源標題。紀錄已寫好並核對（未來可惜r，14 筆），見該次報告",
+   "held": true
+  },
+  {
    "id": "BV15GkDzxESK",
    "published": "2026-12-07",
    "decided": "2026-12-14 04:02",
@@ -1643,6 +1660,15 @@
    "reason": "講養成系統的規則與材料：遊戲機制是事實頁的線索，不是社群攻略的內容"
   },
   {
+   "id": "BV1JbCtzuEVY",
+   "published": "2026-12-11",
+   "decided": "2026-12-16 18:37",
+   "creator": "",
+   "title": "",
+   "reason": "抽取與自選的規劃：社群攻略沒有抽取規劃的頁面，要先在 pipeline/build_community.py 加頁",
+   "held": true
+  },
+  {
    "id": "BV1fUC4ziEsL",
    "published": "2026-12-11",
    "decided": "2026-12-14 04:02",
@@ -1675,6 +1701,14 @@
    "title": "",
    "reason": "抽取與自選的規劃：社群攻略沒有抽取規劃的頁面，要先在 pipeline/build_community.py 加頁",
    "held": true
+  },
+  {
+   "id": "BV1RcywzxExf",
+   "published": "2026-12-12",
+   "decided": "2026-12-18 05:04",
+   "creator": "",
+   "title": "",
+   "reason": "不是攻略：五星自選與錯誤修復的消息"
   },
   {
    "id": "BV1V5CozGEHt",
@@ -1751,6 +1785,107 @@
    "creator": "",
    "title": "",
    "reason": "料理的 buff 機制與效果整理：遊戲機制是事實頁（systems/housing）的線索，不是社群攻略的內容"
+  },
+  {
+   "id": "BV1FLCkzLEkg",
+   "published": "2026-12-13",
+   "decided": "2026-12-16 18:37",
+   "creator": "",
+   "title": "",
+   "reason": "不是攻略：佩佩從 0+1 抽到 6+1 的抽卡實錄"
+  },
+  {
+   "id": "BV1tyCyzAEoZ",
+   "published": "2026-12-13",
+   "decided": "2026-12-16 18:37",
+   "creator": "",
+   "title": "",
+   "reason": "角色與奇波的養成材料與資源整理（90–100 級經驗與臨階資源、世界等級）：社群攻略沒有養成資源的頁面，待決定是否收",
+   "held": true
+  },
+  {
+   "id": "BV15AUKzLEDg",
+   "published": "2026-12-15",
+   "decided": "2026-12-18 05:04",
+   "creator": "",
+   "title": "",
+   "reason": "不是攻略：60 級果樹錯誤已修復的消息"
+  },
+  {
+   "id": "BV1asUNz3Ec2",
+   "published": "2026-12-15",
+   "decided": "2026-12-17 04:18",
+   "creator": "",
+   "title": "",
+   "reason": "不是攻略：韓服源千代 30 秒的角色演示"
+  },
+  {
+   "id": "nga:48107715",
+   "published": "2026-12-15",
+   "decided": "2026-12-17 04:18",
+   "creator": "",
+   "title": "",
+   "reason": "NGA 論壇貼文：claims.json 的定位只有影片秒數（at）與 Bilibili／YouTube 留言（reply），要先在 pipeline/build_community.py 加上論壇樓層的定位與連結",
+   "held": true
+  },
+  {
+   "id": "nga:48108425",
+   "published": "2026-12-15",
+   "decided": "2026-12-17 04:18",
+   "creator": "",
+   "title": "",
+   "reason": "不是攻略：玩家詢問塗山小玉星決技後操作的求助帖"
+  },
+  {
+   "id": "nga:48108828",
+   "published": "2026-12-15",
+   "decided": "2026-12-17 04:18",
+   "creator": "",
+   "title": "",
+   "reason": "NGA 論壇貼文：claims.json 的定位只有影片秒數（at）與 Bilibili／YouTube 留言（reply），要先在 pipeline/build_community.py 加上論壇樓層的定位與連結；奇波養成也要社群攻略有奇波的頁面",
+   "held": true
+  },
+  {
+   "id": "nga:48111040",
+   "published": "2026-12-15",
+   "decided": "2026-12-17 04:18",
+   "creator": "",
+   "title": "",
+   "reason": "NGA 論壇貼文：claims.json 的定位只有影片秒數（at）與 Bilibili／YouTube 留言（reply），要先在 pipeline/build_community.py 加上論壇樓層的定位與連結",
+   "held": true
+  },
+  {
+   "id": "nga:48111156",
+   "published": "2026-12-15",
+   "decided": "2026-12-17 04:18",
+   "creator": "",
+   "title": "",
+   "reason": "不是攻略：對養成與玩法設計的意見帖（破事氵）"
+  },
+  {
+   "id": "BV1LWm2zFE3f",
+   "published": "2026-12-16",
+   "decided": "2026-12-18 05:04",
+   "creator": "",
+   "title": "",
+   "reason": "不是攻略：源千代活動下半商店可換奇波回想、可拉火龍源脈的消息（限時內容）"
+  },
+  {
+   "id": "BV1msmmz7EsS",
+   "published": "2026-12-16",
+   "decided": "2026-12-18 05:04",
+   "creator": "",
+   "title": "",
+   "reason": "奇波對決（PVE）的隊伍攻略：社群攻略沒有奇波對決的頁面，要先在 pipeline/build_community.py 加頁",
+   "held": true
+  },
+  {
+   "id": "BV1xgmUz2EcJ",
+   "published": "2026-12-16",
+   "decided": "2026-12-18 05:04",
+   "creator": "",
+   "title": "",
+   "reason": "源千代上線前依預告技能文寫的預構築：作者說 17 號實裝後再談，命座資訊不一定準，未實際操作過源千代，沒有可記的伺服器與版本"
   }
  ]
 }
