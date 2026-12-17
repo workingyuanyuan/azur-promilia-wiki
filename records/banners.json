@@ -24,6 +24,28 @@
    "up4": [{"name": "摺紙寄情", "kind": "lingzi", "id": "10121", "limited": true}, {"name": "未來之星", "kind": "lingzi", "id": "10200"}, {"name": "一點都不痛", "kind": "lingzi", "id": "10175"}],
    "opens": "2026-11-26 開服後",
    "closes": "2026-12-17 03:59"
+  },
+  {
+   "notice": "921452927871225856",
+   "notice_title": "《藍色星原：旅謠》弦定觀測「朧月綺影」公告",
+   "notice_date": "2026-12-17",
+   "name": "朧月綺影",
+   "type": "弦定觀測",
+   "up5": [{"name": "源千代", "kind": "character", "id": "104001"}],
+   "up4": [{"name": "諾諾", "kind": "character", "id": "199003"}, {"name": "卡塔露", "kind": "character", "id": "108005"}],
+   "opens": "2026-12-17 更新後",
+   "closes": "2027-01-05 03:59"
+  },
+  {
+   "notice": "921453300975538176",
+   "notice_title": "《藍色星原：旅謠》羈點觀測「一刃入鞘」公告",
+   "notice_date": "2026-12-17",
+   "name": "一刃入鞘",
+   "type": "羈點觀測",
+   "up5": [{"name": "斬盡妖影", "kind": "lingzi"}],
+   "up4": [{"name": "庭有時雨", "kind": "lingzi", "limited": true}, {"name": "汁石就是力量", "kind": "lingzi", "id": "10001"}, {"name": "攀高的幼崽", "kind": "lingzi", "id": "10170"}],
+   "opens": "2026-12-17 更新後",
+   "closes": "2027-01-05 03:59"
   }
  ]
 }
