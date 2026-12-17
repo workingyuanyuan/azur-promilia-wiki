@@ -72,6 +72,21 @@ What each source allows, how it is read, what was found in it, and what each par
     - Her 重擊 gives 1 火.
   - 璐璐卡's 重擊 has three charge levels, and the second applies a 24-second resistance debuff.
   - The 鍛造鋪 makes gold gear from level 45 (`BV1WdC2zYExe`).
+- Read on 2026-12-18 by the unattended watch (`pnpm scout read` for each, with the pinned comment and the creator's replies). The two guides:
+  - 龍煞_在藍色星原養老's team guide for every main damage dealer (`BV1qtmUzNEhf`, a chalkboard card per team naming each member's 靈子, Kibo, weapon and gear)
+  - 花舞組Official's build charts for six main damage dealers (`BV1j1kqzxEmd`, one chart per character)
+
+  How they were read:
+  - The burned-in Simplified subtitles and the cards and charts were read by OCR (RapidOCR, one frame a second) and on the frames.
+  - The videos were fetched as stream addresses from yt-dlp with the cookie jar, read only, and a ranged curl from the Bilibili hosts.
+  - A card names items that are not game names: 「凯歌之声」 in 佩佩's 2+2 and the short-axis weapon 「潮汐之声」 of 夏兒's teammates. The records leave both out; the game has 凱行之聲 (昂揚巡禮 下裝) and 潮鳴之聲.
+  - Claude Sonnet checked every record; the counts are in `reviews/work-log.md`.
+
+  Leads for the fact pages, not yet checked against game data:
+  - 卡塔露 at 6 定弦 has a shield, a defence-to-attack buff, raises the damage enemies take and cuts the team's 星鳴技 cooldown (`BV1qtmUzNEhf` 1:59).
+  - Element damage bonuses add up within one multiplier, so later bonuses gain less; in-battle attack bonuses from teammates and Kibo are a multiplier apart from the panel's attack; 20% 破甲 counts as about 10% damage. The video credits the NGA post 《蓝原数据机制导论》 (`tid=47985685`), which is to be read at its origin (`BV1j1kqzxEmd` 0:27–2:05).
+  - 陷陣勇志 effects of the same name do not stack (reply `323103675825`).
+  - 藏鋒破勢 has no 4-star pieces, while 長空協奏 and 昂揚巡禮 do (`BV1j1kqzxEmd` 2:31, 3:31); `records/launch.json` agrees.
 
 ## What the pages rest on
 

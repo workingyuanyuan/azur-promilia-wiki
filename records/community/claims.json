@@ -9922,6 +9922,1598 @@
    "topic": "循環",
    "text": "試著破韌開大：作者以 0+1 的小玉、只帶兩件 +10 飾品，在深淵單血條首領上試過，首領出現約 50 秒時快破韌，先把小玉打進強化狀態再破韌開大，風屬性超限傷害約 21.7 萬，同樣增益不破韌約 14.5 萬，1 分 30 秒打完；作者說這提高的是小玉強度的下限，不是上限",
    "at": 963
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "team",
+   "subject": "pei-pei",
+   "second": [
+    "nono"
+   ],
+   "third": [
+    "luruka"
+   ],
+   "label": "",
+   "member_kibo": [
+    [
+     "juedouxi"
+    ],
+    [
+     "panjiashou"
+    ],
+    [
+     "luoguanlinghu",
+     "liuguangjinmiexingmiao",
+     "heibaiwuan"
+    ]
+   ],
+   "at": 23
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "team",
+   "subject": "pei-pei",
+   "second": [
+    "cathbelle"
+   ],
+   "third": [
+    "lan-xiangzi"
+   ],
+   "label": "",
+   "member_kibo": [
+    [
+     "juedouxi"
+    ],
+    [
+     "tingyushou"
+    ],
+    [
+     "heibaiwuan"
+    ]
+   ],
+   "at": 25
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "team",
+   "subject": "pei-pei",
+   "second": [
+    "abyy"
+   ],
+   "third": [
+    "luruka"
+   ],
+   "label": "至少一位隊員帶蘿冠靈狐",
+   "member_kibo": [
+    [
+     "juedouxi"
+    ],
+    [
+     "luoguanlinghu",
+     "biyulinglong"
+    ],
+    [
+     "luoguanlinghu",
+     "liuguangjinmiexingmiao",
+     "heibaiwuan"
+    ]
+   ],
+   "at": 28
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "team",
+   "subject": "pei-pei",
+   "second": [
+    "faridah"
+   ],
+   "third": [
+    "luruka"
+   ],
+   "label": "",
+   "member_kibo": [
+    [
+     "juedouxi"
+    ],
+    [
+     "tingyushou"
+    ],
+    [
+     "luoguanlinghu",
+     "liuguangjinmiexingmiao",
+     "heibaiwuan"
+    ]
+   ],
+   "at": 31
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "team",
+   "subject": "pei-pei",
+   "second": [
+    "nono"
+   ],
+   "third": [
+    "starborn"
+   ],
+   "label": "",
+   "member_kibo": [
+    [
+     "juedouxi"
+    ],
+    [
+     "luoguanlinghu",
+     "liuguangjinmiexingmiao",
+     "heibaiwuan"
+    ],
+    [
+     "panjiashou"
+    ]
+   ],
+   "at": 34
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "team",
+   "subject": "pei-pei",
+   "second": [
+    "nono"
+   ],
+   "third": [
+    "anais"
+   ],
+   "label": "",
+   "member_kibo": [
+    [
+     "juedouxi"
+    ],
+    [
+     "panjiashou"
+    ],
+    [
+     "luoguanlinghu",
+     "liuguangjinmiexingmiao",
+     "heibaiwuan"
+    ]
+   ],
+   "at": 37
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "team",
+   "subject": "pei-pei",
+   "second": [
+    "nono"
+   ],
+   "third": [
+    "pengpeng"
+   ],
+   "label": "",
+   "member_kibo": [
+    [
+     "juedouxi"
+    ],
+    [
+     "panjiashou"
+    ],
+    [
+     "luoguanlinghu",
+     "liuguangjinmiexingmiao",
+     "heibaiwuan"
+    ]
+   ],
+   "at": 40
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "team",
+   "subject": "shalle",
+   "second": [
+    "abyy"
+   ],
+   "third": [
+    "luruka"
+   ],
+   "label": "至少一位隊員帶蘿冠靈狐",
+   "member_kibo": [
+    [
+     "juedouxi",
+     "liuguangjinmiexingmiao",
+     "huangyuaerbi",
+     "luoyilai"
+    ],
+    [
+     "luoguanlinghu",
+     "biyulinglong"
+    ],
+    [
+     "luoguanlinghu",
+     "liuguangjinmiexingmiao",
+     "heibaiwuan"
+    ]
+   ],
+   "at": 43
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "team",
+   "subject": "shalle",
+   "second": [
+    "cathbelle"
+   ],
+   "third": [
+    "lan-xiangzi"
+   ],
+   "label": "",
+   "member_kibo": [
+    [
+     "juedouxi",
+     "liuguangjinmiexingmiao",
+     "huangyuaerbi",
+     "luoyilai"
+    ],
+    [
+     "tingyushou"
+    ],
+    [
+     "heibaiwuan"
+    ]
+   ],
+   "at": 47
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "team",
+   "subject": "shalle",
+   "second": [
+    "starborn"
+   ],
+   "third": [
+    "anais"
+   ],
+   "label": "",
+   "member_kibo": [
+    [
+     "juedouxi",
+     "liuguangjinmiexingmiao",
+     "huangyuaerbi",
+     "luoyilai"
+    ],
+    [
+     "heibaiwuan"
+    ],
+    [
+     "luoguanlinghu"
+    ]
+   ],
+   "at": 50
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "team",
+   "subject": "tushan-xiaoyu",
+   "second": [
+    "maple"
+   ],
+   "third": [
+    "starborn"
+   ],
+   "label": "",
+   "member_kibo": [
+    [
+     "sencailingdie"
+    ],
+    [
+     "liuguangjinmiexingmiao",
+     "yinbawa",
+     "tuotuolong",
+     "rongxinbulini"
+    ],
+    [
+     "yinbawa"
+    ]
+   ],
+   "at": 57
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "team",
+   "subject": "tushan-xiaoyu",
+   "second": [
+    "maple"
+   ],
+   "third": [
+    "metsa"
+   ],
+   "label": "",
+   "member_kibo": [
+    [
+     "sencailingdie"
+    ],
+    [
+     "yinbawa"
+    ],
+    [
+     "yinbawa"
+    ]
+   ],
+   "at": 60
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "team",
+   "subject": "tushan-xiaoyu",
+   "second": [
+    "maple"
+   ],
+   "third": [
+    "lily"
+   ],
+   "label": "",
+   "member_kibo": [
+    [
+     "sencailingdie"
+    ],
+    [
+     "liuguangjinmiexingmiao",
+     "yinbawa",
+     "tuotuolong",
+     "rongxinbulini"
+    ],
+    [
+     "yinbawa"
+    ]
+   ],
+   "at": 63
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "team",
+   "subject": "tushan-xiaoyu",
+   "second": [
+    "maple"
+   ],
+   "third": [
+    "lan-xiangzi"
+   ],
+   "label": "蘭香子二弦以上再玩",
+   "member_kibo": [
+    [
+     "sencailingdie"
+    ],
+    [
+     "yinbawa"
+    ],
+    [
+     "yinbawa"
+    ]
+   ],
+   "at": 66
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "cathbelle"
+   ],
+   "third": [
+    "starborn"
+   ],
+   "label": "",
+   "member_kibo": [
+    [
+     "liaoyanchilong"
+    ],
+    [
+     "menghuajiuwei"
+    ],
+    [
+     "heibaiwuan"
+    ]
+   ],
+   "at": 71
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "cathbelle"
+   ],
+   "third": [
+    "lan-xiangzi"
+   ],
+   "label": "",
+   "member_kibo": [
+    [
+     "liaoyanchilong"
+    ],
+    [
+     "menghuajiuwei",
+     "tingyushou"
+    ],
+    [
+     "heibaiwuan"
+    ]
+   ],
+   "at": 74
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "starborn"
+   ],
+   "third": [
+    "lan-xiangzi"
+   ],
+   "label": "",
+   "member_kibo": [
+    [
+     "liaoyanchilong"
+    ],
+    [
+     "tingyushou"
+    ],
+    [
+     "menghuajiuwei",
+     "heibaiwuan"
+    ]
+   ],
+   "at": 76
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "anais"
+   ],
+   "third": [
+    "starborn"
+   ],
+   "label": "",
+   "member_kibo": [
+    [
+     "liaoyanchilong"
+    ],
+    [
+     "menghuajiuwei",
+     "heibaiwuan"
+    ],
+    [
+     "tingyushou"
+    ]
+   ],
+   "at": 79
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "team",
+   "subject": "morwyn-halkon",
+   "second": [
+    "mitty"
+   ],
+   "third": [
+    "starborn"
+   ],
+   "label": "",
+   "member_kibo": [
+    [
+     "dianjutang"
+    ],
+    [
+     "dianyinhua",
+     "gonggong",
+     "liuguangjinmiexingmiao"
+    ],
+    [
+     "yinbawa"
+    ]
+   ],
+   "at": 83
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "team",
+   "subject": "morwyn-halkon",
+   "second": [
+    "mitty"
+   ],
+   "third": [
+    "cathbelle"
+   ],
+   "label": "",
+   "member_kibo": [
+    [
+     "dianjutang"
+    ],
+    [
+     "dianyinhua",
+     "gonggong",
+     "liuguangjinmiexingmiao",
+     "yinbawa"
+    ],
+    [
+     "tingyushou",
+     "yinbawa"
+    ]
+   ],
+   "at": 86
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "team",
+   "subject": "morwyn-halkon",
+   "second": [
+    "mitty"
+   ],
+   "third": [
+    "lan-xiangzi"
+   ],
+   "label": "蘭香子二弦以上再玩",
+   "member_kibo": [
+    [
+     "dianjutang"
+    ],
+    [
+     "dianyinhua",
+     "gonggong",
+     "liuguangjinmiexingmiao",
+     "yinbawa"
+    ],
+    [
+     "tingyushou",
+     "yinbawa"
+    ]
+   ],
+   "at": 89
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "team",
+   "subject": "terara",
+   "second": [
+    "han-youyou"
+   ],
+   "third": [
+    "starborn"
+   ],
+   "label": "",
+   "member_kibo": [
+    [
+     "sencailingdie"
+    ],
+    [
+     "menghuajiuwei"
+    ],
+    [
+     "yinbawa"
+    ]
+   ],
+   "at": 94
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "team",
+   "subject": "symphoria-tarandelion",
+   "second": [
+    "metsa"
+   ],
+   "third": [
+    "starborn"
+   ],
+   "label": "",
+   "member_kibo": [
+    [
+     "sencailingdie"
+    ],
+    [
+     "yinbawa"
+    ],
+    [
+     "senjinglu"
+    ]
+   ],
+   "at": 100
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "team",
+   "subject": "symphoria-tarandelion",
+   "second": [
+    "maple"
+   ],
+   "third": [
+    "starborn"
+   ],
+   "label": "",
+   "member_kibo": [
+    [
+     "sencailingdie"
+    ],
+    [
+     "yinbawa"
+    ],
+    [
+     "senjinglu"
+    ]
+   ],
+   "at": 102
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "team",
+   "subject": "symphoria-tarandelion",
+   "second": [
+    "metsa"
+   ],
+   "third": [
+    "maple"
+   ],
+   "label": "",
+   "member_kibo": [
+    [
+     "sencailingdie"
+    ],
+    [
+     "senjinglu"
+    ],
+    [
+     "yinbawa"
+    ]
+   ],
+   "at": 105
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "team",
+   "subject": "symphoria-tarandelion",
+   "second": [
+    "lily"
+   ],
+   "third": [
+    "starborn"
+   ],
+   "label": "",
+   "member_kibo": [
+    [
+     "sencailingdie"
+    ],
+    [
+     "yinbawa"
+    ],
+    [
+     "senjinglu"
+    ]
+   ],
+   "at": 108
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "team",
+   "subject": "symphoria-tarandelion",
+   "second": [
+    "metsa"
+   ],
+   "third": [
+    "lily"
+   ],
+   "label": "",
+   "member_kibo": [
+    [
+     "sencailingdie"
+    ],
+    [
+     "senjinglu"
+    ],
+    [
+     "yinbawa"
+    ]
+   ],
+   "at": 111
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "gear",
+   "subject": "pei-pei",
+   "stage": "長軸，與璐璐卡同隊",
+   "set": "昂揚巡禮",
+   "pieces": {
+    "武器": "峰折川斷"
+   },
+   "at": 23
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "gear",
+   "subject": "pei-pei",
+   "stage": "短軸，與璐璐卡同隊",
+   "set": "藏鋒破勢",
+   "pieces": {
+    "武器": "峰折川斷"
+   },
+   "at": 23
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "gear",
+   "subject": "shalle",
+   "stage": "推薦",
+   "set": "藏鋒破勢",
+   "pieces": {
+    "武器": "破曉之光"
+   },
+   "at": 43
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "gear",
+   "subject": "tushan-xiaoyu",
+   "stage": "推薦",
+   "set": "長空協奏",
+   "pieces": {
+    "武器": "雲嘯風吟"
+   },
+   "at": 57
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "gear",
+   "subject": "ruby",
+   "stage": "推薦",
+   "set": "藏鋒破勢",
+   "pieces": {
+    "武器": "曠野烈陽"
+   },
+   "at": 71
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "gear",
+   "subject": "symphoria-tarandelion",
+   "stage": "推薦",
+   "set": "長空協奏",
+   "pieces": {
+    "武器": "雲嘯風吟"
+   },
+   "at": 100
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "gear",
+   "subject": "kataru",
+   "stage": "推薦",
+   "set": "行旅磨鋒",
+   "pieces": {
+    "武器": "不熄的炎光"
+   },
+   "at": 119
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "裝備",
+   "text": "與璐璐卡同隊時，短軸也可不用藏鋒破勢 4 件，改用石心、勇者的銳意、晨星將升等件湊成的 2+2 套裝",
+   "at": 23
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "靈子",
+   "text": "從羽夜的思念、碧水激浪、陪伴、此身為槍中擇一",
+   "at": 43
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "奇波",
+   "text": "練好的輸出奇波角鬥蜥可以帶，光、水屬性的奇波都不太行；黃羽阿爾比和洛伊萊的提升不如流光燼滅星喵",
+   "at": 43
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "靈子",
+   "text": "從花之舞、摺紙寄情、桃芳春箋、猛攻對決、廚房的秘密、風語之願中擇一",
+   "at": 57
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "靈子",
+   "text": "從月下秘儀、惡作劇前奏中擇一",
+   "at": 71
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "靈子",
+   "text": "從花之舞、猛攻對決、廚房的秘密、星晚的追憶中擇一",
+   "at": 83
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "裝備",
+   "text": "武器用雷殛，裝備用巡星之風、戰意徵痕、逐霆獵響、驚霆的判罰湊成的 2+1+1 套裝",
+   "at": 83
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "play",
+   "subject": "terara",
+   "topic": "靈子",
+   "text": "從花之舞、猛攻對決、風語之願、廚房的秘密、狩獵姿態中擇一",
+   "at": 94
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "play",
+   "subject": "terara",
+   "topic": "裝備",
+   "text": "武器用曠野烈陽，裝備用巡星之風、戰意徵痕、赤焰融星、火華之綻湊成的 2+1+1 套裝",
+   "at": 94
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "play",
+   "subject": "symphoria-tarandelion",
+   "topic": "靈子",
+   "text": "從花之舞、猛攻對決、風語之願、廚房的秘密、摺紙寄情、桃芳春箋中擇一",
+   "at": 100
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "play",
+   "subject": "kataru",
+   "topic": "隊伍",
+   "text": "資源有限的話先不急著養，養好後放進哪一隊都行；若已有六定弦的卡塔露，之後資源夠了可以試著養，理由是她有護盾、防禦力轉攻擊力的增益、讓敵方受到的傷害提高，以及全隊星鳴技冷卻縮短",
+   "at": 119
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "play",
+   "subject": "kataru",
+   "topic": "靈子",
+   "text": "有攀高的幼崽就帶，不必管其他靈子，因為卡塔露要的是防禦力；猛攻隊列的靈子是攀高的幼崽、喚靈、林間舞會、今日風平浪靜，爆發隊（紅寶石算爆發）再多列藥草大豐收",
+   "at": 119
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "隊伍",
+   "text": "佩佩的隊伍以佩佩、諾諾、璐璐卡最佳",
+   "reply": 323377677649
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "隊伍",
+   "text": "佩佩配諾諾、璐璐卡，上限比配姬瑟貝露、蘭香子高，理由是蘭香子的定弦全是超限，璐璐卡則不同",
+   "reply": 323349959793
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "紅寶石打單體首領時隊裡要有破壞角色，打群怪則不必；破壞角色可以用諾諾",
+   "reply": 323470286097
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "隊伍",
+   "text": "末音打單體首領時帶姬瑟貝露快速破韌，不讓她吃印記，只讓她打掉架勢；打群怪則不帶她，改帶星臨者",
+   "reply": 323378656913
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "裝備",
+   "text": "不與璐璐卡同隊時，裝備都用石心、勇者的銳意、晨星將升等件湊成的 2+2 套裝",
+   "at": 25
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "隊伍",
+   "text": "佩佩隊伍的破壞角色用諾諾比阿比好，因為阿比在佩佩隊裡缺印記",
+   "reply": 323380438209
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "奇波",
+   "text": "夏兒、璐璐卡、阿比的隊伍一定要有一人帶蘿冠靈狐，否則印記少一個；阿比帶碧羽靈龍時，璐璐卡就只能帶蘿冠靈狐",
+   "reply": 323350240849
+  },
+  {
+   "source": "longsha-2026-12-16-teams",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "奇波",
+   "text": "阿瑪爾蒂亞前期可以帶、後期別帶，因為作者測過稀釋太嚴重，特技也難升滿；要帶阿瑪爾蒂亞的特性給夏兒，還不如帶角鬥蜥",
+   "reply": 323469916833
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "抽取",
+   "text": "微氪抽到 2 定弦，4 定弦多了充能，6 定弦提升最大；不是特別喜歡這個角色、也不重氪的玩家，0 定弦就能玩",
+   "at": 149
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "循環",
+   "text": "入場→星決技→重擊→三段普攻→重擊→星鳴技→重擊→三段普攻→重擊→離場；沒有星決技時：入場→星鳴技→重擊→三段普攻→重擊→重擊→三段普攻→重擊→離場",
+   "at": 149
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "循環",
+   "text": "依軸長決定：短軸直接放星決技，長軸先疊層再放",
+   "reply": 322177184881
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "gear",
+   "subject": "tushan-xiaoyu",
+   "stage": "畢業",
+   "set": "長空協奏",
+   "pieces": {
+    "武器": "雲嘯風吟"
+   },
+   "at": 149
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "裝備",
+   "text": "長空協奏也有紫裝，下位可直接用紫裝替代；實在湊不齊再用長空協奏 2 件加行旅磨鋒 2 件；武器下位用裂空之擊",
+   "at": 153
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "靈子",
+   "text": "畢業用專屬花之舞，下位用廚房的秘密、點滴積累、摺紙寄情；點滴積累可在家園做珍貴記憶開出來",
+   "at": 164
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "team",
+   "subject": "tushan-xiaoyu",
+   "second": [
+    "maple"
+   ],
+   "third": [
+    "starborn"
+   ],
+   "label": "",
+   "at": 138
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "隊伍",
+   "text": "塗山小玉開場缺光印記，所以最好帶楓糖、星臨者補光印記",
+   "at": 138
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "team",
+   "subject": "tushan-xiaoyu",
+   "second": [
+    "maple"
+   ],
+   "third": [
+    "lily"
+   ],
+   "label": "沒有常駐五星輔助時的低配",
+   "at": 145
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "team",
+   "subject": "tushan-xiaoyu",
+   "second": [
+    "metsa"
+   ],
+   "third": [
+    "lan-xiangzi",
+    "maple"
+   ],
+   "label": "",
+   "at": 149
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "隊伍",
+   "text": "隊伍綁定米砂，因為米砂的增幅效果給小玉的加成很高；第三人看情況選，推薦蘭香子或楓糖",
+   "at": 149
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "隊伍",
+   "text": "有紅寶石時把蘭香子給紅寶石，小玉帶楓糖、莉莉；沒有紅寶石就不帶莉莉，改帶楓糖、蘭香子，蘭香子帶音霸蛙",
+   "reply": 322177963633
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "奇波",
+   "text": "主力帶森彩靈蝶或嵐音花，也可以帶輔助位的柯瑞夏、音霸蛙、摩空球；隊友沒有楓糖時，一定要有一位隊友帶光印記奇波，可選絨心布里尼、馱馱龍、晶晶螢，優先絨心布里尼",
+   "at": 149
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "抽取",
+   "text": "1 定弦提升大，2 定弦手感優化，6 定弦穿透高；不是特別喜歡這個角色、也不重氪的玩家，0 定弦就能玩",
+   "at": 209
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "循環",
+   "text": "入場（1 枚雷印記）→重擊→12 發普攻→星鳴技→12 發普攻→星決技→持續普攻→離場",
+   "at": 209
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "gear",
+   "subject": "ruby",
+   "stage": "畢業",
+   "set": "藏鋒破勢",
+   "pieces": {
+    "武器": "曠野烈陽"
+   },
+   "at": 209
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "gear",
+   "subject": "ruby",
+   "stage": "下位",
+   "set": "昂揚巡禮",
+   "pieces": {
+    "武器": "承啟黎明"
+   },
+   "at": 209
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "靈子",
+   "text": "畢業用月下秘儀，其次點滴積累；下位用碧水激浪、利箭鋒芒、惡作劇前奏",
+   "at": 209
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "luruka",
+    "lan-xiangzi"
+   ],
+   "third": [
+    "starborn"
+   ],
+   "label": "推薦隊",
+   "at": 209
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "可以雙輔助，也可以一輔助一破韌：打群怪用雙輔助，打單體用一輔助一破韌",
+   "at": 209
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "前期裝備還沒成型、暴擊率不夠時帶璐璐卡；後期裝備成型、暴擊溢出後，可把璐璐卡換成蘭香子或姬瑟貝露",
+   "at": 190
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "帶星臨者比帶寒悠悠好，因為寒悠悠是超限火系主力的輔助，而紅寶石在公測後直傷的占比更多",
+   "at": 206
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "奇波",
+   "text": "主力帶燎焰熾龍或流光燼滅星喵，也可以帶輔助位的夢華九尾、柯瑞夏、黑白無安、蘿冠靈狐；至少一位隊友要帶雷印記奇波（電音花、電鋸螳、霆羽獸），否則開局少一輪 12 發射擊和雷超限傷害；夢華九尾最好讓隊友帶，除非實在沒有燎焰熾龍",
+   "at": 209
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "cathbelle",
+   "topic": "抽取",
+   "text": "要一位佩佩和紅寶石都能用的破韌角色時，最好帶姬瑟貝露",
+   "reply": 322484509153
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "抽取",
+   "text": "1 定弦優化手感，2 定弦充能快，6 定弦提升大，5 定弦提升小；不是特別喜歡這個角色、也不重氪的玩家，0 定弦就能玩",
+   "at": 245
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "循環",
+   "text": "入場→普攻→星鳴技→三段普攻→重擊或切 BUFF→星鳴技→三段普攻→星決技→星鳴技→三段普攻→星鳴技→三段普攻",
+   "at": 245
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "操作",
+   "text": "末音操作較複雜，容易把怪打散",
+   "at": 233
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "gear",
+   "subject": "morwyn-halkon",
+   "stage": "畢業",
+   "set": "星月齊音",
+   "pieces": {
+    "武器": "雷殛"
+   },
+   "at": 245
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "gear",
+   "subject": "morwyn-halkon",
+   "stage": "下位",
+   "set": "長空協奏",
+   "pieces": {
+    "武器": "裂空之擊"
+   },
+   "at": 245
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "靈子",
+   "text": "畢業用花之舞或廚房的秘密，下位用猛攻對決、點滴積累、星晚的追憶",
+   "at": 245
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "靈子",
+   "text": "隊友補得到風印記時，花之舞比廚房的秘密好",
+   "at": 250
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "team",
+   "subject": "morwyn-halkon",
+   "second": [
+    "mitty"
+   ],
+   "third": [
+    "metsa",
+    "starborn"
+   ],
+   "label": "",
+   "at": 245
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "team",
+   "subject": "morwyn-halkon",
+   "second": [
+    "mitty"
+   ],
+   "third": [
+    "lan-xiangzi"
+   ],
+   "label": "只打雷時",
+   "at": 245
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "隊伍",
+   "text": "綁定米蒂，因為她產出大量雷印記；第三人推薦米砂或星臨者，額外產出風印記",
+   "at": 245
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "隊伍",
+   "text": "末音需要大量雷印記，所以很需要米蒂和霆羽獸",
+   "at": 237
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "奇波",
+   "text": "主力帶霆羽獸或電鋸螳，也可以帶輔助位的電音花、柯瑞夏；不是玩純雷時，最好帶米砂或星臨者，再帶加風的奇波（森彩靈蝶、音霸蛙）補風印記和增益",
+   "at": 245
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "terara",
+   "topic": "抽取",
+   "text": "4 定弦改善循環手感",
+   "at": 269
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "terara",
+   "topic": "循環",
+   "text": "入場→重擊→星鳴技→重擊→星決技→重擊→離場；啟動一套要 3 枚火印記、2 枚風印記；重擊可以不打滿，不用一直長按",
+   "at": 269
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "gear",
+   "subject": "terara",
+   "stage": "畢業",
+   "set": "長空協奏",
+   "pieces": {
+    "武器": "曠野烈陽"
+   },
+   "at": 269
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "gear",
+   "subject": "terara",
+   "stage": "下位",
+   "set": "長空協奏",
+   "pieces": {
+    "武器": "逐風驚嵐"
+   },
+   "at": 269
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "terara",
+   "topic": "靈子",
+   "text": "畢業用花之舞，下位用狩獵姿態、猛攻對決、風語之願；只打火超限、不打風超限的話不帶花之舞，改帶下位靈子",
+   "at": 269
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "team",
+   "subject": "terara",
+   "second": [
+    "han-youyou"
+   ],
+   "third": [
+    "metsa",
+    "starborn",
+    "lily"
+   ],
+   "label": "",
+   "at": 269
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "team",
+   "subject": "terara",
+   "second": [
+    "han-youyou"
+   ],
+   "third": [
+    "lan-xiangzi"
+   ],
+   "label": "部分快速爆發軸",
+   "at": 269
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "terara",
+   "topic": "隊伍",
+   "text": "綁定寒悠悠，第三人推薦米砂、星臨者或莉莉補風印記；部分快速爆發軸可帶蘭香子",
+   "at": 269
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "terara",
+   "topic": "奇波",
+   "text": "主力帶嵐音花或森彩靈蝶，嵐音花能增幅超限也能增幅風傷，很適合忒拉拉；夢華九尾推薦讓隊友帶；帶蘭香子時，推薦輔助帶兩隻補風印記的奇波",
+   "at": 269
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "terara",
+   "topic": "奇波",
+   "text": "寒悠悠給的火印記多，再加夢華九尾就不缺火印記，奇波專注增傷和風印記就好",
+   "at": 280
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "terara",
+   "topic": "裝備",
+   "text": "兩位隊友都帶陷陣勇志時，同名效果不能疊加",
+   "reply": 323103675825
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "抽取",
+   "text": "微氪抽 2 定弦，4 定弦優化循環，6 定弦提升最大；不是特別喜歡這個角色、也不重氪的玩家，0 定弦就能玩",
+   "at": 295
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "循環",
+   "text": "入場（1 枚水印記）→二段普攻→重擊→星鳴技→重擊→星決技→重擊→二段普攻→重擊→離場",
+   "at": 295
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "gear",
+   "subject": "shalle",
+   "stage": "畢業",
+   "set": "藏鋒破勢",
+   "pieces": {
+    "武器": "破曉之光"
+   },
+   "at": 295
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "gear",
+   "subject": "shalle",
+   "stage": "下位",
+   "set": "昂揚巡禮",
+   "pieces": {
+    "武器": "裂空之擊"
+   },
+   "at": 295
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "靈子",
+   "text": "畢業用羽夜的思念，下位用碧水激浪、陪伴",
+   "at": 295
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "team",
+   "subject": "shalle",
+   "second": [
+    "luruka"
+   ],
+   "third": [
+    "abyy"
+   ],
+   "label": "首推",
+   "at": 295
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "隊伍",
+   "text": "夏兒很缺暴擊，一定要帶璐璐卡；第三人可以多帶一位輔助，也可以帶一位破韌，首推阿比；夏兒、璐璐卡、阿比三人隊的成本稍高，硬綁璐璐卡也讓成本高了一點",
+   "at": 295
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "奇波",
+   "text": "主力帶洛伊萊、阿瑪爾蒂亞或黃羽阿爾比，還沒有洛伊萊時先用阿瑪爾蒂亞和黃羽阿爾比過渡；太缺暴擊率時讓隊友帶黑白無安和蘿冠靈狐；輔助位帶柯瑞夏、黑白無安或蘿冠靈狐，破韌位帶碧羽靈龍或河狸大師",
+   "at": 295
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "抽取",
+   "text": "微氪抽 1 定弦最划算，6 定弦提升最大；佩佩是活動送的，不是「電擊小子」就不用課金",
+   "at": 317
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "循環",
+   "text": "入場→星鳴技→四段重擊→星決技→四段重擊；四段重擊要目押，需要練習，剛上手容易打不滿重擊，熟練後傷害也很可觀",
+   "at": 317
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "gear",
+   "subject": "pei-pei",
+   "stage": "畢業",
+   "set": "昂揚巡禮",
+   "pieces": {
+    "武器": "峰折川斷"
+   },
+   "at": 317
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "裝備",
+   "text": "下位用藏鋒破勢 2 件加昂揚巡禮 2 件，武器用裂空之擊",
+   "at": 317
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "靈子",
+   "text": "畢業用修行中，下位用碧水激浪、精打細算、羽夜的思念；隊友能補 2 枚水或光印記時才帶羽夜的思念",
+   "at": 317
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "team",
+   "subject": "pei-pei",
+   "second": [
+    "luruka"
+   ],
+   "third": [
+    "lan-xiangzi",
+    "cathbelle",
+    "abyy"
+   ],
+   "label": "",
+   "at": 317
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "隊伍",
+   "text": "搭配雙爆輔助璐璐卡，因為佩佩和夏兒一樣缺暴擊；第三人可帶蘭香子補增益，也可帶姬瑟貝露或阿比破韌",
+   "at": 317
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "奇波",
+   "text": "主力帶磐甲獸、角鬥蜥或秋日守望者，輔助位帶柯瑞夏、黑白無安或蘿冠靈狐，破韌位帶碧羽靈龍或河狸大師；佩佩是雙屬性傷害角色，光傷約占四成，所以別選太多單屬性增益的奇波，盡量帶加攻擊、暴擊、爆傷的奇波",
+   "at": 317
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "symphoria-tarandelion",
+   "topic": "抽取",
+   "text": "西芙莉雅未來可期，但只在前期過渡時玩玩，不推薦後期培養",
+   "at": 327
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "lan-xiangzi",
+   "topic": "裝備",
+   "text": "蘭香子的增益需要超限強度，所以用長空協奏 2 件加陷陣勇志 2 件，武器用霜雪萬年或裂空之擊，以較低成本吃滿她的加成",
+   "at": 358
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "metsa",
+   "topic": "裝備",
+   "text": "米砂帶愈傷的慈悲，隊伍裡另一位隊友帶陷陣勇志",
+   "at": 353
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "裝備",
+   "text": "璐璐卡帶愈傷的慈悲，隊伍裡另一位隊友帶陷陣勇志",
+   "at": 353
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "循環",
+   "text": "循環裡的三段普攻指追擊、第四段普攻、第五段普攻，因為追擊看起來就是按三下普攻",
+   "reply": 322027949649
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "裝備",
+   "text": "超限主力的兩位隊友一位帶行旅磨鋒、一位帶陷陣勇志，破韌隊友帶隙間銳影或摧鋒",
+   "at": 340
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "裝備",
+   "text": "超限主力的兩位隊友一位帶行旅磨鋒、一位帶陷陣勇志，破韌隊友帶隙間銳影或摧鋒",
+   "at": 340
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "terara",
+   "topic": "裝備",
+   "text": "超限主力的兩位隊友一位帶行旅磨鋒、一位帶陷陣勇志，破韌隊友帶隙間銳影或摧鋒",
+   "at": 340
+  },
+  {
+   "source": "huawu-2026-12-03-builds",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "裝備",
+   "text": "直傷主力的兩位隊友一位帶行旅磨鋒、一位帶摧鋒，破韌隊友帶隙間銳影或摧鋒",
+   "at": 343
   }
  ]
 }

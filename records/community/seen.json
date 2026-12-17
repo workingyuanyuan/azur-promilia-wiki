@@ -106,6 +106,14 @@
    "reason": "不是攻略：心得、評論或雜談"
   },
   {
+   "id": "BV1jHyxzFEaZ",
+   "published": "2026-11-20",
+   "decided": "2026-12-18 05:04",
+   "creator": "",
+   "title": "",
+   "reason": "不是攻略：前瞻直播的新角色與獎勵消息"
+  },
+  {
    "id": "BV1qEyxzwErM",
    "published": "2026-11-20",
    "decided": "2026-12-12 12:18",
@@ -1695,6 +1703,14 @@
    "held": true
   },
   {
+   "id": "BV1RcywzxExf",
+   "published": "2026-12-12",
+   "decided": "2026-12-18 05:04",
+   "creator": "",
+   "title": "",
+   "reason": "不是攻略：五星自選與錯誤修復的消息"
+  },
+  {
    "id": "BV1V5CozGEHt",
    "published": "2026-12-12",
    "decided": "2026-12-14 04:02",
@@ -1788,6 +1804,14 @@
    "held": true
   },
   {
+   "id": "BV15AUKzLEDg",
+   "published": "2026-12-15",
+   "decided": "2026-12-18 05:04",
+   "creator": "",
+   "title": "",
+   "reason": "不是攻略：60 級果樹錯誤已修復的消息"
+  },
+  {
    "id": "BV1asUNz3Ec2",
    "published": "2026-12-15",
    "decided": "2026-12-17 04:18",
@@ -1837,6 +1861,31 @@
    "creator": "",
    "title": "",
    "reason": "不是攻略：對養成與玩法設計的意見帖（破事氵）"
+  },
+  {
+   "id": "BV1LWm2zFE3f",
+   "published": "2026-12-16",
+   "decided": "2026-12-18 05:04",
+   "creator": "",
+   "title": "",
+   "reason": "不是攻略：源千代活動下半商店可換奇波回想、可拉火龍源脈的消息（限時內容）"
+  },
+  {
+   "id": "BV1msmmz7EsS",
+   "published": "2026-12-16",
+   "decided": "2026-12-18 05:04",
+   "creator": "",
+   "title": "",
+   "reason": "奇波對決（PVE）的隊伍攻略：社群攻略沒有奇波對決的頁面，要先在 pipeline/build_community.py 加頁",
+   "held": true
+  },
+  {
+   "id": "BV1xgmUz2EcJ",
+   "published": "2026-12-16",
+   "decided": "2026-12-18 05:04",
+   "creator": "",
+   "title": "",
+   "reason": "源千代上線前依預告技能文寫的預構築：作者說 17 號實裝後再談，命座資訊不一定準，未實際操作過源千代，沒有可記的伺服器與版本"
   }
  ]
 }
