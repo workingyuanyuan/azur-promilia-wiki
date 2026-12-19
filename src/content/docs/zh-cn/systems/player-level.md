@@ -15,6 +15,10 @@ aliases:
   - "體力上限"
   - "連結力"
   - "连结力"
+  - "主線任務"
+  - "主线任务"
+  - "主線劇情"
+  - "主线剧情"
 sources:
   - title: "AzurPromiliaData：CN/tables/player_level.json，星识等级、升级经验、体力上限、奖励（国服 Android 1.0.1，资源 3292500；commit 9af959edb3）"
     url: https://github.com/X-Zero-L/AzurPromiliaData/blob/9af959edb37ddbd432402ade149afcbf05c15963/CN/tables/player_level.json
@@ -22,7 +26,7 @@ sources:
     url: https://github.com/X-Zero-L/AzurPromiliaData/blob/9af959edb37ddbd432402ade149afcbf05c15963/CN/tables/system_unlock.json
   - title: "AzurPromiliaData：CN/tables/common_condition.json，条件 2004 星识等级、12045 与 2007 完成任务（国服 Android 1.0.1，资源 3292500；commit 9af959edb3）"
     url: https://github.com/X-Zero-L/AzurPromiliaData/blob/9af959edb37ddbd432402ade149afcbf05c15963/CN/tables/common_condition.json
-  - title: "AzurPromiliaData：CN/tables/task.json，任务名称（国服 Android 1.0.1，资源 3292500；commit 9af959edb3）"
+  - title: "AzurPromiliaData：CN/tables/task.json，主线任务名称、接取条件与奖励（国服 Android 1.0.1，资源 3292500；commit 9af959edb3）"
     url: https://github.com/X-Zero-L/AzurPromiliaData/blob/9af959edb37ddbd432402ade149afcbf05c15963/CN/tables/task.json
   - title: "AzurPromiliaData：CN/tables/currency.json，货币名称（国服 Android 1.0.1，资源 3292500；commit 9af959edb3）"
     url: https://github.com/X-Zero-L/AzurPromiliaData/blob/9af959edb37ddbd432402ade149afcbf05c15963/CN/tables/currency.json
@@ -130,3 +134,35 @@ sources:
 | 奇波源脉 | 奇波 | 20 | — |
 | 世界难度 | — | 25 | 任务「初见新芽山谷」进行到指定步骤、完成任务「群星的试炼·一」 |
 
+## 主线剧情任务顺序与星识经验
+
+主线任务依序接取，从第二项起都要先完成上一项。星识等级一栏的「—」表示该任务没有额外的等级条件。
+
+| 任务编号 | 主线任务 | 星识等级 | 奖励预览的星识经验 |
+| --- | --- | --- | --- |
+| 106001 | 星轨起始之迹 | — | 未列出 |
+| 106002 | 星轨起始之迹 | — | 未列出 |
+| 106009 | 夏露露村见闻 | — | 900 |
+| 106010 | 初见新芽山谷 | — | 1800 |
+| 106012 | 狼的指引 | — | 未列出 |
+| 106013 | 狼的指引 | — | 1200 |
+| 996001 | 村民的心愿 | 1 | 1200 |
+| 106014 | 翅膀与尾巴 | 15 | 1200 |
+| 106015 | 迫近的阴影 | 15 | 1200 |
+| 106016 | 美食更胜言语 | 20 | 1200 |
+| 107016 | 稚嫩的羽翼 | 20 | 1000 |
+| 108016 | 森与雾之庭 | 20 | 1200 |
+| 106017 | 圆月破碎之时 | 25 | 未列出 |
+| 106027 | 圆月破碎之时 | — | 1200 |
+| 106018 | 曾忘却的真相 | — | 1200 |
+| 106019 | 歧路分途 | — | 1200 |
+| 106020 | 圣树的职责 | — | 1200 |
+| 106021 | 如雪花纷起 | — | 1200 |
+| 106022 | 约定的夙愿之星 | — | 1200 |
+| 106023 | 予你星光 | — | 1200 |
+| 102010 | 见习骑士的邂逅 | — | 1200 |
+| 102015 | 欢迎来到弗利斯 | — | 1200 |
+| 102019 | 鬼魂沉没于此 | — | 1200 |
+| 102025 | 护宝少女与小毛贼 | — | 1200 |
+| 102030 | 风起前夕 | — | 1200 |
+| 102035 | 风暴阴霾之下 | — | 1200 |

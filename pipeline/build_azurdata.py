@@ -27,11 +27,13 @@ The script stops when a table is not what it expects. What it reads:
   Kibo             JP/tables/pet.json `name` (Japanese name), CN pet `exploreNotice` (the codex's place for a
                    Kibo not yet found), and per Kibo the eggs that hatch it, from the egg tables above
   靈子 levels      CN/tables/soulessence_level.json, soulessence_rank.json (build_lingzi_levels)
+  profiles        CN/tables/char_data.json (birthdays), char_plot.json (titles and unlock requirements)
 """
 import json
 import subprocess
 import sys
 from collections import Counter
+from datetime import date
 from pathlib import Path
 
 from opencc import OpenCC
@@ -182,7 +184,7 @@ def main():
         'eggs': eggs, 'special_forms': special, 'kibo': kibo_more, 'entrust': entrust, 'abyss': abyss, 'player_level': player,
         'favorability': favor, 'home_level': home_level,
         'world_difficulty': world, 'achievements': achievements, 'unit_levels': unit_levels, 'talent': talent, 'home_tech': home_tech,
-        'gacha': gacha, 'lingzi_levels': build_lingzi_levels(),
+        'gacha': gacha, 'lingzi_levels': build_lingzi_levels(), 'profiles': build_profiles(favor),
     }
     (RECORDS / 'azurdata.json').write_text(json.dumps(out, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     print('azurdata', commit[:10], version['resource_versions']['default_package'], '| smelt', len(smelt),
@@ -590,6 +592,38 @@ def build_abyss():
     return {'modes': modes, 'direct_pass': skip, 'chapter': '第一章 稚嫩的羽翼', 'three_star_hero': hid, 'ja': ja}
 
 
+def main_story(task, names):
+    """Follow CompleteTask links, not numeric order. Only list main-tab tasks in the
+    release environment, excluding type 11 substeps and iOS review-only variants."""
+    import re
+    conditions = {r['id']: r['name'] for r in table('common_condition')['rows']}
+    if conditions[2004] != 'Level' or conditions[2007] != 'CompleteTask' or name_currency('10', None) != '星識經驗':
+        sys.exit('main story: condition or currency codes changed')
+    after = {}
+    for r in task['rows']:
+        if r['tabType'] != 1 or r['isReviewMode_tishen'] == 2 or r['type'] == 11:
+            continue
+        if r['type'] != 1 or r['filter'] != 1 or r['isReviewMode_tishen'] not in (0, 1):
+            sys.exit(f"main story: unexpected task {r['id']}")
+        prev = level = None
+        if r['unlockcondition']:
+            m = re.fullmatch(r'2007#(\d+)(?:\|2004#(\d+))?', r['unlockcondition'])
+            if not m:
+                sys.exit(f"main story {r['id']}: unexpected condition")
+            prev, level = int(m[1]), int(m[2]) if m[2] else None
+        xp = [int(x.split('#')[2]) for x in r['taskReward'].split('|') if x.startswith('10#10#')]
+        if prev in after or len(xp) > 1:
+            sys.exit(f"main story {r['id']}: ambiguous prerequisite chain or experience")
+        after[prev] = {'id': r['id'], 'name': names[r['id']], 'level': level, 'exp': xp[0] if xp else None}
+    chain, prev = [], None
+    while prev in after:
+        chain.append(after.pop(prev))
+        prev = chain[-1]['id']
+    if after or not chain:
+        sys.exit('main story: expected one connected task chain')
+    return chain
+
+
 def build_player_level():
     """星識等級 (player_level: 星识等级, 升级需要经验值, 体力上限, 奖励), and what it unlocks: system_unlock rows whose
     解锁且条件 joins conditions with && and names a level (common_condition 2004 Level, shown 星识等级需达到{playerlevel}级),
@@ -636,7 +670,7 @@ def build_player_level():
         unlocks.append({'name': s2tw.convert(names[r['id']]), 'parent': s2tw.convert(up) if up else None, 'level': lv,
                         'tasks': tasks})
     unlocks.sort(key=lambda u: u['level'])
-    return {'levels': levels, 'unlocks': unlocks}
+    return {'levels': levels, 'unlocks': unlocks, 'main_story': main_story(task, task_name)}
 
 
 def build_favorability():
@@ -725,6 +759,81 @@ def build_favorability():
         for x in likes:
             heroes[x]['likes'].append(name)
     return {'levels': levels, 'heroes': heroes, 'gifts': gifts}
+
+
+def build_profiles(favor):
+    """Read birthdays and actual plot rows. Check plot conditions against their hints and favorability levels."""
+    import re
+
+    data = table('char_data')
+    characters = {r['id']: r for r in data['rows']}
+    expected = set(favor['heroes']) | {'199001', '199002'}
+    if len(characters) != len(data['rows']) or {str(i) for i in characters} != expected:
+        sys.exit('char_data: expected one row per favorability hero and Starborn form')
+
+    profiles = {}
+    for hero, row in sorted(characters.items()):
+        birthday = data['texts']['zh-CN'][row['characterBirthday']]
+        if birthday == '？月？日':
+            birthday = None
+        else:
+            match = re.fullmatch(r'([1-9][0-9]?)月([1-9][0-9]?)日', birthday)
+            if not match:
+                sys.exit(f'char_data {hero}: unexpected birthday {birthday!r}')
+            try:
+                date(2000, *map(int, match.groups()))
+            except ValueError:
+                sys.exit(f'char_data {hero}: invalid birthday {birthday!r}')
+        profiles[str(hero)] = {'birthday': birthday, 'plots': []}
+
+    plot_data = table('char_plot')
+    rows = plot_data['rows']
+    texts = plot_data['texts']['zh-CN']
+    if len({r['id'] for r in rows}) != len(rows) or len({r['taskId'] for r in rows}) != len(rows):
+        sys.exit('char_plot: duplicate plot or task ID')
+    last_plot = {}
+    for row in sorted(rows, key=lambda r: (r['heroId'], r['order'])):
+        hero, plot = row['heroId'], row['id']
+        if hero not in characters:
+            sys.exit(f'char_plot {plot}: unknown character {hero}')
+        plots = profiles[str(hero)]['plots']
+        previous = last_plot.get(hero)
+        if row['order'] != len(plots) + 1 or row['exId'] != (previous['id'] if previous else 0):
+            sys.exit(f"char_plot {plot}: unexpected order {row['order']} or exId {row['exId']}")
+
+        condition = row['unlockCondition']
+        match = re.fullmatch(r'13000#([1-9][0-9]*)#([1-9][0-9]*)\|(2004|2007)#([1-9][0-9]*)', condition)
+        if not match or int(match[1]) != hero:
+            sys.exit(f'char_plot {plot}: unexpected unlock condition {condition!r}')
+        level, kind, value = int(match[2]), match[3], int(match[4])
+        player_level = None
+        if previous:
+            if kind != '2007' or value != previous['taskId']:
+                sys.exit(f'char_plot {plot}: unlock condition must reference the previous plot task')
+            extra_hint = '完成前置剧情任务后解锁'
+        else:
+            if kind != '2004':
+                sys.exit(f'char_plot {plot}: expected a player level condition for the first plot')
+            player_level = value
+            extra_hint = f'星识等级达到{value}级后解锁'
+
+        name = data['texts']['zh-CN'][characters[hero]['characterName']]
+        hints = [texts[k] for k in row['unlockConditionText'].split('|')]
+        if texts[row['name']] != name or hints != [f'{name}牵绊{level}级解锁', extra_hint]:
+            sys.exit(f'char_plot {plot}: unlock hints {hints!r} disagree with {condition!r}')
+        title = s2tw.convert(texts[row['title']])
+        if not title.strip() or any(p['title'] == title for p in plots):
+            sys.exit(f'char_plot {plot}: missing or duplicate title {title!r}')
+        plots.append({'title': title, 'level': level, 'player_level': player_level,
+                      'previous': plots[-1]['title'] if previous else None})
+        last_plot[hero] = row
+
+    for hero, profile in profiles.items():
+        levels = [p['level'] for p in profile['plots']]
+        rewards = favor['heroes'].get(hero, {}).get('plots', [])
+        if levels != [r['level'] for r in rewards]:
+            sys.exit(f'char_plot {hero}: levels {levels} disagree with favorability plot rewards')
+    return profiles
 
 
 def build_home_tech():

@@ -4,6 +4,7 @@ other facilities and the shop entry of 家园扩建许可 among them, and, for c
 
 Usage (in the site folder):
   python3 -I pipeline/fetch_promilia.py            # fetch what is missing
+  python3 -I pipeline/fetch_promilia.py --archives # character details only, after build_azurdata.py
   python3 -I pipeline/fetch_promilia.py --refresh  # fetch everything again
 
 robots.txt (read 2026-12-08) disallows /_admin/, /_stats/, /api/ingest/ and /api/dataset/ only;
@@ -40,6 +41,15 @@ def get(path):
 
 
 def main():
+    if '--archives' in sys.argv:
+        # Older cached hero catalogs omit the hotfix character 源千代.
+        profiles = json.loads((ROOT / 'records' / 'azurdata.json').read_text(encoding='utf-8'))['profiles']
+        localized = get('i18n/zh-Hant/catalogs/hero.json.gz')['items']
+        for hero in profiles:
+            get(f'details/hero/{hero}.json.gz')
+            if hero in localized:
+                get(f'i18n/zh-Hant/details/hero/{hero}.json.gz')
+        return
     manifest = get('manifest.json.gz')
     for m in ('hero', 'pet', 'soulessence', 'equipment', 'items'):
         cat = get(f'catalogs/{m}.json.gz')

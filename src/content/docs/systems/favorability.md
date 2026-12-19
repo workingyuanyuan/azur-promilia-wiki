@@ -1,7 +1,7 @@
 ---
 title: "好感度"
 description: "好感度是每位角色各自的等級，從 0 級升到 10 級共需 72000 經驗，贈送禮物可提升。"
-appliesTo: "國服 Android 客戶端 1.0.1（資源 3292500）的設定表，AzurPromiliaData commit 9af959edb3；道具名稱為台服客戶端的名稱，無台服名稱者為國服文字轉為繁體字"
+appliesTo: "國服 Android 客戶端 1.0.1（資源 3292500）的設定表，AzurPromiliaData commit 9af959edb3；道具名稱採台服名稱，無台服名稱的道具與個人劇情名稱為國服文字轉為繁體字"
 caveat: "每位角色喜愛 3 種禮物，送喜愛的禮物得到的好感度是一般的 1.5 倍。"
 lastVerified: 2026-12-11
 aliases:
@@ -23,6 +23,8 @@ aliases:
   - "郵局信件"
   - "邮局信件"
 sources:
+  - title: "AzurPromiliaData：CN/tables/char_plot.json，個人劇情名稱、星識等級與前置任務（國服 Android 1.0.1，資源 3292500；commit 9af959edb3）"
+    url: https://github.com/X-Zero-L/AzurPromiliaData/blob/9af959edb37ddbd432402ade149afcbf05c15963/CN/tables/char_plot.json
   - title: "AzurPromiliaData：CN/tables/hero_favorability_exp.json，好感度等級與升級經驗（國服 Android 1.0.1，資源 3292500；commit 9af959edb3）"
     url: https://github.com/X-Zero-L/AzurPromiliaData/blob/9af959edb37ddbd432402ade149afcbf05c15963/CN/tables/hero_favorability_exp.json
   - title: "AzurPromiliaData：CN/tables/hero_favorability_info.json，各角色各級的屬性加成、獎勵與解鎖（國服 Android 1.0.1，資源 3292500；commit 9af959edb3）"
@@ -52,7 +54,19 @@ sources:
 | 9 | 12500 | 56000 | 攻擊 +6 | — | 郵局信件 1 封 |
 | 10 | 16000 | 72000 | — | 各角色不同的道具 ×1 | 故事 1 篇 |
 
-- [塗山小玉](/characters/tushan-xiaoyu/)、[夏兒](/characters/shalle/)、[源千代](/characters/minamoto-chiyo/)另在好感度 3、6、10 級各解鎖一段劇情；完成後的獎勵：3 級秘虹晶 ×25、6 級秘虹晶 ×25、10 級牽絆靈子 ×1。
+## 個人劇情與解鎖條件
+
+| 角色 | 個人劇情 | 牽絆等級 | 其他解鎖條件 | 好感度說明中的完成獎勵 |
+| --- | --- | --- | --- | --- |
+| [塗山小玉](/characters/tushan-xiaoyu/) | 緣結一會·一 | 3 | 星識等級 25 級 | 秘虹晶 ×25 |
+| [塗山小玉](/characters/tushan-xiaoyu/) | 緣結一會·二 | 6 | 完成「緣結一會·一」 | 秘虹晶 ×25 |
+| [塗山小玉](/characters/tushan-xiaoyu/) | 緣結一會·三 | 10 | 完成「緣結一會·二」 | 牽絆靈子 ×1 |
+| [夏兒](/characters/shalle/) | 騎士之宴·一 | 3 | 星識等級 30 級 | 秘虹晶 ×25 |
+| [夏兒](/characters/shalle/) | 騎士之宴·二 | 6 | 完成「騎士之宴·一」 | 秘虹晶 ×25 |
+| [夏兒](/characters/shalle/) | 騎士之宴·三 | 10 | 完成「騎士之宴·二」 | 牽絆靈子 ×1 |
+| [源千代](/characters/minamoto-chiyo/) | 修行之道·一 | 3 | 星識等級 25 級 | 秘虹晶 ×25 |
+| [源千代](/characters/minamoto-chiyo/) | 修行之道·二 | 6 | 完成「修行之道·一」 | 秘虹晶 ×25 |
+| [源千代](/characters/minamoto-chiyo/) | 修行之道·三 | 10 | 完成「修行之道·二」 | 牽絆靈子 ×1 |
 
 ## 禮物
 

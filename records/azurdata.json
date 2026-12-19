@@ -20937,6 +20937,164 @@
      }
     ]
    }
+  ],
+  "main_story": [
+   {
+    "id": 106001,
+    "name": "星軌起始之跡",
+    "level": null,
+    "exp": null
+   },
+   {
+    "id": 106002,
+    "name": "星軌起始之跡",
+    "level": null,
+    "exp": null
+   },
+   {
+    "id": 106009,
+    "name": "夏露露村見聞",
+    "level": null,
+    "exp": 900
+   },
+   {
+    "id": 106010,
+    "name": "初見新芽山谷",
+    "level": null,
+    "exp": 1800
+   },
+   {
+    "id": 106012,
+    "name": "狼的指引",
+    "level": null,
+    "exp": null
+   },
+   {
+    "id": 106013,
+    "name": "狼的指引",
+    "level": null,
+    "exp": 1200
+   },
+   {
+    "id": 996001,
+    "name": "村民的心願",
+    "level": 1,
+    "exp": 1200
+   },
+   {
+    "id": 106014,
+    "name": "翅膀與尾巴",
+    "level": 15,
+    "exp": 1200
+   },
+   {
+    "id": 106015,
+    "name": "迫近的陰影",
+    "level": 15,
+    "exp": 1200
+   },
+   {
+    "id": 106016,
+    "name": "美食更勝言語",
+    "level": 20,
+    "exp": 1200
+   },
+   {
+    "id": 107016,
+    "name": "稚嫩的羽翼",
+    "level": 20,
+    "exp": 1000
+   },
+   {
+    "id": 108016,
+    "name": "森與霧之庭",
+    "level": 20,
+    "exp": 1200
+   },
+   {
+    "id": 106017,
+    "name": "圓月破碎之時",
+    "level": 25,
+    "exp": null
+   },
+   {
+    "id": 106027,
+    "name": "圓月破碎之時",
+    "level": null,
+    "exp": 1200
+   },
+   {
+    "id": 106018,
+    "name": "曾忘卻的真相",
+    "level": null,
+    "exp": 1200
+   },
+   {
+    "id": 106019,
+    "name": "歧路分途",
+    "level": null,
+    "exp": 1200
+   },
+   {
+    "id": 106020,
+    "name": "聖樹的職責",
+    "level": null,
+    "exp": 1200
+   },
+   {
+    "id": 106021,
+    "name": "如雪花紛起",
+    "level": null,
+    "exp": 1200
+   },
+   {
+    "id": 106022,
+    "name": "約定的夙願之星",
+    "level": null,
+    "exp": 1200
+   },
+   {
+    "id": 106023,
+    "name": "予你星光",
+    "level": null,
+    "exp": 1200
+   },
+   {
+    "id": 102010,
+    "name": "見習騎士的邂逅",
+    "level": null,
+    "exp": 1200
+   },
+   {
+    "id": 102015,
+    "name": "歡迎來到弗利斯",
+    "level": null,
+    "exp": 1200
+   },
+   {
+    "id": 102019,
+    "name": "鬼魂沉沒於此",
+    "level": null,
+    "exp": 1200
+   },
+   {
+    "id": 102025,
+    "name": "護寶少女與小毛賊",
+    "level": null,
+    "exp": 1200
+   },
+   {
+    "id": 102030,
+    "name": "風起前夕",
+    "level": null,
+    "exp": 1200
+   },
+   {
+    "id": 102035,
+    "name": "風暴陰霾之下",
+    "level": null,
+    "exp": 1200
+   }
   ]
  },
  "favorability": {
@@ -34482,5 +34640,160 @@
    }
   ],
   "checked": 77
+ },
+ "profiles": {
+  "101003": {
+   "birthday": "12月15日",
+   "plots": []
+  },
+  "101007": {
+   "birthday": "3月12日",
+   "plots": []
+  },
+  "101008": {
+   "birthday": "8月30日",
+   "plots": []
+  },
+  "101010": {
+   "birthday": "3月17日",
+   "plots": [
+    {
+     "title": "緣結一會·一",
+     "level": 3,
+     "player_level": 25,
+     "previous": null
+    },
+    {
+     "title": "緣結一會·二",
+     "level": 6,
+     "player_level": null,
+     "previous": "緣結一會·一"
+    },
+    {
+     "title": "緣結一會·三",
+     "level": 10,
+     "player_level": null,
+     "previous": "緣結一會·二"
+    }
+   ]
+  },
+  "101014": {
+   "birthday": "5月23日",
+   "plots": []
+  },
+  "102001": {
+   "birthday": "6月26日",
+   "plots": []
+  },
+  "103002": {
+   "birthday": "5月21日",
+   "plots": []
+  },
+  "104001": {
+   "birthday": "7月19日",
+   "plots": [
+    {
+     "title": "修行之道·一",
+     "level": 3,
+     "player_level": 25,
+     "previous": null
+    },
+    {
+     "title": "修行之道·二",
+     "level": 6,
+     "player_level": null,
+     "previous": "修行之道·一"
+    },
+    {
+     "title": "修行之道·三",
+     "level": 10,
+     "player_level": null,
+     "previous": "修行之道·二"
+    }
+   ]
+  },
+  "107001": {
+   "birthday": "4月11日",
+   "plots": []
+  },
+  "107002": {
+   "birthday": "2月25日",
+   "plots": []
+  },
+  "107003": {
+   "birthday": "5月3日",
+   "plots": []
+  },
+  "108001": {
+   "birthday": "8月2日",
+   "plots": []
+  },
+  "108002": {
+   "birthday": "9月15日",
+   "plots": []
+  },
+  "108003": {
+   "birthday": "10月7日",
+   "plots": []
+  },
+  "108005": {
+   "birthday": "6月1日",
+   "plots": []
+  },
+  "109001": {
+   "birthday": "2月15日",
+   "plots": []
+  },
+  "109002": {
+   "birthday": "1月6日",
+   "plots": [
+    {
+     "title": "騎士之宴·一",
+     "level": 3,
+     "player_level": 30,
+     "previous": null
+    },
+    {
+     "title": "騎士之宴·二",
+     "level": 6,
+     "player_level": null,
+     "previous": "騎士之宴·一"
+    },
+    {
+     "title": "騎士之宴·三",
+     "level": 10,
+     "player_level": null,
+     "previous": "騎士之宴·二"
+    }
+   ]
+  },
+  "111001": {
+   "birthday": "5月10日",
+   "plots": []
+  },
+  "112001": {
+   "birthday": "6月10日",
+   "plots": []
+  },
+  "112002": {
+   "birthday": "7月3日",
+   "plots": []
+  },
+  "199001": {
+   "birthday": null,
+   "plots": []
+  },
+  "199002": {
+   "birthday": null,
+   "plots": []
+  },
+  "199003": {
+   "birthday": "11月25日",
+   "plots": []
+  },
+  "199008": {
+   "birthday": "8月8日",
+   "plots": []
+  }
  }
 }

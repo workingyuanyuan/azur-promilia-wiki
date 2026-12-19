@@ -18,6 +18,7 @@ from the root pages.
 A line that must keep a hit carries the marker <!-- keep --> nowhere: rewrite it instead, or
 add the page to ALLOW below with the reason.
 """
+import json
 import os
 import pathlib
 import re
@@ -68,7 +69,6 @@ ALL_PAGES = False
 _launch = pathlib.Path(__file__).resolve().parent.parent / 'records' / 'launch.json'
 GAME_TEXT = []
 if _launch.exists():
-    import json
     _data = json.loads(_launch.read_text(encoding='utf-8'))
     for _c in _data.get('characters', {}).values():
         GAME_TEXT += [g['text'] for g in _c['skills'] + _c['grades']]
@@ -77,6 +77,12 @@ if _launch.exists():
     for _x in _data.get('lingzi', {}).values():
         GAME_TEXT += [_x['one'], _x['full']]
     GAME_TEXT = sorted({' '.join(t.strip() for t in g.split('\n') if t.strip()).replace('|', '／') for g in GAME_TEXT}, key=len, reverse=True)
+
+
+# Exclude exact archive title/text pairs on their own character pages.
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from archive_text import translations
+ARCHIVE_CELLS = translations()
 
 
 def body_of(text):
@@ -98,6 +104,8 @@ def check(path):
         if re.match(r'\[\^\w+\]:', line):
             continue  # a footnote's note names its source on purpose
         line = re.sub(r'\]\([^)]*\)', ']', line)  # link targets are addresses, not prose
+        for pair in ARCHIVE_CELLS.get(rel, ()):
+            line = line.removesuffix(pair)
         for g in GAME_TEXT:
             if g in line:
                 line = line.replace(g, '')
