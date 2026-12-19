@@ -1160,7 +1160,8 @@ def player_level_page():
             '## 主線劇情任務順序與星識經驗', '',
             '主線任務依序接取，從第二項起都要先完成上一項。星識等級一欄的「—」表示該任務沒有額外的等級條件。', '',
             table(['任務編號', '主線任務', '星識等級', '獎勵預覽的星識經驗'],
-                  [[t['id'], t['name'], t['level'], t['exp']] for t in P['main_story']])]
+                  [[t['id'], t['name'], t['level'], t['exp'] if t['exp'] is not None else '未列出']
+                   for t in P['main_story']])]
     desc = f"星識等級是玩家本身的等級：從 1 級升到 {L[-1]['lv']} 級共需 {total} 經驗，原初之流上限每一級都是 {cap}。"
     sources = [azd_source('CN/tables/player_level.json', '星識等級、升級經驗、體力上限、獎勵'),
                azd_source('CN/tables/system_unlock.json', '功能開放條件'),

@@ -32,7 +32,8 @@ def pair(name, text, overlay, where):
     result = {'name_cn': name, 'text_cn': text}
     for field, key, cn in [('name', 'title', name), ('text', 'body', text)]:
         if overlay is None:
-            tw = s2tw.convert(cn)
+            # In Kataru's question 只 means "only", not the classifier 隻.
+            tw = s2tw.convert(cn).replace('是不是隻有', '是不是只有')
         else:
             item = overlay[key]
             if item['status'] != 'official' or item['table'] != 'char_story':
