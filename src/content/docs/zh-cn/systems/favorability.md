@@ -1,7 +1,7 @@
 ---
 title: "好感度"
 description: "好感度是每位角色各自的等级，从 0 级升到 10 级共需 72000 经验，赠送礼物可提升。"
-appliesTo: "国服 Android 客户端 1.0.1（资源 3292500）的设定表，AzurPromiliaData commit 9af959edb3；道具名称为台服客户端的名称，无台服名称者为国服文字转为繁体字"
+appliesTo: "国服 Android 客户端 1.0.1（资源 3292500）的设定表，AzurPromiliaData commit 9af959edb3；道具名称采台服名称，无台服名称的道具与个人剧情名称为国服文字转为繁体字"
 caveat: "每位角色喜爱 3 种礼物，送喜爱的礼物得到的好感度是一般的 1.5 倍。"
 lastVerified: 2026-12-11
 aliases:
@@ -23,6 +23,8 @@ aliases:
   - "郵局信件"
   - "邮局信件"
 sources:
+  - title: "AzurPromiliaData：CN/tables/char_plot.json，个人剧情名称、星识等级与前置任务（国服 Android 1.0.1，资源 3292500；commit 9af959edb3）"
+    url: https://github.com/X-Zero-L/AzurPromiliaData/blob/9af959edb37ddbd432402ade149afcbf05c15963/CN/tables/char_plot.json
   - title: "AzurPromiliaData：CN/tables/hero_favorability_exp.json，好感度等级与升级经验（国服 Android 1.0.1，资源 3292500；commit 9af959edb3）"
     url: https://github.com/X-Zero-L/AzurPromiliaData/blob/9af959edb37ddbd432402ade149afcbf05c15963/CN/tables/hero_favorability_exp.json
   - title: "AzurPromiliaData：CN/tables/hero_favorability_info.json，各角色各级的属性加成、奖励与解锁（国服 Android 1.0.1，资源 3292500；commit 9af959edb3）"
@@ -52,7 +54,19 @@ sources:
 | 9 | 12500 | 56000 | 攻击 +6 | — | 邮局信件 1 封 |
 | 10 | 16000 | 72000 | — | 各角色不同的道具 ×1 | 故事 1 篇 |
 
-- [涂山小玉](/zh-cn/characters/tushan-xiaoyu/)、[夏儿](/zh-cn/characters/shalle/)、[源千代](/zh-cn/characters/minamoto-chiyo/)另在好感度 3、6、10 级各解锁一段剧情；完成后的奖励：3 级秘虹晶 ×25、6 级秘虹晶 ×25、10 级牵绊灵子 ×1。
+## 个人剧情与解锁条件
+
+| 角色 | 个人剧情 | 牵绊等级 | 其他解锁条件 | 好感度说明中的完成奖励 |
+| --- | --- | --- | --- | --- |
+| [涂山小玉](/zh-cn/characters/tushan-xiaoyu/) | 缘结一会·一 | 3 | 星识等级 25 级 | 秘虹晶 ×25 |
+| [涂山小玉](/zh-cn/characters/tushan-xiaoyu/) | 缘结一会·二 | 6 | 完成「缘结一会·一」 | 秘虹晶 ×25 |
+| [涂山小玉](/zh-cn/characters/tushan-xiaoyu/) | 缘结一会·三 | 10 | 完成「缘结一会·二」 | 牵绊灵子 ×1 |
+| [夏儿](/zh-cn/characters/shalle/) | 骑士之宴·一 | 3 | 星识等级 30 级 | 秘虹晶 ×25 |
+| [夏儿](/zh-cn/characters/shalle/) | 骑士之宴·二 | 6 | 完成「骑士之宴·一」 | 秘虹晶 ×25 |
+| [夏儿](/zh-cn/characters/shalle/) | 骑士之宴·三 | 10 | 完成「骑士之宴·二」 | 牵绊灵子 ×1 |
+| [源千代](/zh-cn/characters/minamoto-chiyo/) | 修行之道·一 | 3 | 星识等级 25 级 | 秘虹晶 ×25 |
+| [源千代](/zh-cn/characters/minamoto-chiyo/) | 修行之道·二 | 6 | 完成「修行之道·一」 | 秘虹晶 ×25 |
+| [源千代](/zh-cn/characters/minamoto-chiyo/) | 修行之道·三 | 10 | 完成「修行之道·二」 | 牵绊灵子 ×1 |
 
 ## 礼物
 

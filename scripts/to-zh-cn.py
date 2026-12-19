@@ -59,6 +59,11 @@ def one_line(t):
     return ' '.join(x.strip() for x in t.split('\n') if x.strip()).replace('|', '／')
 
 
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'pipeline'))
+from archive_text import translations
+ARCHIVE_CELLS = translations()
+
+
 GAME = {}
 if os.path.exists(launch):
     data = json.load(open(launch, encoding='utf-8'))
@@ -167,6 +172,11 @@ def page(src, rel):
         kept.append(m.group(0))
         return f'\ue000{len(kept) - 1}\ue001'
     body = JA_KEEP.sub(keep_ja, body)
+    for a, b in ARCHIVE_CELLS.get(rel, {}).items():
+        if a not in body:
+            sys.exit(f'{rel}: missing archive entry {a[:18]}')
+        body = body.replace(a, f'\ue000{len(kept)}\ue001')
+        kept.append(b)
     for k in GAME_KEYS:
         if k in body:
             body = body.replace(k, f'\ue000{len(kept)}\ue001')

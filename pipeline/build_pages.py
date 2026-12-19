@@ -19,11 +19,10 @@ from urllib.parse import quote
 
 from opencc import OpenCC
 
-# The community section's pages (pipeline/build_community.py); `-I` leaves this folder off sys.path.
-import importlib.util
-_spec = importlib.util.spec_from_file_location('build_community', Path(__file__).with_name('build_community.py'))
-build_community = importlib.util.module_from_spec(_spec)
-_spec.loader.exec_module(build_community)
+# The sibling modules are outside sys.path with `-I`.
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import build_community
+from archive_text import ARCHIVES, cells as archive_cells, variants
 
 tw2s = OpenCC('tw2s')
 
@@ -129,7 +128,7 @@ def kibo_azd(k):
                + ('，地名為國服文字轉為繁體字' if AZD_KIBO[k['id']]['place'] else ''))
     return body, sources, applies
 LAUNCH_APPLIES = (f"公測 1.0 的遊戲資料：國服 PC 客戶端 {LSRC['client']}（資源 {LSRC['package']}），"
-                  f"技能文字為台服客戶端（資源 {LSRC['tw_package']}）的原文，由星原檔案室解出，{LSRC['read']} 讀取")
+                  f"繁體版技能與背景故事採台服客戶端（資源 {LSRC['tw_package']}）原文，簡體版採國服原文，由星原檔案室解出，{LSRC['read']} 讀取")
 
 
 def launch_source(module, id_, title):
@@ -298,6 +297,38 @@ def launch_character(c):
     return {**c, **{k: L[k] for k in ('element', 'weapon', 'faction', 'race', 'rarity', 'class', 'name_en')}, 'type': t}, L
 
 
+def plot_rows(hero):
+    rewards = AZD['favorability']['heroes'][hero]['plots']
+    rows = []
+    for p, reward in zip(AZD['profiles'][hero]['plots'], rewards, strict=True):
+        other = (f"星識等級 {p['player_level']} 級" if p['player_level'] else f"完成「{p['previous']}」")
+        rows.append([p['title'], p['level'], other, f"{reward['name']} ×{reward['count']}"])
+    return rows
+
+
+PLOT_HEAD = ['個人劇情', '牽絆等級', '其他解鎖條件', '好感度說明中的完成獎勵']
+PLOT_SOURCE = azd_source('CN/tables/char_plot.json', '個人劇情名稱、星識等級與前置任務')
+
+
+def archive_sections(hero):
+    archive = ARCHIVES[hero]
+    body = []
+    if AZD['profiles'][hero]['plots']:
+        body += ['## 個人劇情', '', table(PLOT_HEAD, plot_rows(hero))]
+    bond = any(s['level'] for s in archive['stories'])
+    head = ['故事', '故事內容']
+    rows = [archive_cells(s) for s in archive['stories']]
+    if bond:
+        head.insert(0, '[牽絆等級](/systems/favorability/)')
+        for row, story in zip(rows, archive['stories']):
+            row.insert(0, story['level'])
+    body += ['## 角色檔案與背景故事', '', table(head, rows)]
+    for gender, key in variants(hero):
+        heading = '## 檔案語音' + (f'（{gender}）' if gender else '')
+        body += [heading, '', table(['語音', '台詞'], [archive_cells(v) for v in ARCHIVES[key]['voices']])]
+    return body
+
+
 def character_page(c, text, kibo_by_cn):
     c, L = launch_character(c)
     skills = []
@@ -322,6 +353,9 @@ def character_page(c, text, kibo_by_cn):
         ['日服名稱', NAMES_JA.get(c['slug'], {}).get('name_ja')], ['戰鬥定位', '、'.join(c['role'])], ['類型', c['type']], ['陣營', c['faction']], ['種族', c['race']],
         ['日文配音', text.get('cv_ja') or c['cv_ja']], ['加入版本', BUILD.get(c['release_version'], c['release_version'])],
     ]
+    profile = AZD['profiles'][c['id']]
+    if profile['birthday']:
+        facts.append(['生日', profile['birthday']])
     own = L and L['kibo'] and next((slug, k) for slug, k in LAUNCH_DATA['kibo'].items() if k['id'] == L['kibo'])
     if own:
         facts.append(['專屬奇波', f"[{own[1]['name']}](/kibo/{own[0]}/)：{own_kibo_how(c['name_tw'], own[1]['exclusive'])}"])
@@ -346,6 +380,7 @@ def character_page(c, text, kibo_by_cn):
     body += ['## 技能', '', text.get('skills_intro', ''), '', table(['技能', '種類', '效果（技能等級 1）', '技能等級 12 的倍率', '冷卻與消耗'], skills)]
     if L:
         body += ['## 定弦', '', table(['定弦', '名稱', '效果'], [[g['grade'], g['name'], game_text(g['text'])] for g in L['grades']])]
+    body += archive_sections(c['id'])
     changes = None if L else LAUNCH['characters'].get(c['slug'])
     if changes:
         # A skill kind becomes the skill's name on this page; slot 5 is the passive.
@@ -369,6 +404,22 @@ def character_page(c, text, kibo_by_cn):
         sources.append(POOL_SOURCES[c['type'] == '限定'])
     applies = (LAUNCH_APPLIES + '；戰鬥定位、日文配音與加入版本為 BWIKI 整理的資料' + ('；類型依官方機率公告的卡池名單' if c['type'] else '')
                if L else text['applies'])
+    if c['id'] == '199001':
+        sources.append(launch_source('hero', '199002', '星臨者（男）'))
+    if c['id'] == '104001':
+        package = ARCHIVES[c['id']]['package']
+        sources.append({'title': f'星原檔案室：源千代（國服 PC 資源 {package}，2026-12-19 讀取）',
+                        'url': 'https://promilia.wiki/zh-Hant/hero/104001'})
+        applies += f'；背景故事與檔案語音採國服 PC 資源 {package} 的文字，繁體版轉為繁體字'
+    else:
+        applies += '；檔案語音採國服台詞，繁體版轉為繁體字'
+    sources += [azd_source('CN/tables/char_data.json', '角色檔案'),
+                azd_source('CN/tables/char_story.json', '背景故事與解鎖條件'),
+                azd_source('CN/tables/char_voice.json', '檔案語音')]
+    applies += f'；角色檔案依{AZD_APPLIES}'
+    if profile['plots']:
+        sources += [PLOT_SOURCE, azd_source('CN/tables/hero_favorability_info.json', '個人劇情獎勵')]
+        applies += '，個人劇情名稱與解鎖條件依同版國服設定'
     if changes:
         sources.append({'title': src['title'], 'url': src['url']})
         applies += f"；公測改動讀自 {src['label']} 的 Bilibili 影片（{src['date']}）"
@@ -1106,18 +1157,21 @@ def player_level_page():
                   [[u['name'], u['parent'] or '—', u['level'],
                     '、'.join(f"完成任務「{t['name']}」" if t['whole'] else f"任務「{t['name']}」進行到指定步驟" for t in u['tasks']) or '—']
                    for u in P['unlocks']]),
-            '']
+            '## 主線劇情任務順序與星識經驗', '',
+            '主線任務依序接取，從第二項起都要先完成上一項。星識等級一欄的「—」表示該任務沒有額外的等級條件。', '',
+            table(['任務編號', '主線任務', '星識等級', '獎勵預覽的星識經驗'],
+                  [[t['id'], t['name'], t['level'], t['exp']] for t in P['main_story']])]
     desc = f"星識等級是玩家本身的等級：從 1 級升到 {L[-1]['lv']} 級共需 {total} 經驗，原初之流上限每一級都是 {cap}。"
     sources = [azd_source('CN/tables/player_level.json', '星識等級、升級經驗、體力上限、獎勵'),
                azd_source('CN/tables/system_unlock.json', '功能開放條件'),
                azd_source('CN/tables/common_condition.json', '條件 2004 星識等級、12045 與 2007 完成任務'),
-               azd_source('CN/tables/task.json', '任務名稱'),
+               azd_source('CN/tables/task.json', '主線任務名稱、接取條件與獎勵'),
                azd_source('CN/tables/currency.json', '貨幣名稱')]
     head = front('星識等級', desc,
                  f"{AZD_APPLIES}；功能、任務與貨幣的名稱為國服文字轉為繁體字",
                  f"開放功能的條件除了星識等級，多數還要求任務進度，兩者都達到才開放。",
                  sources,
-                 aliases=['星识等级', '玩家等級', '玩家等级', '帳號等級', '账号等级', '升級經驗', '体力上限', '體力上限', '連結力', '连结力'],
+                 aliases=['星识等级', '玩家等級', '玩家等级', '帳號等級', '账号等级', '升級經驗', '体力上限', '體力上限', '連結力', '连结力', '主線任務', '主线任务', '主線劇情', '主线剧情'],
                  verified='2026-12-11')
     return head + '\n' + '\n'.join(body)
 
@@ -1153,14 +1207,10 @@ def favorability_page():
         rows.append([x['lv'], x['exp'], run, '、'.join(f"{a['name']} +{a['value']}" for a in x['attrs']), '、'.join(rw), opens(x)])
     order = [h for h in OWNERS if h in H]
     plots = [h for h in order if H[h]['plots']]
-    by_plot = {json.dumps(H[h]['plots'], ensure_ascii=False) for h in plots}
-    if len(by_plot) != 1:
-        raise SystemExit('favorability: the 劇情 rewards differ between characters')
-    P = H[plots[0]]['plots']
     body = ['## 各級所需經驗與獎勵', '',
             table(['好感度等級', '從上一級升到這一級所需經驗', '從 0 級起累計', '屬性加成', '獎勵', '解鎖'], rows),
-            '- ' + '、'.join(OWNERS[h][1] for h in plots) + '另在好感度 ' + '、'.join(f"{p['level']}" for p in P)
-            + ' 級各解鎖一段劇情；完成後的獎勵：' + '、'.join(f"{p['level']} 級{p['name']} ×{p['count']}" for p in P) + '。', '',
+            '## 個人劇情與解鎖條件', '',
+            table(['角色', *PLOT_HEAD], [[OWNERS[h][1], *row] for h in plots for row in plot_rows(h)]),
             '## 禮物', '',
             table(['禮物', '好感度', '送給喜愛它的角色時的好感度'], [[g['name'], g['normal'], g['liked']] for g in G]),
             '## 各角色喜愛的禮物', '',
@@ -1168,14 +1218,14 @@ def favorability_page():
                   [[OWNERS[h][1], '、'.join(H[h]['likes']), H[h]['item']] for h in order]),
             '']
     desc = f"好感度是每位角色各自的等級，從 0 級升到 {top} 級共需 {total} 經驗，贈送禮物可提升。"
-    sources = [azd_source('CN/tables/hero_favorability_exp.json', '好感度等級與升級經驗'),
+    sources = [PLOT_SOURCE, azd_source('CN/tables/hero_favorability_exp.json', '好感度等級與升級經驗'),
                azd_source('CN/tables/hero_favorability_info.json', '各角色各級的屬性加成、獎勵與解鎖'),
                azd_source('CN/tables/hero_favorability_gift.json', '禮物的好感度與喜愛的角色'),
                azd_source('CN/tables/pet_attributeinheritance.json', '屬性名稱'),
                azd_source('CN/tables/currency.json', '貨幣名稱'),
                azd_source('CN/tables/common_item.json', '道具名稱')]
     head = front('好感度', desc,
-                 f"{AZD_APPLIES}；道具名稱為台服客戶端的名稱，無台服名稱者為國服文字轉為繁體字",
+                 f"{AZD_APPLIES}；道具名稱採台服名稱，無台服名稱的道具與個人劇情名稱為國服文字轉為繁體字",
                  f"每位角色喜愛 {likes} 種禮物，送喜愛的禮物得到的好感度是一般的 {float(ratio):g} 倍。",
                  sources,
                  aliases=['角色好感度', '好感度等級', '好感度等级', '牽絆', '牵绊', '牽絆等級', '牵绊等级', '牽絆禮物', '牵绊礼物',
@@ -1504,8 +1554,8 @@ def banners_page():
 
     def who(u):
         if not u.get('id'):
-            return u['name']
-        if u['kind'] == 'character':
+            name = u['name']
+        elif u['kind'] == 'character':
             c = chars.get(u['id'])
             if not c or c['name_tw'] != u['name']:
                 sys.exit(f"banners: character {u['id']} is {c and c['name_tw']}, the notice {u['name']}")
@@ -1547,7 +1597,7 @@ def banners_page():
                  '每期在結束日的 03:59（UTC+8）關閉；還沒抽到限定五星的保底抽數，會繼承到之後的同類限定卡池。',
                  sources,
                  aliases=['歷次觀測', '历次观测', '卡池歷史', '卡池历史', '限定卡池', 'UP 卡池', '弦定觀測', '羈點觀測',
-                          '桃箋為契', '緋影入懷', 'Azur Promilia banners'],
+                          *(b['name'] for b in BANNERS), 'Azur Promilia banners'],
                  verified='2026-12-12')
     return head + '\n' + '\n'.join(body)
 

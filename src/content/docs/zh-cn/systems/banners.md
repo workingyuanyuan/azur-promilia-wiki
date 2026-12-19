@@ -15,6 +15,8 @@ aliases:
   - "羈點觀測"
   - "桃箋為契"
   - "緋影入懷"
+  - "朧月綺影"
+  - "一刃入鞘"
   - "Azur Promilia banners"
 sources:
   - title: "《蓝色星原：旅谣》弦定观测「桃笺为契」公告（港澳台官方网站，2026-11-24）"
@@ -40,4 +42,4 @@ sources:
 | 桃笺为契 | [弦定观测](/zh-cn/systems/gacha/) | [涂山小玉](/zh-cn/characters/tushan-xiaoyu/) | [枫糖](/zh-cn/characters/maple/)、[艾妮丝](/zh-cn/characters/anais/) | 2026-11-26 开服后 | 2026-12-17 03:59 | [2026-11-24](https://azurpromilia.jimi-global.com/home/news/detail/912432571017728000) |
 | 绯影入怀 | [羁点观测](/zh-cn/systems/gacha/) | 花之舞 | 折纸寄情（限定）、未来之星、一点都不痛 | 2026-11-26 开服后 | 2026-12-17 03:59 | [2026-11-25](https://azurpromilia.jimi-global.com/home/news/detail/912435329720520704) |
 | 胧月绮影 | [弦定观测](/zh-cn/systems/gacha/) | [源千代](/zh-cn/characters/minamoto-chiyo/) | [诺诺](/zh-cn/characters/nono/)、[卡塔露](/zh-cn/characters/kataru/) | 2026-12-17 更新后 | 2027-01-05 03:59 | [2026-12-17](https://azurpromilia.jimi-global.com/home/news/detail/921452927871225856) |
-| 一刃入鞘 | [羁点观测](/zh-cn/systems/gacha/) | 斩尽妖影 | 庭有时雨、汁石就是力量、攀高的幼崽 | 2026-12-17 更新后 | 2027-01-05 03:59 | [2026-12-17](https://azurpromilia.jimi-global.com/home/news/detail/921453300975538176) |
+| 一刃入鞘 | [羁点观测](/zh-cn/systems/gacha/) | 斩尽妖影 | 庭有时雨（限定）、汁石就是力量、攀高的幼崽 | 2026-12-17 更新后 | 2027-01-05 03:59 | [2026-12-17](https://azurpromilia.jimi-global.com/home/news/detail/921453300975538176) |

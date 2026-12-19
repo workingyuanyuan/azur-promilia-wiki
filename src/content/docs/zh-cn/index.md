@@ -1,7 +1,7 @@
 ---
 title: "蓝色星原：旅谣 Wiki"
 description: 《蓝色星原：旅谣》(Azur Promilia) 是积咪网络开发的开放世界动作角色扮演游戏，与奇波结伴冒险，2026-11-26 公测。
-appliesTo: 《蓝色星原：旅谣》港澳台服；角色、奇波、灵子与装备为公测 1.0 的游戏资料（国服 PC 客户端 1.0.0.30；角色与奇波的文字为台服客户端的原文），其他页面各自注明资料的版本
+appliesTo: 《蓝色星原：旅谣》港澳台服；角色、奇波、灵子与装备为公测 1.0 的游戏资料（国服 PC 客户端 1.0.0.30；角色与奇波的文字依台服或国服客户端），其他页面各自注明资料的版本
 caveat: 公测前的测试版（旅迹测试、恒序测试等）与公测 1.0 的数值与技能不同，例如多数灵子的副属性在公测改过。英文 Open Beta 预定 2027 年夏季。
 lastVerified: 2026-12-08
 effectiveDate: 2026-11-20
@@ -37,7 +37,7 @@ sources:
 
 | 项目 | 内容 |
 | --- | --- |
-| [角色](/zh-cn/characters/) | 可用角色的稀有度、属性、职业、武器、技能与定弦 |
+| [角色](/zh-cn/characters/) | 可用角色的稀有度、属性、职业、武器、技能、定弦、档案语音与背景故事 |
 | [奇波](/zh-cn/kibo/) | 可捕捉、可骑乘、在家园工作的伙伴；[家园工作查询](/zh-cn/kibo/work/)、[骑乘查询](/zh-cn/kibo/riding/)；[依属性](/zh-cn/kibo/elements/)：[火](/zh-cn/kibo/elements/fire/)、[水](/zh-cn/kibo/elements/water/)、[风](/zh-cn/kibo/elements/wind/)、[雷](/zh-cn/kibo/elements/thunder/)、[冰](/zh-cn/kibo/elements/ice/)、[木](/zh-cn/kibo/elements/wood/)、[地](/zh-cn/kibo/elements/earth/)、[光](/zh-cn/kibo/elements/light/)、[暗](/zh-cn/kibo/elements/dark/) |
 | [系统](/zh-cn/systems/) | [观测（抽卡）](/zh-cn/systems/gacha/)的卡池与保底；[卡池列表](/zh-cn/systems/banners/)；[灵子](/zh-cn/systems/lingzi/)与其[等级与突破](/zh-cn/systems/lingzi-level/)；[装备](/zh-cn/systems/gear/)；[奇波养成](/zh-cn/systems/kibo/)；[奇波蛋](/zh-cn/systems/kibo-eggs/)；[属性克制](/zh-cn/systems/elements/)；[战斗公式](/zh-cn/systems/combat/)；[家园](/zh-cn/systems/housing/)；[委托](/zh-cn/systems/entrust/)与体力；[日渡尘影](/zh-cn/systems/abyss/)；[星识等级](/zh-cn/systems/player-level/)；[好感度](/zh-cn/systems/favorability/)；[家园等级](/zh-cn/systems/home-level/)；[家园心得](/zh-cn/systems/home-tech/)；[世界难度](/zh-cn/systems/world-difficulty/)；[成就](/zh-cn/systems/achievements/)；[角色等级与突破](/zh-cn/systems/character-level/)；[奇波等级](/zh-cn/systems/kibo-level/)；[星赐临阶](/zh-cn/systems/stargift/)；[服务器与语言](/zh-cn/systems/servers/) |
 | [社群攻略](/zh-cn/community/) | 玩家发表的[强度榜](/zh-cn/community/tier-list/)、[配队](/zh-cn/community/teams/)、[伤害计算](/zh-cn/community/damage/)、[家园配置](/zh-cn/community/housing/)与[角色养成](/zh-cn/community/builds/) |
