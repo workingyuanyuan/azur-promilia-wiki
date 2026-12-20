@@ -79,6 +79,20 @@ The texts were then reworded to read after 「建議」. A second Sonnet pass on
 
 The prose reader (Gemini via `agy -p`, started from a wrapper since the sandbox refuses an env prefix) read 106 units. It flagged 1 record that repeated the one before it (the 璐璐卡 charge), and that record was dropped.
 
+2026-12-21, unattended watch, `community/teams`, `community/builds`, `community/damage`: three guides to 源千代, 107 records. Claude Opus wrote them from the burned-in subtitles and charts (RapidOCR, one frame a second), the frames, the pinned comments and the creators' replies:
+- 黑禮服え's review (`BV1BrmfzKEC4`, 30): 1 team row with each member's Kibo, 6 team comparisons, 1 gear choice and 22 play records; 6 of the 30 rest on the pinned chart or the creator's replies.
+- 春風滿馬's guide (`BV1xEmRzvEYS`, 39): 3 team rows, 3 gear choices and 33 play records.
+- 牢林丶's guide (`BV1rQmZzzEfN`, 38): 1 team row, 6 gear choices and 31 play records.
+
+Claude Sonnet checked every record against the frames, the OCR and the comments, one reader per video. None was wrong:
+- 黑禮服え: 24 of 30 confirmed and 6 partly. Fixed: the 2+2 record now carries the 0 定弦 condition (姬瑟貝露 with her exclusive and the crit Kibo still short of 100%); 修行中 is +320 attack with matching gear, about 20% below the exclusive; the swap of the 2 號位 Kibo names its three causes of crit overflow and why 獄鬼面; the reply on dark Kibo is for the 輪椅軸.
+- 春風滿馬: 33 of 39 confirmed and 6 partly. Three of the partly records were minor: set names taken from the records and not shown in the video, and the Kibo name 流光燼滅星喵 as the records spell it. Fixed: the 阿比 and 璐璐卡 row is for a team without 姬瑟貝露; the 藏鋒破勢 stacking record no longer adds the weapon; 質變 was dropped. The checker could not run the name lookup. Claude Opus checked the set names of the teammates' cards against `records/launch.json`.
+- 牢林丶: 36 of 39 confirmed and 3 partly. Fixed: 蘭香子's 行旅磨鋒 is for the direct-damage team; 姬瑟貝露 比較適配, not 最適合; 霜雪萬年 named as a weapon. The ring 「散華之月」 on the chart is not a game name and stays out.
+
+Claude Opus then reworded the records that opened with 作者說 so that the page's 「建議」 reads, and dropped one 牢林丶 remark that advised nothing. The prose reader (Claude Sonnet via `claude -p`) read 101 units. It flagged two:
+- 春風滿馬's conditions, which described the video. They were rewritten and passed.
+- The builds cell of the section's topic table, whose earlier version had passed with one creator fewer. It was accepted with that reason.
+
 2026-12-18, unattended watch, `community/teams`, `community/builds`: two guides, 126 records, written by Claude Opus from the burned-in subtitles, cards and charts (RapidOCR, one frame a second) and the frames:
 - 龍煞_在藍色星原養老's team guide for every main damage dealer (`BV1qtmUzNEhf`, 54: 27 team rows with each member's Kibo, 7 gear choices, 20 play records, 7 of them from the creator's replies). Teammates' 靈子, weapons and gear on the cards are not recorded.
 - 花舞組Official's build charts for six main damage dealers (`BV1j1kqzxEmd`, 72: 10 team rows, 10 gear choices, 52 play records, 5 of them from the creator's replies).

@@ -87,6 +87,28 @@ What each source allows, how it is read, what was found in it, and what each par
   - Element damage bonuses add up within one multiplier, so later bonuses gain less; in-battle attack bonuses from teammates and Kibo are a multiplier apart from the panel's attack; 20% 破甲 counts as about 10% damage. The video credits the NGA post 《蓝原数据机制导论》 (`tid=47985685`), which is to be read at its origin (`BV1j1kqzxEmd` 0:27–2:05).
   - 陷陣勇志 effects of the same name do not stack (reply `323103675825`).
   - 藏鋒破勢 has no 4-star pieces, while 長空協奏 and 昂揚巡禮 do (`BV1j1kqzxEmd` 2:31, 3:31); `records/launch.json` agrees.
+- Read on 2026-12-21 by the unattended watch (`pnpm scout read` for each, with the pinned comment and the creator's replies). Three guides to 源千代, all published 2026-12-17:
+  - 黑禮服え's review (`BV1BrmfzKEC4`, with charts comparing 靈子, teams, Kibo and 定弦, and a build chart in the pinned comment)
+  - 春風滿馬's guide (`BV1xEmRzvEYS`, with a build chart for 源千代, 蘭香子 and 姬瑟貝露, and the rotations)
+  - 牢林丶's guide (`BV1rQmZzzEfN`, with a gear chart, the 靈子 cards and the rotation for 深淵 3-7)
+
+  How they were read:
+  - The burned-in Simplified subtitles and the charts were read by OCR (RapidOCR, one frame a second) and on the frames.
+  - The videos were fetched with `bili-dl`.
+  - 牢林丶's gear chart names the 藏鋒破勢 ring 「散華之月」; the game has 散月之華, so the record leaves that piece out.
+  - 斬盡妖影 and 庭有時雨 are absent from the launch 靈子, so the records name them only in text.
+  - Claude Sonnet checked every record; the counts are in `reviews/work-log.md`.
+
+  Leads for the fact pages, not yet checked against game data:
+  - 源千代 (`BV1xEmRzvEYS`, `BV1BrmfzKEC4`, `BV1rQmZzzEfN`):
+    - 業火 caps at 6.
+    - 星鳴技 gives 3 業火 and 1 暗印記 (10 s cooldown), 星決技 4 業火 and 2 暗印記, the fully charged 重擊 3 業火, 星攜技 and a perfect parry 2 業火 each.
+    - From the third hit, each 普攻 hit spends 業火 for a 鬼手 strike.
+    - With at least 2 暗印記 the passive raises 鬼手 damage by 50%.
+    - Damage taken while charging 重擊 is cut by 80%.
+    - 登龍 (the dodge counter) spends 1 業火 for one 鬼手.
+  - 斬盡妖影 stacks 利刃: 1 from 重擊, 2 from 星鳴技 and 3 from 星決技, up to 4 stacks for 12 s. Each source has a 3 s cooldown, and each stack gives 5% crit rate and 14% crit damage. 牢林丶 found that 星鳴技 still triggers it with one 暗印記 and 星決技 with none.
+  - 藏鋒破勢's 4-piece 勁貫·累勢 stacks attack and crit damage on 普攻 crits (`BV1xEmRzvEYS`).
 
 ## What the pages rest on
 

@@ -1,9 +1,9 @@
 ---
 title: "配队"
-description: "《蓝色星原：旅谣》公测 1.0 的玩家配队：17 位创作者为 8 名主力排的三人队伍。"
-appliesTo: "公测 1.0；29 部 Bilibili 视频（2026-11-26 至 2026-12-16 发布，2026-11-27、2026-11-28、2026-12-01、2026-12-02、2026-12-09、2026-12-10、2026-12-12、2026-12-14、2026-12-16、2026-12-17、2026-12-18 读取）"
+description: "《蓝色星原：旅谣》公测 1.0 的玩家配队：17 位创作者为 9 名主力排的三人队伍。"
+appliesTo: "公测 1.0；32 部 Bilibili 视频（2026-11-26 至 2026-12-17 发布，2026-11-27、2026-11-28、2026-12-01、2026-12-02、2026-12-09、2026-12-10、2026-12-12、2026-12-14、2026-12-16、2026-12-17、2026-12-18、2026-12-21 读取）"
 caveat: "一列的 3 号队友是择一，不是同时上场；各创作者的评估条件不同，从新手开荒到毕业练度都有。"
-lastVerified: 2026-12-18
+lastVerified: 2026-12-21
 aliases:
   - "配隊"
   - "隊伍搭配"
@@ -69,12 +69,22 @@ sources:
     url: https://www.bilibili.com/video/BV1qtmUzNEhf/
   - title: "【蓝色星原】公测输出角色配队配装一图流攻略（Bilibili，花舞组Official，2026-12-03）"
     url: https://www.bilibili.com/video/BV1j1kqzxEmd/
+  - title: "【蓝色星原】源·千代详细评测 养成总结一图流 配装配队解析，奇波推荐携带（Bilibili，黑礼服え，2026-12-17）"
+    url: https://www.bilibili.com/video/BV1BrmfzKEC4/
+  - title: "【蓝色星原】输出爆炸！源千代技能解析&养成作业一图流 冷热启动懒人轴 定弦推荐 配队养成（Bilibili，春风满马，2026-12-17）"
+    url: https://www.bilibili.com/video/BV1xEmRzvEYS/
+  - title: "【蓝色星原】T0大C!源千代攻略：机制/手法/灵子/装备/配队/奇波/实战循环（Bilibili，牢林丶，2026-12-17）"
+    url: https://www.bilibili.com/video/BV1rQmZzzEfN/
 ---
 
 ## 两份以上都列出的队伍
 
 | 主力 | 队友 | 列出的创作者 |
 | --- | --- | --- |
+| [源千代](/zh-cn/characters/minamoto-chiyo/) | [姬瑟贝露](/zh-cn/characters/cathbelle/)、[星临者](/zh-cn/characters/starborn/) | [黑礼服え](https://www.bilibili.com/video/BV1BrmfzKEC4/#reply327308136944)、[牢林丶](https://www.bilibili.com/video/BV1rQmZzzEfN/) |
+| [源千代](/zh-cn/characters/minamoto-chiyo/) | [姬瑟贝露](/zh-cn/characters/cathbelle/)、[璐璐卡](/zh-cn/characters/luruka/) | 黑礼服え、[春风满马](https://www.bilibili.com/video/BV1xEmRzvEYS/)、牢林丶 |
+| [源千代](/zh-cn/characters/minamoto-chiyo/) | [姬瑟贝露](/zh-cn/characters/cathbelle/)、[兰香子](/zh-cn/characters/lan-xiangzi/) | 黑礼服え、春风满马、牢林丶 |
+| [源千代](/zh-cn/characters/minamoto-chiyo/) | [阿比](/zh-cn/characters/abyy/)、[璐璐卡](/zh-cn/characters/luruka/) | 黑礼服え、春风满马 |
 | [佩佩](/zh-cn/characters/pei-pei/) | [兰香子](/zh-cn/characters/lan-xiangzi/)、[姬瑟贝露](/zh-cn/characters/cathbelle/) | [叫我棉被](https://www.bilibili.com/video/BV1A4ymzKEmY/)、[蓝哲秽土转生版](https://www.bilibili.com/video/BV1WdC2zYExe/)、[龙煞_在蓝色星原养老](https://www.bilibili.com/video/BV1qtmUzNEhf/) |
 | [佩佩](/zh-cn/characters/pei-pei/) | [阿比](/zh-cn/characters/abyy/)、[璐璐卡](/zh-cn/characters/luruka/) | 叫我棉被、[带侠虎](https://www.bilibili.com/video/BV13216zAEq2/)、蓝哲秽土转生版、龙煞_在蓝色星原养老、[花舞组Official](https://www.bilibili.com/video/BV1j1kqzxEmd/) |
 | [佩佩](/zh-cn/characters/pei-pei/) | [诺诺](/zh-cn/characters/nono/)、[艾妮丝](/zh-cn/characters/anais/) | [春风满马](https://www.bilibili.com/video/BV11R17ztEXK/)、[龙煞_在蓝色星原养老](https://www.bilibili.com/video/BV1ogCizWEXT/)、[橡果栗攻略队](https://www.bilibili.com/video/BV14q1XzoE9m/) |
@@ -115,6 +125,16 @@ sources:
 | [忒拉拉](/zh-cn/characters/terara/) | [寒悠悠](/zh-cn/characters/han-youyou/)、[兰香子](/zh-cn/characters/lan-xiangzi/) | 叫我棉被、花舞组Official |
 | [西芙莉雅](/zh-cn/characters/symphoria-tarandelion/) | [星临者](/zh-cn/characters/starborn/)、[莉莉](/zh-cn/characters/lily/) | 带侠虎、龙煞_在蓝色星原养老 |
 | [西芙莉雅](/zh-cn/characters/symphoria-tarandelion/) | [莉莉](/zh-cn/characters/lily/)、[米砂](/zh-cn/characters/metsa/) | 春风满马、橡果栗攻略队、龙煞_在蓝色星原养老 |
+
+## 源千代
+
+| 创作者 | 2 号队友 | 3 号队友（择一） | 奇波（主力；2 号；3 号） |
+| --- | --- | --- | --- |
+| [黑礼服え](https://www.bilibili.com/video/BV1BrmfzKEC4/#reply327308136944) | [姬瑟贝露](/zh-cn/characters/cathbelle/)、[法兰塔](/zh-cn/characters/faridah/)、[阿比](/zh-cn/characters/abyy/) | [兰香子](/zh-cn/characters/lan-xiangzi/)、[璐璐卡](/zh-cn/characters/luruka/)、[卡塔露](/zh-cn/characters/kataru/)、[星临者](/zh-cn/characters/starborn/) | [星云伊欧](/zh-cn/kibo/xingyunyiou/)；[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)；[黑白无安](/zh-cn/kibo/heibaiwuan/) |
+| [春风满马](https://www.bilibili.com/video/BV1xEmRzvEYS/) | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [兰香子](/zh-cn/characters/lan-xiangzi/) | [怯影之翼](/zh-cn/kibo/qieyingzhiyi/)或[星云伊欧](/zh-cn/kibo/xingyunyiou/)；[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)或[星云伊欧](/zh-cn/kibo/xingyunyiou/)或[狱鬼面](/zh-cn/kibo/yuguimian/)；[黑白无安](/zh-cn/kibo/heibaiwuan/) |
+| 春风满马（下位） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [璐璐卡](/zh-cn/characters/luruka/) | — |
+| 春风满马（没有姬瑟贝露时） | [阿比](/zh-cn/characters/abyy/) | [璐璐卡](/zh-cn/characters/luruka/) | — |
+| [牢林丶](https://www.bilibili.com/video/BV1rQmZzzEfN/) | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [璐璐卡](/zh-cn/characters/luruka/)、[兰香子](/zh-cn/characters/lan-xiangzi/)、[星临者](/zh-cn/characters/starborn/) | — |
 
 ## 佩佩
 
@@ -346,3 +366,6 @@ sources:
 | [问号七月三](https://www.bilibili.com/video/BV1mPCyz8EPw/) | 涂山小玉一人的攻略：技能机制、以涂山小玉、枫糖、米砂一队示范的循环、灵子、装备、奇波与三支配队，以及用击破奇波抢在首领狂暴前破韧的尝试；视频把星临者叫作主角 |
 | [龙煞_在蓝色星原养老](https://www.bilibili.com/video/BV1qtmUzNEhf/) | 爆发与猛攻两类主力的 27 支三人队伍（佩佩、夏儿、涂山小玉、红宝石、末音、忒拉拉、西芙莉雅），每名队员一张卡列灵子、奇波、武器与装备，另有卡塔露的养成；奇波与灵子各从所列中择一、同队不重复（音霸蛙除外）；短轴指一轮技能结束就打倒目标，长轴指一轮打不死；作者预设定弦为 0+0 或 0+1，高定弦时的奇波与装备搭配可能不同，测试时用轮椅轴（视频简介） |
 | [花舞组Official](https://www.bilibili.com/video/BV1j1kqzxEmd/) | 涂山小玉、红宝石、末音、忒拉拉、夏儿、佩佩六位输出角色各一张养成一图流（定弦、技能循环、装备、灵子、配队、奇波），另有队友装备的通用搭配；作者说开荒阶段的攻略仅供参考（视频简介） |
+| [黑礼服え](https://www.bilibili.com/video/BV1BrmfzKEC4/) | 源千代一人的评测：机制、灵子、装备、定弦、队友与奇波，一图流贴在置顶留言；伤害比以源千代 0+1、四星 6+5、装备全满计算（作者回复），倒地期间取 1.3 套循环吃满增伤；灵子以专武斩尽妖影为 100%，队伍与奇波以源千代与三只奇波的合计伤害、最高的一组为 100%，定弦是姬瑟贝露与兰香子队伍中每一定弦比前一定弦的提升 |
+| [春风满马](https://www.bilibili.com/video/BV1xEmRzvEYS/) | 源千代的养成与连招，配队以源千代、兰香子、姬瑟贝露为首选；连招分对单有前置资源、对单无前置资源与对群小怪三种情境 |
+| [牢林丶](https://www.bilibili.com/video/BV1rQmZzzEfN/) | 源千代一人的攻略：机制、手法、灵子、装备、配队、奇波与实战循环；作者的源千代带专武斩尽妖影，暴击率以 0+1 计；两套 4 件套的加成是作者自己配装的合计（含武器）；实战演示的队伍为源千代、姬瑟贝露、璐璐卡，打深渊 3-7 |
