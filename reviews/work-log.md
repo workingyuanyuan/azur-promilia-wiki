@@ -79,6 +79,20 @@ The texts were then reworded to read after 「建議」. A second Sonnet pass on
 
 The prose reader (Gemini via `agy -p`, started from a wrapper since the sandbox refuses an env prefix) read 106 units. It flagged 1 record that repeated the one before it (the 璐璐卡 charge), and that record was dropped.
 
+2026-12-22, unattended watch, `community/tier-list`, `community/teams`, `community/builds`, `community/damage`: four guides, 191 records. Claude Opus (one subagent per video) wrote them from the burned-in subtitles and cards (RapidOCR, one frame a second), the frames, the pinned comments and the creators' replies:
+- 叫我棉被's guide to 源千代 (`BV1LCmRzEEFF`, 41): 3 team rows, 7 gear choices, the gear order, 定弦 picks and 29 play records, one from a reply.
+- 絕不是dd's tier list (`BV1REm9z1E1m`, 46): 24 tiers, 5 team rows and 17 play records.
+- 丸子's guide to 源千代 (`BV1EemRzsEUo`, 56): 8 team rows, 4 gear choices, the gear order, 7 定弦 comparisons and 36 play records; 8 rest on the pinned comment or replies.
+- 阿酷Cool's guide to 源千代 (`BV1QpmQzNE3R`, 48): 2 team rows with each member's Kibo, 4 gear sets and 42 play records; 17 rest on the creator's replies.
+
+Claude Sonnet checked every record with its own frames and OCR, one reader per video (the tier list also by Qwen3-ASR and whisper). None was wrong:
+- 叫我棉被: 38 of 41 confirmed and 3 partly, all seconds (the team row's third member at 23, the 定弦 picks at 441, the 定弦 gains at 435); 蘭香子's two weapons are now 二選一. The Kibo 「蝙蝠」 of the reply stays unnamed.
+- 絕不是dd: 42 of 46 confirmed and 4 partly, wording: 個人 restored to the 紅寶石 pick, 莉莉 as 米砂's 下位替代, the 末音 team's 重開, 璐璐卡's crit for 夏兒 and 佩佩. All 24 tiers held, 洛卿 on the chart alone; 「女仆」 read as 姬瑟貝露 from the card that follows.
+- 丸子: 49 of 56 confirmed and 7 partly, conditions: the 91% crit is at 0 定弦 with 庭有時雨, the 阿比 reply keeps the viewer's 璐璐卡 and 阿比, the 900 破韌 is at 0 定弦, the rotation is the one with 蘭香子, the first-step swap names no character, the 定弦 base drops an inferred 斬盡妖影.
+- 阿酷Cool: 39 of 48 confirmed and 9 partly: the gear stage is 推薦, not 畢業; 姬瑟貝露's rotation starts with 星攜技; an added 少放幾次重擊 and an inferred 專武 removed; the 2+2 reply keeps 加超限; the 夏兒 reply keeps 1+1 and 0+0; 「星火喵」, not in the records, left out.
+
+`build_community.py` needs `damage_note` for a source with 定弦 comparisons; 丸子's says the base. Two sources' conditions lost a clause that described the video. The prose reader (Claude Sonnet via `claude -p`) read 182 units over four runs. It flagged the conditions of 叫我棉被 and 阿酷Cool, which listed what the guide covers; both were rewritten as conditions and passed. After a gear stage was renamed (二選一, since the nested brackets of 推薦（二選一） hid the creator's link from `checkCommunity`), it read the teams page again and flagged two cells of the 源千代 rows of the comparison table, which list the creators who give that team; both were accepted, since naming the creators is the attribution the section requires and the same cells with fewer names had passed.
+
 2026-12-21, unattended watch, `community/teams`, `community/builds`, `community/damage`: three guides to 源千代, 107 records. Claude Opus wrote them from the burned-in subtitles and charts (RapidOCR, one frame a second), the frames, the pinned comments and the creators' replies:
 - 黑禮服え's review (`BV1BrmfzKEC4`, 30): 1 team row with each member's Kibo, 6 team comparisons, 1 gear choice and 22 play records; 6 of the 30 rest on the pinned chart or the creator's replies.
 - 春風滿馬's guide (`BV1xEmRzvEYS`, 39): 3 team rows, 3 gear choices and 33 play records.

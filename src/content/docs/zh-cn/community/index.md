@@ -1,9 +1,9 @@
 ---
 title: "社群攻略"
-description: "《蓝色星原：旅谣》公测 1.0 攻略：强度榜、配队、伤害计算、家园配置与角色养成，出自 18 位 Bilibili、YouTube 创作者。"
-appliesTo: "公测 1.0；42 部 Bilibili 视频、1 部 YouTube 视频（2026-11-26 至 2026-12-17 发布，2026-11-27、2026-11-28、2026-11-30、2026-12-01、2026-12-02、2026-12-09、2026-12-10、2026-12-12、2026-12-14、2026-12-16、2026-12-17、2026-12-18、2026-12-21 读取）"
+description: "《蓝色星原：旅谣》公测 1.0 攻略：强度榜、配队、伤害计算、家园配置与角色养成，出自 19 位 Bilibili、YouTube 创作者。"
+appliesTo: "公测 1.0；46 部 Bilibili 视频、1 部 YouTube 视频（2026-11-26 至 2026-12-17 发布，2026-11-27、2026-11-28、2026-11-30、2026-12-01、2026-12-02、2026-12-09、2026-12-10、2026-12-12、2026-12-14、2026-12-16、2026-12-17、2026-12-18、2026-12-21、2026-12-22 读取）"
 caveat: "每项评价都是具名创作者的看法，各有自己的梯度与评估条件，不是游戏资料。"
-lastVerified: 2026-12-21
+lastVerified: 2026-12-22
 aliases:
   - "攻略"
   - "Azur Promilia guides"
@@ -94,17 +94,25 @@ sources:
     url: https://www.bilibili.com/video/BV1xEmRzvEYS/
   - title: "【蓝色星原】T0大C!源千代攻略：机制/手法/灵子/装备/配队/奇波/实战循环（Bilibili，牢林丶，2026-12-17）"
     url: https://www.bilibili.com/video/BV1rQmZzzEfN/
+  - title: "蓝色星原1.0下半全角色强度榜，暗系大C源千代登场，开服半个月各角色真实就业到底如何！（Bilibili，绝不是dd，2026-12-17）"
+    url: https://www.bilibili.com/video/BV1REm9z1E1m/
+  - title: "【蓝色星原】源千代最强配队！奇波推荐！实战手法攻略！灵子装备队友推荐！定弦解析与抽取建议  姬瑟贝露  兰香子  璐璐卡 日渡尘影阵容推荐（Bilibili，阿酷Cool，2026-12-17）"
+    url: https://www.bilibili.com/video/BV1QpmQzNE3R/
+  - title: "伤害爆炸进阶轴教学简单好抄！蓝色星原源千代攻略！各预算配队推荐.暗系直伤大C配装/灵子/奇波（Bilibili，丸子，2026-12-17）"
+    url: https://www.bilibili.com/video/BV1EemRzsEUo/
+  - title: "【蓝色星原】源千代攻略！强度JK Yes！太刀侠YesYes！ 细节养成+进阶技巧（Bilibili，叫我棉被，2026-12-17）"
+    url: https://www.bilibili.com/video/BV1LCmRzEEFF/
 ---
 
 ## 主题
 
 | 主题 | 内容 |
 | --- | --- |
-| [强度榜](/zh-cn/community/tier-list/) | 叫我棉被、春风满马、丸子、带侠虎、树池来了、白星去尘的 6 份公测 1.0 强度榜，22 名角色在各榜的梯度 |
-| [配队](/zh-cn/community/teams/) | 叫我棉被、春风满马、泷泷泷ii、打游戏的老二、牢林丶、树池来了、黑礼服え、带侠虎、未来可惜r、问号七月三、白星去尘、龙煞_在蓝色星原养老、阿酷Cool、橡果栗攻略队、居居汪、蓝哲秽土转生版、花舞组Official为 9 名主力排的三人队伍 |
-| [伤害计算](/zh-cn/community/damage/) | 泷泷泷ii、叫我棉被、黑礼服え为 5 名主力算出的队伍伤害，与灵子、队友、奇波、定弦的伤害比 |
+| [强度榜](/zh-cn/community/tier-list/) | 叫我棉被、春风满马、丸子、带侠虎、树池来了、白星去尘、绝不是dd的 7 份公测 1.0 强度榜，24 名角色在各榜的梯度 |
+| [配队](/zh-cn/community/teams/) | 叫我棉被、春风满马、泷泷泷ii、打游戏的老二、牢林丶、树池来了、黑礼服え、带侠虎、未来可惜r、问号七月三、白星去尘、龙煞_在蓝色星原养老、阿酷Cool、橡果栗攻略队、居居汪、蓝哲秽土转生版、花舞组Official、绝不是dd、丸子为 9 名主力排的三人队伍 |
+| [伤害计算](/zh-cn/community/damage/) | 泷泷泷ii、叫我棉被、黑礼服え、丸子为 5 名主力算出的队伍伤害，与灵子、队友、奇波、定弦的伤害比 |
 | [家园配置](/zh-cn/community/housing/) | 春风满马、打游戏的老二、黑礼服え、丸子的家园设施建设先后、各工作与设施的奇波、经营建议 |
-| [角色养成](/zh-cn/community/builds/) | 叫我棉被、牢林丶、泷泷泷ii、树池来了、黑礼服え、带侠虎、未来可惜r、问号七月三、白星去尘、龙煞_在蓝色星原养老、阿酷Cool、橡果栗攻略队、居居汪、蓝哲秽土转生版、花舞组Official、春风满马为角色选的装备、灵子、奇波、定弦与操作循环 |
+| [角色养成](/zh-cn/community/builds/) | 叫我棉被、牢林丶、泷泷泷ii、树池来了、黑礼服え、带侠虎、未来可惜r、问号七月三、白星去尘、龙煞_在蓝色星原养老、阿酷Cool、橡果栗攻略队、居居汪、蓝哲秽土转生版、花舞组Official、春风满马、绝不是dd、丸子为角色选的装备、灵子、奇波、定弦与操作循环 |
 
 ## 来源
 
@@ -153,3 +161,7 @@ sources:
 | 黑礼服え | Bilibili | [【蓝色星原】源·千代详细评测 养成总结一图流 配装配队解析，奇波推荐携带](https://www.bilibili.com/video/BV1BrmfzKEC4/) | 2026-12-17 | 公测 1.0 |
 | 春风满马 | Bilibili | [【蓝色星原】输出爆炸！源千代技能解析&养成作业一图流 冷热启动懒人轴 定弦推荐 配队养成](https://www.bilibili.com/video/BV1xEmRzvEYS/) | 2026-12-17 | 公测 1.0 |
 | 牢林丶 | Bilibili | [【蓝色星原】T0大C!源千代攻略：机制/手法/灵子/装备/配队/奇波/实战循环](https://www.bilibili.com/video/BV1rQmZzzEfN/) | 2026-12-17 | 公测 1.0 |
+| 绝不是dd | Bilibili | [蓝色星原1.0下半全角色强度榜，暗系大C源千代登场，开服半个月各角色真实就业到底如何！](https://www.bilibili.com/video/BV1REm9z1E1m/) | 2026-12-17 | 公测 1.0 |
+| 阿酷Cool | Bilibili | [【蓝色星原】源千代最强配队！奇波推荐！实战手法攻略！灵子装备队友推荐！定弦解析与抽取建议  姬瑟贝露  兰香子  璐璐卡 日渡尘影阵容推荐](https://www.bilibili.com/video/BV1QpmQzNE3R/) | 2026-12-17 | 公测 1.0 |
+| 丸子 | Bilibili | [伤害爆炸进阶轴教学简单好抄！蓝色星原源千代攻略！各预算配队推荐.暗系直伤大C配装/灵子/奇波](https://www.bilibili.com/video/BV1EemRzsEUo/) | 2026-12-17 | 公测 1.0 |
+| 叫我棉被 | Bilibili | [【蓝色星原】源千代攻略！强度JK Yes！太刀侠YesYes！ 细节养成+进阶技巧](https://www.bilibili.com/video/BV1LCmRzEEFF/) | 2026-12-17 | 公测 1.0 |

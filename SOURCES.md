@@ -109,6 +109,18 @@ What each source allows, how it is read, what was found in it, and what each par
     - 登龍 (the dodge counter) spends 1 業火 for one 鬼手.
   - 斬盡妖影 stacks 利刃: 1 from 重擊, 2 from 星鳴技 and 3 from 星決技, up to 4 stacks for 12 s. Each source has a 3 s cooldown, and each stack gives 5% crit rate and 14% crit damage. 牢林丶 found that 星鳴技 still triggers it with one 暗印記 and 星決技 with none.
   - 藏鋒破勢's 4-piece 勁貫·累勢 stacks attack and crit damage on 普攻 crits (`BV1xEmRzvEYS`).
+- Read on 2026-12-22 by the unattended watch (`pnpm scout read` for each, with the pinned comment and the creator's replies), all published 2026-12-17:
+  - 叫我棉被's guide to 源千代 (`BV1LCmRzEEFF`, with cards of gear, 靈子 and Kibo per member, a 靈子 chart and a 定弦 chart)
+  - 丸子's guide to 源千代 (`BV1EemRzsEUo`, with team panels for 0 and 1 定弦 with and without 斬盡妖影, a 定弦 chart, and a one-image summary and a rotation in the pinned comment)
+  - 阿酷Cool's guide to 源千代 (`BV1QpmQzNE3R`, with a one-image chart of two teams, also in the creator's comment, and many replies to viewers)
+  - 絕不是dd's tier list of every character after 源千代's release (`BV1REm9z1E1m`, a chart of four tiers; its legend also names T3 and T4-, which hold no character)
+
+  How they were read: as on 2026-12-21 (`bili-dl`, RapidOCR one frame a second, the frames); 絕不是dd's tier list also by speech recognition (Qwen3-ASR, whisper on the spoken-only teams). Creators call 姬瑟貝露 「女仆」 and 蘭香子 「僵尸娘」, resolved by the cards on screen; the Kibo 「蝙蝠」 in two creators' replies is not resolved and no record names it.
+
+  Leads for the fact pages, not yet checked against game data:
+  - 怯影之翼 raises crit rate by 7.5% at its first stage and up to 15% after 源脈 upgrades, from its own attack (`BV1LCmRzEEFF` 3:09, `BV1EemRzsEUo`).
+  - 星攜技 gives 2 星星 (業火), 星決技 4 and 2 暗印記, 星鳴技 3 and 1 暗印記 (`BV1LCmRzEEFF` 7:36–8:37), as the leads of 2026-12-21 say.
+  - With 莉莉, 源千代 can stack 6 業火, which the creator suspects is a bug; 姬瑟貝露 consumes 雷印記 first (阿酷Cool's replies under `BV1QpmQzNE3R`).
 
 ## What the pages rest on
 
