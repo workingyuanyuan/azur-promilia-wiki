@@ -14394,6 +14394,1971 @@
    "topic": "循環",
    "text": "有 2 定弦時對單可打 11 顆星星的流程：星攜技斬出後開星決技，普攻到星星耗盡，放星鳴技再普攻耗盡，長按普攻後切人",
    "at": 381
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "damage",
+   "subject": "ruby",
+   "team": [
+    "ruby",
+    "cathbelle",
+    "lan-xiangzi"
+   ],
+   "kibo": [
+    "liaoyanchilong",
+    "menghuajiuwei",
+    "luoguanlinghu"
+   ],
+   "seconds": "29.07",
+   "total": "777.2萬",
+   "dps": "26.74萬",
+   "note": "6 金破韌；清空奇波因子時 655.8 萬、22.56 萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "damage",
+   "subject": "ruby",
+   "team": [
+    "ruby",
+    "faridah",
+    "starborn"
+   ],
+   "kibo": [
+    "liaoyanchilong",
+    "menghuajiuwei",
+    "tingyushou"
+   ],
+   "seconds": "31.03",
+   "total": "692.3萬",
+   "dps": "22.31萬",
+   "note": "4 金破韌；清空奇波因子時 572.5 萬、18.45 萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "faridah"
+   ],
+   "third": [
+    "starborn"
+   ],
+   "label": "4 金破韌的總傷第一",
+   "member_kibo": [
+    [
+     "liaoyanchilong"
+    ],
+    [
+     "menghuajiuwei"
+    ],
+    [
+     "tingyushou"
+    ]
+   ],
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "damage",
+   "subject": "ruby",
+   "team": [
+    "ruby",
+    "cathbelle",
+    "starborn"
+   ],
+   "kibo": [
+    "liaoyanchilong",
+    "menghuajiuwei",
+    "tingyushou"
+   ],
+   "seconds": "29.70",
+   "total": "677.4萬",
+   "dps": "22.81萬",
+   "note": "4 金破韌；清空奇波因子時 568.5 萬、19.14 萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "damage",
+   "subject": "ruby",
+   "team": [
+    "ruby",
+    "nono",
+    "starborn"
+   ],
+   "kibo": [
+    "liaoyanchilong",
+    "menghuajiuwei",
+    "jiadu"
+   ],
+   "seconds": "28.98",
+   "total": "649.7萬",
+   "dps": "22.42萬",
+   "note": "3 金破韌，諾諾帶破壞大王 1 階；清空奇波因子時 544.7 萬、18.79 萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "nono"
+   ],
+   "third": [
+    "starborn"
+   ],
+   "label": "3 金破韌的總傷第一",
+   "member_kibo": [
+    [
+     "liaoyanchilong"
+    ],
+    [
+     "menghuajiuwei"
+    ],
+    [
+     "jiadu"
+    ]
+   ],
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "damage",
+   "subject": "ruby",
+   "team": [
+    "ruby",
+    "abyy",
+    "starborn"
+   ],
+   "kibo": [
+    "liaoyanchilong",
+    "menghuajiuwei",
+    "luoguanlinghu"
+   ],
+   "seconds": "26.25",
+   "total": "637.6萬",
+   "dps": "24.29萬",
+   "note": "4 金破韌；清空奇波因子時 532.3 萬、20.28 萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "damage",
+   "subject": "ruby",
+   "team": [
+    "ruby",
+    "abyy",
+    "luruka"
+   ],
+   "kibo": [
+    "liaoyanchilong",
+    "menghuajiuwei",
+    "tingyushou"
+   ],
+   "seconds": "26.98",
+   "total": "637.4萬",
+   "dps": "23.62萬",
+   "note": "6 金破韌；清空奇波因子時 553.8 萬、20.52 萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "damage",
+   "subject": "ruby",
+   "team": [
+    "ruby",
+    "nono",
+    "starborn"
+   ],
+   "kibo": [
+    "liaoyanchilong",
+    "menghuajiuwei",
+    "jiadu"
+   ],
+   "seconds": "28.22",
+   "total": "585.9萬",
+   "dps": "20.76萬",
+   "note": "2 金破韌，諾諾帶汁石就是力量 5 階；清空奇波因子時 489.3 萬、17.34 萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "nono"
+   ],
+   "third": [
+    "starborn"
+   ],
+   "label": "2 金破韌第一",
+   "member_kibo": [
+    [
+     "liaoyanchilong"
+    ],
+    [
+     "menghuajiuwei"
+    ],
+    [
+     "jiadu"
+    ]
+   ],
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "damage",
+   "subject": "ruby",
+   "team": [
+    "ruby",
+    "luruka",
+    "lan-xiangzi"
+   ],
+   "kibo": [
+    "tingyushou",
+    "liuguangjinmiexingmiao",
+    "menghuajiuwei"
+   ],
+   "seconds": "23.27",
+   "total": "478.6萬",
+   "dps": "20.57萬",
+   "note": "6 金純直傷；清空奇波因子時 412.3 萬、17.72 萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "luruka"
+   ],
+   "third": [
+    "lan-xiangzi"
+   ],
+   "label": "6 金純直傷的總傷第一",
+   "member_kibo": [
+    [
+     "tingyushou"
+    ],
+    [
+     "liuguangjinmiexingmiao"
+    ],
+    [
+     "menghuajiuwei"
+    ]
+   ],
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "damage",
+   "subject": "ruby",
+   "team": [
+    "ruby",
+    "kataru",
+    "luruka"
+   ],
+   "kibo": [
+    "liaoyanchilong",
+    "laji",
+    "menghuajiuwei"
+   ],
+   "seconds": "23.08",
+   "total": "471.3萬",
+   "dps": "20.42萬",
+   "note": "4 金純直傷；清空奇波因子時 430.5 萬、18.65 萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "kataru"
+   ],
+   "third": [
+    "luruka"
+   ],
+   "label": "4 金純直傷的總傷第一",
+   "member_kibo": [
+    [
+     "liaoyanchilong"
+    ],
+    [
+     "laji"
+    ],
+    [
+     "menghuajiuwei"
+    ]
+   ],
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "damage",
+   "subject": "ruby",
+   "team": [
+    "ruby",
+    "kataru",
+    "lan-xiangzi"
+   ],
+   "kibo": [
+    "liaoyanchilong",
+    "luoguanlinghu",
+    "menghuajiuwei"
+   ],
+   "seconds": "20.82",
+   "total": "434.2萬",
+   "dps": "20.86萬",
+   "note": "4 金純直傷；清空奇波因子時 369.1 萬、17.73 萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "kataru"
+   ],
+   "third": [
+    "lan-xiangzi"
+   ],
+   "label": "4 金純直傷的 DPS 第一",
+   "member_kibo": [
+    [
+     "liaoyanchilong"
+    ],
+    [
+     "luoguanlinghu"
+    ],
+    [
+     "menghuajiuwei"
+    ]
+   ],
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "damage",
+   "subject": "ruby",
+   "team": [
+    "ruby",
+    "kataru",
+    "starborn"
+   ],
+   "kibo": [
+    "liaoyanchilong",
+    "menghuajiuwei",
+    "luoguanlinghu"
+   ],
+   "seconds": "21.45",
+   "total": "418.2萬",
+   "dps": "19.50萬",
+   "note": "2 金純直傷；清空奇波因子時 355.4 萬、16.57 萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "kataru"
+   ],
+   "third": [
+    "starborn"
+   ],
+   "label": "2 金純直傷第一",
+   "member_kibo": [
+    [
+     "liaoyanchilong"
+    ],
+    [
+     "menghuajiuwei"
+    ],
+    [
+     "luoguanlinghu"
+    ]
+   ],
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "damage",
+   "subject": "ruby",
+   "team": [
+    "ruby",
+    "kataru",
+    "han-youyou"
+   ],
+   "kibo": [
+    "liaoyanchilong",
+    "luoguanlinghu",
+    "menghuajiuwei"
+   ],
+   "seconds": "24.57",
+   "total": "372.8萬",
+   "dps": "15.18萬",
+   "note": "2 金純直傷；清空奇波因子時 316.2 萬、12.87 萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "damage",
+   "subject": "pei-pei",
+   "team": [
+    "pei-pei",
+    "cathbelle",
+    "lan-xiangzi"
+   ],
+   "kibo": [
+    "juedouxi",
+    "luoguanlinghu",
+    "heibaiwuan"
+   ],
+   "seconds": "27.68",
+   "total": "727.0萬",
+   "dps": "26.26萬",
+   "note": "6 金破韌；清空奇波因子時 661.2 萬、23.88 萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "damage",
+   "subject": "pei-pei",
+   "team": [
+    "pei-pei",
+    "abyy",
+    "luruka"
+   ],
+   "kibo": [
+    "juedouxi",
+    "heibaiwuan",
+    "luoguanlinghu"
+   ],
+   "seconds": "26.00",
+   "total": "628.3萬",
+   "dps": "24.17萬",
+   "note": "6 金破韌；清空奇波因子時 565.9 萬、21.76 萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "damage",
+   "subject": "pei-pei",
+   "team": [
+    "pei-pei",
+    "cathbelle",
+    "starborn"
+   ],
+   "kibo": [
+    "juedouxi",
+    "luoguanlinghu",
+    "heibaiwuan"
+   ],
+   "seconds": "28.32",
+   "total": "608.4萬",
+   "dps": "21.49萬",
+   "note": "4 金破韌；清空奇波因子時 553.5 萬、19.55 萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "damage",
+   "subject": "pei-pei",
+   "team": [
+    "pei-pei",
+    "faridah",
+    "starborn"
+   ],
+   "kibo": [
+    "juedouxi",
+    "luoguanlinghu",
+    "tingyushou"
+   ],
+   "seconds": "30.50",
+   "total": "581.6萬",
+   "dps": "19.07萬",
+   "note": "4 金破韌；清空奇波因子時 504.6 萬、16.55 萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "damage",
+   "subject": "pei-pei",
+   "team": [
+    "pei-pei",
+    "nono",
+    "pengpeng"
+   ],
+   "kibo": [
+    "juedouxi",
+    "luoguanlinghu",
+    "heibaiwuan"
+   ],
+   "seconds": "32.80",
+   "total": "553.6萬",
+   "dps": "16.88萬",
+   "note": "3 金破韌；清空奇波因子時 504.8 萬、15.39 萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "damage",
+   "subject": "pei-pei",
+   "team": [
+    "pei-pei",
+    "abyy",
+    "starborn"
+   ],
+   "kibo": [
+    "juedouxi",
+    "heibaiwuan",
+    "luoguanlinghu"
+   ],
+   "seconds": "25.27",
+   "total": "526.8萬",
+   "dps": "20.85萬",
+   "note": "4 金破韌；清空奇波因子時 477.5 萬、18.90 萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "damage",
+   "subject": "pei-pei",
+   "team": [
+    "pei-pei",
+    "nono",
+    "anais"
+   ],
+   "kibo": [
+    "juedouxi",
+    "luoguanlinghu",
+    "jiadu"
+   ],
+   "seconds": "29.10",
+   "total": "504.0萬",
+   "dps": "17.32萬",
+   "note": "3 金破韌；清空奇波因子時 437.3 萬、15.03 萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "damage",
+   "subject": "pei-pei",
+   "team": [
+    "pei-pei",
+    "lan-xiangzi",
+    "luruka"
+   ],
+   "kibo": [
+    "juedouxi",
+    "heibaiwuan",
+    "luoguanlinghu"
+   ],
+   "seconds": "21.18",
+   "total": "452.6萬",
+   "dps": "21.37萬",
+   "note": "6 金純直傷；清空奇波因子時 418.7 萬、19.76 萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "team",
+   "subject": "pei-pei",
+   "second": [
+    "lan-xiangzi"
+   ],
+   "third": [
+    "luruka"
+   ],
+   "label": "6 金純直傷的 DPS 第一",
+   "member_kibo": [
+    [
+     "juedouxi"
+    ],
+    [
+     "heibaiwuan"
+    ],
+    [
+     "luoguanlinghu"
+    ]
+   ],
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "damage",
+   "subject": "pei-pei",
+   "team": [
+    "pei-pei",
+    "luruka",
+    "anais"
+   ],
+   "kibo": [
+    "juedouxi",
+    "heibaiwuan",
+    "luoguanlinghu"
+   ],
+   "seconds": "24.70",
+   "total": "449.9萬",
+   "dps": "18.22萬",
+   "note": "4 金純直傷；清空奇波因子時 414.0 萬、16.76 萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "damage",
+   "subject": "pei-pei",
+   "team": [
+    "pei-pei",
+    "luruka",
+    "kataru"
+   ],
+   "kibo": [
+    "juedouxi",
+    "luoguanlinghu",
+    "heibaiwuan"
+   ],
+   "seconds": "21.00",
+   "total": "436.4萬",
+   "dps": "20.78萬",
+   "note": "4 金純直傷；清空奇波因子時 402.5 萬、19.17 萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "damage",
+   "subject": "pei-pei",
+   "team": [
+    "pei-pei",
+    "lan-xiangzi",
+    "anais"
+   ],
+   "kibo": [
+    "juedouxi",
+    "heibaiwuan",
+    "luoguanlinghu"
+   ],
+   "seconds": "21.53",
+   "total": "379.0萬",
+   "dps": "17.60萬",
+   "note": "4 金純直傷；清空奇波因子時 348.6 萬、16.19 萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "damage",
+   "subject": "pei-pei",
+   "team": [
+    "pei-pei",
+    "kataru",
+    "anais"
+   ],
+   "kibo": [
+    "juedouxi",
+    "heibaiwuan",
+    "luoguanlinghu"
+   ],
+   "seconds": "22.25",
+   "total": "357.9萬",
+   "dps": "16.09萬",
+   "note": "2 金純直傷；清空奇波因子時 328.0 萬、14.74 萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "damage",
+   "subject": "pei-pei",
+   "team": [
+    "pei-pei",
+    "lan-xiangzi",
+    "kataru"
+   ],
+   "kibo": [
+    "juedouxi",
+    "luoguanlinghu",
+    "heibaiwuan"
+   ],
+   "seconds": "18.73",
+   "total": "332.3萬",
+   "dps": "17.74萬",
+   "note": "4 金純直傷；清空奇波因子時 303.6 萬、16.21 萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "damage",
+   "subject": "shalle",
+   "team": [
+    "shalle",
+    "cathbelle",
+    "lan-xiangzi"
+   ],
+   "kibo": [
+    "amaerdiya",
+    "tuotuolong",
+    "heibaiwuan"
+   ],
+   "seconds": "24.55",
+   "total": "784.7萬",
+   "dps": "31.96萬",
+   "note": "6 金破韌；清空奇波因子時 743.4 萬、30.28 萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "team",
+   "subject": "shalle",
+   "second": [
+    "cathbelle"
+   ],
+   "third": [
+    "lan-xiangzi"
+   ],
+   "label": "6 金破韌的總傷與 DPS 第一",
+   "member_kibo": [
+    [
+     "amaerdiya"
+    ],
+    [
+     "tuotuolong"
+    ],
+    [
+     "heibaiwuan"
+    ]
+   ],
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "damage",
+   "subject": "shalle",
+   "team": [
+    "shalle",
+    "abyy",
+    "luruka"
+   ],
+   "kibo": [
+    "amaerdiya",
+    "tuotuolong",
+    "luoguanlinghu"
+   ],
+   "seconds": "22.87",
+   "total": "687.2萬",
+   "dps": "30.05萬",
+   "note": "6 金破韌；清空奇波因子時 623.1 萬、27.25 萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "damage",
+   "subject": "shalle",
+   "team": [
+    "shalle",
+    "cathbelle",
+    "starborn"
+   ],
+   "kibo": [
+    "amaerdiya",
+    "tuotuolong",
+    "heibaiwuan"
+   ],
+   "seconds": "25.18",
+   "total": "673.0萬",
+   "dps": "26.72萬",
+   "note": "4 金破韌；清空奇波因子時 638.0 萬、25.33 萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "damage",
+   "subject": "shalle",
+   "team": [
+    "shalle",
+    "abyy",
+    "starborn"
+   ],
+   "kibo": [
+    "amaerdiya",
+    "heibaiwuan",
+    "luoguanlinghu"
+   ],
+   "seconds": "22.15",
+   "total": "661.3萬",
+   "dps": "29.85萬",
+   "note": "4 金破韌；清空奇波因子時 602.4 萬、27.20 萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "team",
+   "subject": "shalle",
+   "second": [
+    "abyy"
+   ],
+   "third": [
+    "starborn"
+   ],
+   "label": "4 金破韌的 DPS 第一",
+   "member_kibo": [
+    [
+     "amaerdiya"
+    ],
+    [
+     "heibaiwuan"
+    ],
+    [
+     "luoguanlinghu"
+    ]
+   ],
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "damage",
+   "subject": "shalle",
+   "team": [
+    "shalle",
+    "faridah",
+    "starborn"
+   ],
+   "kibo": [
+    "tuotuolong",
+    "luoguanlinghu",
+    "tingyushou"
+   ],
+   "seconds": "26.92",
+   "total": "654.6萬",
+   "dps": "24.32萬",
+   "note": "4 金破韌；清空奇波因子時 568.7 萬、21.13 萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "damage",
+   "subject": "shalle",
+   "team": [
+    "shalle",
+    "nono",
+    "starborn"
+   ],
+   "kibo": [
+    "amaerdiya",
+    "tuotuolong",
+    "jiadu"
+   ],
+   "seconds": "24.87",
+   "total": "594.2萬",
+   "dps": "23.90萬",
+   "note": "3 金破韌；清空奇波因子時 541.4 萬、21.77 萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "team",
+   "subject": "shalle",
+   "second": [
+    "nono"
+   ],
+   "third": [
+    "starborn"
+   ],
+   "label": "3 金破韌的 DPS 第一",
+   "member_kibo": [
+    [
+     "amaerdiya"
+    ],
+    [
+     "tuotuolong"
+    ],
+    [
+     "jiadu"
+    ]
+   ],
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "damage",
+   "subject": "shalle",
+   "team": [
+    "shalle",
+    "lan-xiangzi",
+    "luruka"
+   ],
+   "kibo": [
+    "amaerdiya",
+    "heibaiwuan",
+    "tuotuolong"
+   ],
+   "seconds": "23.12",
+   "total": "462.2萬",
+   "dps": "19.99萬",
+   "note": "6 金純直傷；清空奇波因子時 436.7 萬、18.89 萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "damage",
+   "subject": "shalle",
+   "team": [
+    "shalle",
+    "luruka",
+    "anais"
+   ],
+   "kibo": [
+    "amaerdiya",
+    "heibaiwuan",
+    "tuotuolong"
+   ],
+   "seconds": "25.73",
+   "total": "453.2萬",
+   "dps": "17.61萬",
+   "note": "4 金純直傷；清空奇波因子時 427.5 萬、16.61 萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "damage",
+   "subject": "shalle",
+   "team": [
+    "shalle",
+    "luruka",
+    "kataru"
+   ],
+   "kibo": [
+    "amaerdiya",
+    "heibaiwuan",
+    "tuotuolong"
+   ],
+   "seconds": "22.93",
+   "total": "449.5萬",
+   "dps": "19.60萬",
+   "note": "4 金純直傷；清空奇波因子時 423.1 萬、18.45 萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "damage",
+   "subject": "shalle",
+   "team": [
+    "shalle",
+    "lan-xiangzi",
+    "anais"
+   ],
+   "kibo": [
+    "tuotuolong",
+    "heibaiwuan",
+    "luoguanlinghu"
+   ],
+   "seconds": "23.47",
+   "total": "383.4萬",
+   "dps": "16.34萬",
+   "note": "4 金純直傷；清空奇波因子時 348.3 萬、14.84 萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "damage",
+   "subject": "shalle",
+   "team": [
+    "shalle",
+    "kataru",
+    "anais"
+   ],
+   "kibo": [
+    "amaerdiya",
+    "tuotuolong",
+    "heibaiwuan"
+   ],
+   "seconds": "23.28",
+   "total": "363.4萬",
+   "dps": "15.61萬",
+   "note": "2 金純直傷；清空奇波因子時 342.8 萬、14.72 萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "damage",
+   "subject": "shalle",
+   "team": [
+    "shalle",
+    "lan-xiangzi",
+    "kataru"
+   ],
+   "kibo": [
+    "tuotuolong",
+    "heibaiwuan",
+    "luoguanlinghu"
+   ],
+   "seconds": "20.67",
+   "total": "338.3萬",
+   "dps": "16.37萬",
+   "note": "4 金純直傷；清空奇波因子時 306.1 萬、14.81 萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "damage",
+   "subject": "tushan-xiaoyu",
+   "team": [
+    "tushan-xiaoyu",
+    "maple",
+    "metsa"
+   ],
+   "kibo": [
+    "sencailingdie",
+    "yinbawa",
+    "yinbawa"
+   ],
+   "seconds": "29.25",
+   "total": "404.9萬",
+   "dps": "138,412",
+   "note": "修正後的計算，含奇波因子，軸內未破韌；小玉 0 定弦，楓糖 6 定弦，米砂 0 定弦",
+   "reply": 322493516241
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "lingzi",
+   "subject": "ruby",
+   "team": [
+    "ruby",
+    "cathbelle",
+    "lan-xiangzi"
+   ],
+   "lingzi": "yuexiamiyi",
+   "step": 5,
+   "ratio": "104.3%",
+   "dps": "27.90萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "lingzi",
+   "subject": "ruby",
+   "team": [
+    "ruby",
+    "cathbelle",
+    "lan-xiangzi"
+   ],
+   "lingzi": "yuexiamiyi",
+   "step": 1,
+   "ratio": "100.0%",
+   "dps": "26.74萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "lingzi",
+   "subject": "ruby",
+   "team": [
+    "ruby",
+    "cathbelle",
+    "lan-xiangzi"
+   ],
+   "lingzi": "ezuojuqianzou",
+   "step": 5,
+   "ratio": "89.0%",
+   "dps": "23.80萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "lingzi",
+   "subject": "ruby",
+   "team": [
+    "ruby",
+    "cathbelle",
+    "lan-xiangzi"
+   ],
+   "lingzi": "shouliezitai",
+   "step": 5,
+   "ratio": "86.3%",
+   "dps": "23.08萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "lingzi",
+   "subject": "pei-pei",
+   "team": [
+    "pei-pei",
+    "cathbelle",
+    "lan-xiangzi"
+   ],
+   "lingzi": "xiuxingzhong",
+   "step": 5,
+   "ratio": "108.8%",
+   "dps": "28.58萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "lingzi",
+   "subject": "pei-pei",
+   "team": [
+    "pei-pei",
+    "cathbelle",
+    "lan-xiangzi"
+   ],
+   "lingzi": "bishuijilang",
+   "step": 5,
+   "ratio": "104.8%",
+   "dps": "27.53萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "lingzi",
+   "subject": "pei-pei",
+   "team": [
+    "pei-pei",
+    "cathbelle",
+    "lan-xiangzi"
+   ],
+   "lingzi": "xiuxingzhong",
+   "step": 1,
+   "ratio": "100.0%",
+   "dps": "26.26萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "lingzi",
+   "subject": "pei-pei",
+   "team": [
+    "pei-pei",
+    "cathbelle",
+    "lan-xiangzi"
+   ],
+   "lingzi": "bishuijilang",
+   "step": 1,
+   "ratio": "97.1%",
+   "dps": "25.49萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "lingzi",
+   "subject": "pei-pei",
+   "team": [
+    "pei-pei",
+    "cathbelle",
+    "lan-xiangzi"
+   ],
+   "lingzi": "jingdaxisuan",
+   "step": 5,
+   "ratio": "85.4%",
+   "dps": "22.42萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "lingzi",
+   "subject": "shalle",
+   "team": [
+    "shalle",
+    "cathbelle",
+    "lan-xiangzi"
+   ],
+   "lingzi": "yuyedesinian",
+   "step": 5,
+   "ratio": "107.9%",
+   "dps": "34.48萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "lingzi",
+   "subject": "shalle",
+   "team": [
+    "shalle",
+    "cathbelle",
+    "lan-xiangzi"
+   ],
+   "lingzi": "bishuijilang",
+   "step": 5,
+   "ratio": "106.8%",
+   "dps": "34.13萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "lingzi",
+   "subject": "shalle",
+   "team": [
+    "shalle",
+    "cathbelle",
+    "lan-xiangzi"
+   ],
+   "lingzi": "yuyedesinian",
+   "step": 1,
+   "ratio": "100.0%",
+   "dps": "31.96萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "lingzi",
+   "subject": "shalle",
+   "team": [
+    "shalle",
+    "cathbelle",
+    "lan-xiangzi"
+   ],
+   "lingzi": "bishuijilang",
+   "step": 1,
+   "ratio": "99.1%",
+   "dps": "31.66萬",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "lingzi",
+   "subject": "shalle",
+   "team": [
+    "shalle",
+    "cathbelle",
+    "lan-xiangzi"
+   ],
+   "lingzi": "peiban",
+   "step": 5,
+   "ratio": "87.1%",
+   "dps": "—",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "compare",
+   "subject": "ruby",
+   "what": "定弦",
+   "dingxian": 0,
+   "ratio": "100%",
+   "note": "純直傷隊另以自己的 0 定弦為 100%",
+   "measure": "紅寶石各定弦時破韌隊（姬瑟貝露、蘭香子）的軸內 DPS，固定帶月下秘儀 1 階與燎焰熾龍",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "compare",
+   "subject": "ruby",
+   "what": "定弦",
+   "dingxian": 1,
+   "ratio": "111.3%",
+   "note": "純直傷隊 113.3%",
+   "gain": "+11.3%",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "compare",
+   "subject": "ruby",
+   "what": "定弦",
+   "dingxian": 2,
+   "ratio": "115.5%",
+   "note": "純直傷隊 118.4%",
+   "gain": "+3.8%",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "compare",
+   "subject": "ruby",
+   "what": "定弦",
+   "dingxian": 3,
+   "ratio": "123.2%",
+   "note": "純直傷隊 126.7%",
+   "gain": "+6.7%",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "compare",
+   "subject": "ruby",
+   "what": "定弦",
+   "dingxian": 4,
+   "ratio": "142.3%",
+   "note": "純直傷隊 150.9%",
+   "gain": "+15.5%",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "compare",
+   "subject": "ruby",
+   "what": "定弦",
+   "dingxian": 5,
+   "ratio": "150.1%",
+   "note": "純直傷隊 159.3%",
+   "gain": "+5.5%",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "compare",
+   "subject": "ruby",
+   "what": "定弦",
+   "dingxian": 6,
+   "ratio": "166.4%",
+   "note": "純直傷隊 180.4%",
+   "gain": "+10.9%",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "compare",
+   "subject": "pei-pei",
+   "what": "定弦",
+   "dingxian": 0,
+   "ratio": "100%",
+   "note": "純直傷隊另以自己的 0 定弦為 100%",
+   "measure": "佩佩各定弦時破韌隊（姬瑟貝露、蘭香子）的軸內 DPS，固定帶修行中 1 階與角鬥蜥",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "compare",
+   "subject": "pei-pei",
+   "what": "定弦",
+   "dingxian": 1,
+   "ratio": "116.5%",
+   "note": "純直傷隊 117.6%",
+   "gain": "+16.5%",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "compare",
+   "subject": "pei-pei",
+   "what": "定弦",
+   "dingxian": 2,
+   "ratio": "131.8%",
+   "note": "純直傷隊 125.2%",
+   "gain": "+13.2%",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "compare",
+   "subject": "pei-pei",
+   "what": "定弦",
+   "dingxian": 3,
+   "ratio": "137.5%",
+   "note": "純直傷隊 130.9%",
+   "gain": "+4.3%",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "compare",
+   "subject": "pei-pei",
+   "what": "定弦",
+   "dingxian": 4,
+   "ratio": "157.2%",
+   "note": "純直傷隊 150.2%",
+   "gain": "+14.4%",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "compare",
+   "subject": "pei-pei",
+   "what": "定弦",
+   "dingxian": 5,
+   "ratio": "167.1%",
+   "note": "純直傷隊 156.4%",
+   "gain": "+6.3%",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "compare",
+   "subject": "pei-pei",
+   "what": "定弦",
+   "dingxian": 6,
+   "ratio": "195.6%",
+   "note": "純直傷隊 188.3%",
+   "gain": "+17.0%",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "compare",
+   "subject": "shalle",
+   "what": "定弦",
+   "dingxian": 0,
+   "ratio": "100%",
+   "note": "純直傷隊另以自己的 0 定弦為 100%",
+   "measure": "夏兒各定弦時破韌隊（姬瑟貝露、蘭香子）的軸內 DPS，固定帶羽夜的思念 1 階與阿瑪爾蒂亞",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "compare",
+   "subject": "shalle",
+   "what": "定弦",
+   "dingxian": 1,
+   "ratio": "104.5%",
+   "note": "純直傷隊 103.1%；整軸多 1.5 秒，總傷高 10.9%",
+   "gain": "+4.5%",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "compare",
+   "subject": "shalle",
+   "what": "定弦",
+   "dingxian": 2,
+   "ratio": "113.7%",
+   "note": "純直傷隊 112.5%",
+   "gain": "+8.8%",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "compare",
+   "subject": "shalle",
+   "what": "定弦",
+   "dingxian": 3,
+   "ratio": "122.2%",
+   "note": "純直傷隊 119.3%",
+   "gain": "+7.5%",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "compare",
+   "subject": "shalle",
+   "what": "定弦",
+   "dingxian": 4,
+   "ratio": "125.7%",
+   "note": "純直傷隊 122.8%",
+   "gain": "+2.9%",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "compare",
+   "subject": "shalle",
+   "what": "定弦",
+   "dingxian": 5,
+   "ratio": "131.2%",
+   "note": "純直傷隊 128.4%",
+   "gain": "+4.4%",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "compare",
+   "subject": "shalle",
+   "what": "定弦",
+   "dingxian": 6,
+   "ratio": "156.2%",
+   "note": "純直傷隊 144.7%",
+   "gain": "+19.1%",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "靈子",
+   "text": "純直傷隊以 1 階月下秘儀為 100%：5 階月下秘儀 107.3%、5 階惡作劇前奏 88.3%、5 階狩獵姿態 85.0%；四星首選惡作劇前奏",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "沒帶破韌時可用四星的卡塔露當輔助；作者算出畢業的紅寶石搭璐璐卡，強化普攻的暴擊率會到 110% 至 124%，大段溢出，卡塔露的增傷與攻擊剛好補上，還帶護盾",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "play",
+   "subject": "lan-xiangzi",
+   "topic": "裝備",
+   "text": "和沒穿行旅磨鋒的輔助同隊時換上 4 件行旅磨鋒，作者算出高 9% 以上；沒有專屬的一夢千約會掉 9.25%",
+   "team_of": "ruby",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "play",
+   "subject": "nono",
+   "topic": "裝備",
+   "text": "穿 4 件摧鋒，不穿 4 件隙間銳影，後者打穿架勢太快、吞掉合擊；帶汁石就是力量時隊伍總傷從 530.4 萬升到 585.9 萬，再換成破壞大王到 649.7 萬",
+   "team_of": "ruby",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "play",
+   "subject": "nono",
+   "topic": "裝備",
+   "text": "帶 1 階破壞大王時穿 4 件摧鋒，作者算出比 4 件隙間銳影高 11.6%，後者打穿架勢太快、吞掉合擊",
+   "team_of": "shalle",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "靈子",
+   "text": "帶 1 階破壞大王，作者算出隊伍比帶專屬的充能時間高 9.5%",
+   "team_of": "ruby",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "靈子",
+   "text": "帶 1 階破壞大王，作者算出隊伍比帶專屬的充能時間高 2.7%",
+   "team_of": "pei-pei",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "靈子",
+   "text": "帶 1 階破壞大王，作者算出隊伍比帶專屬的充能時間高 5.7%",
+   "team_of": "shalle",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "靈子",
+   "text": "免費送的 1 階修行中就可以直接用到畢業；純直傷隊以它為 100%：5 階修行中 111.3%、5 階碧水激浪 105.3%、1 階碧水激浪 96.1%、5 階精打細算 82.3%",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "奇波",
+   "text": "自己帶角鬥蜥，牠的特技倍率近 4,000%；換夢華九尾只讓角色的帳面傷害多 1.3%",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "奇波",
+   "text": "輔助位的磐甲獸換成蘿冠靈狐，作者算出角色傷害再高 6.5% 至 9%",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "隊伍",
+   "text": "純直傷隊帶璐璐卡補暴擊：佩佩面板 27%、奇波 20.5%、璐璐卡 40%，戰鬥中 87.5%，不溢出",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "裝備",
+   "text": "和艾妮絲同隊時改穿 4 件行旅磨鋒，避開兩人都穿愈傷的慈悲的衝突",
+   "team_of": "pei-pei",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "裝備",
+   "text": "和艾妮絲同隊時改穿 4 件行旅磨鋒，避開兩人都穿愈傷的慈悲的衝突",
+   "team_of": "shalle",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "靈子",
+   "text": "資源不多就跳過專屬的羽夜的思念，換大月卡的碧水激浪；作者說專屬只加強重擊，星決技與星鳴技吃不到。作者算出純直傷隊以 1 階羽夜的思念為 100% 時：5 階碧水激浪 111.4%、5 階羽夜的思念 104.8%、1 階碧水激浪 102.1%、5 階陪伴 87.8%、5 階此身為槍 86.1%",
+   "reply": 322413364961
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "靈子",
+   "text": "源千代靈子卡池裡的四星是不錯的下位替代，滿效果時依隊友可到專屬靈子的 93% 至 102%；作者說佩佩也適用",
+   "reply": 323757087649
+  },
+  {
+   "source": "longlonglong-2026-12-06-direct",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "循環",
+   "text": "純直傷隊先放星決技，加上馱馱龍湊兩枚光印記；實戰開局先切夏兒放星鳴技，用天賦的 20% 攻擊加成打小合軸，上限更高",
+   "reply": 322413364961
+  },
+  {
+   "source": "weilai-2026-12-17-tingyou",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "靈子",
+   "text": "資源不多的玩家用四星的庭有時雨就好，不必強抽斬盡妖影；作者以惡作劇前奏代測，最後一段暴擊約 20.6 萬，85 級的斬盡妖影約 25.7 萬，差約 20%",
+   "at": 55
+  },
+  {
+   "source": "weilai-2026-12-17-tingyou",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "靈子",
+   "text": "庭有時雨 0 精就能用；作者說它比大月卡的靈子適合源千代，因為源千代缺暴擊，大月卡那張沒有暴擊",
+   "reply": 327338335776
+  },
+  {
+   "source": "weilai-2026-12-17-tingyou",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "靈子",
+   "text": "重複的庭有時雨拿去精煉",
+   "reply": 327339867504
+  },
+  {
+   "source": "weilai-2026-12-17-tingyou",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "抽取",
+   "text": "資源不多時不要疊斬盡妖影的階數",
+   "reply": 327338061424
+  },
+  {
+   "source": "weilai-2026-12-17-tingyou",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "抽取",
+   "text": "依 0+0、1+0、1+1、2+1、6+1 的順序抽；作者說 2 定弦的機制能加速循環，對爆發影響不大",
+   "reply": 327338368928
+  },
+  {
+   "source": "weilai-2026-12-17-tingyou",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "抽取",
+   "text": "有庭有時雨當下位時 1+0 優先於 0+1，因為 1 定弦可以不靠璐璐卡，能換別的隊友",
+   "reply": 327338582080
+  },
+  {
+   "source": "weilai-2026-12-17-tingyou",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "抽取",
+   "text": "選 1+1，爆發比 2+0 高很多",
+   "reply": 327343365712
+  },
+  {
+   "source": "weilai-2026-12-17-tingyou",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "靈子",
+   "text": "夏兒也可以用庭有時雨",
+   "reply": 327323548880
+  },
+  {
+   "source": "weilai-2026-12-17-tingyou",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "靈子",
+   "text": "要用源千代的斬盡妖影就得湊 2 枚暗印記，不然效果不觸發",
+   "reply": 327332324688
+  },
+  {
+   "source": "heilifu-2026-12-19-chiyo-axis",
+   "kind": "team",
+   "subject": "minamoto-chiyo",
+   "second": [
+    "cathbelle",
+    "faridah",
+    "abyy"
+   ],
+   "third": [
+    "lan-xiangzi",
+    "luruka"
+   ],
+   "label": "11 秒破韌軸",
+   "member_kibo": [
+    [
+     "xingyunyiou"
+    ],
+    [
+     "luoguanlinghu"
+    ],
+    [
+     "heibaiwuan"
+    ]
+   ],
+   "reply": 327550429296
+  },
+  {
+   "source": "heilifu-2026-12-19-chiyo-axis",
+   "kind": "gear",
+   "subject": "minamoto-chiyo",
+   "stage": "推薦",
+   "set": "藏鋒破勢",
+   "pieces": {
+    "武器": "暗華繚亂",
+    "上裝": "勇者的銳意",
+    "下裝": "勇者的篇章",
+    "耳環": "彼岸之影",
+    "戒指": "散月之華"
+   },
+   "reply": 327550429296
+  },
+  {
+   "source": "heilifu-2026-12-19-chiyo-axis",
+   "kind": "gear",
+   "subject": "cathbelle",
+   "stage": "推薦",
+   "set": "摧鋒",
+   "pieces": {
+    "武器": "迅霆斷嶽",
+    "上裝": "破阻長歌",
+    "下裝": "破風之鋒",
+    "耳環": "落雷的裁決",
+    "戒指": "驚霆的判罰"
+   },
+   "reply": 327550429296
+  },
+  {
+   "source": "heilifu-2026-12-19-chiyo-axis",
+   "kind": "gear",
+   "subject": "lan-xiangzi",
+   "stage": "推薦",
+   "set": "行旅磨鋒",
+   "pieces": {
+    "上裝": "戰風盈身",
+    "下裝": "戰意徵痕"
+   },
+   "reply": 327550429296
+  },
+  {
+   "source": "heilifu-2026-12-19-chiyo-axis",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "靈子",
+   "text": "依斬盡妖影、滿精的庭有時雨與碧水激浪（兩者相近）、點滴積累、不思議集市的順序選；帶庭有時雨要調整放星鳴技的時機",
+   "reply": 327550429296
+  },
+  {
+   "source": "heilifu-2026-12-19-chiyo-axis",
+   "kind": "play",
+   "subject": "cathbelle",
+   "topic": "靈子",
+   "text": "依徹底清理！、破壞大王、女僕的療養日的順序選；缺破韌時帶加大火力",
+   "team_of": "minamoto-chiyo",
+   "reply": 327550429296
+  },
+  {
+   "source": "heilifu-2026-12-19-chiyo-axis",
+   "kind": "play",
+   "subject": "cathbelle",
+   "topic": "靈子",
+   "text": "有專屬的徹底清理！最好，因為它給源千代緊缺的 12% 暴擊率",
+   "team_of": "minamoto-chiyo",
+   "at": 210
+  },
+  {
+   "source": "heilifu-2026-12-19-chiyo-axis",
+   "kind": "play",
+   "subject": "cathbelle",
+   "topic": "靈子",
+   "text": "四星靈子別帶汁石就是力量，作者說帶了它疊不出 6 層趁勝追擊",
+   "team_of": "minamoto-chiyo",
+   "reply": 327619106880
+  },
+  {
+   "source": "heilifu-2026-12-19-chiyo-axis",
+   "kind": "play",
+   "subject": "lan-xiangzi",
+   "topic": "靈子",
+   "text": "首選專屬的一夢千約，下位用四星的今日風平浪靜；別帶夜棲鴞語與來者何人，它們加的是超限，源千代吃不到",
+   "team_of": "minamoto-chiyo",
+   "at": 223
+  },
+  {
+   "source": "heilifu-2026-12-19-chiyo-axis",
+   "kind": "play",
+   "subject": "lan-xiangzi",
+   "topic": "裝備",
+   "text": "湊齊 4 件行旅磨鋒就好，不挑屬性，也不用升級；武器在無光低語與霜雪萬年之間二選一",
+   "team_of": "minamoto-chiyo",
+   "reply": 327550429296
+  },
+  {
+   "source": "heilifu-2026-12-19-chiyo-axis",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "隊伍",
+   "text": "破韌位首選姬瑟貝露：作者說她破盾最快、幾乎不佔駐場時間，技能、大招與星攜技後的重擊都能和源千代合軸，印記自產自銷，能疊滿 6 層趁勝追擊",
+   "at": 55
+  },
+  {
+   "source": "heilifu-2026-12-19-chiyo-axis",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "隊伍",
+   "text": "法蘭塔與阿比也能當破韌位，但不方便疊滿 6 層趁勝追擊，或要駐場更久",
+   "at": 83
+  },
+  {
+   "source": "heilifu-2026-12-19-chiyo-axis",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "隊伍",
+   "text": "不到 1 定弦時，輔助位可以把蘭香子換成璐璐卡，她給的暴擊率很高；代價是循環裡要多插一次蓄力重擊來降防，比蘭香子麻煩一點",
+   "at": 92
+  },
+  {
+   "source": "heilifu-2026-12-19-chiyo-axis",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "隊伍",
+   "text": "沒有璐璐卡與蘭香子時，輔助位用星臨者或卡塔露",
+   "at": 104
+  },
+  {
+   "source": "heilifu-2026-12-19-chiyo-axis",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "抽取",
+   "text": "不必非有 1 定弦不可；作者說暴擊率很重要，1 定弦的提升也大，但實戰中 0+1、暴擊率約 50% 至 60% 就能一套打倒柯瑞夏",
+   "at": 33
+  },
+  {
+   "source": "heilifu-2026-12-19-chiyo-axis",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "抽取",
+   "text": "不是重度課金就不用考慮追定弦，0+1 養成還沒滿傷害就已經溢出",
+   "reply": 327541010400
+  },
+  {
+   "source": "heilifu-2026-12-19-chiyo-axis",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "循環",
+   "text": "11 秒破韌的開場：姬瑟貝露放星鳴技接蓄力重擊，切蘭香子放星鳴技、奇波技能與星決技，再切姬瑟貝露放星決技接蓄力重擊，這時有 5 層趁勝追擊",
+   "at": 109
+  },
+  {
+   "source": "heilifu-2026-12-19-chiyo-axis",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "循環",
+   "text": "開場後合軸切源千代，星攜技入場接星鳴技與重擊，再切回姬瑟貝露放星鳴技、奇波技能與蓄力重擊，約 11 秒破韌；別漏掉源千代那下重擊，漏了只打得出 11 段鬼手，補上是 12 段",
+   "at": 124
+  },
+  {
+   "source": "heilifu-2026-12-19-chiyo-axis",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "循環",
+   "text": "破韌後的爆發：源千代普攻到第 3 或第 4 段，用星決技打斷後搖，接星鳴技並閃避，再繼續普攻打完剩下的 6 層業火",
+   "at": 139
+  },
+  {
+   "source": "heilifu-2026-12-19-chiyo-axis",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "操作",
+   "text": "只取消星鳴技、重擊與普攻第 4、5 段的後搖就夠，用閃避或星鳴技都能取消",
+   "at": 291
+  },
+  {
+   "source": "heilifu-2026-12-19-chiyo-axis",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "操作",
+   "text": "嫌取消後搖繁瑣就老實打完整套普攻；練度到位、增益湊齊時少打幾層業火也行，或照 1.3 套的輪椅軸打",
+   "at": 316
+  },
+  {
+   "source": "heilifu-2026-12-19-chiyo-axis",
+   "kind": "play",
+   "subject": "cathbelle",
+   "topic": "操作",
+   "text": "重擊的動作一打出來就切人，她會在後台自動打完，省下駐場時間",
+   "team_of": "minamoto-chiyo",
+   "reply": 327549557056
+  },
+  {
+   "source": "heilifu-2026-12-19-chiyo-axis",
+   "kind": "play",
+   "subject": "cathbelle",
+   "topic": "操作",
+   "text": "破韌太快、趁勝追擊疊不滿 6 層時有兩種做法：照樣打，4 層就 4 層；或調低她的破韌值，例如拆裝備、換靈子，再依環境調整",
+   "team_of": "minamoto-chiyo",
+   "at": 357
+  },
+  {
+   "source": "weilai-2026-12-19-support-hp",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "裝備",
+   "text": "至少把加生命的裝備強化一下，不要完全不強化；作者實測她天賦的暴擊傷害加成按進入戰鬥時的面板生命計算，裝備加的生命也算",
+   "at": 60
+  },
+  {
+   "source": "weilai-2026-12-19-support-hp",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "裝備",
+   "text": "生命不用湊到整千，加成是線性的；作者舉例多 500 點生命就多 0.5% 暴擊傷害",
+   "at": 79
+  },
+  {
+   "source": "weilai-2026-12-19-support-hp",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "裝備",
+   "text": "只強化加生命的裝備，副詞條的生命也有效，其他裝備不用管",
+   "at": 97
+  },
+  {
+   "source": "weilai-2026-12-19-support-hp",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "裝備",
+   "text": "生命到 1.5 萬就不用再提升，靈子也一樣，把資源省下來",
+   "at": 103
+  },
+  {
+   "source": "weilai-2026-12-19-support-hp",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "靈子",
+   "text": "專屬靈子升到 30 多級就好，經驗留給其他角色；作者說專屬靈子吃太多經驗，不如先強化裝備，裝備有大量生命",
+   "at": 143
+  },
+  {
+   "source": "weilai-2026-12-19-support-hp",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "裝備",
+   "text": "輔助的裝備強化到 +6 就好，不用強化很高",
+   "reply": 327482064480
+  },
+  {
+   "source": "weilai-2026-12-19-support-hp",
+   "kind": "play",
+   "subject": "kataru",
+   "topic": "裝備",
+   "text": "滿定弦的卡塔露帶 4 件行旅磨鋒，只強化加防禦的衣服就行",
+   "reply": 327496727696
   }
  ]
 }

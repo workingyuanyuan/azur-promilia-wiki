@@ -1,9 +1,9 @@
 ---
 title: "社群攻略"
 description: "《蓝色星原：旅谣》公测 1.0 攻略：强度榜、配队、伤害计算、家园配置与角色养成，出自 19 位 Bilibili、YouTube 创作者。"
-appliesTo: "公测 1.0；46 部 Bilibili 视频、1 部 YouTube 视频（2026-11-26 至 2026-12-17 发布，2026-11-27、2026-11-28、2026-11-30、2026-12-01、2026-12-02、2026-12-09、2026-12-10、2026-12-12、2026-12-14、2026-12-16、2026-12-17、2026-12-18、2026-12-21、2026-12-22 读取）"
+appliesTo: "公测 1.0；50 部 Bilibili 视频、1 部 YouTube 视频（2026-11-26 至 2026-12-19 发布，2026-11-27、2026-11-28、2026-11-30、2026-12-01、2026-12-02、2026-12-09、2026-12-10、2026-12-12、2026-12-14、2026-12-16、2026-12-17、2026-12-18、2026-12-21、2026-12-22、2026-12-23 读取）"
 caveat: "每项评价都是具名创作者的看法，各有自己的梯度与评估条件，不是游戏资料。"
-lastVerified: 2026-12-22
+lastVerified: 2026-12-23
 aliases:
   - "攻略"
   - "Azur Promilia guides"
@@ -102,6 +102,14 @@ sources:
     url: https://www.bilibili.com/video/BV1EemRzsEUo/
   - title: "【蓝色星原】源千代攻略！强度JK Yes！太刀侠YesYes！ 细节养成+进阶技巧（Bilibili，叫我棉被，2026-12-17）"
     url: https://www.bilibili.com/video/BV1LCmRzEEFF/
+  - title: "【蓝色星原】强度榜前瞻02：直伤36队热启动单轮伤害拉表大横评|附伤害一图流和计算过程展示（Bilibili，泷泷泷ii，2026-12-06）"
+    url: https://www.bilibili.com/video/BV1gBCgzgECG/
+  - title: "[蓝色星原]新增四星强力专武，竟然有专武80%水平?平民源千代专武非刚需！（Bilibili，未来可惜r，2026-12-17）"
+    url: https://www.bilibili.com/video/BV1mrmZzjE5d/
+  - title: "【蓝色星原】源·千代11秒破盾轮椅轴 姬瑟贝露&兰香子 配队配装&手法循环攻略（Bilibili，黑礼服え，2026-12-19）"
+    url: https://www.bilibili.com/video/BV1S3U7zBEmR/
+  - title: "[蓝色星原]辅助记得稍微强化一下生命装备，技能要求基础面板就是角色面板（Bilibili，未来可惜r，2026-12-19）"
+    url: https://www.bilibili.com/video/BV1sRUVzXEHN/
 ---
 
 ## 主题
@@ -110,7 +118,7 @@ sources:
 | --- | --- |
 | [强度榜](/zh-cn/community/tier-list/) | 叫我棉被、春风满马、丸子、带侠虎、树池来了、白星去尘、绝不是dd的 7 份公测 1.0 强度榜，24 名角色在各榜的梯度 |
 | [配队](/zh-cn/community/teams/) | 叫我棉被、春风满马、泷泷泷ii、打游戏的老二、牢林丶、树池来了、黑礼服え、带侠虎、未来可惜r、问号七月三、白星去尘、龙煞_在蓝色星原养老、阿酷Cool、橡果栗攻略队、居居汪、蓝哲秽土转生版、花舞组Official、绝不是dd、丸子为 9 名主力排的三人队伍 |
-| [伤害计算](/zh-cn/community/damage/) | 泷泷泷ii、叫我棉被、黑礼服え、丸子为 5 名主力算出的队伍伤害，与灵子、队友、奇波、定弦的伤害比 |
+| [伤害计算](/zh-cn/community/damage/) | 泷泷泷ii、叫我棉被、黑礼服え、丸子为 7 名主力算出的队伍伤害，与灵子、队友、奇波、定弦的伤害比 |
 | [家园配置](/zh-cn/community/housing/) | 春风满马、打游戏的老二、黑礼服え、丸子的家园设施建设先后、各工作与设施的奇波、经营建议 |
 | [角色养成](/zh-cn/community/builds/) | 叫我棉被、牢林丶、泷泷泷ii、树池来了、黑礼服え、带侠虎、未来可惜r、问号七月三、白星去尘、龙煞_在蓝色星原养老、阿酷Cool、橡果栗攻略队、居居汪、蓝哲秽土转生版、花舞组Official、春风满马、绝不是dd、丸子为角色选的装备、灵子、奇波、定弦与操作循环 |
 
@@ -165,3 +173,7 @@ sources:
 | 阿酷Cool | Bilibili | [【蓝色星原】源千代最强配队！奇波推荐！实战手法攻略！灵子装备队友推荐！定弦解析与抽取建议  姬瑟贝露  兰香子  璐璐卡 日渡尘影阵容推荐](https://www.bilibili.com/video/BV1QpmQzNE3R/) | 2026-12-17 | 公测 1.0 |
 | 丸子 | Bilibili | [伤害爆炸进阶轴教学简单好抄！蓝色星原源千代攻略！各预算配队推荐.暗系直伤大C配装/灵子/奇波](https://www.bilibili.com/video/BV1EemRzsEUo/) | 2026-12-17 | 公测 1.0 |
 | 叫我棉被 | Bilibili | [【蓝色星原】源千代攻略！强度JK Yes！太刀侠YesYes！ 细节养成+进阶技巧](https://www.bilibili.com/video/BV1LCmRzEEFF/) | 2026-12-17 | 公测 1.0 |
+| 泷泷泷ii | Bilibili | [【蓝色星原】强度榜前瞻02：直伤36队热启动单轮伤害拉表大横评／附伤害一图流和计算过程展示](https://www.bilibili.com/video/BV1gBCgzgECG/) | 2026-12-06 | 公测 1.0 |
+| 未来可惜r | Bilibili | [[蓝色星原]新增四星强力专武，竟然有专武80%水平?平民源千代专武非刚需！](https://www.bilibili.com/video/BV1mrmZzjE5d/) | 2026-12-17 | 公测 1.0 |
+| 黑礼服え | Bilibili | [【蓝色星原】源·千代11秒破盾轮椅轴 姬瑟贝露&兰香子 配队配装&手法循环攻略](https://www.bilibili.com/video/BV1S3U7zBEmR/) | 2026-12-19 | 公测 1.0 |
+| 未来可惜r | Bilibili | [[蓝色星原]辅助记得稍微强化一下生命装备，技能要求基础面板就是角色面板](https://www.bilibili.com/video/BV1sRUVzXEHN/) | 2026-12-19 | 公测 1.0 |

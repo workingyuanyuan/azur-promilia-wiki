@@ -121,6 +121,19 @@ What each source allows, how it is read, what was found in it, and what each par
   - 怯影之翼 raises crit rate by 7.5% at its first stage and up to 15% after 源脈 upgrades, from its own attack (`BV1LCmRzEEFF` 3:09, `BV1EemRzsEUo`).
   - 星攜技 gives 2 星星 (業火), 星決技 4 and 2 暗印記, 星鳴技 3 and 1 暗印記 (`BV1LCmRzEEFF` 7:36–8:37), as the leads of 2026-12-21 say.
   - With 莉莉, 源千代 can stack 6 業火, which the creator suspects is a bug; 姬瑟貝露 consumes 雷印記 first (阿酷Cool's replies under `BV1QpmQzNE3R`).
+- Read on 2026-12-23 by the unattended watch (`pnpm scout read` for each, with the pinned comment and the creator's replies):
+  - 瀧瀧瀧ii's second damage comparison (`BV1gBCgzgECG`, 2026-12-06): one chart each for 紅寶石, 佩佩 and 夏兒 in the creator's comment, and a corrected 塗山小玉 chart in the pinned one. The title says 36 teams; the charts list 37.
+  - 未來可惜r on the four-star 靈子 庭有時雨 for 源千代 (`BV1mrmZzjE5d`, 2026-12-17). The video has two parts; the records cite the first part and the replies, since a record's link cannot address the second.
+  - 黑禮服え's 11-second 破韌 rotation for 源千代 (`BV1S3U7zBEmR`, 2026-12-19, with a one-image chart in the pinned comment)
+  - 未來可惜r on the HP gear of supports (`BV1sRUVzXEHN`, 2026-12-19)
+
+  How they were read: `bili-dl`, RapidOCR one frame a second, the frames; the figures of `BV1gBCgzgECG` come from the charts in the comments.
+
+  Leads for the fact pages, not yet checked against game data:
+  - 璐璐卡's talent 薩滿的祈願 counts the panel HP at the start of battle, gear included, and scales linearly (`BV1sRUVzXEHN`).
+  - 庭有時雨: attack 59 at Lv.1, crit damage 5.6%; 星鳴技 gives 15% crit rate for 12 s at step 1, about 30% at full. 斬盡妖影 at Lv.100: attack 650, crit damage 50% (`BV1mrmZzjE5d`).
+  - 姬瑟貝露's 星決技 attack bonus is 15% at Lv.1 and 30% at the top level; 徹底清理！ gives the team 12% crit rate (`BV1S3U7zBEmR`).
+  - 塗山小玉's first three wind marks miss 結緣 when 星決技 opens without it; 黑白無安's crit damage works as a separate multiplier, which the creator suspects is a bug (pinned comment of `BV1gBCgzgECG`).
 
 ## What the pages rest on
 

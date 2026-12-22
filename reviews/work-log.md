@@ -79,6 +79,19 @@ The texts were then reworded to read after 「建議」. A second Sonnet pass on
 
 The prose reader (Gemini via `agy -p`, started from a wrapper since the sandbox refuses an env prefix) read 106 units. It flagged 1 record that repeated the one before it (the 璐璐卡 charge), and that record was dropped.
 
+2026-12-23, unattended watch, `community/damage`, `community/teams`, `community/builds`: four guides, 140 records. Claude Opus wrote them from the creators' charts, the burned-in subtitles (RapidOCR, one frame a second), the frames, the pinned comments and the creators' replies:
+- 瀧瀧瀧ii's damage comparison of 紅寶石, 佩佩 and 夏兒 teams (`BV1gBCgzgECG`, 101): 37 team rows and a corrected 塗山小玉 row, 11 best-at-its-cost team rows, 14 靈子 rows, 21 定弦 comparisons and 17 play records. A script recomputed each chart's DPS and ratios from its own totals and found no mismatch, and OCR of one frame in twelve found all 37 totals in the video too.
+- 未來可惜r on 庭有時雨 for 源千代 (`BV1mrmZzjE5d`, 9 play records, 8 from replies).
+- 黑禮服え's 11-second rotation for 源千代 (`BV1S3U7zBEmR`, 23): 1 team row, 3 gear choices and 19 play records.
+- 未來可惜r on the HP gear of supports (`BV1sRUVzXEHN`, 7 play records, 2 from replies).
+
+Claude Sonnet checked every record, one reader for the charts and one for the other three. None was wrong:
+- 瀧瀧瀧ii: 100 of 101 confirmed and 1 partly: the 11.6% of 諾諾's 摧鋒 holds with 破壞大王 at step 1, now said. The 夏兒 1 定弦 row gained the reader's note that the rotation is 1.5 s longer and the total 10.9% higher.
+- 庭有時雨: 8 of 9 confirmed and 1 partly: the 斬盡妖影 of the test is Lv.85, not 90 as one subtitle says; the pinned comment and its screenshot give 85. The second part of the video repeats the four-star run with a similar hit (201,400).
+- The other two: 30 of 30 confirmed.
+
+The prose reader (Claude Sonnet via `claude -p`) read 96 units over three runs. It flagged one sentence of 靈子 percentages that named no source; it now says the creator worked them out, and passed.
+
 2026-12-22, unattended watch, `community/tier-list`, `community/teams`, `community/builds`, `community/damage`: four guides, 191 records. Claude Opus (one subagent per video) wrote them from the burned-in subtitles and cards (RapidOCR, one frame a second), the frames, the pinned comments and the creators' replies:
 - 叫我棉被's guide to 源千代 (`BV1LCmRzEEFF`, 41): 3 team rows, 7 gear choices, the gear order, 定弦 picks and 29 play records, one from a reply.
 - 絕不是dd's tier list (`BV1REm9z1E1m`, 46): 24 tiers, 5 team rows and 17 play records.
