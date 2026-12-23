@@ -28,6 +28,8 @@ Fourth pass: a character's 稀有度, 職業 and 英文名 and a Kibo's 圖鑑�
 
 BWIKI's character pages, read again 2026-12-09 (23 pages, revisions of 2026-11-28 and 2026-11-29): the fields the pages take from BWIKI (戰鬥定位, 日文配音, 加入版本, and all of 源千代 but her letters and stories, which no page shows) are unchanged. What changed now agrees with the launch data: 兰香子 冰、暗, 芃芃 and 佩佩 辰王朝-鏡花洲, 塗山小玉 狐人族, and the English names Katalua, Morwyn and Symphoria. `build_records.py` keeps a written record's slug and keeps its earlier romanizations in `romaji_former`, so the three pages keep their addresses and their old names as aliases.
 
+源千代's BWIKI page at revision 25130 (2026-12-18), read 2026-12-23: Claude Opus compared the wikitext of 24989 and 25130. The only change is two picture fields (`技能1gif`, `技能4gif`), so no fact of her page moved; the record and the pages cite 25130, and `lastVerified` stays, since the page was not read again. The manifest records four notices no page rests on.
+
 ## Look from the game (2026-12-09)
 
 The skin took traits from the game's interface in play, studied in frames of launch-build (1.0) videos of the Japanese service on YouTube (`bRgYH3oZqUs`, `Y_INNj5FjeI`) and the launch PV (`MaY7SKDIacw`): the loading screen, chapter title, tutorial card, Kibo result, upgrade and shop screens. Colours were sampled from those frames; descriptions by Gemini (`yt-video`) were used only to find screens and were checked against the frames. The owner approved the result after before-and-after screenshots (dark 1920 and 2560, light 1440, phone, Simplified Chinese) and a 30 fps motion demo; the square table frame replaces the earlier soft corners. No frame is kept in the repository.
