@@ -169,11 +169,11 @@ sources:
 | 黑礼服え | Bilibili | [【蓝色星原】源·千代详细评测 养成总结一图流 配装配队解析，奇波推荐携带](https://www.bilibili.com/video/BV1BrmfzKEC4/) | 2026-12-17 | 公测 1.0（陆服） |
 | 春风满马 | Bilibili | [【蓝色星原】输出爆炸！源千代技能解析&养成作业一图流 冷热启动懒人轴 定弦推荐 配队养成](https://www.bilibili.com/video/BV1xEmRzvEYS/) | 2026-12-17 | 公测 1.0（陆服） |
 | 牢林丶 | Bilibili | [【蓝色星原】T0大C!源千代攻略：机制/手法/灵子/装备/配队/奇波/实战循环](https://www.bilibili.com/video/BV1rQmZzzEfN/) | 2026-12-17 | 公测 1.0（陆服） |
-| 绝不是dd | Bilibili | [蓝色星原1.0下半全角色强度榜，暗系大C源千代登场，开服半个月各角色真实就业到底如何！](https://www.bilibili.com/video/BV1REm9z1E1m/) | 2026-12-17 | 公测 1.0（服务器未载明） |
+| 绝不是dd | Bilibili | [蓝色星原1.0下半全角色强度榜，暗系大C源千代登场，开服半个月各角色真实就业到底如何！](https://www.bilibili.com/video/BV1REm9z1E1m/) | 2026-12-17 | 公测 1.0 |
 | 阿酷Cool | Bilibili | [【蓝色星原】源千代最强配队！奇波推荐！实战手法攻略！灵子装备队友推荐！定弦解析与抽取建议  姬瑟贝露  兰香子  璐璐卡 日渡尘影阵容推荐](https://www.bilibili.com/video/BV1QpmQzNE3R/) | 2026-12-17 | 公测 1.0（陆服） |
 | 丸子 | Bilibili | [伤害爆炸进阶轴教学简单好抄！蓝色星原源千代攻略！各预算配队推荐.暗系直伤大C配装/灵子/奇波](https://www.bilibili.com/video/BV1EemRzsEUo/) | 2026-12-17 | 公测 1.0（陆服） |
 | 叫我棉被 | Bilibili | [【蓝色星原】源千代攻略！强度JK Yes！太刀侠YesYes！ 细节养成+进阶技巧](https://www.bilibili.com/video/BV1LCmRzEEFF/) | 2026-12-17 | 公测 1.0（陆服） |
-| 泷泷泷ii | Bilibili | [【蓝色星原】强度榜前瞻02：直伤36队热启动单轮伤害拉表大横评／附伤害一图流和计算过程展示](https://www.bilibili.com/video/BV1gBCgzgECG/) | 2026-12-06 | 公测 1.0（服务器未载明） |
+| 泷泷泷ii | Bilibili | [【蓝色星原】强度榜前瞻02：直伤36队热启动单轮伤害拉表大横评／附伤害一图流和计算过程展示](https://www.bilibili.com/video/BV1gBCgzgECG/) | 2026-12-06 | 公测 1.0 |
 | 未来可惜r | Bilibili | [[蓝色星原]新增四星强力专武，竟然有专武80%水平?平民源千代专武非刚需！](https://www.bilibili.com/video/BV1mrmZzjE5d/) | 2026-12-17 | 公测 1.0（陆服） |
 | 黑礼服え | Bilibili | [【蓝色星原】源·千代11秒破盾轮椅轴 姬瑟贝露&兰香子 配队配装&手法循环攻略](https://www.bilibili.com/video/BV1S3U7zBEmR/) | 2026-12-19 | 公测 1.0（陆服） |
 | 未来可惜r | Bilibili | [[蓝色星原]辅助记得稍微强化一下生命装备，技能要求基础面板就是角色面板](https://www.bilibili.com/video/BV1sRUVzXEHN/) | 2026-12-19 | 公测 1.0（陆服） |

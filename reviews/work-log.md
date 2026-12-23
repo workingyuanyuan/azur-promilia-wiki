@@ -81,6 +81,18 @@ The texts were then reworded to read after 「建議」. A second Sonnet pass on
 
 The prose reader (Gemini via `agy -p`, started from a wrapper since the sandbox refuses an env prefix) read 106 units. It flagged 1 record that repeated the one before it (the 璐璐卡 charge), and that record was dropped.
 
+2026-12-23, attended review of the three unattended runs below, before their merge: all 438 records of the eleven sources, after the scheduled review had found seven defects. Four Claude Opus subagents that had written none of the records read each one against the subtitles, frames, charts and replies; Claude Opus decided on their findings and corrected 131 records, now 136 (438 became 443), and 7 sources' conditions or notes. What was wrong:
+- `damage_page` skipped a main without 靈子 comparisons, so 13 rows (6 of 黑禮服え's teammates, 7 of 丸子's 定弦 for 源千代) had never reached the page.
+- Conditions lost: a team row offered as free alternatives what the creator assigns by crit rate, 定弦 or a teammate's 靈子 (春風滿馬, 牢林丶, 丸子, 黑禮服え's rotation); the gear of 源千代's teammates stood as general advice; figures lacked their base (特技 at its top level, the 靈子 that 諾諾 and 阿比 carry, 姬瑟貝露 without a 靈子 in the 定弦 chart).
+- Wrong: 佩佩 with 夢華九尾 gains 0.32%, not 1.3% (the creator's correction in the video, 19:58); 春風滿馬's stacking card is the affix 勁貫·累勢, not the set; 丸子's first-step swap is 璐璐卡 taking 蘭香子's place, not a safer 合擊; 牢林丶's rotation had two Kibo skills out of order; 阿酷Cool's 1 定弦 has no opening of its own, and the record on the unresolved 「蝙蝠」 is gone.
+- Event shops, gifts and "now" are out of the text, and texts that did not read after 「建議」 were reworded.
+- `sources.json` gained `server` (陸服 for nine, 未載明 for the two that show only charts) and `conditions_from`; the pages name the server. The 40 sources read before 2026-12-21 lack `server`.
+- All 24 tiers of 絕不是dd hold. 洛卿's card bears her name; the creator says nothing of her, and she is not in the 1.0 launch data.
+
+Two further Claude Opus subagents, who had written neither the records nor the corrections, checked all 119 corrected records of the first round and every changed source field against the video, charts and replies. They confirmed 105 and named 14 with a defect or a doubt (among them an added 盡量不用, a condition from another video, a second too early), and read the pages for the same kinds of defect. One of them then checked the 36 records of the second round: 35 confirmed, and one record beside them that the new team rows contradicted was reworded. A script found every community record on its page, and the Simplified pages hold the same rows and numbers. No one listened to the audio; the rotations were checked against subtitles and sampled frames.
+
+The prose reader (Claude Sonnet via `claude -p`) read 126 units over three runs. It flagged six, all reworded and passed: where a chart is posted, what a source does not say (so 未載明 stays in the record and off the page), what the creator did not test, and a sentence cut at the 「！」 of 徹底清理！.
+
 2026-12-23, unattended watch, `community/damage`, `community/teams`, `community/builds`: four guides, 140 records. Claude Opus wrote them from the creators' charts, the burned-in subtitles (RapidOCR, one frame a second), the frames, the pinned comments and the creators' replies:
 - 瀧瀧瀧ii's damage comparison of 紅寶石, 佩佩 and 夏兒 teams (`BV1gBCgzgECG`, 101): 37 team rows and a corrected 塗山小玉 row, 11 best-at-its-cost team rows, 14 靈子 rows, 21 定弦 comparisons and 17 play records. A script recomputed each chart's DPS and ratios from its own totals and found no mismatch, and OCR of one frame in twelve found all 37 totals in the video too.
 - 未來可惜r on 庭有時雨 for 源千代 (`BV1mrmZzjE5d`, 9 play records, 8 from replies).

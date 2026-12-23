@@ -193,15 +193,20 @@ def write(path, text):
     out.write_text(text, encoding='utf-8')
 
 
+def server(s):
+    """The server a source's creator plays on; empty where the source shows none (未載明 in the record),
+    since page text does not say what a source leaves out (../AGENTS.md)."""
+    return '' if s.get('server') in (None, '未載明') else s['server']
+
+
 def terms(s):
-    """A source's conditions, opened by the server its creator plays on where the record names it."""
-    return s['conditions'] if s.get('server') in (None, '未載明') else f"{s['server']}；{s['conditions']}"
+    """A source's conditions, opened by the server its creator plays on."""
+    return f"{server(s)}；{s['conditions']}" if server(s) else s['conditions']
 
 
 def played(s):
-    """The version a source is about and the server its creator plays on, 未載明 where the source shows none."""
-    server = s.get('server')
-    return s['version'] + (f"（{'伺服器' if server == '未載明' else ''}{server}）" if server else '')
+    """The version a source is about and the server its creator plays on."""
+    return f"{s['version']}（{server(s)}）" if server(s) else s['version']
 
 
 def creators(srcs):

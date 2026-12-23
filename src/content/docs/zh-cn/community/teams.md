@@ -152,29 +152,29 @@ sources:
 | [黑礼服え](https://www.bilibili.com/video/BV1BrmfzKEC4/#reply327308136944)（暴击未溢出时） | [姬瑟贝露](/zh-cn/characters/cathbelle/)、[法兰塔](/zh-cn/characters/faridah/)、[阿比](/zh-cn/characters/abyy/) | [兰香子](/zh-cn/characters/lan-xiangzi/)、[璐璐卡](/zh-cn/characters/luruka/)、[卡塔露](/zh-cn/characters/kataru/)、[星临者](/zh-cn/characters/starborn/) | [星云伊欧](/zh-cn/kibo/xingyunyiou/)；[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)；[黑白无安](/zh-cn/kibo/heibaiwuan/) |
 | [春风满马](https://www.bilibili.com/video/BV1xEmRzvEYS/)（暴击未满） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [兰香子](/zh-cn/characters/lan-xiangzi/) | [怯影之翼](/zh-cn/kibo/qieyingzhiyi/)；[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)；[黑白无安](/zh-cn/kibo/heibaiwuan/) |
 | 春风满马（暴击溢出时） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [兰香子](/zh-cn/characters/lan-xiangzi/) | [怯影之翼](/zh-cn/kibo/qieyingzhiyi/)；[星云伊欧](/zh-cn/kibo/xingyunyiou/)；[黑白无安](/zh-cn/kibo/heibaiwuan/) |
-| 春风满马（这样仍溢出时） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [兰香子](/zh-cn/characters/lan-xiangzi/) | [星云伊欧](/zh-cn/kibo/xingyunyiou/)；[流光烬灭星喵](/zh-cn/kibo/liuguangjinmiexingmiao/)或[笑面蝠](/zh-cn/kibo/xiaomianfu/)；[黑白无安](/zh-cn/kibo/heibaiwuan/) |
+| 春风满马（姬瑟贝露换星云伊欧后暴击仍溢出时） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [兰香子](/zh-cn/characters/lan-xiangzi/) | [星云伊欧](/zh-cn/kibo/xingyunyiou/)；[流光烬灭星喵](/zh-cn/kibo/liuguangjinmiexingmiao/)或[笑面蝠](/zh-cn/kibo/xiaomianfu/)；[黑白无安](/zh-cn/kibo/heibaiwuan/) |
 | 春风满马（没有兰香子时） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [璐璐卡](/zh-cn/characters/luruka/) | — |
 | 春风满马（没有姬瑟贝露时） | [阿比](/zh-cn/characters/abyy/) | [璐璐卡](/zh-cn/characters/luruka/) | — |
 | [牢林丶](https://www.bilibili.com/video/BV1rQmZzzEfN/)（0 定弦） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [璐璐卡](/zh-cn/characters/luruka/)、[兰香子](/zh-cn/characters/lan-xiangzi/)、[星临者](/zh-cn/characters/starborn/) | — |
 | 牢林丶（1 定弦以上，兰香子带专武） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [兰香子](/zh-cn/characters/lan-xiangzi/) | — |
 | [绝不是dd](https://www.bilibili.com/video/BV1REm9z1E1m/)（暗系爆发队） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [兰香子](/zh-cn/characters/lan-xiangzi/) | — |
-| [阿酷Cool](https://www.bilibili.com/video/BV1QpmQzNE3R/)（高配队） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [兰香子](/zh-cn/characters/lan-xiangzi/) | [星云伊欧](/zh-cn/kibo/xingyunyiou/)或[怯影之翼](/zh-cn/kibo/qieyingzhiyi/)或[笑面蝠](/zh-cn/kibo/xiaomianfu/)；[流光烬灭星喵](/zh-cn/kibo/liuguangjinmiexingmiao/)或[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)；[黑白无安](/zh-cn/kibo/heibaiwuan/)或[笑面蝠](/zh-cn/kibo/xiaomianfu/) |
-| 阿酷Cool（低配队） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [星临者](/zh-cn/characters/starborn/) | [星云伊欧](/zh-cn/kibo/xingyunyiou/)或[怯影之翼](/zh-cn/kibo/qieyingzhiyi/)或[笑面蝠](/zh-cn/kibo/xiaomianfu/)；[流光烬灭星喵](/zh-cn/kibo/liuguangjinmiexingmiao/)或[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)；[黑白无安](/zh-cn/kibo/heibaiwuan/)或[笑面蝠](/zh-cn/kibo/xiaomianfu/) |
+| [阿酷Cool](https://www.bilibili.com/video/BV1QpmQzNE3R/)（高配队；姬瑟贝露带星云伊欧时源千代带怯影之翼） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [兰香子](/zh-cn/characters/lan-xiangzi/) | [星云伊欧](/zh-cn/kibo/xingyunyiou/)或[怯影之翼](/zh-cn/kibo/qieyingzhiyi/)或[笑面蝠](/zh-cn/kibo/xiaomianfu/)；[流光烬灭星喵](/zh-cn/kibo/liuguangjinmiexingmiao/)或[星云伊欧](/zh-cn/kibo/xingyunyiou/)或[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)；[黑白无安](/zh-cn/kibo/heibaiwuan/)或[笑面蝠](/zh-cn/kibo/xiaomianfu/) |
+| 阿酷Cool（低配队；姬瑟贝露带星云伊欧时源千代带怯影之翼） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [星临者](/zh-cn/characters/starborn/) | [星云伊欧](/zh-cn/kibo/xingyunyiou/)或[怯影之翼](/zh-cn/kibo/qieyingzhiyi/)或[笑面蝠](/zh-cn/kibo/xiaomianfu/)；[流光烬灭星喵](/zh-cn/kibo/liuguangjinmiexingmiao/)或[星云伊欧](/zh-cn/kibo/xingyunyiou/)或[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)；[黑白无安](/zh-cn/kibo/heibaiwuan/)或[笑面蝠](/zh-cn/kibo/xiaomianfu/) |
 | [丸子](https://www.bilibili.com/video/BV1EemRzsEUo/)（0 定弦＋斩尽妖影） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [兰香子](/zh-cn/characters/lan-xiangzi/) | [怯影之翼](/zh-cn/kibo/qieyingzhiyi/)；[黑白无安](/zh-cn/kibo/heibaiwuan/)；[星云伊欧](/zh-cn/kibo/xingyunyiou/) |
 | 丸子（0 定弦＋斩尽妖影，没有兰香子、璐璐卡带新生时） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [璐璐卡](/zh-cn/characters/luruka/) | [星云伊欧](/zh-cn/kibo/xingyunyiou/)；[笑面蝠](/zh-cn/kibo/xiaomianfu/)；[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/) |
 | 丸子（0 定弦＋斩尽妖影，没有兰香子、璐璐卡没有新生时） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [璐璐卡](/zh-cn/characters/luruka/) | [星云伊欧](/zh-cn/kibo/xingyunyiou/)；[黑白无安](/zh-cn/kibo/heibaiwuan/)；[笑面蝠](/zh-cn/kibo/xiaomianfu/) |
 | 丸子（1 定弦、没有斩尽妖影） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [兰香子](/zh-cn/characters/lan-xiangzi/) | [怯影之翼](/zh-cn/kibo/qieyingzhiyi/)；[黑白无安](/zh-cn/kibo/heibaiwuan/)；[星云伊欧](/zh-cn/kibo/xingyunyiou/) |
 | 丸子（1 定弦＋斩尽妖影） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [兰香子](/zh-cn/characters/lan-xiangzi/) | [星云伊欧](/zh-cn/kibo/xingyunyiou/)；[黑白无安](/zh-cn/kibo/heibaiwuan/)；[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/) |
 | 丸子（0 定弦、没有斩尽妖影与庭有时雨） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [璐璐卡](/zh-cn/characters/luruka/) | [星云伊欧](/zh-cn/kibo/xingyunyiou/)；[黑白无安](/zh-cn/kibo/heibaiwuan/)；[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/) |
-| 丸子（0 定弦、带庭有时雨，兰香子的奇波依突破程度选） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [兰香子](/zh-cn/characters/lan-xiangzi/) | [怯影之翼](/zh-cn/kibo/qieyingzhiyi/)；[黑白无安](/zh-cn/kibo/heibaiwuan/)；[星云伊欧](/zh-cn/kibo/xingyunyiou/)或[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/) |
+| 丸子（0 定弦、带庭有时雨，依突破程度选兰香子带的奇波） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [兰香子](/zh-cn/characters/lan-xiangzi/) | [怯影之翼](/zh-cn/kibo/qieyingzhiyi/)；[黑白无安](/zh-cn/kibo/heibaiwuan/)；[星云伊欧](/zh-cn/kibo/xingyunyiou/)或[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/) |
 | 丸子（0 定弦＋斩尽妖影，深渊最后一层的实战示范） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [兰香子](/zh-cn/characters/lan-xiangzi/) | [星云伊欧](/zh-cn/kibo/xingyunyiou/)或[怯影之翼](/zh-cn/kibo/qieyingzhiyi/)；[黑白无安](/zh-cn/kibo/heibaiwuan/)；[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/) |
-| 丸子（同一实战示范，第三人换璐璐卡） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [璐璐卡](/zh-cn/characters/luruka/) | — |
+| 丸子（0 定弦＋斩尽妖影，深渊最后一层的实战示范，换璐璐卡） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [璐璐卡](/zh-cn/characters/luruka/) | — |
 | 丸子（用阿比时） | [阿比](/zh-cn/characters/abyy/) | [璐璐卡](/zh-cn/characters/luruka/) | — |
 | [叫我棉被](https://www.bilibili.com/video/BV1LCmRzEEFF/)（最佳队友与替换） | [姬瑟贝露](/zh-cn/characters/cathbelle/)、[阿比](/zh-cn/characters/abyy/)、[法兰塔](/zh-cn/characters/faridah/) | [兰香子](/zh-cn/characters/lan-xiangzi/)、[星临者](/zh-cn/characters/starborn/)、[璐璐卡](/zh-cn/characters/luruka/) | — |
 | 叫我棉被（最推荐） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [兰香子](/zh-cn/characters/lan-xiangzi/) | [怯影之翼](/zh-cn/kibo/qieyingzhiyi/)；[星云伊欧](/zh-cn/kibo/xingyunyiou/)或[夜猫鸮](/zh-cn/kibo/yemaoxiao/)；[黑白无安](/zh-cn/kibo/heibaiwuan/)或[笑面蝠](/zh-cn/kibo/xiaomianfu/)或[雾球蛙](/zh-cn/kibo/wuqiuwa/) |
 | 叫我棉被 | [阿比](/zh-cn/characters/abyy/) | [璐璐卡](/zh-cn/characters/luruka/) | [流光烬灭星喵](/zh-cn/kibo/liuguangjinmiexingmiao/)或[夜猫鸮](/zh-cn/kibo/yemaoxiao/)；[星云伊欧](/zh-cn/kibo/xingyunyiou/)或[夜猫鸮](/zh-cn/kibo/yemaoxiao/)；[黑白无安](/zh-cn/kibo/heibaiwuan/)或[雾球蛙](/zh-cn/kibo/wuqiuwa/)或[笑面蝠](/zh-cn/kibo/xiaomianfu/)或[猎燃狂鲨](/zh-cn/kibo/lierankuangsha/) |
 | [黑礼服え](https://www.bilibili.com/video/BV1S3U7zBEmR/)（11 秒破韧轴） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [兰香子](/zh-cn/characters/lan-xiangzi/) | [星云伊欧](/zh-cn/kibo/xingyunyiou/)；[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)；[黑白无安](/zh-cn/kibo/heibaiwuan/) |
-| 黑礼服え（没有姬瑟贝露时，驻场较久或叠不满 6 层趁胜追击） | [法兰塔](/zh-cn/characters/faridah/)、[阿比](/zh-cn/characters/abyy/) | [兰香子](/zh-cn/characters/lan-xiangzi/) | — |
+| 黑礼服え（其他破韧位，驻场较久或叠不满 6 层趁胜追击） | [法兰塔](/zh-cn/characters/faridah/)、[阿比](/zh-cn/characters/abyy/) | [兰香子](/zh-cn/characters/lan-xiangzi/) | — |
 | 黑礼服え（源千代不到 1 定弦时） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [璐璐卡](/zh-cn/characters/luruka/) | — |
 
 ## 佩佩
@@ -422,10 +422,10 @@ sources:
 | [问号七月三](https://www.bilibili.com/video/BV1mPCyz8EPw/) | 涂山小玉一人的攻略：技能机制、以涂山小玉、枫糖、米砂一队示范的循环、灵子、装备、奇波与三支配队，以及用击破奇波抢在首领狂暴前破韧的尝试；视频把星临者叫作主角 |
 | [龙煞_在蓝色星原养老](https://www.bilibili.com/video/BV1qtmUzNEhf/) | 爆发与猛攻两类主力的 27 支三人队伍（佩佩、夏儿、涂山小玉、红宝石、末音、忒拉拉、西芙莉雅），每名队员一张卡列灵子、奇波、武器与装备，另有卡塔露的养成；奇波与灵子各从所列中择一、同队不重复（音霸蛙除外）；短轴指一轮技能结束就打倒目标，长轴指一轮打不死；作者预设定弦为 0+0 或 0+1，高定弦时的奇波与装备搭配可能不同，测试时用轮椅轴（视频简介） |
 | [花舞组Official](https://www.bilibili.com/video/BV1j1kqzxEmd/) | 涂山小玉、红宝石、末音、忒拉拉、夏儿、佩佩六位输出角色各一张养成一图流（定弦、技能循环、装备、灵子、配队、奇波），另有队友装备的通用搭配；作者说开荒阶段的攻略仅供参考（视频简介） |
-| [黑礼服え](https://www.bilibili.com/video/BV1BrmfzKEC4/) | 陆服；源千代一人的评测：机制、灵子、装备、定弦、队友与奇波，一图流贴在置顶留言；伤害比以五星角色 0+1、四星角色 6+5、装备全满计算（作者回复），星临者以 5 定弦计算，倒地期间取 1.3 套循环吃满增伤；灵子以专武斩尽妖影为 100%，队伍与奇波以源千代与三只奇波的合计伤害、最高的一组为 100%，定弦是姬瑟贝露与兰香子队伍中每一定弦比前一定弦的提升 |
+| [黑礼服え](https://www.bilibili.com/video/BV1BrmfzKEC4/) | 陆服；源千代一人的评测：机制、灵子、装备、定弦、队友与奇波；伤害比以五星角色 0+1、四星角色 6+5、装备全满计算（作者回复），星临者以 5 定弦计算，倒地期间取 1.3 套循环吃满增伤；灵子以专武斩尽妖影为 100%，队伍与奇波以源千代与三只奇波的合计伤害、最高的一组为 100%，定弦是姬瑟贝露（不带灵子）与兰香子队伍中，源千代穿 4 件藏锋破势时，每一定弦比前一定弦的提升 |
 | [春风满马](https://www.bilibili.com/video/BV1xEmRzvEYS/) | 陆服；源千代的养成与连招，配队以源千代、兰香子、姬瑟贝露为首选；连招分对单有前置资源、对单无前置资源与对群小怪三种情境 |
 | [牢林丶](https://www.bilibili.com/video/BV1rQmZzzEfN/) | 陆服；源千代一人的攻略：机制、手法、灵子、装备、配队、奇波与实战循环；作者的源千代带专武斩尽妖影，暴击率以 0+1 计；两套 4 件套的加成是作者自己配装的合计（含武器）；实战演示的队伍为源千代、姬瑟贝露、璐璐卡，打深渊 3-7 |
-| [绝不是dd](https://www.bilibili.com/video/BV1REm9z1E1m/) | 公测 1.0 下半（源千代上线后）全角色强度榜，标明为作者个人理解，依开服半个月各角色在队伍中的实际就业排定；T0 为强度与保值率极高，T0.5 为 1.0 下半强势、就业不错，T1 为有一定强度、刷本够用，T2 为自身有一定强度但发挥不稳定或属对策角色；洛卿的梯度只出自榜上的图，作者口头没有说明 |
+| [绝不是dd](https://www.bilibili.com/video/BV1REm9z1E1m/) | 公测 1.0 下半（源千代上线后）全角色强度榜，标明为作者个人理解，依开服半个月各角色在队伍中的实际就业排定；T0 为强度与保值率极高，T0.5 为 1.0 下半强势、就业不错，T1 为有一定强度、刷本够用，T2 为自身有一定强度但发挥不稳定或属对策角色；洛卿的 T1 依榜上的图 |
 | [阿酷Cool](https://www.bilibili.com/video/BV1QpmQzNE3R/) | 陆服；作者说源千代打直伤、不需消耗印记，配队公式为源千代加破坏加赋予或增幅；手法以 0 定弦为主，1 定弦同样先放星决技 |
 | [丸子](https://www.bilibili.com/video/BV1EemRzsEUo/) | 陆服；源千代依定弦与专属灵子斩尽妖影分四种配置（00、01、10、11：前一位是定弦，后一位是有无斩尽妖影），各给配队、配装、灵子与奇波；配装以提高破韧后的爆发为目标；实战手法以 0 定弦带斩尽妖影、队友姬瑟贝露与兰香子打深渊最后一层的首领示范，姬瑟贝露破韧值约 900；灵子与定弦的提升以带兰香子的进阶轴配置理论计算 |
 | [叫我棉被](https://www.bilibili.com/video/BV1LCmRzEEFF/) | 陆服；定弦提升以源千代在姬瑟贝露、兰香子队伍中的个人伤害计算，1 定弦的提升以带专武斩尽妖影为前提；灵子以专武斩尽妖影 1 阶为 100%；实战演示打首领与小怪 |

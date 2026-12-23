@@ -1,5 +1,5 @@
 {
- "_about": "One record per source of the community section (社群攻略): a player's guide, as published. `conditions` restates what the source itself says its ratings assume; `scale` is the source's own tiers, highest first (empty for a source with no tier list). Read from the video and the charts it shows on screen; no transcript or frame is kept. `focus` names in a few words what the source rates by, for the notes of the pages that set sources side by side. `damage_note`: for a source of damage figures, the condition a reader of the figures most likely misses. `job_note`, `post_note`: for a source of Kibo by work or by facility, what its chart lists and assumes (what its early and late mean), said once above its table. `conditions_from`: the creator's comments that the conditions rest on beyond the video itself, each as the video and the comment's id (`<BV id>#reply<id>`). `server`: the server the creator plays on, from the game screens in the video (every service has one text language, `systems/servers`: Simplified Chinese is 陸服), 未載明 where neither the screens nor the words show it; the second of a frame is in `SOURCES.md`. Sources read before 2026-12-21 do not carry it yet.",
+ "_about": "One record per source of the community section (社群攻略): a player's guide, as published. `conditions` restates what the source itself says its ratings assume; `scale` is the source's own tiers, highest first (empty for a source with no tier list). Read from the video and the charts it shows on screen; no transcript or frame is kept. `focus` names in a few words what the source rates by, for the notes of the pages that set sources side by side. `damage_note`: for a source of damage figures, the condition a reader of the figures most likely misses. `job_note`, `post_note`: for a source of Kibo by work or by facility, what its chart lists and assumes (what its early and late mean), said once above its table. `conditions_from`: the creator's comments that the conditions rest on beyond the video itself, each as the video and the comment's id (`<BV id>#reply<id>`). `server`: the server the creator plays on, from the game screens in the video (every service has one text language, `systems/servers`: Simplified Chinese is 陸服), 未載明 where neither the screens nor the words show it (the pages then name none); the second of a frame is in `SOURCES.md`. Sources read before 2026-12-21 do not carry it yet.",
  "sources": [
   {
    "id": "mianbei-2026-11-26",
@@ -580,7 +580,7 @@
    "published": "2026-12-17",
    "read": "2026-12-21",
    "version": "公測 1.0",
-   "conditions": "源千代一人的評測：機制、靈子、裝備、定弦、隊友與奇波，一圖流貼在置頂留言；傷害比以五星角色 0+1、四星角色 6+5、裝備全滿計算（作者回覆），星臨者以 5 定弦計算，倒地期間取 1.3 套循環吃滿增傷；靈子以專武斬盡妖影為 100%，隊伍與奇波以源千代與三隻奇波的合計傷害、最高的一組為 100%，定弦是姬瑟貝露與蘭香子隊伍中每一定弦比前一定弦的提升",
+   "conditions": "源千代一人的評測：機制、靈子、裝備、定弦、隊友與奇波；傷害比以五星角色 0+1、四星角色 6+5、裝備全滿計算（作者回覆），星臨者以 5 定弦計算，倒地期間取 1.3 套循環吃滿增傷；靈子以專武斬盡妖影為 100%，隊伍與奇波以源千代與三隻奇波的合計傷害、最高的一組為 100%，定弦是姬瑟貝露（不帶靈子）與蘭香子隊伍中，源千代穿 4 件藏鋒破勢時，每一定弦比前一定弦的提升",
    "scale": [],
    "focus": "源千代的直傷配置",
    "damage_note": "傷害比以五星角色 0+1、四星角色 6+5、裝備全滿、倒地期間 1.3 套循環計算，不計隊友自身傷害",
@@ -626,7 +626,7 @@
    "published": "2026-12-17",
    "read": "2026-12-22",
    "version": "公測 1.0",
-   "conditions": "公測 1.0 下半（源千代上線後）全角色強度榜，標明為作者個人理解，依開服半個月各角色在隊伍中的實際就業排定；T0 為強度與保值率極高，T0.5 為 1.0 下半強勢、就業不錯，T1 為有一定強度、刷本夠用，T2 為自身有一定強度但發揮不穩定或屬對策角色；洛卿的梯度只出自榜上的圖，作者口頭沒有說明",
+   "conditions": "公測 1.0 下半（源千代上線後）全角色強度榜，標明為作者個人理解，依開服半個月各角色在隊伍中的實際就業排定；T0 為強度與保值率極高，T0.5 為 1.0 下半強勢、就業不錯，T1 為有一定強度、刷本夠用，T2 為自身有一定強度但發揮不穩定或屬對策角色；洛卿的 T1 依榜上的圖",
    "scale": [
     "T0",
     "T0.5",
