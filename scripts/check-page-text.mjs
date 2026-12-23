@@ -110,8 +110,9 @@ export function checkCommunity(doc, id, fail, sources) {
 	const own = (el) => [...el.querySelectorAll('a[href]')].filter((a) => sources.some((s) => a.getAttribute('href').startsWith(s)));
 	const section = /^\/(?:[^/]+\/)*community\/[^/]+\/$/;
 	const facts = /^\/(?:[^/]+\/)*systems\/controls\/$/;
-	// Whether the h2 section that starts here links the controls page.
+	// Whether the h2 that starts here is the default keys' and its section links the controls page.
 	const keys = (h2) => {
+		if (!/^(?:預設按鍵|默认按键)$/.test(h2.textContent.trim())) return false;
 		let el = h2.closest('.sl-heading-wrapper') || h2;
 		while ((el = el.nextElementSibling) && !el.matches('h2') && !el.querySelector('h2')) {
 			if ([...el.querySelectorAll('a[href]')].some((a) => facts.test(a.getAttribute('href')))) return true;

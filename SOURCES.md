@@ -176,6 +176,7 @@ What each source allows, how it is read, what was found in it, and what each par
   - Lock with the middle mouse button: GamePlayerZX, BWIKI's 帮助目录 (revision 2507) and the English tutorial text of hideoutgacha.com agree. The tables name the action without its key.
   - Controller keys: volx, Gamerch and shibu-lab agree on every button (Japanese PC version); ソシャゲマイスター on the ones it lists. Which of the three directions of the pad calls which character is in none of them.
   - Disagreements. 快捷背包: Alt in the tables, Caps Lock at volx and kakinblog. 便攜手工: O in the tables, X at volx. Both are on the page. volx also gives Shift for 協力攻撃 and lists no key for dodging; the tables, ソシャゲマイスター and GamePlayerZX give F for it and Shift for dodging, so that row was taken as a slip and is not on the page.
+  - Second check (2026-12-23): ソシャゲマイスター and GamePlayerZX both say an attack with the red cue cannot be parried. The limited number of dodges and parries, regained over time and not displayed, is GamePlayerZX (test build); ソシャゲマイスター confirms the limit for dodging alone. The option 空中骑乘快捷操作 has no text that ties it to 苗雞.
   - Guide abbreviations: the wording of 阿酷Cool (`BV1QpmQzNE3R`) and 牢林丶 (`BV1rQmZzzEfN`) as `records/community/claims.json` holds it; the videos were not opened again.
 
 ## Community section: what was read and checked
