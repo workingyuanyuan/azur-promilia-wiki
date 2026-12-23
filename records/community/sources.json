@@ -742,6 +742,69 @@
    "scale": [],
    "focus": "輔助的生命裝備",
    "server": "陸服"
+  },
+  {
+   "id": "daixiahu-2026-12-22-abyss",
+   "creator": "帶俠虎",
+   "platform": "Bilibili",
+   "title": "【蓝色星原】深渊更新后打不过？平民玩家需要什么配置才能打满",
+   "url": "https://www.bilibili.com/video/BV14cUrzeE6t/",
+   "published": "2026-12-22",
+   "read": "2026-12-24",
+   "version": "公測 1.0",
+   "conditions": "以打滿汐變圜影最後一關為目標；作者實戰用 0+1 塗山小玉打上半、1+1 紅寶石打下半，兩人 90 級，合計約 2 分 50 秒；紅寶石與源千代的隊伍依有沒有姬瑟貝露、源千代的定弦分列",
+   "scale": [],
+   "focus": "深淵的紅寶石隊與源千代隊",
+   "server": "陸服"
+  },
+  {
+   "id": "laolin-2026-12-22-abyss",
+   "creator": "牢林丶",
+   "platform": "Bilibili",
+   "title": "【蓝色星原】新深渊下半735W血！依然16秒轻松借过！红宝石+源千代深渊配队及手法分享",
+   "url": "https://www.bilibili.com/video/BV19bSPzkEGW/",
+   "published": "2026-12-22",
+   "read": "2026-12-24",
+   "version": "公測 1.0",
+   "conditions": "以深淵 3-7 實戰示範：源千代 100 級、2 定弦，紅寶石 90 級；下半是 100 級的森彩靈蝶，血量約 735 萬",
+   "scale": [],
+   "focus": "深淵的兩隊分工",
+   "server": "陸服"
+  },
+  {
+   "id": "weilai-2026-12-18-chiyo-kibo",
+   "creator": "未來可惜r",
+   "platform": "Bilibili",
+   "title": "[蓝色星原]源千代队伍毕业奇波推荐，简单好练，提升很大",
+   "url": "https://www.bilibili.com/video/BV1GQUhzUEw5/",
+   "published": "2026-12-18",
+   "read": "2026-12-24",
+   "version": "公測 1.0",
+   "conditions": "以 6+1 源千代、100 級、裝備強化滿的帳號在汐變圜影對巨刺凶鳥實測奇波的增傷；影片把怯影之翼叫作蝙蝠、把蘿冠靈狐叫作木狐狸；奇波依源千代 0+1 與 1+1 以上分別建議",
+   "scale": [],
+   "focus": "源千代隊的奇波",
+   "conditions_from": [
+    "BV1GQUhzUEw5#reply327430872960"
+   ],
+   "server": "陸服"
+  },
+  {
+   "id": "longlonglong-2026-12-18-chiyo",
+   "creator": "瀧瀧瀧ii",
+   "platform": "Bilibili",
+   "title": "【蓝色星原】源千代详评前瞻01：4金合轴1000万？！|热启动实战&伤害计算&1弦抽取建议",
+   "url": "https://www.bilibili.com/video/BV1Q8UtzKEsW/",
+   "published": "2026-12-18",
+   "read": "2026-12-24",
+   "version": "公測 1.0",
+   "conditions": "理論計算的熱啟動單輪傷害，作者說僅供配裝排軸參考：角色 Lv100 畢業練度，敵人為 Lv100、防禦 1000、架勢 20,000、無屬性克制的單體首領，含奇波先天因子、不含奇波自身傷害；4 金指 0 定弦源千代帶斬盡妖影 1 階、0 定弦姬瑟貝露帶徹底清理！1 階，另有 4 定弦星臨者帶今日風平浪靜 5 階；姬瑟貝露的落雷的裁決壓在 0 級；作者說這不是最優的配隊與手法（置頂留言）",
+   "scale": [],
+   "focus": "源千代隊的合軸與輪切軸",
+   "damage_note": "敵人為 Lv100 首領、防禦 1000，含奇波先天因子，不含奇波自身傷害",
+   "conditions_from": [
+    "BV1Q8UtzKEsW#reply323476300993"
+   ],
+   "server": "陸服"
   }
  ]
 }

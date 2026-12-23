@@ -1,9 +1,9 @@
 ---
 title: "社群攻略"
 description: "《藍色星原：旅謠》公測 1.0 攻略：強度榜、配隊、傷害計算、家園配置與角色養成，出自 19 位 Bilibili、YouTube 創作者。"
-appliesTo: "公測 1.0；50 部 Bilibili 影片、1 部 YouTube 影片（2026-11-26 至 2026-12-19 發布，2026-11-27、2026-11-28、2026-11-30、2026-12-01、2026-12-02、2026-12-09、2026-12-10、2026-12-12、2026-12-14、2026-12-16、2026-12-17、2026-12-18、2026-12-21、2026-12-22、2026-12-23 讀取）"
+appliesTo: "公測 1.0；54 部 Bilibili 影片、1 部 YouTube 影片（2026-11-26 至 2026-12-22 發布，2026-11-27、2026-11-28、2026-11-30、2026-12-01、2026-12-02、2026-12-09、2026-12-10、2026-12-12、2026-12-14、2026-12-16、2026-12-17、2026-12-18、2026-12-21、2026-12-22、2026-12-23、2026-12-24 讀取）"
 caveat: "每項評價都是具名創作者的看法，各有自己的梯度與評估條件，不是遊戲資料。"
-lastVerified: 2026-12-23
+lastVerified: 2026-12-24
 aliases:
   - "攻略"
   - "Azur Promilia guides"
@@ -110,6 +110,14 @@ sources:
     url: https://www.bilibili.com/video/BV1S3U7zBEmR/
   - title: "[蓝色星原]辅助记得稍微强化一下生命装备，技能要求基础面板就是角色面板（Bilibili，未來可惜r，2026-12-19）"
     url: https://www.bilibili.com/video/BV1sRUVzXEHN/
+  - title: "【蓝色星原】深渊更新后打不过？平民玩家需要什么配置才能打满（Bilibili，帶俠虎，2026-12-22）"
+    url: https://www.bilibili.com/video/BV14cUrzeE6t/
+  - title: "【蓝色星原】新深渊下半735W血！依然16秒轻松借过！红宝石+源千代深渊配队及手法分享（Bilibili，牢林丶，2026-12-22）"
+    url: https://www.bilibili.com/video/BV19bSPzkEGW/
+  - title: "[蓝色星原]源千代队伍毕业奇波推荐，简单好练，提升很大（Bilibili，未來可惜r，2026-12-18）"
+    url: https://www.bilibili.com/video/BV1GQUhzUEw5/
+  - title: "【蓝色星原】源千代详评前瞻01：4金合轴1000万？！|热启动实战&伤害计算&1弦抽取建议（Bilibili，瀧瀧瀧ii，2026-12-18）"
+    url: https://www.bilibili.com/video/BV1Q8UtzKEsW/
 ---
 
 ## 主題
@@ -177,3 +185,7 @@ sources:
 | 未來可惜r | Bilibili | [[蓝色星原]新增四星强力专武，竟然有专武80%水平?平民源千代专武非刚需！](https://www.bilibili.com/video/BV1mrmZzjE5d/) | 2026-12-17 | 公測 1.0（陸服） |
 | 黑禮服え | Bilibili | [【蓝色星原】源·千代11秒破盾轮椅轴 姬瑟贝露&兰香子 配队配装&手法循环攻略](https://www.bilibili.com/video/BV1S3U7zBEmR/) | 2026-12-19 | 公測 1.0（陸服） |
 | 未來可惜r | Bilibili | [[蓝色星原]辅助记得稍微强化一下生命装备，技能要求基础面板就是角色面板](https://www.bilibili.com/video/BV1sRUVzXEHN/) | 2026-12-19 | 公測 1.0（陸服） |
+| 帶俠虎 | Bilibili | [【蓝色星原】深渊更新后打不过？平民玩家需要什么配置才能打满](https://www.bilibili.com/video/BV14cUrzeE6t/) | 2026-12-22 | 公測 1.0（陸服） |
+| 牢林丶 | Bilibili | [【蓝色星原】新深渊下半735W血！依然16秒轻松借过！红宝石+源千代深渊配队及手法分享](https://www.bilibili.com/video/BV19bSPzkEGW/) | 2026-12-22 | 公測 1.0（陸服） |
+| 未來可惜r | Bilibili | [[蓝色星原]源千代队伍毕业奇波推荐，简单好练，提升很大](https://www.bilibili.com/video/BV1GQUhzUEw5/) | 2026-12-18 | 公測 1.0（陸服） |
+| 瀧瀧瀧ii | Bilibili | [【蓝色星原】源千代详评前瞻01：4金合轴1000万？！／热启动实战&伤害计算&1弦抽取建议](https://www.bilibili.com/video/BV1Q8UtzKEsW/) | 2026-12-18 | 公測 1.0（陸服） |
