@@ -93,7 +93,33 @@ sources:
     url: https://www.bilibili.com/video/BV1S3U7zBEmR/
   - title: "[蓝色星原]辅助记得稍微强化一下生命装备，技能要求基础面板就是角色面板（Bilibili，未来可惜r，2026-12-19）"
     url: https://www.bilibili.com/video/BV1sRUVzXEHN/
+  - title: "AzurPromiliaData：CN/tables/optionData.json，按键与设定的默认值、可否更改（国服 Android 1.0.1，资源 3292500；commit 9af959edb3）"
+    url: https://github.com/X-Zero-L/AzurPromiliaData/blob/9af959edb37ddbd432402ade149afcbf05c15963/CN/tables/optionData.json
+  - title: "AzurPromiliaData：CN/tables/guide_pic.json，游戏教学与角色训练（国服 Android 1.0.1，资源 3292500；commit 9af959edb3）"
+    url: https://github.com/X-Zero-L/AzurPromiliaData/blob/9af959edb37ddbd432402ade149afcbf05c15963/CN/tables/guide_pic.json
+  - title: "Raison Detre（volx）：键盘与手柄按键表（日文，2026-11-28）"
+    url: https://volx.jp/azur-promilia-control/
+  - title: "アズプロ攻略Wiki（Gamerch）：手柄按键表（日文，2026-11-26）"
+    url: https://gamerch.com/azur-promilia/1036342
 ---
+
+## 默认按键
+
+| 动作 | PC 键盘鼠标 | PlayStation 手柄 | Xbox 手柄 |
+| --- | --- | --- | --- |
+| 普攻 | 鼠标左键 | □ | X |
+| 重击 | 按住鼠标左键 | 按住 □ | 按住 X |
+| 星鸣技（E、常规技） | E | △ | Y |
+| 星决技（R、大招） | R | R2 | RT |
+| 奇波技能（Q、特技） | Q | 方向键左 | 方向键左 |
+| 反制技（格挡） | 鼠标右键 | L1 | LB |
+| 闪避 | Shift | ○ | B |
+| 合击 | F | R1 | RB |
+| 切换角色 | 1、2、3 | 方向键左以外的三个方向 | 方向键左以外的三个方向 |
+
+- 缩写从左到右依次按：QEZ 是奇波技能、星鸣技、重击；Z 是重击，不是 Z 键；A 是打完一套普攻。
+- 星携技在切换角色时自动施放：入场型由切进来的角色施放，离场型由切走的角色施放（[操作方法](/zh-cn/systems/controls/)）。
+- 星决技要星决蓄能满 100 点才能按。
 
 ## 源千代
 

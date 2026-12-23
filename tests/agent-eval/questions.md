@@ -34,3 +34,8 @@ From Bahamut 哈啦板 titles, NGA titles (2026-11-26) and the guides read; Trad
 | 裝備怎麼選？套裝效果是什麼？／蓝原 装备 套装 | systems/gear |
 | 裝備升星要幾件？／装备升满星要多少件 | systems/gear |
 | 武器有套裝嗎？／武器有没有套装效果 | systems/gear |
+| 藍色星原電腦版按鍵？星鳴技、星決技按哪個鍵？／蓝色星原 键位 | systems/controls |
+| 手把按鍵？能不能改？／蓝色星原 手柄 键位 | systems/controls |
+| 閃黃光、閃紅光要按什麼？ | systems/controls |
+| 攻略寫的 QEZ、常規技、合軸是什麼意思？ | systems/controls |
+| 坐騎怎麼飛、怎麼下來？ | systems/controls |
