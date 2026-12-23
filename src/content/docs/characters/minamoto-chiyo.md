@@ -12,8 +12,8 @@ art:
   - title: "源千代立繪原圖（去背前）"
     url: https://webstatic.jimi-global.com/web/static/azurpromilia.jimi-global.com/home/assets/background-DHu48Cek.png
 sources:
-  - title: "BWIKI：源千代（修訂 24989，2026-11-29）"
-    url: https://wiki.biligame.com/ap/index.php?title=%E6%BA%90%E5%8D%83%E4%BB%A3&oldid=24989
+  - title: "BWIKI：源千代（修訂 25130，2026-12-18）"
+    url: https://wiki.biligame.com/ap/index.php?title=%E6%BA%90%E5%8D%83%E4%BB%A3&oldid=25130
   - title: "星原檔案室：源千代（國服 PC 資源 35102511，2026-12-19 讀取）"
     url: https://promilia.wiki/zh-Hant/hero/104001
   - title: "AzurPromiliaData：CN/tables/char_data.json，角色檔案（國服 Android 1.0.1，資源 3292500；commit 9af959edb3）"
