@@ -1,9 +1,9 @@
 ---
 title: "配隊"
-description: "《藍色星原：旅謠》公測 1.0 的玩家配隊：17 位創作者為 8 名主力排的三人隊伍。"
-appliesTo: "公測 1.0；29 部 Bilibili 影片（2026-11-26 至 2026-12-16 發布，2026-11-27、2026-11-28、2026-12-01、2026-12-02、2026-12-09、2026-12-10、2026-12-12、2026-12-14、2026-12-16、2026-12-17、2026-12-18 讀取）"
+description: "《藍色星原：旅謠》公測 1.0 的玩家配隊：19 位創作者為 9 名主力排的三人隊伍。"
+appliesTo: "公測 1.0；38 部 Bilibili 影片（2026-11-26 至 2026-12-19 發布，2026-11-27、2026-11-28、2026-12-01、2026-12-02、2026-12-09、2026-12-10、2026-12-12、2026-12-14、2026-12-16、2026-12-17、2026-12-18、2026-12-21、2026-12-22、2026-12-23 讀取）"
 caveat: "一列的 3 號隊友是擇一，不是同時上場；各創作者的評估條件不同，從新手開荒到畢業練度都有。"
-lastVerified: 2026-12-18
+lastVerified: 2026-12-23
 aliases:
   - "配队"
   - "隊伍搭配"
@@ -69,44 +69,73 @@ sources:
     url: https://www.bilibili.com/video/BV1qtmUzNEhf/
   - title: "【蓝色星原】公测输出角色配队配装一图流攻略（Bilibili，花舞組Official，2026-12-03）"
     url: https://www.bilibili.com/video/BV1j1kqzxEmd/
+  - title: "【蓝色星原】源·千代详细评测 养成总结一图流 配装配队解析，奇波推荐携带（Bilibili，黑禮服え，2026-12-17）"
+    url: https://www.bilibili.com/video/BV1BrmfzKEC4/
+  - title: "【蓝色星原】输出爆炸！源千代技能解析&养成作业一图流 冷热启动懒人轴 定弦推荐 配队养成（Bilibili，春風滿馬，2026-12-17）"
+    url: https://www.bilibili.com/video/BV1xEmRzvEYS/
+  - title: "【蓝色星原】T0大C!源千代攻略：机制/手法/灵子/装备/配队/奇波/实战循环（Bilibili，牢林丶，2026-12-17）"
+    url: https://www.bilibili.com/video/BV1rQmZzzEfN/
+  - title: "蓝色星原1.0下半全角色强度榜，暗系大C源千代登场，开服半个月各角色真实就业到底如何！（Bilibili，絕不是dd，2026-12-17）"
+    url: https://www.bilibili.com/video/BV1REm9z1E1m/
+  - title: "【蓝色星原】源千代最强配队！奇波推荐！实战手法攻略！灵子装备队友推荐！定弦解析与抽取建议  姬瑟贝露  兰香子  璐璐卡 日渡尘影阵容推荐（Bilibili，阿酷Cool，2026-12-17）"
+    url: https://www.bilibili.com/video/BV1QpmQzNE3R/
+  - title: "伤害爆炸进阶轴教学简单好抄！蓝色星原源千代攻略！各预算配队推荐.暗系直伤大C配装/灵子/奇波（Bilibili，丸子，2026-12-17）"
+    url: https://www.bilibili.com/video/BV1EemRzsEUo/
+  - title: "【蓝色星原】源千代攻略！强度JK Yes！太刀侠YesYes！ 细节养成+进阶技巧（Bilibili，叫我棉被，2026-12-17）"
+    url: https://www.bilibili.com/video/BV1LCmRzEEFF/
+  - title: "【蓝色星原】强度榜前瞻02：直伤36队热启动单轮伤害拉表大横评|附伤害一图流和计算过程展示（Bilibili，瀧瀧瀧ii，2026-12-06）"
+    url: https://www.bilibili.com/video/BV1gBCgzgECG/
+  - title: "【蓝色星原】源·千代11秒破盾轮椅轴 姬瑟贝露&兰香子 配队配装&手法循环攻略（Bilibili，黑禮服え，2026-12-19）"
+    url: https://www.bilibili.com/video/BV1S3U7zBEmR/
 ---
 
 ## 兩份以上都列出的隊伍
 
 | 主力 | 隊友 | 列出的創作者 |
 | --- | --- | --- |
+| [源千代](/characters/minamoto-chiyo/) | [姬瑟貝露](/characters/cathbelle/)、[星臨者](/characters/starborn/) | [黑禮服え](https://www.bilibili.com/video/BV1BrmfzKEC4/#reply327308136944)、[牢林丶](https://www.bilibili.com/video/BV1rQmZzzEfN/)、[阿酷Cool](https://www.bilibili.com/video/BV1QpmQzNE3R/)、[叫我棉被](https://www.bilibili.com/video/BV1LCmRzEEFF/) |
+| [源千代](/characters/minamoto-chiyo/) | [姬瑟貝露](/characters/cathbelle/)、[璐璐卡](/characters/luruka/) | 黑禮服え、[春風滿馬](https://www.bilibili.com/video/BV1xEmRzvEYS/)、牢林丶、[丸子](https://www.bilibili.com/video/BV1EemRzsEUo/)、叫我棉被 |
+| [源千代](/characters/minamoto-chiyo/) | [姬瑟貝露](/characters/cathbelle/)、[蘭香子](/characters/lan-xiangzi/) | 黑禮服え、春風滿馬、牢林丶、[絕不是dd](https://www.bilibili.com/video/BV1REm9z1E1m/)、阿酷Cool、丸子、叫我棉被 |
+| [源千代](/characters/minamoto-chiyo/) | [法蘭塔](/characters/faridah/)、[星臨者](/characters/starborn/) | 黑禮服え、叫我棉被 |
+| [源千代](/characters/minamoto-chiyo/) | [阿比](/characters/abyy/)、[星臨者](/characters/starborn/) | 黑禮服え、叫我棉被 |
+| [源千代](/characters/minamoto-chiyo/) | [法蘭塔](/characters/faridah/)、[璐璐卡](/characters/luruka/) | 黑禮服え、叫我棉被 |
+| [源千代](/characters/minamoto-chiyo/) | [法蘭塔](/characters/faridah/)、[蘭香子](/characters/lan-xiangzi/) | 黑禮服え、叫我棉被 |
+| [源千代](/characters/minamoto-chiyo/) | [阿比](/characters/abyy/)、[璐璐卡](/characters/luruka/) | 黑禮服え、春風滿馬、丸子、叫我棉被 |
+| [源千代](/characters/minamoto-chiyo/) | [阿比](/characters/abyy/)、[蘭香子](/characters/lan-xiangzi/) | 黑禮服え、叫我棉被 |
 | [佩佩](/characters/pei-pei/) | [蘭香子](/characters/lan-xiangzi/)、[姬瑟貝露](/characters/cathbelle/) | [叫我棉被](https://www.bilibili.com/video/BV1A4ymzKEmY/)、[藍哲穢土轉生版](https://www.bilibili.com/video/BV1WdC2zYExe/)、[龍煞_在藍色星原養老](https://www.bilibili.com/video/BV1qtmUzNEhf/) |
-| [佩佩](/characters/pei-pei/) | [阿比](/characters/abyy/)、[璐璐卡](/characters/luruka/) | 叫我棉被、[帶俠虎](https://www.bilibili.com/video/BV13216zAEq2/)、藍哲穢土轉生版、龍煞_在藍色星原養老、[花舞組Official](https://www.bilibili.com/video/BV1j1kqzxEmd/) |
+| [佩佩](/characters/pei-pei/) | [璐璐卡](/characters/luruka/)、[蘭香子](/characters/lan-xiangzi/) | [花舞組Official](https://www.bilibili.com/video/BV1j1kqzxEmd/)、[瀧瀧瀧ii](https://www.bilibili.com/video/BV1gBCgzgECG/#reply322413364961) |
+| [佩佩](/characters/pei-pei/) | [阿比](/characters/abyy/)、[璐璐卡](/characters/luruka/) | 叫我棉被、[帶俠虎](https://www.bilibili.com/video/BV13216zAEq2/)、藍哲穢土轉生版、龍煞_在藍色星原養老、花舞組Official |
 | [佩佩](/characters/pei-pei/) | [諾諾](/characters/nono/)、[艾妮絲](/characters/anais/) | [春風滿馬](https://www.bilibili.com/video/BV11R17ztEXK/)、[龍煞_在藍色星原養老](https://www.bilibili.com/video/BV1ogCizWEXT/)、[橡果栗攻略隊](https://www.bilibili.com/video/BV14q1XzoE9m/) |
-| [佩佩](/characters/pei-pei/) | [諾諾](/characters/nono/)、[芃芃](/characters/pengpeng/) | 叫我棉被、春風滿馬、帶俠虎、[白星去塵](https://www.bilibili.com/video/BV1QKkYziE1E/)、橡果栗攻略隊、龍煞_在藍色星原養老 |
+| [佩佩](/characters/pei-pei/) | [諾諾](/characters/nono/)、[芃芃](/characters/pengpeng/) | 叫我棉被、春風滿馬、帶俠虎、[白星去塵](https://www.bilibili.com/video/BV1QKkYziE1E/)、橡果栗攻略隊、龍煞_在藍色星原養老、絕不是dd |
 | [塗山小玉](/characters/tushan-xiaoyu/) | [楓糖](/characters/maple/)、[星臨者](/characters/starborn/) | 叫我棉被、春風滿馬、[瀧瀧瀧ii](https://www.bilibili.com/video/BV1KH1HzqECe/)、[黑禮服え](https://www.bilibili.com/video/BV1oi1JzEEsY/)、白星去塵、[阿酷Cool](https://www.bilibili.com/video/BV1kN1nzbEyQ/)、藍哲穢土轉生版、[問號七月三](https://www.bilibili.com/video/BV1mPCyz8EPw/)、龍煞_在藍色星原養老、花舞組Official |
 | [塗山小玉](/characters/tushan-xiaoyu/) | [星臨者](/characters/starborn/)、[米砂](/characters/metsa/) | [叫我棉被](https://www.bilibili.com/video/BV1VQ1WzRER9/)、[打遊戲的老二](https://www.bilibili.com/video/BV1Wey6z7E8p/)、帶俠虎、[問號七月三](https://www.bilibili.com/video/BV1TvkCz4EBB/)、阿酷Cool、藍哲穢土轉生版 |
 | [塗山小玉](/characters/tushan-xiaoyu/) | [莉莉](/characters/lily/)、[星臨者](/characters/starborn/) | 瀧瀧瀧ii、帶俠虎、藍哲穢土轉生版 |
 | [塗山小玉](/characters/tushan-xiaoyu/) | [楓糖](/characters/maple/)、[米砂](/characters/metsa/) | 叫我棉被、瀧瀧瀧ii、打遊戲的老二、黑禮服え、問號七月三、白星去塵、龍煞_在藍色星原養老、花舞組Official |
-| [塗山小玉](/characters/tushan-xiaoyu/) | [楓糖](/characters/maple/)、[莉莉](/characters/lily/) | 叫我棉被、春風滿馬、瀧瀧瀧ii、[牢林丶](https://www.bilibili.com/video/BV1oY1Qz6Emz/)、黑禮服え、帶俠虎、白星去塵、阿酷Cool、橡果栗攻略隊、藍哲穢土轉生版、龍煞_在藍色星原養老、花舞組Official |
+| [塗山小玉](/characters/tushan-xiaoyu/) | [楓糖](/characters/maple/)、[莉莉](/characters/lily/) | 叫我棉被、春風滿馬、瀧瀧瀧ii、[牢林丶](https://www.bilibili.com/video/BV1oY1Qz6Emz/)、黑禮服え、帶俠虎、白星去塵、阿酷Cool、橡果栗攻略隊、藍哲穢土轉生版、龍煞_在藍色星原養老、花舞組Official、絕不是dd |
 | [塗山小玉](/characters/tushan-xiaoyu/) | [楓糖](/characters/maple/)、[蘭香子](/characters/lan-xiangzi/) | 黑禮服え、龍煞_在藍色星原養老 |
-| [夏兒](/characters/shalle/) | [姬瑟貝露](/characters/cathbelle/)、[蘭香子](/characters/lan-xiangzi/) | 叫我棉被、藍哲穢土轉生版、龍煞_在藍色星原養老 |
+| [夏兒](/characters/shalle/) | [姬瑟貝露](/characters/cathbelle/)、[蘭香子](/characters/lan-xiangzi/) | 叫我棉被、藍哲穢土轉生版、龍煞_在藍色星原養老、瀧瀧瀧ii |
 | [夏兒](/characters/shalle/) | [阿比](/characters/abyy/)、[璐璐卡](/characters/luruka/) | 叫我棉被、春風滿馬、[樹池來了](https://www.bilibili.com/video/BV1Tg1SzUEq6/)、帶俠虎、白星去塵、阿酷Cool、橡果栗攻略隊、藍哲穢土轉生版、龍煞_在藍色星原養老、花舞組Official |
 | [夏兒](/characters/shalle/) | [諾諾](/characters/nono/)、[芃芃](/characters/pengpeng/) | 叫我棉被、橡果栗攻略隊 |
 | [末音](/characters/morwyn-halkon/) | [米蒂](/characters/mitty/)、[卡塔露](/characters/kataru/) | 叫我棉被、[樹池來了](https://www.bilibili.com/video/BV1hz1szQEc2/) |
 | [末音](/characters/morwyn-halkon/) | [米蒂](/characters/mitty/)、[姬瑟貝露](/characters/cathbelle/) | 白星去塵、龍煞_在藍色星原養老 |
-| [末音](/characters/morwyn-halkon/) | [米蒂](/characters/mitty/)、[星臨者](/characters/starborn/) | 叫我棉被、春風滿馬、瀧瀧瀧ii、樹池來了、帶俠虎、白星去塵、阿酷Cool、[橡果栗攻略隊](https://www.bilibili.com/video/BV1sHkYzxEp5/)、龍煞_在藍色星原養老、花舞組Official |
+| [末音](/characters/morwyn-halkon/) | [米蒂](/characters/mitty/)、[星臨者](/characters/starborn/) | 叫我棉被、春風滿馬、瀧瀧瀧ii、樹池來了、帶俠虎、白星去塵、阿酷Cool、[橡果栗攻略隊](https://www.bilibili.com/video/BV1sHkYzxEp5/)、龍煞_在藍色星原養老、花舞組Official、絕不是dd |
 | [末音](/characters/morwyn-halkon/) | [米蒂](/characters/mitty/)、[米砂](/characters/metsa/) | 叫我棉被、橡果栗攻略隊、花舞組Official |
 | [末音](/characters/morwyn-halkon/) | [米蒂](/characters/mitty/)、[莉莉](/characters/lily/) | 春風滿馬、橡果栗攻略隊 |
 | [末音](/characters/morwyn-halkon/) | [米蒂](/characters/mitty/)、[蘭香子](/characters/lan-xiangzi/) | 叫我棉被、[瀧瀧瀧ii](https://www.bilibili.com/video/BV1gd1yzkEUy/#reply321763462945)、橡果栗攻略隊、藍哲穢土轉生版、龍煞_在藍色星原養老、花舞組Official |
 | [紅寶石](/characters/ruby/) | [姬瑟貝露](/characters/cathbelle/)、[星臨者](/characters/starborn/) | [黑禮服え](https://www.bilibili.com/video/BV1tNCAzUERS/#reply326133720384)、[牢林丶](https://www.bilibili.com/video/BV1E9C6z6En6/)、[居居汪](https://www.bilibili.com/video/BV1h2CUz7EPd/)、龍煞_在藍色星原養老 |
 | [紅寶石](/characters/ruby/) | [姬瑟貝露](/characters/cathbelle/)、[璐璐卡](/characters/luruka/) | 黑禮服え、牢林丶、居居汪、藍哲穢土轉生版 |
 | [紅寶石](/characters/ruby/) | [米蒂](/characters/mitty/)、[姬瑟貝露](/characters/cathbelle/) | 春風滿馬、帶俠虎、橡果栗攻略隊 |
-| [紅寶石](/characters/ruby/) | [姬瑟貝露](/characters/cathbelle/)、[蘭香子](/characters/lan-xiangzi/) | 叫我棉被、黑禮服え、白星去塵、牢林丶、阿酷Cool、居居汪、藍哲穢土轉生版、龍煞_在藍色星原養老 |
+| [紅寶石](/characters/ruby/) | [姬瑟貝露](/characters/cathbelle/)、[蘭香子](/characters/lan-xiangzi/) | 叫我棉被、黑禮服え、白星去塵、牢林丶、阿酷Cool、居居汪、藍哲穢土轉生版、龍煞_在藍色星原養老、絕不是dd |
 | [紅寶石](/characters/ruby/) | [寒悠悠](/characters/han-youyou/)、[璐璐卡](/characters/luruka/) | 叫我棉被、春風滿馬 |
 | [紅寶石](/characters/ruby/) | [寒悠悠](/characters/han-youyou/)、[艾妮絲](/characters/anais/) | 叫我棉被、[樹池來了](https://www.bilibili.com/video/BV1YG1GzQEHc/) |
-| [紅寶石](/characters/ruby/) | [法蘭塔](/characters/faridah/)、[星臨者](/characters/starborn/) | 叫我棉被、黑禮服え、[牢林丶](https://www.bilibili.com/video/BV15Rk8zKEi4/)、白星去塵、阿酷Cool、居居汪 |
+| [紅寶石](/characters/ruby/) | [法蘭塔](/characters/faridah/)、[星臨者](/characters/starborn/) | 叫我棉被、黑禮服え、[牢林丶](https://www.bilibili.com/video/BV15Rk8zKEi4/)、白星去塵、阿酷Cool、居居汪、瀧瀧瀧ii |
 | [紅寶石](/characters/ruby/) | [星臨者](/characters/starborn/)、[璐璐卡](/characters/luruka/) | 白星去塵、花舞組Official |
 | [紅寶石](/characters/ruby/) | [星臨者](/characters/starborn/)、[蘭香子](/characters/lan-xiangzi/) | 白星去塵、龍煞_在藍色星原養老、花舞組Official |
 | [紅寶石](/characters/ruby/) | [阿比](/characters/abyy/)、[星臨者](/characters/starborn/) | 黑禮服え、居居汪 |
 | [紅寶石](/characters/ruby/) | [法蘭塔](/characters/faridah/)、[璐璐卡](/characters/luruka/) | 黑禮服え、居居汪、藍哲穢土轉生版 |
 | [紅寶石](/characters/ruby/) | [法蘭塔](/characters/faridah/)、[米蒂](/characters/mitty/) | 叫我棉被、春風滿馬、帶俠虎、阿酷Cool、橡果栗攻略隊 |
 | [紅寶石](/characters/ruby/) | [法蘭塔](/characters/faridah/)、[蘭香子](/characters/lan-xiangzi/) | 黑禮服え、居居汪 |
+| [紅寶石](/characters/ruby/) | [蘭香子](/characters/lan-xiangzi/)、[璐璐卡](/characters/luruka/) | [橡果栗攻略隊](https://www.bilibili.com/video/BV1gkCvzCECP/)、瀧瀧瀧ii |
 | [紅寶石](/characters/ruby/) | [阿比](/characters/abyy/)、[璐璐卡](/characters/luruka/) | 叫我棉被、黑禮服え、居居汪、藍哲穢土轉生版 |
 | [紅寶石](/characters/ruby/) | [阿比](/characters/abyy/)、[蘭香子](/characters/lan-xiangzi/) | 黑禮服え、居居汪 |
 | [忒拉拉](/characters/terara/) | [寒悠悠](/characters/han-youyou/)、[星臨者](/characters/starborn/) | 春風滿馬、瀧瀧瀧ii、打遊戲的老二、帶俠虎、龍煞_在藍色星原養老、花舞組Official |
@@ -115,6 +144,38 @@ sources:
 | [忒拉拉](/characters/terara/) | [寒悠悠](/characters/han-youyou/)、[蘭香子](/characters/lan-xiangzi/) | 叫我棉被、花舞組Official |
 | [西芙莉雅](/characters/symphoria-tarandelion/) | [星臨者](/characters/starborn/)、[莉莉](/characters/lily/) | 帶俠虎、龍煞_在藍色星原養老 |
 | [西芙莉雅](/characters/symphoria-tarandelion/) | [莉莉](/characters/lily/)、[米砂](/characters/metsa/) | 春風滿馬、橡果栗攻略隊、龍煞_在藍色星原養老 |
+
+## 源千代
+
+| 創作者 | 2 號隊友 | 3 號隊友（擇一） | 奇波（主力；2 號；3 號） |
+| --- | --- | --- | --- |
+| [黑禮服え](https://www.bilibili.com/video/BV1BrmfzKEC4/#reply327308136944)（暴擊未溢出時） | [姬瑟貝露](/characters/cathbelle/)、[法蘭塔](/characters/faridah/)、[阿比](/characters/abyy/) | [蘭香子](/characters/lan-xiangzi/)、[璐璐卡](/characters/luruka/)、[卡塔露](/characters/kataru/)、[星臨者](/characters/starborn/) | [星雲伊歐](/kibo/xingyunyiou/)；[蘿冠靈狐](/kibo/luoguanlinghu/)；[黑白無安](/kibo/heibaiwuan/) |
+| [春風滿馬](https://www.bilibili.com/video/BV1xEmRzvEYS/)（暴擊未滿） | [姬瑟貝露](/characters/cathbelle/) | [蘭香子](/characters/lan-xiangzi/) | [怯影之翼](/kibo/qieyingzhiyi/)；[蘿冠靈狐](/kibo/luoguanlinghu/)；[黑白無安](/kibo/heibaiwuan/) |
+| 春風滿馬（暴擊溢出時） | [姬瑟貝露](/characters/cathbelle/) | [蘭香子](/characters/lan-xiangzi/) | [怯影之翼](/kibo/qieyingzhiyi/)；[星雲伊歐](/kibo/xingyunyiou/)；[黑白無安](/kibo/heibaiwuan/) |
+| 春風滿馬（姬瑟貝露換星雲伊歐後暴擊仍溢出時） | [姬瑟貝露](/characters/cathbelle/) | [蘭香子](/characters/lan-xiangzi/) | [星雲伊歐](/kibo/xingyunyiou/)；[流光燼滅星喵](/kibo/liuguangjinmiexingmiao/)或[笑面蝠](/kibo/xiaomianfu/)；[黑白無安](/kibo/heibaiwuan/) |
+| 春風滿馬（沒有蘭香子時） | [姬瑟貝露](/characters/cathbelle/) | [璐璐卡](/characters/luruka/) | — |
+| 春風滿馬（沒有姬瑟貝露時） | [阿比](/characters/abyy/) | [璐璐卡](/characters/luruka/) | — |
+| [牢林丶](https://www.bilibili.com/video/BV1rQmZzzEfN/)（0 定弦） | [姬瑟貝露](/characters/cathbelle/) | [璐璐卡](/characters/luruka/)、[蘭香子](/characters/lan-xiangzi/)、[星臨者](/characters/starborn/) | — |
+| 牢林丶（1 定弦以上，蘭香子帶專武） | [姬瑟貝露](/characters/cathbelle/) | [蘭香子](/characters/lan-xiangzi/) | — |
+| [絕不是dd](https://www.bilibili.com/video/BV1REm9z1E1m/)（暗系爆發隊） | [姬瑟貝露](/characters/cathbelle/) | [蘭香子](/characters/lan-xiangzi/) | — |
+| [阿酷Cool](https://www.bilibili.com/video/BV1QpmQzNE3R/)（高配隊；姬瑟貝露帶星雲伊歐時源千代帶怯影之翼） | [姬瑟貝露](/characters/cathbelle/) | [蘭香子](/characters/lan-xiangzi/) | [星雲伊歐](/kibo/xingyunyiou/)或[怯影之翼](/kibo/qieyingzhiyi/)或[笑面蝠](/kibo/xiaomianfu/)；[流光燼滅星喵](/kibo/liuguangjinmiexingmiao/)或[星雲伊歐](/kibo/xingyunyiou/)或[蘿冠靈狐](/kibo/luoguanlinghu/)；[黑白無安](/kibo/heibaiwuan/)或[笑面蝠](/kibo/xiaomianfu/) |
+| 阿酷Cool（低配隊；姬瑟貝露帶星雲伊歐時源千代帶怯影之翼） | [姬瑟貝露](/characters/cathbelle/) | [星臨者](/characters/starborn/) | [星雲伊歐](/kibo/xingyunyiou/)或[怯影之翼](/kibo/qieyingzhiyi/)或[笑面蝠](/kibo/xiaomianfu/)；[流光燼滅星喵](/kibo/liuguangjinmiexingmiao/)或[星雲伊歐](/kibo/xingyunyiou/)或[蘿冠靈狐](/kibo/luoguanlinghu/)；[黑白無安](/kibo/heibaiwuan/)或[笑面蝠](/kibo/xiaomianfu/) |
+| [丸子](https://www.bilibili.com/video/BV1EemRzsEUo/)（0 定弦＋斬盡妖影） | [姬瑟貝露](/characters/cathbelle/) | [蘭香子](/characters/lan-xiangzi/) | [怯影之翼](/kibo/qieyingzhiyi/)；[黑白無安](/kibo/heibaiwuan/)；[星雲伊歐](/kibo/xingyunyiou/) |
+| 丸子（0 定弦＋斬盡妖影，沒有蘭香子、璐璐卡帶新生時） | [姬瑟貝露](/characters/cathbelle/) | [璐璐卡](/characters/luruka/) | [星雲伊歐](/kibo/xingyunyiou/)；[笑面蝠](/kibo/xiaomianfu/)；[蘿冠靈狐](/kibo/luoguanlinghu/) |
+| 丸子（0 定弦＋斬盡妖影，沒有蘭香子、璐璐卡沒有新生時） | [姬瑟貝露](/characters/cathbelle/) | [璐璐卡](/characters/luruka/) | [星雲伊歐](/kibo/xingyunyiou/)；[黑白無安](/kibo/heibaiwuan/)；[笑面蝠](/kibo/xiaomianfu/) |
+| 丸子（1 定弦、沒有斬盡妖影） | [姬瑟貝露](/characters/cathbelle/) | [蘭香子](/characters/lan-xiangzi/) | [怯影之翼](/kibo/qieyingzhiyi/)；[黑白無安](/kibo/heibaiwuan/)；[星雲伊歐](/kibo/xingyunyiou/) |
+| 丸子（1 定弦＋斬盡妖影） | [姬瑟貝露](/characters/cathbelle/) | [蘭香子](/characters/lan-xiangzi/) | [星雲伊歐](/kibo/xingyunyiou/)；[黑白無安](/kibo/heibaiwuan/)；[蘿冠靈狐](/kibo/luoguanlinghu/) |
+| 丸子（0 定弦、沒有斬盡妖影與庭有時雨） | [姬瑟貝露](/characters/cathbelle/) | [璐璐卡](/characters/luruka/) | [星雲伊歐](/kibo/xingyunyiou/)；[黑白無安](/kibo/heibaiwuan/)；[蘿冠靈狐](/kibo/luoguanlinghu/) |
+| 丸子（0 定弦、帶庭有時雨，依突破程度選蘭香子帶的奇波） | [姬瑟貝露](/characters/cathbelle/) | [蘭香子](/characters/lan-xiangzi/) | [怯影之翼](/kibo/qieyingzhiyi/)；[黑白無安](/kibo/heibaiwuan/)；[星雲伊歐](/kibo/xingyunyiou/)或[蘿冠靈狐](/kibo/luoguanlinghu/) |
+| 丸子（0 定弦＋斬盡妖影，深淵最後一層的實戰示範） | [姬瑟貝露](/characters/cathbelle/) | [蘭香子](/characters/lan-xiangzi/) | [星雲伊歐](/kibo/xingyunyiou/)或[怯影之翼](/kibo/qieyingzhiyi/)；[黑白無安](/kibo/heibaiwuan/)；[蘿冠靈狐](/kibo/luoguanlinghu/) |
+| 丸子（0 定弦＋斬盡妖影，深淵最後一層的實戰示範，換璐璐卡） | [姬瑟貝露](/characters/cathbelle/) | [璐璐卡](/characters/luruka/) | — |
+| 丸子（用阿比時） | [阿比](/characters/abyy/) | [璐璐卡](/characters/luruka/) | — |
+| [叫我棉被](https://www.bilibili.com/video/BV1LCmRzEEFF/)（最佳隊友與替換） | [姬瑟貝露](/characters/cathbelle/)、[阿比](/characters/abyy/)、[法蘭塔](/characters/faridah/) | [蘭香子](/characters/lan-xiangzi/)、[星臨者](/characters/starborn/)、[璐璐卡](/characters/luruka/) | — |
+| 叫我棉被（最推薦） | [姬瑟貝露](/characters/cathbelle/) | [蘭香子](/characters/lan-xiangzi/) | [怯影之翼](/kibo/qieyingzhiyi/)；[星雲伊歐](/kibo/xingyunyiou/)或[夜貓鴞](/kibo/yemaoxiao/)；[黑白無安](/kibo/heibaiwuan/)或[笑面蝠](/kibo/xiaomianfu/)或[霧球蛙](/kibo/wuqiuwa/) |
+| 叫我棉被 | [阿比](/characters/abyy/) | [璐璐卡](/characters/luruka/) | [流光燼滅星喵](/kibo/liuguangjinmiexingmiao/)或[夜貓鴞](/kibo/yemaoxiao/)；[星雲伊歐](/kibo/xingyunyiou/)或[夜貓鴞](/kibo/yemaoxiao/)；[黑白無安](/kibo/heibaiwuan/)或[霧球蛙](/kibo/wuqiuwa/)或[笑面蝠](/kibo/xiaomianfu/)或[獵燃狂鯊](/kibo/lierankuangsha/) |
+| [黑禮服え](https://www.bilibili.com/video/BV1S3U7zBEmR/)（11 秒破韌軸） | [姬瑟貝露](/characters/cathbelle/) | [蘭香子](/characters/lan-xiangzi/) | [星雲伊歐](/kibo/xingyunyiou/)；[蘿冠靈狐](/kibo/luoguanlinghu/)；[黑白無安](/kibo/heibaiwuan/) |
+| 黑禮服え（其他破韌位，駐場較久或疊不滿 6 層趁勝追擊） | [法蘭塔](/characters/faridah/)、[阿比](/characters/abyy/) | [蘭香子](/characters/lan-xiangzi/) | — |
+| 黑禮服え（源千代不到 1 定弦時） | [姬瑟貝露](/characters/cathbelle/) | [璐璐卡](/characters/luruka/) | — |
 
 ## 佩佩
 
@@ -143,6 +204,8 @@ sources:
 | 龍煞_在藍色星原養老 | [諾諾](/characters/nono/) | [艾妮絲](/characters/anais/) | [角鬥蜥](/kibo/juedouxi/)；[磐甲獸](/kibo/panjiashou/)；[蘿冠靈狐](/kibo/luoguanlinghu/)或[流光燼滅星喵](/kibo/liuguangjinmiexingmiao/)或[黑白無安](/kibo/heibaiwuan/) |
 | 龍煞_在藍色星原養老 | [諾諾](/characters/nono/) | [芃芃](/characters/pengpeng/) | [角鬥蜥](/kibo/juedouxi/)；[磐甲獸](/kibo/panjiashou/)；[蘿冠靈狐](/kibo/luoguanlinghu/)或[流光燼滅星喵](/kibo/liuguangjinmiexingmiao/)或[黑白無安](/kibo/heibaiwuan/) |
 | [花舞組Official](https://www.bilibili.com/video/BV1j1kqzxEmd/) | [璐璐卡](/characters/luruka/) | [蘭香子](/characters/lan-xiangzi/)、[姬瑟貝露](/characters/cathbelle/)、[阿比](/characters/abyy/) | — |
+| [絕不是dd](https://www.bilibili.com/video/BV1REm9z1E1m/)（免費隊） | [諾諾](/characters/nono/) | [芃芃](/characters/pengpeng/) | — |
+| [瀧瀧瀧ii](https://www.bilibili.com/video/BV1gBCgzgECG/#reply322413364961)（6 金純直傷的 DPS 第一） | [蘭香子](/characters/lan-xiangzi/) | [璐璐卡](/characters/luruka/) | [角鬥蜥](/kibo/juedouxi/)；[黑白無安](/kibo/heibaiwuan/)；[蘿冠靈狐](/kibo/luoguanlinghu/) |
 
 ## 塗山小玉
 
@@ -188,6 +251,7 @@ sources:
 | [花舞組Official](https://www.bilibili.com/video/BV1j1kqzxEmd/) | [楓糖](/characters/maple/) | [星臨者](/characters/starborn/) | — |
 | 花舞組Official（沒有常駐五星輔助時的低配） | [楓糖](/characters/maple/) | [莉莉](/characters/lily/) | — |
 | 花舞組Official | [米砂](/characters/metsa/) | [蘭香子](/characters/lan-xiangzi/)、[楓糖](/characters/maple/) | — |
+| [絕不是dd](https://www.bilibili.com/video/BV1REm9z1E1m/)（深淵群怪） | [楓糖](/characters/maple/) | [莉莉](/characters/lily/) | — |
 
 ## 夏兒
 
@@ -213,6 +277,9 @@ sources:
 | 龍煞_在藍色星原養老 | [姬瑟貝露](/characters/cathbelle/) | [蘭香子](/characters/lan-xiangzi/) | [角鬥蜥](/kibo/juedouxi/)或[流光燼滅星喵](/kibo/liuguangjinmiexingmiao/)或[黃羽阿爾比](/kibo/huangyuaerbi/)或[洛伊萊](/kibo/luoyilai/)；[霆羽獸](/kibo/tingyushou/)；[黑白無安](/kibo/heibaiwuan/) |
 | 龍煞_在藍色星原養老 | [星臨者](/characters/starborn/) | [艾妮絲](/characters/anais/) | [角鬥蜥](/kibo/juedouxi/)或[流光燼滅星喵](/kibo/liuguangjinmiexingmiao/)或[黃羽阿爾比](/kibo/huangyuaerbi/)或[洛伊萊](/kibo/luoyilai/)；[黑白無安](/kibo/heibaiwuan/)；[蘿冠靈狐](/kibo/luoguanlinghu/) |
 | [花舞組Official](https://www.bilibili.com/video/BV1j1kqzxEmd/)（首推） | [璐璐卡](/characters/luruka/) | [阿比](/characters/abyy/) | — |
+| [瀧瀧瀧ii](https://www.bilibili.com/video/BV1gBCgzgECG/#reply322413364961)（6 金破韌的總傷與 DPS 第一） | [姬瑟貝露](/characters/cathbelle/) | [蘭香子](/characters/lan-xiangzi/) | [阿瑪爾蒂亞](/kibo/amaerdiya/)；[馱馱龍](/kibo/tuotuolong/)；[黑白無安](/kibo/heibaiwuan/) |
+| 瀧瀧瀧ii（4 金破韌的 DPS 第一） | [阿比](/characters/abyy/) | [星臨者](/characters/starborn/) | [阿瑪爾蒂亞](/kibo/amaerdiya/)；[黑白無安](/kibo/heibaiwuan/)；[蘿冠靈狐](/kibo/luoguanlinghu/) |
+| 瀧瀧瀧ii（3 金破韌的 DPS 第一，諾諾帶 1 階破壞大王） | [諾諾](/characters/nono/) | [星臨者](/characters/starborn/) | [阿瑪爾蒂亞](/kibo/amaerdiya/)；[馱馱龍](/kibo/tuotuolong/)；[加杜](/kibo/jiadu/) |
 
 ## 末音
 
@@ -238,6 +305,7 @@ sources:
 | 龍煞_在藍色星原養老（蘭香子二弦以上再玩） | [米蒂](/characters/mitty/) | [蘭香子](/characters/lan-xiangzi/) | [電鋸螳](/kibo/dianjutang/)；[電音花](/kibo/dianyinhua/)或[諾諾的豬](/kibo/gonggong/)或[流光燼滅星喵](/kibo/liuguangjinmiexingmiao/)或[音霸蛙](/kibo/yinbawa/)；[霆羽獸](/kibo/tingyushou/)或[音霸蛙](/kibo/yinbawa/) |
 | [花舞組Official](https://www.bilibili.com/video/BV1j1kqzxEmd/) | [米蒂](/characters/mitty/) | [米砂](/characters/metsa/)、[星臨者](/characters/starborn/) | — |
 | 花舞組Official（只打雷時） | [米蒂](/characters/mitty/) | [蘭香子](/characters/lan-xiangzi/) | — |
+| [絕不是dd](https://www.bilibili.com/video/BV1REm9z1E1m/) | [米蒂](/characters/mitty/) | [星臨者](/characters/starborn/) | — |
 
 ## 紅寶石
 
@@ -278,6 +346,14 @@ sources:
 | 龍煞_在藍色星原養老 | [星臨者](/characters/starborn/) | [蘭香子](/characters/lan-xiangzi/) | [燎焰熾龍](/kibo/liaoyanchilong/)；[霆羽獸](/kibo/tingyushou/)；[夢華九尾](/kibo/menghuajiuwei/)或[黑白無安](/kibo/heibaiwuan/) |
 | 龍煞_在藍色星原養老 | [艾妮絲](/characters/anais/) | [星臨者](/characters/starborn/) | [燎焰熾龍](/kibo/liaoyanchilong/)；[夢華九尾](/kibo/menghuajiuwei/)或[黑白無安](/kibo/heibaiwuan/)；[霆羽獸](/kibo/tingyushou/) |
 | [花舞組Official](https://www.bilibili.com/video/BV1j1kqzxEmd/)（推薦隊） | [璐璐卡](/characters/luruka/)、[蘭香子](/characters/lan-xiangzi/) | [星臨者](/characters/starborn/) | — |
+| [絕不是dd](https://www.bilibili.com/video/BV1REm9z1E1m/) | [姬瑟貝露](/characters/cathbelle/) | [蘭香子](/characters/lan-xiangzi/) | — |
+| [瀧瀧瀧ii](https://www.bilibili.com/video/BV1gBCgzgECG/#reply322413364961)（4 金破韌的總傷第一） | [法蘭塔](/characters/faridah/) | [星臨者](/characters/starborn/) | [燎焰熾龍](/kibo/liaoyanchilong/)；[夢華九尾](/kibo/menghuajiuwei/)；[霆羽獸](/kibo/tingyushou/) |
+| 瀧瀧瀧ii（3 金破韌的總傷第一，諾諾帶 1 階破壞大王） | [諾諾](/characters/nono/) | [星臨者](/characters/starborn/) | [燎焰熾龍](/kibo/liaoyanchilong/)；[夢華九尾](/kibo/menghuajiuwei/)；[加杜](/kibo/jiadu/) |
+| 瀧瀧瀧ii（2 金破韌第一，諾諾帶 5 階汁石就是力量） | [諾諾](/characters/nono/) | [星臨者](/characters/starborn/) | [燎焰熾龍](/kibo/liaoyanchilong/)；[夢華九尾](/kibo/menghuajiuwei/)；[加杜](/kibo/jiadu/) |
+| 瀧瀧瀧ii（6 金純直傷的總傷第一） | [璐璐卡](/characters/luruka/) | [蘭香子](/characters/lan-xiangzi/) | [霆羽獸](/kibo/tingyushou/)；[流光燼滅星喵](/kibo/liuguangjinmiexingmiao/)；[夢華九尾](/kibo/menghuajiuwei/) |
+| 瀧瀧瀧ii（4 金純直傷的總傷第一） | [卡塔露](/characters/kataru/) | [璐璐卡](/characters/luruka/) | [燎焰熾龍](/kibo/liaoyanchilong/)；[辣雞](/kibo/laji/)；[夢華九尾](/kibo/menghuajiuwei/) |
+| 瀧瀧瀧ii（4 金純直傷的 DPS 第一） | [卡塔露](/characters/kataru/) | [蘭香子](/characters/lan-xiangzi/) | [燎焰熾龍](/kibo/liaoyanchilong/)；[蘿冠靈狐](/kibo/luoguanlinghu/)；[夢華九尾](/kibo/menghuajiuwei/) |
+| 瀧瀧瀧ii（2 金純直傷第一） | [卡塔露](/characters/kataru/) | [星臨者](/characters/starborn/) | [燎焰熾龍](/kibo/liaoyanchilong/)；[夢華九尾](/kibo/menghuajiuwei/)；[蘿冠靈狐](/kibo/luoguanlinghu/) |
 
 ## 阿比
 
@@ -319,7 +395,7 @@ sources:
 | --- | --- |
 | [叫我棉被](https://www.bilibili.com/video/BV1A4ymzKEmY/) | 開荒期角色強度榜，依攻略組在公測環境的實戰表現排定 |
 | [春風滿馬](https://www.bilibili.com/video/BV11R17ztEXK/) | 以高難深淵的畢業水準評估：五星角色 0 定弦、四星角色 6 定弦、星臨者 4 定弦；同一梯度內不分先後 |
-| [瀧瀧瀧ii](https://www.bilibili.com/video/BV1KH1HzqECe/) | 畢業練度的熱啟動爆發：角色 Lv100，五星角色 0+1，四星角色滿定弦並帶滿階四星靈子，星臨者 4 定弦，畢業金裝 4 件套；敵人為 Lv100 標準首領、防禦 1000、無屬性克制；滿能量、零印記起手；奇波技能增益按上限計，不含奇波自身的傷害、隨機因子與先天因子；公測安裝版 1.0.0.30 |
+| [瀧瀧瀧ii](https://www.bilibili.com/video/BV1KH1HzqECe/) | 畢業練度的熱啟動爆發：角色 Lv100，五星角色 0+1，四星角色滿定弦並帶滿階四星靈子，星臨者 4 定弦，畢業金裝 4 件套；敵人為 Lv100 標準首領、防禦 1000、無屬性克制；滿能量、零印記起手；奇波技能增益按上限計，不含奇波自身的傷害、隨機因子與先天因子；公測安裝版 1.0.0.30；作者 2026-12-07 說這一期的傷害算得偏低 |
 | [叫我棉被](https://www.bilibili.com/video/BV1VQ1WzRER9/) | 塗山小玉一人的攻略：開荒期的操作、靈子、裝備、奇波與配隊；部分畫面取自第三次測試（影片簡介） |
 | [打遊戲的老二](https://www.bilibili.com/video/BV1Wey6z7E8p/) | 新手入坑指南，介紹戰鬥與配隊的思路；部分畫面取自第三次測試（影片簡介） |
 | [牢林丶](https://www.bilibili.com/video/BV1oY1Qz6Emz/) | 塗山小玉一人的攻略：操作、靈子、奇波、裝備、配隊與隊伍循環，循環以深淵為例；作者打到 40 級後在深淵確認公測的技能循環沒變（置頂留言）；作者只有 0 定弦的塗山小玉，不評定弦 |
@@ -346,3 +422,12 @@ sources:
 | [問號七月三](https://www.bilibili.com/video/BV1mPCyz8EPw/) | 塗山小玉一人的攻略：技能機制、以塗山小玉、楓糖、米砂一隊示範的循環、靈子、裝備、奇波與三支配隊，以及用擊破奇波搶在首領狂暴前破韌的嘗試；影片把星臨者叫作主角 |
 | [龍煞_在藍色星原養老](https://www.bilibili.com/video/BV1qtmUzNEhf/) | 爆發與猛攻兩類主力的 27 支三人隊伍（佩佩、夏兒、塗山小玉、紅寶石、末音、忒拉拉、西芙莉雅），每名隊員一張卡列靈子、奇波、武器與裝備，另有卡塔露的養成；奇波與靈子各從所列中擇一、同隊不重複（音霸蛙除外）；短軸指一輪技能結束就打倒目標，長軸指一輪打不死；作者預設定弦為 0+0 或 0+1，高定弦時的奇波與裝備搭配可能不同，測試時用輪椅軸（影片簡介） |
 | [花舞組Official](https://www.bilibili.com/video/BV1j1kqzxEmd/) | 塗山小玉、紅寶石、末音、忒拉拉、夏兒、佩佩六位輸出角色各一張養成一圖流（定弦、技能循環、裝備、靈子、配隊、奇波），另有隊友裝備的通用搭配；作者說開荒階段的攻略僅供參考（影片簡介） |
+| [黑禮服え](https://www.bilibili.com/video/BV1BrmfzKEC4/) | 陸服；源千代一人的評測：機制、靈子、裝備、定弦、隊友與奇波；傷害比以五星角色 0+1、四星角色 6+5、裝備全滿計算（作者回覆），星臨者以 5 定弦計算，倒地期間取 1.3 套循環吃滿增傷；靈子以專武斬盡妖影為 100%，隊伍與奇波以源千代與三隻奇波的合計傷害、最高的一組為 100%，定弦是姬瑟貝露（不帶靈子）與蘭香子隊伍中，源千代穿 4 件藏鋒破勢時，每一定弦比前一定弦的提升 |
+| [春風滿馬](https://www.bilibili.com/video/BV1xEmRzvEYS/) | 陸服；源千代的養成與連招，配隊以源千代、蘭香子、姬瑟貝露為首選；連招分對單有前置資源、對單無前置資源與對群小怪三種情境 |
+| [牢林丶](https://www.bilibili.com/video/BV1rQmZzzEfN/) | 陸服；源千代一人的攻略：機制、手法、靈子、裝備、配隊、奇波與實戰循環；作者的源千代帶專武斬盡妖影，暴擊率以 0+1 計；兩套 4 件套的加成是作者自己配裝的合計（含武器）；實戰演示的隊伍為源千代、姬瑟貝露、璐璐卡，打深淵 3-7 |
+| [絕不是dd](https://www.bilibili.com/video/BV1REm9z1E1m/) | 公測 1.0 下半（源千代上線後）全角色強度榜，標明為作者個人理解，依開服半個月各角色在隊伍中的實際就業排定；T0 為強度與保值率極高，T0.5 為 1.0 下半強勢、就業不錯，T1 為有一定強度、刷本夠用，T2 為自身有一定強度但發揮不穩定或屬對策角色；洛卿的 T1 依榜上的圖 |
+| [阿酷Cool](https://www.bilibili.com/video/BV1QpmQzNE3R/) | 陸服；作者說源千代打直傷、不需消耗印記，配隊公式為源千代加破壞加賦予或增幅；手法以 0 定弦為主，1 定弦同樣先放星決技 |
+| [丸子](https://www.bilibili.com/video/BV1EemRzsEUo/) | 陸服；源千代依定弦與專屬靈子斬盡妖影分四種配置（00、01、10、11：前一位是定弦，後一位是有無斬盡妖影），各給配隊、配裝、靈子與奇波；配裝以提高破韌後的爆發為目標；實戰手法以 0 定弦帶斬盡妖影、隊友姬瑟貝露與蘭香子打深淵最後一層的首領示範，姬瑟貝露破韌值約 900；靈子與定弦的提升以帶蘭香子的進階軸配置理論計算 |
+| [叫我棉被](https://www.bilibili.com/video/BV1LCmRzEEFF/) | 陸服；定弦提升以源千代在姬瑟貝露、蘭香子隊伍中的個人傷害計算，1 定弦的提升以帶專武斬盡妖影為前提；靈子以專武斬盡妖影 1 階為 100%；實戰演示打首領與小怪 |
+| [瀧瀧瀧ii](https://www.bilibili.com/video/BV1gBCgzgECG/) | 理論計算的單輪熱啟動傷害，作者說只供傷害量級參考，理想環境下增益吃滿、數值會虛高：角色 Lv100，畢業金裝 4 件套，五星角色 0+1，四星角色 6 定弦帶滿階四星靈子，星臨者 4 定弦；敵人為 Lv100 首領、防禦 1000、無屬性克制，破韌隊的首領架勢 20,000、倒地 11 秒；奇波增益取上限，不含奇波自身傷害；總傷含奇波因子，另列清空因子的數值；五星角色與五星靈子各計 1 金；阿比與 3 金隊的諾諾帶 1 階破壞大王；黑白無安的暴傷獨立乘區，作者認為是 BUG，按修正後計算 |
+| [黑禮服え](https://www.bilibili.com/video/BV1S3U7zBEmR/) | 陸服；源千代 0+1，穿藏鋒破勢 4 件；姬瑟貝露與蘭香子都不帶專屬靈子，姬瑟貝露的星決技 1 級；實戰打汐變圜影最後一關的柯瑞夏；靈子優先順序以 5 星精 1、4 星精 5 比較 |

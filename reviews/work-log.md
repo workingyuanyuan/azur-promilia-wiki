@@ -81,6 +81,59 @@ The texts were then reworded to read after 「建議」. A second Sonnet pass on
 
 The prose reader (Gemini via `agy -p`, started from a wrapper since the sandbox refuses an env prefix) read 106 units. It flagged 1 record that repeated the one before it (the 璐璐卡 charge), and that record was dropped.
 
+2026-12-23, attended review of the three unattended runs below, before their merge: all 438 records of the eleven sources, after the scheduled review had found seven defects. Four Claude Opus subagents that had written none of the records read each one against the subtitles, frames, charts and replies; Claude Opus decided on their findings and corrected 131 records, now 136 (438 became 443), and 7 sources' conditions or notes. What was wrong:
+- `damage_page` skipped a main without 靈子 comparisons, so 13 rows (6 of 黑禮服え's teammates, 7 of 丸子's 定弦 for 源千代) had never reached the page.
+- Conditions lost: a team row offered as free alternatives what the creator assigns by crit rate, 定弦 or a teammate's 靈子 (春風滿馬, 牢林丶, 丸子, 黑禮服え's rotation); the gear of 源千代's teammates stood as general advice; figures lacked their base (特技 at its top level, the 靈子 that 諾諾 and 阿比 carry, 姬瑟貝露 without a 靈子 in the 定弦 chart).
+- Wrong: 佩佩 with 夢華九尾 gains 0.32%, not 1.3% (the creator's correction in the video, 19:58); 春風滿馬's stacking card is the affix 勁貫·累勢, not the set; 丸子's first-step swap is 璐璐卡 taking 蘭香子's place, not a safer 合擊; 牢林丶's rotation had two Kibo skills out of order; 阿酷Cool's 1 定弦 has no opening of its own, and the record on the unresolved 「蝙蝠」 is gone.
+- Event shops, gifts and "now" are out of the text, and texts that did not read after 「建議」 were reworded.
+- `sources.json` gained `server` (陸服 for nine, 未載明 for the two that show only charts) and `conditions_from`; the pages name the server. The 40 sources read before 2026-12-21 lack `server`.
+- All 24 tiers of 絕不是dd hold. 洛卿's card bears her name; the creator says nothing of her, and she is not in the 1.0 launch data.
+
+Two further Claude Opus subagents, who had written neither the records nor the corrections, checked all 119 corrected records of the first round and every changed source field against the video, charts and replies. They confirmed 105 and named 14 with a defect or a doubt (among them an added 盡量不用, a condition from another video, a second too early), and read the pages for the same kinds of defect. One of them then checked the 36 records of the second round: 35 confirmed, and one record beside them that the new team rows contradicted was reworded. A script found every community record on its page, and the Simplified pages hold the same rows and numbers. No one listened to the audio; the rotations were checked against subtitles and sampled frames.
+
+The prose reader (Claude Sonnet via `claude -p`) read 126 units over three runs. It flagged six, all reworded and passed: where a chart is posted, what a source does not say (so 未載明 stays in the record and off the page), what the creator did not test, and a sentence cut at the 「！」 of 徹底清理！.
+
+2026-12-23, unattended watch, `community/damage`, `community/teams`, `community/builds`: four guides, 140 records. Claude Opus wrote them from the creators' charts, the burned-in subtitles (RapidOCR, one frame a second), the frames, the pinned comments and the creators' replies:
+- 瀧瀧瀧ii's damage comparison of 紅寶石, 佩佩 and 夏兒 teams (`BV1gBCgzgECG`, 101): 37 team rows and a corrected 塗山小玉 row, 11 best-at-its-cost team rows, 14 靈子 rows, 21 定弦 comparisons and 17 play records. A script recomputed each chart's DPS and ratios from its own totals and found no mismatch, and OCR of one frame in twelve found all 37 totals in the video too.
+- 未來可惜r on 庭有時雨 for 源千代 (`BV1mrmZzjE5d`, 9 play records, 8 from replies).
+- 黑禮服え's 11-second rotation for 源千代 (`BV1S3U7zBEmR`, 23): 1 team row, 3 gear choices and 19 play records.
+- 未來可惜r on the HP gear of supports (`BV1sRUVzXEHN`, 7 play records, 2 from replies).
+
+Claude Sonnet checked every record, one reader for the charts and one for the other three. None was wrong:
+- 瀧瀧瀧ii: 100 of 101 confirmed and 1 partly: the 11.6% of 諾諾's 摧鋒 holds with 破壞大王 at step 1, now said. The 夏兒 1 定弦 row gained the reader's note that the rotation is 1.5 s longer and the total 10.9% higher.
+- 庭有時雨: 8 of 9 confirmed and 1 partly: the 斬盡妖影 of the test is Lv.85, not 90 as one subtitle says; the pinned comment and its screenshot give 85. The second part of the video repeats the four-star run with a similar hit (201,400).
+- The other two: 30 of 30 confirmed.
+
+The prose reader (Claude Sonnet via `claude -p`) read 96 units over three runs. It flagged one sentence of 靈子 percentages that named no source; it now says the creator worked them out, and passed.
+
+2026-12-22, unattended watch, `community/tier-list`, `community/teams`, `community/builds`, `community/damage`: four guides, 191 records. Claude Opus (one subagent per video) wrote them from the burned-in subtitles and cards (RapidOCR, one frame a second), the frames, the pinned comments and the creators' replies:
+- 叫我棉被's guide to 源千代 (`BV1LCmRzEEFF`, 41): 3 team rows, 7 gear choices, the gear order, 定弦 picks and 29 play records, one from a reply.
+- 絕不是dd's tier list (`BV1REm9z1E1m`, 46): 24 tiers, 5 team rows and 17 play records.
+- 丸子's guide to 源千代 (`BV1EemRzsEUo`, 56): 8 team rows, 4 gear choices, the gear order, 7 定弦 comparisons and 36 play records; 8 rest on the pinned comment or replies.
+- 阿酷Cool's guide to 源千代 (`BV1QpmQzNE3R`, 48): 2 team rows with each member's Kibo, 4 gear sets and 42 play records; 17 rest on the creator's replies.
+
+Claude Sonnet checked every record with its own frames and OCR, one reader per video (the tier list also by Qwen3-ASR and whisper). None was wrong:
+- 叫我棉被: 38 of 41 confirmed and 3 partly, all seconds (the team row's third member at 23, the 定弦 picks at 441, the 定弦 gains at 435); 蘭香子's two weapons are now 二選一. The Kibo 「蝙蝠」 of the reply stays unnamed.
+- 絕不是dd: 42 of 46 confirmed and 4 partly, wording: 個人 restored to the 紅寶石 pick, 莉莉 as 米砂's 下位替代, the 末音 team's 重開, 璐璐卡's crit for 夏兒 and 佩佩. All 24 tiers held, 洛卿 on the chart alone; 「女仆」 read as 姬瑟貝露 from the card that follows.
+- 丸子: 49 of 56 confirmed and 7 partly, conditions: the 91% crit is at 0 定弦 with 庭有時雨, the 阿比 reply keeps the viewer's 璐璐卡 and 阿比, the 900 破韌 is at 0 定弦, the rotation is the one with 蘭香子, the first-step swap names no character, the 定弦 base drops an inferred 斬盡妖影.
+- 阿酷Cool: 39 of 48 confirmed and 9 partly: the gear stage is 推薦, not 畢業; 姬瑟貝露's rotation starts with 星攜技; an added 少放幾次重擊 and an inferred 專武 removed; the 2+2 reply keeps 加超限; the 夏兒 reply keeps 1+1 and 0+0; 「星火喵」, not in the records, left out.
+
+`build_community.py` needs `damage_note` for a source with 定弦 comparisons; 丸子's says the base. Two sources' conditions lost a clause that described the video. The prose reader (Claude Sonnet via `claude -p`) read 182 units over four runs. It flagged the conditions of 叫我棉被 and 阿酷Cool, which listed what the guide covers; both were rewritten as conditions and passed. After a gear stage was renamed (二選一, since the nested brackets of 推薦（二選一） hid the creator's link from `checkCommunity`), it read the teams page again and flagged two cells of the 源千代 rows of the comparison table, which list the creators who give that team; both were accepted, since naming the creators is the attribution the section requires and the same cells with fewer names had passed.
+
+2026-12-21, unattended watch, `community/teams`, `community/builds`, `community/damage`: three guides to 源千代, 107 records. Claude Opus wrote them from the burned-in subtitles and charts (RapidOCR, one frame a second), the frames, the pinned comments and the creators' replies:
+- 黑禮服え's review (`BV1BrmfzKEC4`, 30): 1 team row with each member's Kibo, 6 team comparisons, 1 gear choice and 22 play records; 6 of the 30 rest on the pinned chart or the creator's replies.
+- 春風滿馬's guide (`BV1xEmRzvEYS`, 39): 3 team rows, 3 gear choices and 33 play records.
+- 牢林丶's guide (`BV1rQmZzzEfN`, 38): 1 team row, 6 gear choices and 31 play records.
+
+Claude Sonnet checked every record against the frames, the OCR and the comments, one reader per video. None was wrong:
+- 黑禮服え: 24 of 30 confirmed and 6 partly. Fixed: the 2+2 record now carries the 0 定弦 condition (姬瑟貝露 with her exclusive and the crit Kibo still short of 100%); 修行中 is +320 attack with matching gear, about 20% below the exclusive; the swap of the 2 號位 Kibo names its three causes of crit overflow and why 獄鬼面; the reply on dark Kibo is for the 輪椅軸.
+- 春風滿馬: 33 of 39 confirmed and 6 partly. Three of the partly records were minor: set names taken from the records and not shown in the video, and the Kibo name 流光燼滅星喵 as the records spell it. Fixed: the 阿比 and 璐璐卡 row is for a team without 姬瑟貝露; the 藏鋒破勢 stacking record no longer adds the weapon; 質變 was dropped. The checker could not run the name lookup. Claude Opus checked the set names of the teammates' cards against `records/launch.json`.
+- 牢林丶: 36 of 39 confirmed and 3 partly. Fixed: 蘭香子's 行旅磨鋒 is for the direct-damage team; 姬瑟貝露 比較適配, not 最適合; 霜雪萬年 named as a weapon. The ring 「散華之月」 on the chart is not a game name and stays out.
+
+Claude Opus then reworded the records that opened with 作者說 so that the page's 「建議」 reads, and dropped one 牢林丶 remark that advised nothing. The prose reader (Claude Sonnet via `claude -p`) read 101 units. It flagged two:
+- 春風滿馬's conditions, which described the video. They were rewritten and passed.
+- The builds cell of the section's topic table, whose earlier version had passed with one creator fewer. It was accepted with that reason.
+
 2026-12-18, unattended watch, `community/teams`, `community/builds`: two guides, 126 records, written by Claude Opus from the burned-in subtitles, cards and charts (RapidOCR, one frame a second) and the frames:
 - 龍煞_在藍色星原養老's team guide for every main damage dealer (`BV1qtmUzNEhf`, 54: 27 team rows with each member's Kibo, 7 gear choices, 20 play records, 7 of them from the creator's replies). Teammates' 靈子, weapons and gear on the cards are not recorded.
 - 花舞組Official's build charts for six main damage dealers (`BV1j1kqzxEmd`, 72: 10 team rows, 10 gear choices, 52 play records, 5 of them from the creator's replies).
