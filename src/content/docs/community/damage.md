@@ -2,7 +2,7 @@
 title: "傷害計算"
 description: "《藍色星原：旅謠》公測 1.0 的玩家傷害計算：4 位創作者為 7 名主力算的隊伍傷害與靈子、隊友、奇波、定弦的傷害比。"
 appliesTo: "公測 1.0；8 部 Bilibili 影片（2026-11-26 至 2026-12-17 發布，2026-11-27、2026-11-28、2026-12-02、2026-12-10、2026-12-21、2026-12-22、2026-12-23 讀取）"
-caveat: "DPS 只在同一來源的條件內可比：瀧瀧瀧ii算的是畢業練度的熱啟動傷害，敵人為 Lv100 首領、防禦 1000，不含先天因子特性；叫我棉被算的是開荒期的塗山小玉，靈子以花之舞 1 階為 100%，滿階與 1 階並列；瀧瀧瀧ii算的是畢業練度的末音合軸，末音 0 定弦帶廚房的秘密 1 階、輔助 6 定弦，含奇波先天因子增益；黑禮服え算的是紅寶石的直傷配置，傷害比以 30 秒爆發軸計算，破韌隊友一輪破韌一次；黑禮服え算的是公測的塗山小玉，靈子與定弦以 25 秒首輪的小玉個人期望傷害計算；黑禮服え算的是源千代的直傷配置，傷害比以源千代 0+1、裝備全滿、倒地期間 1.3 套循環計算，不計隊友自身傷害；丸子算的是源千代的配隊、配裝與輪軸，定弦的傷害比以帶蘭香子的進階軸配置理論計算，以 0 定弦為 100%；瀧瀧瀧ii算的是紅寶石、佩佩、夏兒的直傷隊與修正後的塗山小玉隊，敵人為 Lv100 首領、防禦 1000，含奇波因子，不含奇波自身傷害。"
+caveat: "DPS 只在同一來源的條件內可比：瀧瀧瀧ii算的是畢業練度的熱啟動傷害，敵人為 Lv100 首領、防禦 1000，不含先天因子特性；叫我棉被算的是開荒期的塗山小玉，靈子以花之舞 1 階為 100%，滿階與 1 階並列；瀧瀧瀧ii算的是畢業練度的末音合軸，末音 0 定弦帶廚房的秘密 1 階、輔助 6 定弦，含奇波先天因子增益；黑禮服え算的是紅寶石的直傷配置，傷害比以 30 秒爆發軸計算，破韌隊友一輪破韌一次；黑禮服え算的是公測的塗山小玉，靈子與定弦以 25 秒首輪的小玉個人期望傷害計算；黑禮服え算的是源千代的直傷配置，傷害比以五星角色 0+1、四星角色 6+5、裝備全滿、倒地期間 1.3 套循環計算，不計隊友自身傷害；丸子算的是源千代的配隊、配裝與輪軸，定弦的傷害比以帶斬盡妖影、隊友蘭香子的進階軸配置理論計算，以 0 定弦為 100%；瀧瀧瀧ii算的是紅寶石、佩佩、夏兒的直傷隊與修正後的塗山小玉隊，敵人為 Lv100 首領、防禦 1000，含奇波因子，不含奇波自身傷害。"
 lastVerified: 2026-12-23
 aliases:
   - "伤害计算"
@@ -38,9 +38,9 @@ sources:
 | [佩佩](/characters/pei-pei/)（[角鬥蜥](/kibo/juedouxi/)）、[阿比](/characters/abyy/)（[黑白無安](/kibo/heibaiwuan/)）、[璐璐卡](/characters/luruka/)（[蘿冠靈狐](/kibo/luoguanlinghu/)） | 26.00 | 628.3萬 | 24.17萬 | 瀧瀧瀧ii（6 金破韌；清空奇波因子時 565.9 萬、21.76 萬） |
 | [佩佩](/characters/pei-pei/)（[角鬥蜥](/kibo/juedouxi/)）、[姬瑟貝露](/characters/cathbelle/)（[蘿冠靈狐](/kibo/luoguanlinghu/)）、[星臨者](/characters/starborn/)（[黑白無安](/kibo/heibaiwuan/)） | 28.32 | 608.4萬 | 21.49萬 | 瀧瀧瀧ii（4 金破韌；清空奇波因子時 553.5 萬、19.55 萬） |
 | [佩佩](/characters/pei-pei/)（[角鬥蜥](/kibo/juedouxi/)）、[法蘭塔](/characters/faridah/)（[蘿冠靈狐](/kibo/luoguanlinghu/)）、[星臨者](/characters/starborn/)（[霆羽獸](/kibo/tingyushou/)） | 30.50 | 581.6萬 | 19.07萬 | 瀧瀧瀧ii（4 金破韌；清空奇波因子時 504.6 萬、16.55 萬） |
-| [佩佩](/characters/pei-pei/)（[角鬥蜥](/kibo/juedouxi/)）、[諾諾](/characters/nono/)（[蘿冠靈狐](/kibo/luoguanlinghu/)）、[芃芃](/characters/pengpeng/)（[黑白無安](/kibo/heibaiwuan/)） | 32.80 | 553.6萬 | 16.88萬 | 瀧瀧瀧ii（3 金破韌；清空奇波因子時 504.8 萬、15.39 萬） |
+| [佩佩](/characters/pei-pei/)（[角鬥蜥](/kibo/juedouxi/)）、[諾諾](/characters/nono/)（[蘿冠靈狐](/kibo/luoguanlinghu/)）、[芃芃](/characters/pengpeng/)（[黑白無安](/kibo/heibaiwuan/)） | 32.80 | 553.6萬 | 16.88萬 | 瀧瀧瀧ii（3 金破韌，諾諾帶 1 階破壞大王；清空奇波因子時 504.8 萬、15.39 萬） |
 | [佩佩](/characters/pei-pei/)（[角鬥蜥](/kibo/juedouxi/)）、[阿比](/characters/abyy/)（[黑白無安](/kibo/heibaiwuan/)）、[星臨者](/characters/starborn/)（[蘿冠靈狐](/kibo/luoguanlinghu/)） | 25.27 | 526.8萬 | 20.85萬 | 瀧瀧瀧ii（4 金破韌；清空奇波因子時 477.5 萬、18.90 萬） |
-| [佩佩](/characters/pei-pei/)（[角鬥蜥](/kibo/juedouxi/)）、[諾諾](/characters/nono/)（[蘿冠靈狐](/kibo/luoguanlinghu/)）、[艾妮絲](/characters/anais/)（[加杜](/kibo/jiadu/)） | 29.10 | 504.0萬 | 17.32萬 | 瀧瀧瀧ii（3 金破韌；清空奇波因子時 437.3 萬、15.03 萬） |
+| [佩佩](/characters/pei-pei/)（[角鬥蜥](/kibo/juedouxi/)）、[諾諾](/characters/nono/)（[蘿冠靈狐](/kibo/luoguanlinghu/)）、[艾妮絲](/characters/anais/)（[加杜](/kibo/jiadu/)） | 29.10 | 504.0萬 | 17.32萬 | 瀧瀧瀧ii（3 金破韌，諾諾帶 1 階破壞大王；清空奇波因子時 437.3 萬、15.03 萬） |
 | [佩佩](/characters/pei-pei/)（[角鬥蜥](/kibo/juedouxi/)）、[蘭香子](/characters/lan-xiangzi/)（[黑白無安](/kibo/heibaiwuan/)）、[璐璐卡](/characters/luruka/)（[蘿冠靈狐](/kibo/luoguanlinghu/)） | 21.18 | 452.6萬 | 21.37萬 | 瀧瀧瀧ii（6 金純直傷；清空奇波因子時 418.7 萬、19.76 萬） |
 | [佩佩](/characters/pei-pei/)（[角鬥蜥](/kibo/juedouxi/)）、[璐璐卡](/characters/luruka/)（[黑白無安](/kibo/heibaiwuan/)）、[艾妮絲](/characters/anais/)（[蘿冠靈狐](/kibo/luoguanlinghu/)） | 24.70 | 449.9萬 | 18.22萬 | 瀧瀧瀧ii（4 金純直傷；清空奇波因子時 414.0 萬、16.76 萬） |
 | [佩佩](/characters/pei-pei/)（[角鬥蜥](/kibo/juedouxi/)）、[璐璐卡](/characters/luruka/)（[蘿冠靈狐](/kibo/luoguanlinghu/)）、[卡塔露](/characters/kataru/)（[黑白無安](/kibo/heibaiwuan/)） | 21.00 | 436.4萬 | 20.78萬 | 瀧瀧瀧ii（4 金純直傷；清空奇波因子時 402.5 萬、19.17 萬） |
@@ -53,13 +53,13 @@ sources:
 | [塗山小玉](/characters/tushan-xiaoyu/)（[森彩靈蝶](/kibo/sencailingdie/)）、[楓糖](/characters/maple/)（[摩空球](/kibo/mokongqiu/)）、[米砂](/characters/metsa/)（[音霸蛙](/kibo/yinbawa/)） | 32.85 | 267.3萬 | 81,368 | 瀧瀧瀧ii |
 | [塗山小玉](/characters/tushan-xiaoyu/)、[莉莉](/characters/lily/)、[楓糖](/characters/maple/) | 約27 | 298萬 | 約10.9萬 | 瀧瀧瀧ii（含先天因子特性；不含時約 280 萬） |
 | [塗山小玉](/characters/tushan-xiaoyu/)、[楓糖](/characters/maple/)、[米砂](/characters/metsa/) | — | — | 約 14.4 萬 | [黑禮服え](https://www.bilibili.com/video/BV1oi1JzEEsY/#reply325221186544)（小玉 0 定弦帶花之舞與長空協奏，楓糖滿定弦，米砂 0 定弦） |
-| [塗山小玉](/characters/tushan-xiaoyu/)（[森彩靈蝶](/kibo/sencailingdie/)）、[楓糖](/characters/maple/)（[音霸蛙](/kibo/yinbawa/)）、[米砂](/characters/metsa/)（[音霸蛙](/kibo/yinbawa/)） | 29.25 | 404.9萬 | 138,412 | 瀧瀧瀧ii（修正後的計算，含奇波因子，軸內未破韌；小玉 0 定弦，楓糖 6 定弦，米砂 0 定弦） |
+| [塗山小玉](/characters/tushan-xiaoyu/)（[森彩靈蝶](/kibo/sencailingdie/)）、[楓糖](/characters/maple/)（[音霸蛙](/kibo/yinbawa/)）、[米砂](/characters/metsa/)（[音霸蛙](/kibo/yinbawa/)） | 29.25 | 404.9萬 | 138,412 | 瀧瀧瀧ii（修正後的計算，含奇波因子，軸內未破韌；小玉 0 定弦，楓糖 6 定弦，米砂 0 定弦；作者說不是最優手法與配置） |
 | [夏兒](/characters/shalle/)（[阿瑪爾蒂亞](/kibo/amaerdiya/)）、[姬瑟貝露](/characters/cathbelle/)（[馱馱龍](/kibo/tuotuolong/)）、[蘭香子](/characters/lan-xiangzi/)（[黑白無安](/kibo/heibaiwuan/)） | 24.55 | 784.7萬 | 31.96萬 | 瀧瀧瀧ii（6 金破韌；清空奇波因子時 743.4 萬、30.28 萬） |
 | [夏兒](/characters/shalle/)（[阿瑪爾蒂亞](/kibo/amaerdiya/)）、[阿比](/characters/abyy/)（[馱馱龍](/kibo/tuotuolong/)）、[璐璐卡](/characters/luruka/)（[蘿冠靈狐](/kibo/luoguanlinghu/)） | 22.87 | 687.2萬 | 30.05萬 | 瀧瀧瀧ii（6 金破韌；清空奇波因子時 623.1 萬、27.25 萬） |
 | [夏兒](/characters/shalle/)（[阿瑪爾蒂亞](/kibo/amaerdiya/)）、[姬瑟貝露](/characters/cathbelle/)（[馱馱龍](/kibo/tuotuolong/)）、[星臨者](/characters/starborn/)（[黑白無安](/kibo/heibaiwuan/)） | 25.18 | 673.0萬 | 26.72萬 | 瀧瀧瀧ii（4 金破韌；清空奇波因子時 638.0 萬、25.33 萬） |
 | [夏兒](/characters/shalle/)（[阿瑪爾蒂亞](/kibo/amaerdiya/)）、[阿比](/characters/abyy/)（[黑白無安](/kibo/heibaiwuan/)）、[星臨者](/characters/starborn/)（[蘿冠靈狐](/kibo/luoguanlinghu/)） | 22.15 | 661.3萬 | 29.85萬 | 瀧瀧瀧ii（4 金破韌；清空奇波因子時 602.4 萬、27.20 萬） |
 | [夏兒](/characters/shalle/)（[馱馱龍](/kibo/tuotuolong/)）、[法蘭塔](/characters/faridah/)（[蘿冠靈狐](/kibo/luoguanlinghu/)）、[星臨者](/characters/starborn/)（[霆羽獸](/kibo/tingyushou/)） | 26.92 | 654.6萬 | 24.32萬 | 瀧瀧瀧ii（4 金破韌；清空奇波因子時 568.7 萬、21.13 萬） |
-| [夏兒](/characters/shalle/)（[阿瑪爾蒂亞](/kibo/amaerdiya/)）、[諾諾](/characters/nono/)（[馱馱龍](/kibo/tuotuolong/)）、[星臨者](/characters/starborn/)（[加杜](/kibo/jiadu/)） | 24.87 | 594.2萬 | 23.90萬 | 瀧瀧瀧ii（3 金破韌；清空奇波因子時 541.4 萬、21.77 萬） |
+| [夏兒](/characters/shalle/)（[阿瑪爾蒂亞](/kibo/amaerdiya/)）、[諾諾](/characters/nono/)（[馱馱龍](/kibo/tuotuolong/)）、[星臨者](/characters/starborn/)（[加杜](/kibo/jiadu/)） | 24.87 | 594.2萬 | 23.90萬 | 瀧瀧瀧ii（3 金破韌，諾諾帶 1 階破壞大王；清空奇波因子時 541.4 萬、21.77 萬） |
 | [夏兒](/characters/shalle/)（[阿瑪爾蒂亞](/kibo/amaerdiya/)）、[蘭香子](/characters/lan-xiangzi/)（[黑白無安](/kibo/heibaiwuan/)）、[璐璐卡](/characters/luruka/)（[馱馱龍](/kibo/tuotuolong/)） | 23.12 | 462.2萬 | 19.99萬 | 瀧瀧瀧ii（6 金純直傷；清空奇波因子時 436.7 萬、18.89 萬） |
 | [夏兒](/characters/shalle/)（[阿瑪爾蒂亞](/kibo/amaerdiya/)）、[璐璐卡](/characters/luruka/)（[黑白無安](/kibo/heibaiwuan/)）、[艾妮絲](/characters/anais/)（[馱馱龍](/kibo/tuotuolong/)） | 25.73 | 453.2萬 | 17.61萬 | 瀧瀧瀧ii（4 金純直傷；清空奇波因子時 427.5 萬、16.61 萬） |
 | [夏兒](/characters/shalle/)（[阿瑪爾蒂亞](/kibo/amaerdiya/)）、[璐璐卡](/characters/luruka/)（[黑白無安](/kibo/heibaiwuan/)）、[卡塔露](/characters/kataru/)（[馱馱龍](/kibo/tuotuolong/)） | 22.93 | 449.5萬 | 19.60萬 | 瀧瀧瀧ii（4 金純直傷；清空奇波因子時 423.1 萬、18.45 萬） |
@@ -83,6 +83,33 @@ sources:
 | [忒拉拉](/characters/terara/)（[炎晶甲](/kibo/yanjingjia/)）、[寒悠悠](/characters/han-youyou/)（[摩空球](/kibo/mokongqiu/)）、[星臨者](/characters/starborn/)（[音霸蛙](/kibo/yinbawa/)） | 21.60 | 161.9萬 | 74,951 | 瀧瀧瀧ii |
 
 - [忒拉拉](/characters/terara/)：瀧瀧瀧ii寫明長線可把奇波換成[夢華九尾](/kibo/menghuajiuwei/)。
+
+## 源千代的隊友
+
+- [黑禮服え](https://www.bilibili.com/video/BV1BrmfzKEC4/)比較源千代與三隻奇波的合計傷害（固定源千代、各隊擇優配裝、不計隊友自身傷害，用星攜入場接星決技再普攻的循環），以[姬瑟貝露](/characters/cathbelle/)、[蘭香子](/characters/lan-xiangzi/)的隊伍為 100%。
+
+| 分組 | 隊友 | 傷害比（黑禮服え） |
+| --- | --- | --- |
+| 破韌＋輔助 | [姬瑟貝露](/characters/cathbelle/)、[蘭香子](/characters/lan-xiangzi/) | 100% |
+| 破韌＋輔助 | [阿比](/characters/abyy/)、[璐璐卡](/characters/luruka/) | 99.99% |
+| 破韌＋輔助 | [法蘭塔](/characters/faridah/)、[璐璐卡](/characters/luruka/) | 99.79% |
+| 破韌＋輔助 | [姬瑟貝露](/characters/cathbelle/)、[卡塔露](/characters/kataru/) | 98.69% |
+| 破韌＋輔助 | [姬瑟貝露](/characters/cathbelle/)、[璐璐卡](/characters/luruka/) | 97.31% |
+| 破韌＋輔助 | [姬瑟貝露](/characters/cathbelle/)、[星臨者](/characters/starborn/) | 95.56%（星臨者以 5 定弦計算） |
+
+## 源千代的定弦
+
+- [丸子](https://www.bilibili.com/video/BV1EemRzsEUo/)比較源千代各定弦的傷害，帶斬盡妖影，以帶蘭香子的進階軸配置理論計算，以 0 定弦為 100%。
+
+| 定弦 | 傷害比（丸子） | 較前一定弦 |
+| --- | --- | --- |
+| 0 | 100% | — |
+| 1 | 119.7% | +19.70% |
+| 2 | 133.1% | +11.20% |
+| 3 | 141.49% | +6.30% |
+| 4 | 156.77% | +10.80% |
+| 5 | 165.71% | +5.70% |
+| 6 | 197.69% | +19.30% |
 
 ## 佩佩的靈子
 
@@ -203,7 +230,7 @@ sources:
 | 定弦 | 傷害比（瀧瀧瀧ii） | 較前一定弦 |
 | --- | --- | --- |
 | 0 | 100%（純直傷隊另以自己的 0 定弦為 100%） | — |
-| 1 | 104.5%（純直傷隊 103.1%；整軸多 1.5 秒，總傷高 10.9%） | +4.5% |
+| 1 | 104.5%（純直傷隊 103.1%；整軸多 1.5 秒，破韌隊總傷高 10.9%，純直傷隊高 9.75%） | +4.5% |
 | 2 | 113.7%（純直傷隊 112.5%） | +8.8% |
 | 3 | 122.2%（純直傷隊 119.3%） | +7.5% |
 | 4 | 125.7%（純直傷隊 122.8%） | +2.9% |
@@ -335,6 +362,6 @@ sources:
 | [瀧瀧瀧ii](https://www.bilibili.com/video/BV1gd1yzkEUy/) | 末音一人的進階合軸與配裝，數據出自作者留言的一圖流：Lv100 畢業練度、兩金配置（末音 0 定弦帶廚房的秘密 1 階），米蒂與星臨者 6 定弦，畢業金裝 4 件套，含奇波先天因子增益；公測安裝版 1.0.0.30 |
 | [黑禮服え](https://www.bilibili.com/video/BV1tNCAzUERS/) | 紅寶石一人的評測：靈子、裝備、定弦、配隊、破韌隊友的養成與奇波，一圖流也貼在置頂留言；傷害比都以 30 秒的爆發軸計算，配隊的比較用深淵的爆發軸，破韌隊友一輪破韌一次；靈子以月下秘儀 1 階為 100%，隊伍以姬瑟貝露與璐璐卡的隊伍為 100%，奇波以 2 號位帶夢華九尾為 100%（1 號位燎焰熾龍、3 號位霆羽獸不變），定弦以 0 定弦為 100% |
 | [黑禮服え](https://www.bilibili.com/video/BV1oi1JzEEsY/) | 塗山小玉一人的評測：靈子、裝備、定弦、配隊、奇波，一圖流也貼在置頂留言；靈子與定弦的比較以 25 秒首輪的小玉個人期望傷害計算，靈子以 0 定弦小玉帶花之舞 1 階為 100%，定弦以 0 定弦為 100%（花之舞 1 階、星月齊音、6 定弦楓糖與 2 定弦星臨者）；三號位比的是與楓糖同隊的首輪總傷，以米砂為 100%；奇波以森彩靈蝶為 100%；DPS 約 14.4 萬是輪椅軸的初步估算 |
-| [黑禮服え](https://www.bilibili.com/video/BV1BrmfzKEC4/) | 源千代一人的評測：機制、靈子、裝備、定弦、隊友與奇波，一圖流貼在置頂留言；傷害比以源千代 0+1、四星 6+5、裝備全滿計算（作者回覆），倒地期間取 1.3 套循環吃滿增傷；靈子以專武斬盡妖影為 100%，隊伍與奇波以源千代與三隻奇波的合計傷害、最高的一組為 100%，定弦是姬瑟貝露與蘭香子隊伍中每一定弦比前一定弦的提升 |
-| [丸子](https://www.bilibili.com/video/BV1EemRzsEUo/) | 源千代依定弦與專屬靈子斬盡妖影分四種配置（00、01、10、11：前一位是定弦，後一位是有無斬盡妖影），各給配隊、配裝、靈子與奇波；配裝以提高破韌後的爆發為目標；實戰手法以 0 定弦帶斬盡妖影、隊友姬瑟貝露與蘭香子打深淵最後一層的首領示範，姬瑟貝露破韌值約 900；靈子與定弦的提升以帶蘭香子的進階軸配置理論計算 |
-| [瀧瀧瀧ii](https://www.bilibili.com/video/BV1gBCgzgECG/) | 理論計算的單輪熱啟動傷害，作者說只供傷害量級參考，理想環境下增益吃滿、數值會虛高：角色 Lv100，畢業金裝 4 件套，五星角色 0+1，四星角色 6 定弦帶滿階四星靈子，星臨者 4 定弦；敵人為 Lv100 首領、防禦 1000、無屬性克制，破韌隊的首領架勢 20,000、倒地 11 秒；奇波增益取上限，不含奇波自身傷害；總傷含奇波因子，另列清空因子的數值；五星角色與五星靈子各計 1 金 |
+| [黑禮服え](https://www.bilibili.com/video/BV1BrmfzKEC4/) | 陸服；源千代一人的評測：機制、靈子、裝備、定弦、隊友與奇波，一圖流貼在置頂留言；傷害比以五星角色 0+1、四星角色 6+5、裝備全滿計算（作者回覆），星臨者以 5 定弦計算，倒地期間取 1.3 套循環吃滿增傷；靈子以專武斬盡妖影為 100%，隊伍與奇波以源千代與三隻奇波的合計傷害、最高的一組為 100%，定弦是姬瑟貝露與蘭香子隊伍中每一定弦比前一定弦的提升 |
+| [丸子](https://www.bilibili.com/video/BV1EemRzsEUo/) | 陸服；源千代依定弦與專屬靈子斬盡妖影分四種配置（00、01、10、11：前一位是定弦，後一位是有無斬盡妖影），各給配隊、配裝、靈子與奇波；配裝以提高破韌後的爆發為目標；實戰手法以 0 定弦帶斬盡妖影、隊友姬瑟貝露與蘭香子打深淵最後一層的首領示範，姬瑟貝露破韌值約 900；靈子與定弦的提升以帶蘭香子的進階軸配置理論計算 |
+| [瀧瀧瀧ii](https://www.bilibili.com/video/BV1gBCgzgECG/) | 理論計算的單輪熱啟動傷害，作者說只供傷害量級參考，理想環境下增益吃滿、數值會虛高：角色 Lv100，畢業金裝 4 件套，五星角色 0+1，四星角色 6 定弦帶滿階四星靈子，星臨者 4 定弦；敵人為 Lv100 首領、防禦 1000、無屬性克制，破韌隊的首領架勢 20,000、倒地 11 秒；奇波增益取上限，不含奇波自身傷害；總傷含奇波因子，另列清空因子的數值；五星角色與五星靈子各計 1 金；阿比與 3 金隊的諾諾帶 1 階破壞大王；黑白無安的暴傷獨立乘區，作者認為是 BUG，按修正後計算 |

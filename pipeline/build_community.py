@@ -193,6 +193,17 @@ def write(path, text):
     out.write_text(text, encoding='utf-8')
 
 
+def terms(s):
+    """A source's conditions, opened by the server its creator plays on where the record names it."""
+    return s['conditions'] if s.get('server') in (None, '未載明') else f"{s['server']}；{s['conditions']}"
+
+
+def played(s):
+    """The version a source is about and the server its creator plays on, 未載明 where the source shows none."""
+    server = s.get('server')
+    return s['version'] + (f"（{'伺服器' if server == '未載明' else ''}{server}）" if server else '')
+
+
 def creators(srcs):
     return '、'.join(dict.fromkeys(s['creator'] for s in srcs))
 
@@ -220,7 +231,7 @@ def applies(srcs):
 def tier_page(srcs, claims, chars, name):
     tier = {(c['source'], c['subject']): c for c in claims if c['kind'] == 'tier'}
     subjects = [c for c in character_order(chars.values()) if any((s['id'], c['slug']) in tier for s in srcs)]
-    lists = [[cite(s, tier[next(k for k in tier if k[0] == s['id'])]), s['conditions'], '、'.join(s['scale'])] for s in srcs]
+    lists = [[cite(s, tier[next(k for k in tier if k[0] == s['id'])]), terms(s), '、'.join(s['scale'])] for s in srcs]
     rows = []
     for c in subjects:
         row = [name(c['slug']), c['class']]
@@ -288,7 +299,7 @@ def teams_page(srcs, claims, chars, name, kibo_name):
         head_row = ['創作者', '2 號隊友', '3 號隊友（擇一）'] + (['奇波（主力；2 號；3 號）'] if with_kibo else [])
         body += [f"## {m['name_tw']}", '', table(head_row, rows)]
     body += ['## 各來源的條件', '', table(['創作者', '評估條件'],
-                                    [[f"[{s['creator']}]({s['url']})", s['conditions']] for s in srcs])]
+                                    [[f"[{s['creator']}]({s['url']})", terms(s)] for s in srcs])]
     head = front('配隊', by_creators(srcs, lambda who: f"《藍色星原：旅謠》公測 1.0 的玩家配隊：{who}為 {len(mains)} 名主力排的三人隊伍。"),
                  applies(srcs),
                  '一列的 3 號隊友是擇一，不是同時上場；各創作者的評估條件不同，從新手開荒到畢業練度都有。',
@@ -327,9 +338,8 @@ def damage_page(srcs, claims, chars, lingzi, name, kibo_name):
         body += [*notes, '']
     for m in mains:
         lz_all = [c for c in ours if c['kind'] == 'lingzi' and c['subject'] == m['slug']]
-        if not lz_all:
-            continue
-        body += [f"## {m['name_tw']}的靈子", '']
+        if lz_all:
+            body += [f"## {m['name_tw']}的靈子", '']
         for s in (s for s in srcs if any(c['source'] == s['id'] for c in lz_all)):
             lz = [c for c in lz_all if c['source'] == s['id']]
             base = next((c for c in lz if c['ratio'] in ('100%', '100.0%', '100.00%')), lz[0])
@@ -362,7 +372,7 @@ def damage_page(srcs, claims, chars, lingzi, name, kibo_name):
                     basis = f"{base['dingxian']} 定弦"
                     head_row, rows = ['定弦', share, '較前一定弦'], [[c['dingxian'], ratio(c), c.get('gain', '—')] for c in mine]
                 body += [f"- {cite(s, base)}比較{base['measure']}，以{spaced(basis)}為 100%。", '', table(head_row, rows)]
-    body += ['## 各來源的條件', '', table(['創作者', '評估條件'], [[f"[{s['creator']}]({s['url']})", s['conditions']] for s in srcs])]
+    body += ['## 各來源的條件', '', table(['創作者', '評估條件'], [[f"[{s['creator']}]({s['url']})", terms(s)] for s in srcs])]
     head = front('傷害計算', by_creators(srcs, lambda who: f"《藍色星原：旅謠》公測 1.0 的玩家傷害計算：{who}為 {len(mains)} 名主力算的隊伍傷害與靈子、隊友、奇波、定弦的傷害比。"),
                  applies(srcs),
                  'DPS 只在同一來源的條件內可比：' + '；'.join(f"{s['creator']}算的是{s['focus']}，{s['damage_note']}" for s in srcs) + '。',
@@ -424,7 +434,7 @@ def housing_page(srcs, claims, facilities, kibo_name):
     stray = [c for c in advice if (c.get('facility') or c['topic']) not in [*order, *RUNNING]]
     if stray:
         raise SystemExit(f'records/community/claims.json: advice on an unknown topic: {stray[0]}')
-    body += ['## 來源的條件', '', table(['創作者', '條件'], [[f"[{s['creator']}]({s['url']})", s['conditions']] for s in srcs])]
+    body += ['## 來源的條件', '', table(['創作者', '條件'], [[f"[{s['creator']}]({s['url']})", terms(s)] for s in srcs])]
     head = front('家園配置', "《藍色星原：旅謠》公測 1.0 的玩家家園攻略：設施建設先後、各工作與設施的奇波、經營建議。",
                  applies(srcs),
                  '設施的 T0 到 T2 是建設先後，不是重要程度；奇波推薦只看家園工作的評分與效率，與戰鬥強度無關。',
@@ -457,7 +467,7 @@ def builds_page(srcs, claims, chars, name):
             team = f"（{chars[x['team_of']]['name_tw']}的隊伍）" if x.get('team_of') else ''
             body.append(f"- {x['topic']}{team}：{cite(by_id[x['source']], x)}建議{spaced(x['text'])}。")
         body.append('')
-    body += ['## 來源的條件', '', table(['創作者', '條件'], [[f"[{s['creator']}]({s['url']})", s['conditions']] for s in srcs])]
+    body += ['## 來源的條件', '', table(['創作者', '條件'], [[f"[{s['creator']}]({s['url']})", terms(s)] for s in srcs])]
     head = front('角色養成', by_creators(srcs, lambda who: f"《藍色星原：旅謠》公測 1.0 的玩家養成攻略：{who}為角色選的裝備、靈子、奇波、定弦與操作循環。"),
                  applies(srcs),
                  '裝備、套裝與靈子的名稱依公測 1.0 的遊戲資料；部分攻略的畫面取自第三次測試。',
@@ -477,7 +487,7 @@ def index_page(sources, tier_sources, team_sources, damage_sources, home_sources
         ['[家園配置](/community/housing/)', f"{creators(home_sources)}的家園設施建設先後、各工作與設施的奇波、經營建議"],
         ['[角色養成](/community/builds/)', f"{creators(build_sources)}為角色選的裝備、靈子、奇波、定弦與操作循環"],
     ])
-    rows = [[s['creator'], s['platform'], f"[{s['title']}]({s['url']})", s['published'], s['version']] for s in srcs]
+    rows = [[s['creator'], s['platform'], f"[{s['title']}]({s['url']})", s['published'], played(s)] for s in srcs]
     head = front('社群攻略', f"《藍色星原：旅謠》公測 1.0 攻略：強度榜、配隊、傷害計算、家園配置與角色養成，出自 {len({s['creator'] for s in srcs})} 位 {'、'.join(platforms(srcs))} 創作者。",
                  applies(srcs),
                  '每項評價都是具名創作者的看法，各有自己的梯度與評估條件，不是遊戲資料。',

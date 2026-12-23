@@ -1,5 +1,5 @@
 {
- "_about": "One record per source of the community section (社群攻略): a player's guide, as published. `conditions` restates what the source itself says its ratings assume; `scale` is the source's own tiers, highest first (empty for a source with no tier list). Read from the video and the charts it shows on screen; no transcript or frame is kept. `focus` names in a few words what the source rates by, for the notes of the pages that set sources side by side. `damage_note`: for a source of damage figures, the condition a reader of the figures most likely misses. `job_note`, `post_note`: for a source of Kibo by work or by facility, what its chart lists and assumes (what its early and late mean), said once above its table.",
+ "_about": "One record per source of the community section (社群攻略): a player's guide, as published. `conditions` restates what the source itself says its ratings assume; `scale` is the source's own tiers, highest first (empty for a source with no tier list). Read from the video and the charts it shows on screen; no transcript or frame is kept. `focus` names in a few words what the source rates by, for the notes of the pages that set sources side by side. `damage_note`: for a source of damage figures, the condition a reader of the figures most likely misses. `job_note`, `post_note`: for a source of Kibo by work or by facility, what its chart lists and assumes (what its early and late mean), said once above its table. `conditions_from`: the creator's comments that the conditions rest on beyond the video itself, each as the video and the comment's id (`<BV id>#reply<id>`). `server`: the server the creator plays on, from the game screens in the video (every service has one text language, `systems/servers`: Simplified Chinese is 陸服), 未載明 where neither the screens nor the words show it; the second of a frame is in `SOURCES.md`. Sources read before 2026-12-21 do not carry it yet.",
  "sources": [
   {
    "id": "mianbei-2026-11-26",
@@ -68,7 +68,10 @@
    "conditions": "畢業練度的熱啟動爆發：角色 Lv100，五星角色 0+1，四星角色滿定弦並帶滿階四星靈子，星臨者 4 定弦，畢業金裝 4 件套；敵人為 Lv100 標準首領、防禦 1000、無屬性克制；滿能量、零印記起手；奇波技能增益按上限計，不含奇波自身的傷害、隨機因子與先天因子；公測安裝版 1.0.0.30；作者 2026-12-07 說這一期的傷害算得偏低",
    "scale": [],
    "focus": "畢業練度的熱啟動傷害",
-   "damage_note": "敵人為 Lv100 首領、防禦 1000，不含先天因子特性"
+   "damage_note": "敵人為 Lv100 首領、防禦 1000，不含先天因子特性",
+   "conditions_from": [
+    "BV1gBCgzgECG#reply322493516241"
+   ]
   },
   {
    "id": "chunfengmanma-2026-11-26-home",
@@ -577,10 +580,14 @@
    "published": "2026-12-17",
    "read": "2026-12-21",
    "version": "公測 1.0",
-   "conditions": "源千代一人的評測：機制、靈子、裝備、定弦、隊友與奇波，一圖流貼在置頂留言；傷害比以源千代 0+1、四星 6+5、裝備全滿計算（作者回覆），倒地期間取 1.3 套循環吃滿增傷；靈子以專武斬盡妖影為 100%，隊伍與奇波以源千代與三隻奇波的合計傷害、最高的一組為 100%，定弦是姬瑟貝露與蘭香子隊伍中每一定弦比前一定弦的提升",
+   "conditions": "源千代一人的評測：機制、靈子、裝備、定弦、隊友與奇波，一圖流貼在置頂留言；傷害比以五星角色 0+1、四星角色 6+5、裝備全滿計算（作者回覆），星臨者以 5 定弦計算，倒地期間取 1.3 套循環吃滿增傷；靈子以專武斬盡妖影為 100%，隊伍與奇波以源千代與三隻奇波的合計傷害、最高的一組為 100%，定弦是姬瑟貝露與蘭香子隊伍中每一定弦比前一定弦的提升",
    "scale": [],
    "focus": "源千代的直傷配置",
-   "damage_note": "傷害比以源千代 0+1、裝備全滿、倒地期間 1.3 套循環計算，不計隊友自身傷害"
+   "damage_note": "傷害比以五星角色 0+1、四星角色 6+5、裝備全滿、倒地期間 1.3 套循環計算，不計隊友自身傷害",
+   "conditions_from": [
+    "BV1BrmfzKEC4#reply327317646816"
+   ],
+   "server": "陸服"
   },
   {
    "id": "chunfeng-2026-12-17-chiyo",
@@ -593,7 +600,8 @@
    "version": "公測 1.0",
    "conditions": "源千代的養成與連招，配隊以源千代、蘭香子、姬瑟貝露為首選；連招分對單有前置資源、對單無前置資源與對群小怪三種情境",
    "scale": [],
-   "focus": "源千代的養成、配隊與連招"
+   "focus": "源千代的養成、配隊與連招",
+   "server": "陸服"
   },
   {
    "id": "laolin-2026-12-17-chiyo",
@@ -606,7 +614,8 @@
    "version": "公測 1.0",
    "conditions": "源千代一人的攻略：機制、手法、靈子、裝備、配隊、奇波與實戰循環；作者的源千代帶專武斬盡妖影，暴擊率以 0+1 計；兩套 4 件套的加成是作者自己配裝的合計（含武器）；實戰演示的隊伍為源千代、姬瑟貝露、璐璐卡，打深淵 3-7",
    "scale": [],
-   "focus": "源千代的直傷配置與合軸循環"
+   "focus": "源千代的直傷配置與合軸循環",
+   "server": "陸服"
   },
   {
    "id": "dd-2026-12-17-tier",
@@ -617,14 +626,15 @@
    "published": "2026-12-17",
    "read": "2026-12-22",
    "version": "公測 1.0",
-   "conditions": "公測 1.0 下半（源千代上線後）全角色強度榜，標明為作者個人理解，依開服半個月各角色在隊伍中的實際就業排定；T0 為強度與保值率極高，T0.5 為當前版本強勢、就業不錯，T1 為有一定強度、刷本夠用，T2 為自身有一定強度但發揮不穩定或屬對策角色",
+   "conditions": "公測 1.0 下半（源千代上線後）全角色強度榜，標明為作者個人理解，依開服半個月各角色在隊伍中的實際就業排定；T0 為強度與保值率極高，T0.5 為 1.0 下半強勢、就業不錯，T1 為有一定強度、刷本夠用，T2 為自身有一定強度但發揮不穩定或屬對策角色；洛卿的梯度只出自榜上的圖，作者口頭沒有說明",
    "scale": [
     "T0",
     "T0.5",
     "T1",
     "T2"
    ],
-   "focus": "1.0 下半全角色強度"
+   "focus": "1.0 下半全角色強度",
+   "server": "未載明"
   },
   {
    "id": "akucool-2026-12-17-chiyo",
@@ -635,9 +645,13 @@
    "published": "2026-12-17",
    "read": "2026-12-22",
    "version": "公測 1.0",
-   "conditions": "作者說源千代打直傷、不需消耗印記，配隊公式為源千代加破壞加賦予或增幅；手法以 0 定弦為主，1 定弦另有開場",
+   "conditions": "作者說源千代打直傷、不需消耗印記，配隊公式為源千代加破壞加賦予或增幅；手法以 0 定弦為主，1 定弦同樣先放星決技",
    "scale": [],
-   "focus": "源千代的配隊、奇波與連招"
+   "focus": "源千代的配隊、奇波與連招",
+   "conditions_from": [
+    "BV1QpmQzNE3R#reply327485325984"
+   ],
+   "server": "陸服"
   },
   {
    "id": "wanzi-2026-12-17-chiyo",
@@ -651,7 +665,8 @@
    "conditions": "源千代依定弦與專屬靈子斬盡妖影分四種配置（00、01、10、11：前一位是定弦，後一位是有無斬盡妖影），各給配隊、配裝、靈子與奇波；配裝以提高破韌後的爆發為目標；實戰手法以 0 定弦帶斬盡妖影、隊友姬瑟貝露與蘭香子打深淵最後一層的首領示範，姬瑟貝露破韌值約 900；靈子與定弦的提升以帶蘭香子的進階軸配置理論計算",
    "scale": [],
    "focus": "源千代的配隊、配裝與輪軸",
-   "damage_note": "定弦的傷害比以帶蘭香子的進階軸配置理論計算，以 0 定弦為 100%"
+   "damage_note": "定弦的傷害比以帶斬盡妖影、隊友蘭香子的進階軸配置理論計算，以 0 定弦為 100%",
+   "server": "陸服"
   },
   {
    "id": "mianbei-2026-12-17-chiyo",
@@ -662,9 +677,10 @@
    "published": "2026-12-17",
    "read": "2026-12-22",
    "version": "公測 1.0",
-   "conditions": "定弦提升以源千代在姬瑟貝露、蘭香子隊伍中的個人傷害計算；靈子以專武斬盡妖影 1 階為 100%；實戰演示打首領與小怪",
+   "conditions": "定弦提升以源千代在姬瑟貝露、蘭香子隊伍中的個人傷害計算，1 定弦的提升以帶專武斬盡妖影為前提；靈子以專武斬盡妖影 1 階為 100%；實戰演示打首領與小怪",
    "scale": [],
-   "focus": "源千代的養成、配隊與基礎流程"
+   "focus": "源千代的養成、配隊與基礎流程",
+   "server": "陸服"
   },
   {
    "id": "longlonglong-2026-12-06-direct",
@@ -675,10 +691,15 @@
    "published": "2026-12-06",
    "read": "2026-12-23",
    "version": "公測 1.0",
-   "conditions": "理論計算的單輪熱啟動傷害，作者說只供傷害量級參考，理想環境下增益吃滿、數值會虛高：角色 Lv100，畢業金裝 4 件套，五星角色 0+1，四星角色 6 定弦帶滿階四星靈子，星臨者 4 定弦；敵人為 Lv100 首領、防禦 1000、無屬性克制，破韌隊的首領架勢 20,000、倒地 11 秒；奇波增益取上限，不含奇波自身傷害；總傷含奇波因子，另列清空因子的數值；五星角色與五星靈子各計 1 金",
+   "conditions": "理論計算的單輪熱啟動傷害，作者說只供傷害量級參考，理想環境下增益吃滿、數值會虛高：角色 Lv100，畢業金裝 4 件套，五星角色 0+1，四星角色 6 定弦帶滿階四星靈子，星臨者 4 定弦；敵人為 Lv100 首領、防禦 1000、無屬性克制，破韌隊的首領架勢 20,000、倒地 11 秒；奇波增益取上限，不含奇波自身傷害；總傷含奇波因子，另列清空因子的數值；五星角色與五星靈子各計 1 金；阿比與 3 金隊的諾諾帶 1 階破壞大王；黑白無安的暴傷獨立乘區，作者認為是 BUG，按修正後計算",
    "scale": [],
    "focus": "紅寶石、佩佩、夏兒的直傷隊與修正後的塗山小玉隊",
-   "damage_note": "敵人為 Lv100 首領、防禦 1000，含奇波因子，不含奇波自身傷害"
+   "damage_note": "敵人為 Lv100 首領、防禦 1000，含奇波因子，不含奇波自身傷害",
+   "conditions_from": [
+    "BV1gBCgzgECG#reply322413364961",
+    "BV1gBCgzgECG#reply322493516241"
+   ],
+   "server": "未載明"
   },
   {
    "id": "weilai-2026-12-17-tingyou",
@@ -689,9 +710,10 @@
    "published": "2026-12-17",
    "read": "2026-12-23",
    "version": "公測 1.0",
-   "conditions": "在汐變圜影對巨刺凶鳥實戰比較，看源千代單下暴擊的數字；四星靈子庭有時雨由攻擊力相同的 90 級惡作劇前奏代測，斬盡妖影 85 級，不含庭有時雨的暴擊率加成",
+   "conditions": "在汐變圜影對巨刺凶鳥實戰比較，看源千代單下暴擊的數字；四星靈子庭有時雨由 90 級惡作劇前奏代測（作者說兩者攻擊力相同），斬盡妖影 85 級，不含庭有時雨的暴擊率加成；兩次測試的第三名隊友不同（姬瑟貝露、諾諾），作者說增益相同",
    "scale": [],
-   "focus": "源千代的四星靈子"
+   "focus": "源千代的四星靈子",
+   "server": "陸服"
   },
   {
    "id": "heilifu-2026-12-19-chiyo-axis",
@@ -704,7 +726,8 @@
    "version": "公測 1.0",
    "conditions": "源千代 0+1，穿藏鋒破勢 4 件；姬瑟貝露與蘭香子都不帶專屬靈子，姬瑟貝露的星決技 1 級；實戰打汐變圜影最後一關的柯瑞夏；靈子優先順序以 5 星精 1、4 星精 5 比較",
    "scale": [],
-   "focus": "源千代、姬瑟貝露、蘭香子的 11 秒破韌循環"
+   "focus": "源千代、姬瑟貝露、蘭香子的 11 秒破韌循環",
+   "server": "陸服"
   },
   {
    "id": "weilai-2026-12-19-support-hp",
@@ -717,7 +740,8 @@
    "version": "公測 1.0",
    "conditions": "以 100 級的璐璐卡實測：比較她升裝備生命前後，奇波角鬥蜥吃到的暴擊傷害加成",
    "scale": [],
-   "focus": "輔助的生命裝備"
+   "focus": "輔助的生命裝備",
+   "server": "陸服"
   }
  ]
 }

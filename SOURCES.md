@@ -101,14 +101,14 @@ What each source allows, how it is read, what was found in it, and what each par
 
   Leads for the fact pages, not yet checked against game data:
   - 源千代 (`BV1xEmRzvEYS`, `BV1BrmfzKEC4`, `BV1rQmZzzEfN`):
-    - 業火 caps at 6.
-    - 星鳴技 gives 3 業火 and 1 暗印記 (10 s cooldown), 星決技 4 業火 and 2 暗印記, the fully charged 重擊 3 業火, 星攜技 and a perfect parry 2 業火 each.
-    - From the third hit, each 普攻 hit spends 業火 for a 鬼手 strike.
-    - With at least 2 暗印記 the passive raises 鬼手 damage by 50%.
-    - Damage taken while charging 重擊 is cut by 80%.
-    - 登龍 (the dodge counter) spends 1 業火 for one 鬼手.
-  - 斬盡妖影 stacks 利刃: 1 from 重擊, 2 from 星鳴技 and 3 from 星決技, up to 4 stacks for 12 s. Each source has a 3 s cooldown, and each stack gives 5% crit rate and 14% crit damage. 牢林丶 found that 星鳴技 still triggers it with one 暗印記 and 星決技 with none.
-  - 藏鋒破勢's 4-piece 勁貫·累勢 stacks attack and crit damage on 普攻 crits (`BV1xEmRzvEYS`).
+    - 業火 caps at 6 (`BV1xEmRzvEYS` 1:30).
+    - 星鳴技 gives 3 業火 and 1 暗印記 (`BV1xEmRzvEYS` 1:37; 10 s cooldown, 1:53), 星決技 4 業火 and 2 暗印記 (2:17), the fully charged 重擊 3 業火 (2:39), 星攜技 2 業火 (4:55) and a perfect parry 2 業火 (4:59).
+    - From the third hit, each 普攻 hit spends 業火 for a 鬼手 strike (`BV1xEmRzvEYS` 3:58).
+    - With at least 2 暗印記 the passive raises 鬼手 damage (`BV1xEmRzvEYS` 4:29) by 50% (`BV1rQmZzzEfN` 0:56).
+    - Damage taken while charging 重擊 is cut by 80% (`BV1xEmRzvEYS` 3:14). The skill card (`BV1rQmZzzEfN` 2:27) can be read as limiting this to a charge after the fifth 普攻 hit, a 星鳴技 hit or a 星決技 hit.
+    - 登龍 (the dodge counter) spends 1 業火 for one 鬼手 (`BV1rQmZzzEfN` 2:51).
+  - 斬盡妖影 stacks 利刃: 1 from 重擊, 2 from 星鳴技 and 3 from 星決技, up to 4 stacks for 12 s. Each source has a 3 s cooldown, and each stack gives 5% crit rate and 14% crit damage (the card at 階 1: `BV1rQmZzzEfN` 3:52, its first line 3:39; `BV1xEmRzvEYS` 6:27–6:45; `BV1BrmfzKEC4` 5:33). It needs at least 2 暗印記 by its card; 牢林丶 found that 星鳴技 still triggers it with one (3:57) and 星決技 with none (4:06).
+  - The affix 勁貫·累勢 (on 彼岸之影, 散月之華 and 暗華繚亂) stacks attack and crit damage on 普攻 crits, up to 5 times (`BV1xEmRzvEYS` 8:05). It is not the 4-piece effect of 藏鋒破勢, which stacks crit damage alone on any crit; `records/launch.json` holds both.
 - Read on 2026-12-22 by the unattended watch (`pnpm scout read` for each, with the pinned comment and the creator's replies), all published 2026-12-17:
   - 叫我棉被's guide to 源千代 (`BV1LCmRzEEFF`, with cards of gear, 靈子 and Kibo per member, a 靈子 chart and a 定弦 chart)
   - 丸子's guide to 源千代 (`BV1EemRzsEUo`, with team panels for 0 and 1 定弦 with and without 斬盡妖影, a 定弦 chart, and a one-image summary and a rotation in the pinned comment)
@@ -118,9 +118,9 @@ What each source allows, how it is read, what was found in it, and what each par
   How they were read: as on 2026-12-21 (`bili-dl`, RapidOCR one frame a second, the frames); 絕不是dd's tier list also by speech recognition (Qwen3-ASR, whisper on the spoken-only teams). Creators call 姬瑟貝露 「女仆」 and 蘭香子 「僵尸娘」, resolved by the cards on screen; the Kibo 「蝙蝠」 in two creators' replies is not resolved and no record names it.
 
   Leads for the fact pages, not yet checked against game data:
-  - 怯影之翼 raises crit rate by 7.5% at its first stage and up to 15% after 源脈 upgrades, from its own attack (`BV1LCmRzEEFF` 3:09, `BV1EemRzsEUo`).
+  - 怯影之翼 raises crit rate by 7.5% at its first stage and up to 15% after 源脈 upgrades, from its own attack (`BV1LCmRzEEFF` 3:09; the 15% also `BV1EemRzsEUo` 1:55).
   - 星攜技 gives 2 星星 (業火), 星決技 4 and 2 暗印記, 星鳴技 3 and 1 暗印記 (`BV1LCmRzEEFF` 7:36–8:37), as the leads of 2026-12-21 say.
-  - With 莉莉, 源千代 can stack 6 業火, which the creator suspects is a bug; 姬瑟貝露 consumes 雷印記 first (阿酷Cool's replies under `BV1QpmQzNE3R`).
+  - With 莉莉, 源千代 can stack 6 業火, which the creator suspects is a bug; 姬瑟貝露 consumes 雷印記 first (阿酷Cool's replies 327468530240 and 327276113136 under `BV1QpmQzNE3R`).
 - Read on 2026-12-23 by the unattended watch (`pnpm scout read` for each, with the pinned comment and the creator's replies):
   - 瀧瀧瀧ii's second damage comparison (`BV1gBCgzgECG`, 2026-12-06): one chart each for 紅寶石, 佩佩 and 夏兒 in the creator's comment, and a corrected 塗山小玉 chart in the pinned one. The title says 36 teams; the charts list 37.
   - 未來可惜r on the four-star 靈子 庭有時雨 for 源千代 (`BV1mrmZzjE5d`, 2026-12-17). The video has two parts; the records cite the first part and the replies, since a record's link cannot address the second.
@@ -133,7 +133,10 @@ What each source allows, how it is read, what was found in it, and what each par
   - 璐璐卡's talent 薩滿的祈願 counts the panel HP at the start of battle, gear included, and scales linearly (`BV1sRUVzXEHN`).
   - 庭有時雨: attack 59 at Lv.1, crit damage 5.6%; 星鳴技 gives 15% crit rate for 12 s at step 1, about 30% at full. 斬盡妖影 at Lv.100: attack 650, crit damage 50% (`BV1mrmZzjE5d`).
   - 姬瑟貝露's 星決技 attack bonus is 15% at Lv.1 and 30% at the top level; 徹底清理！ gives the team 12% crit rate (`BV1S3U7zBEmR`).
-  - 塗山小玉's first three wind marks miss 結緣 when 星決技 opens without it; 黑白無安's crit damage works as a separate multiplier, which the creator suspects is a bug (pinned comment of `BV1gBCgzgECG`).
+  - 塗山小玉's first three wind marks miss 結緣 when 星決技 opens without it; 黑白無安's crit damage works as a separate multiplier, which the creator suspects is a bug (pinned comment 322493516241 of `BV1gBCgzgECG`).
+
+  瀧瀧瀧ii's reply 323757087649 names no 靈子: it answers a question about the four-star one of 源千代's 靈子 banner for 夏兒. The records say 庭有時雨: the banner's other two four-star 靈子 are a 破壞 one (汁石就是力量) and one that needs a shield (攀高的幼崽).
+- Server of the sources read from 2026-12-21 to 2026-12-23 (`server` in `records/community/sources.json`), read off the Simplified Chinese game screens at these seconds: `BV1BrmfzKEC4` 60, `BV1xEmRzvEYS` 230, `BV1rQmZzzEfN` 221, `BV1QpmQzNE3R` 410, `BV1EemRzsEUo` 331, `BV1LCmRzEEFF` 487, `BV1mrmZzjE5d` 42, `BV1S3U7zBEmR` 28, `BV1sRUVzXEHN` 36. `BV1REm9z1E1m` and `BV1gBCgzgECG` show charts and cards only, so theirs is 未載明.
 
 ## What the pages rest on
 

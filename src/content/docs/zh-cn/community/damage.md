@@ -2,7 +2,7 @@
 title: "伤害计算"
 description: "《蓝色星原：旅谣》公测 1.0 的玩家伤害计算：4 位创作者为 7 名主力算的队伍伤害与灵子、队友、奇波、定弦的伤害比。"
 appliesTo: "公测 1.0；8 部 Bilibili 视频（2026-11-26 至 2026-12-17 发布，2026-11-27、2026-11-28、2026-12-02、2026-12-10、2026-12-21、2026-12-22、2026-12-23 读取）"
-caveat: "DPS 只在同一来源的条件内可比：泷泷泷ii算的是毕业练度的热启动伤害，敌人为 Lv100 首领、防御 1000，不含先天因子特性；叫我棉被算的是开荒期的涂山小玉，灵子以花之舞 1 阶为 100%，满阶与 1 阶并列；泷泷泷ii算的是毕业练度的末音合轴，末音 0 定弦带厨房的秘密 1 阶、辅助 6 定弦，含奇波先天因子增益；黑礼服え算的是红宝石的直伤配置，伤害比以 30 秒爆发轴计算，破韧队友一轮破韧一次；黑礼服え算的是公测的涂山小玉，灵子与定弦以 25 秒首轮的小玉个人期望伤害计算；黑礼服え算的是源千代的直伤配置，伤害比以源千代 0+1、装备全满、倒地期间 1.3 套循环计算，不计队友自身伤害；丸子算的是源千代的配队、配装与轮轴，定弦的伤害比以带兰香子的进阶轴配置理论计算，以 0 定弦为 100%；泷泷泷ii算的是红宝石、佩佩、夏儿的直伤队与修正后的涂山小玉队，敌人为 Lv100 首领、防御 1000，含奇波因子，不含奇波自身伤害。"
+caveat: "DPS 只在同一来源的条件内可比：泷泷泷ii算的是毕业练度的热启动伤害，敌人为 Lv100 首领、防御 1000，不含先天因子特性；叫我棉被算的是开荒期的涂山小玉，灵子以花之舞 1 阶为 100%，满阶与 1 阶并列；泷泷泷ii算的是毕业练度的末音合轴，末音 0 定弦带厨房的秘密 1 阶、辅助 6 定弦，含奇波先天因子增益；黑礼服え算的是红宝石的直伤配置，伤害比以 30 秒爆发轴计算，破韧队友一轮破韧一次；黑礼服え算的是公测的涂山小玉，灵子与定弦以 25 秒首轮的小玉个人期望伤害计算；黑礼服え算的是源千代的直伤配置，伤害比以五星角色 0+1、四星角色 6+5、装备全满、倒地期间 1.3 套循环计算，不计队友自身伤害；丸子算的是源千代的配队、配装与轮轴，定弦的伤害比以带斩尽妖影、队友兰香子的进阶轴配置理论计算，以 0 定弦为 100%；泷泷泷ii算的是红宝石、佩佩、夏儿的直伤队与修正后的涂山小玉队，敌人为 Lv100 首领、防御 1000，含奇波因子，不含奇波自身伤害。"
 lastVerified: 2026-12-23
 aliases:
   - "傷害計算"
@@ -38,9 +38,9 @@ sources:
 | [佩佩](/zh-cn/characters/pei-pei/)（[角斗蜥](/zh-cn/kibo/juedouxi/)）、[阿比](/zh-cn/characters/abyy/)（[黑白无安](/zh-cn/kibo/heibaiwuan/)）、[璐璐卡](/zh-cn/characters/luruka/)（[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)） | 26.00 | 628.3万 | 24.17万 | 泷泷泷ii（6 金破韧；清空奇波因子时 565.9 万、21.76 万） |
 | [佩佩](/zh-cn/characters/pei-pei/)（[角斗蜥](/zh-cn/kibo/juedouxi/)）、[姬瑟贝露](/zh-cn/characters/cathbelle/)（[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)）、[星临者](/zh-cn/characters/starborn/)（[黑白无安](/zh-cn/kibo/heibaiwuan/)） | 28.32 | 608.4万 | 21.49万 | 泷泷泷ii（4 金破韧；清空奇波因子时 553.5 万、19.55 万） |
 | [佩佩](/zh-cn/characters/pei-pei/)（[角斗蜥](/zh-cn/kibo/juedouxi/)）、[法兰塔](/zh-cn/characters/faridah/)（[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)）、[星临者](/zh-cn/characters/starborn/)（[霆羽兽](/zh-cn/kibo/tingyushou/)） | 30.50 | 581.6万 | 19.07万 | 泷泷泷ii（4 金破韧；清空奇波因子时 504.6 万、16.55 万） |
-| [佩佩](/zh-cn/characters/pei-pei/)（[角斗蜥](/zh-cn/kibo/juedouxi/)）、[诺诺](/zh-cn/characters/nono/)（[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)）、[芃芃](/zh-cn/characters/pengpeng/)（[黑白无安](/zh-cn/kibo/heibaiwuan/)） | 32.80 | 553.6万 | 16.88万 | 泷泷泷ii（3 金破韧；清空奇波因子时 504.8 万、15.39 万） |
+| [佩佩](/zh-cn/characters/pei-pei/)（[角斗蜥](/zh-cn/kibo/juedouxi/)）、[诺诺](/zh-cn/characters/nono/)（[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)）、[芃芃](/zh-cn/characters/pengpeng/)（[黑白无安](/zh-cn/kibo/heibaiwuan/)） | 32.80 | 553.6万 | 16.88万 | 泷泷泷ii（3 金破韧，诺诺带 1 阶破坏大王；清空奇波因子时 504.8 万、15.39 万） |
 | [佩佩](/zh-cn/characters/pei-pei/)（[角斗蜥](/zh-cn/kibo/juedouxi/)）、[阿比](/zh-cn/characters/abyy/)（[黑白无安](/zh-cn/kibo/heibaiwuan/)）、[星临者](/zh-cn/characters/starborn/)（[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)） | 25.27 | 526.8万 | 20.85万 | 泷泷泷ii（4 金破韧；清空奇波因子时 477.5 万、18.90 万） |
-| [佩佩](/zh-cn/characters/pei-pei/)（[角斗蜥](/zh-cn/kibo/juedouxi/)）、[诺诺](/zh-cn/characters/nono/)（[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)）、[艾妮丝](/zh-cn/characters/anais/)（[加杜](/zh-cn/kibo/jiadu/)） | 29.10 | 504.0万 | 17.32万 | 泷泷泷ii（3 金破韧；清空奇波因子时 437.3 万、15.03 万） |
+| [佩佩](/zh-cn/characters/pei-pei/)（[角斗蜥](/zh-cn/kibo/juedouxi/)）、[诺诺](/zh-cn/characters/nono/)（[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)）、[艾妮丝](/zh-cn/characters/anais/)（[加杜](/zh-cn/kibo/jiadu/)） | 29.10 | 504.0万 | 17.32万 | 泷泷泷ii（3 金破韧，诺诺带 1 阶破坏大王；清空奇波因子时 437.3 万、15.03 万） |
 | [佩佩](/zh-cn/characters/pei-pei/)（[角斗蜥](/zh-cn/kibo/juedouxi/)）、[兰香子](/zh-cn/characters/lan-xiangzi/)（[黑白无安](/zh-cn/kibo/heibaiwuan/)）、[璐璐卡](/zh-cn/characters/luruka/)（[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)） | 21.18 | 452.6万 | 21.37万 | 泷泷泷ii（6 金纯直伤；清空奇波因子时 418.7 万、19.76 万） |
 | [佩佩](/zh-cn/characters/pei-pei/)（[角斗蜥](/zh-cn/kibo/juedouxi/)）、[璐璐卡](/zh-cn/characters/luruka/)（[黑白无安](/zh-cn/kibo/heibaiwuan/)）、[艾妮丝](/zh-cn/characters/anais/)（[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)） | 24.70 | 449.9万 | 18.22万 | 泷泷泷ii（4 金纯直伤；清空奇波因子时 414.0 万、16.76 万） |
 | [佩佩](/zh-cn/characters/pei-pei/)（[角斗蜥](/zh-cn/kibo/juedouxi/)）、[璐璐卡](/zh-cn/characters/luruka/)（[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)）、[卡塔露](/zh-cn/characters/kataru/)（[黑白无安](/zh-cn/kibo/heibaiwuan/)） | 21.00 | 436.4万 | 20.78万 | 泷泷泷ii（4 金纯直伤；清空奇波因子时 402.5 万、19.17 万） |
@@ -53,13 +53,13 @@ sources:
 | [涂山小玉](/zh-cn/characters/tushan-xiaoyu/)（[森彩灵蝶](/zh-cn/kibo/sencailingdie/)）、[枫糖](/zh-cn/characters/maple/)（[摩空球](/zh-cn/kibo/mokongqiu/)）、[米砂](/zh-cn/characters/metsa/)（[音霸蛙](/zh-cn/kibo/yinbawa/)） | 32.85 | 267.3万 | 81,368 | 泷泷泷ii |
 | [涂山小玉](/zh-cn/characters/tushan-xiaoyu/)、[莉莉](/zh-cn/characters/lily/)、[枫糖](/zh-cn/characters/maple/) | 约27 | 298万 | 约10.9万 | 泷泷泷ii（含先天因子特性；不含时约 280 万） |
 | [涂山小玉](/zh-cn/characters/tushan-xiaoyu/)、[枫糖](/zh-cn/characters/maple/)、[米砂](/zh-cn/characters/metsa/) | — | — | 约 14.4 万 | [黑礼服え](https://www.bilibili.com/video/BV1oi1JzEEsY/#reply325221186544)（小玉 0 定弦带花之舞与长空协奏，枫糖满定弦，米砂 0 定弦） |
-| [涂山小玉](/zh-cn/characters/tushan-xiaoyu/)（[森彩灵蝶](/zh-cn/kibo/sencailingdie/)）、[枫糖](/zh-cn/characters/maple/)（[音霸蛙](/zh-cn/kibo/yinbawa/)）、[米砂](/zh-cn/characters/metsa/)（[音霸蛙](/zh-cn/kibo/yinbawa/)） | 29.25 | 404.9万 | 138,412 | 泷泷泷ii（修正后的计算，含奇波因子，轴内未破韧；小玉 0 定弦，枫糖 6 定弦，米砂 0 定弦） |
+| [涂山小玉](/zh-cn/characters/tushan-xiaoyu/)（[森彩灵蝶](/zh-cn/kibo/sencailingdie/)）、[枫糖](/zh-cn/characters/maple/)（[音霸蛙](/zh-cn/kibo/yinbawa/)）、[米砂](/zh-cn/characters/metsa/)（[音霸蛙](/zh-cn/kibo/yinbawa/)） | 29.25 | 404.9万 | 138,412 | 泷泷泷ii（修正后的计算，含奇波因子，轴内未破韧；小玉 0 定弦，枫糖 6 定弦，米砂 0 定弦；作者说不是最优手法与配置） |
 | [夏儿](/zh-cn/characters/shalle/)（[阿玛尔蒂亚](/zh-cn/kibo/amaerdiya/)）、[姬瑟贝露](/zh-cn/characters/cathbelle/)（[驮驮龙](/zh-cn/kibo/tuotuolong/)）、[兰香子](/zh-cn/characters/lan-xiangzi/)（[黑白无安](/zh-cn/kibo/heibaiwuan/)） | 24.55 | 784.7万 | 31.96万 | 泷泷泷ii（6 金破韧；清空奇波因子时 743.4 万、30.28 万） |
 | [夏儿](/zh-cn/characters/shalle/)（[阿玛尔蒂亚](/zh-cn/kibo/amaerdiya/)）、[阿比](/zh-cn/characters/abyy/)（[驮驮龙](/zh-cn/kibo/tuotuolong/)）、[璐璐卡](/zh-cn/characters/luruka/)（[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)） | 22.87 | 687.2万 | 30.05万 | 泷泷泷ii（6 金破韧；清空奇波因子时 623.1 万、27.25 万） |
 | [夏儿](/zh-cn/characters/shalle/)（[阿玛尔蒂亚](/zh-cn/kibo/amaerdiya/)）、[姬瑟贝露](/zh-cn/characters/cathbelle/)（[驮驮龙](/zh-cn/kibo/tuotuolong/)）、[星临者](/zh-cn/characters/starborn/)（[黑白无安](/zh-cn/kibo/heibaiwuan/)） | 25.18 | 673.0万 | 26.72万 | 泷泷泷ii（4 金破韧；清空奇波因子时 638.0 万、25.33 万） |
 | [夏儿](/zh-cn/characters/shalle/)（[阿玛尔蒂亚](/zh-cn/kibo/amaerdiya/)）、[阿比](/zh-cn/characters/abyy/)（[黑白无安](/zh-cn/kibo/heibaiwuan/)）、[星临者](/zh-cn/characters/starborn/)（[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)） | 22.15 | 661.3万 | 29.85万 | 泷泷泷ii（4 金破韧；清空奇波因子时 602.4 万、27.20 万） |
 | [夏儿](/zh-cn/characters/shalle/)（[驮驮龙](/zh-cn/kibo/tuotuolong/)）、[法兰塔](/zh-cn/characters/faridah/)（[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)）、[星临者](/zh-cn/characters/starborn/)（[霆羽兽](/zh-cn/kibo/tingyushou/)） | 26.92 | 654.6万 | 24.32万 | 泷泷泷ii（4 金破韧；清空奇波因子时 568.7 万、21.13 万） |
-| [夏儿](/zh-cn/characters/shalle/)（[阿玛尔蒂亚](/zh-cn/kibo/amaerdiya/)）、[诺诺](/zh-cn/characters/nono/)（[驮驮龙](/zh-cn/kibo/tuotuolong/)）、[星临者](/zh-cn/characters/starborn/)（[加杜](/zh-cn/kibo/jiadu/)） | 24.87 | 594.2万 | 23.90万 | 泷泷泷ii（3 金破韧；清空奇波因子时 541.4 万、21.77 万） |
+| [夏儿](/zh-cn/characters/shalle/)（[阿玛尔蒂亚](/zh-cn/kibo/amaerdiya/)）、[诺诺](/zh-cn/characters/nono/)（[驮驮龙](/zh-cn/kibo/tuotuolong/)）、[星临者](/zh-cn/characters/starborn/)（[加杜](/zh-cn/kibo/jiadu/)） | 24.87 | 594.2万 | 23.90万 | 泷泷泷ii（3 金破韧，诺诺带 1 阶破坏大王；清空奇波因子时 541.4 万、21.77 万） |
 | [夏儿](/zh-cn/characters/shalle/)（[阿玛尔蒂亚](/zh-cn/kibo/amaerdiya/)）、[兰香子](/zh-cn/characters/lan-xiangzi/)（[黑白无安](/zh-cn/kibo/heibaiwuan/)）、[璐璐卡](/zh-cn/characters/luruka/)（[驮驮龙](/zh-cn/kibo/tuotuolong/)） | 23.12 | 462.2万 | 19.99万 | 泷泷泷ii（6 金纯直伤；清空奇波因子时 436.7 万、18.89 万） |
 | [夏儿](/zh-cn/characters/shalle/)（[阿玛尔蒂亚](/zh-cn/kibo/amaerdiya/)）、[璐璐卡](/zh-cn/characters/luruka/)（[黑白无安](/zh-cn/kibo/heibaiwuan/)）、[艾妮丝](/zh-cn/characters/anais/)（[驮驮龙](/zh-cn/kibo/tuotuolong/)） | 25.73 | 453.2万 | 17.61万 | 泷泷泷ii（4 金纯直伤；清空奇波因子时 427.5 万、16.61 万） |
 | [夏儿](/zh-cn/characters/shalle/)（[阿玛尔蒂亚](/zh-cn/kibo/amaerdiya/)）、[璐璐卡](/zh-cn/characters/luruka/)（[黑白无安](/zh-cn/kibo/heibaiwuan/)）、[卡塔露](/zh-cn/characters/kataru/)（[驮驮龙](/zh-cn/kibo/tuotuolong/)） | 22.93 | 449.5万 | 19.60万 | 泷泷泷ii（4 金纯直伤；清空奇波因子时 423.1 万、18.45 万） |
@@ -83,6 +83,33 @@ sources:
 | [忒拉拉](/zh-cn/characters/terara/)（[炎晶甲](/zh-cn/kibo/yanjingjia/)）、[寒悠悠](/zh-cn/characters/han-youyou/)（[摩空球](/zh-cn/kibo/mokongqiu/)）、[星临者](/zh-cn/characters/starborn/)（[音霸蛙](/zh-cn/kibo/yinbawa/)） | 21.60 | 161.9万 | 74,951 | 泷泷泷ii |
 
 - [忒拉拉](/zh-cn/characters/terara/)：泷泷泷ii写明长线可把奇波换成[梦华九尾](/zh-cn/kibo/menghuajiuwei/)。
+
+## 源千代的队友
+
+- [黑礼服え](https://www.bilibili.com/video/BV1BrmfzKEC4/)比较源千代与三只奇波的合计伤害（固定源千代、各队择优配装、不计队友自身伤害，用星携入场接星决技再普攻的循环），以[姬瑟贝露](/zh-cn/characters/cathbelle/)、[兰香子](/zh-cn/characters/lan-xiangzi/)的队伍为 100%。
+
+| 分组 | 队友 | 伤害比（黑礼服え） |
+| --- | --- | --- |
+| 破韧＋辅助 | [姬瑟贝露](/zh-cn/characters/cathbelle/)、[兰香子](/zh-cn/characters/lan-xiangzi/) | 100% |
+| 破韧＋辅助 | [阿比](/zh-cn/characters/abyy/)、[璐璐卡](/zh-cn/characters/luruka/) | 99.99% |
+| 破韧＋辅助 | [法兰塔](/zh-cn/characters/faridah/)、[璐璐卡](/zh-cn/characters/luruka/) | 99.79% |
+| 破韧＋辅助 | [姬瑟贝露](/zh-cn/characters/cathbelle/)、[卡塔露](/zh-cn/characters/kataru/) | 98.69% |
+| 破韧＋辅助 | [姬瑟贝露](/zh-cn/characters/cathbelle/)、[璐璐卡](/zh-cn/characters/luruka/) | 97.31% |
+| 破韧＋辅助 | [姬瑟贝露](/zh-cn/characters/cathbelle/)、[星临者](/zh-cn/characters/starborn/) | 95.56%（星临者以 5 定弦计算） |
+
+## 源千代的定弦
+
+- [丸子](https://www.bilibili.com/video/BV1EemRzsEUo/)比较源千代各定弦的伤害，带斩尽妖影，以带兰香子的进阶轴配置理论计算，以 0 定弦为 100%。
+
+| 定弦 | 伤害比（丸子） | 较前一定弦 |
+| --- | --- | --- |
+| 0 | 100% | — |
+| 1 | 119.7% | +19.70% |
+| 2 | 133.1% | +11.20% |
+| 3 | 141.49% | +6.30% |
+| 4 | 156.77% | +10.80% |
+| 5 | 165.71% | +5.70% |
+| 6 | 197.69% | +19.30% |
 
 ## 佩佩的灵子
 
@@ -203,7 +230,7 @@ sources:
 | 定弦 | 伤害比（泷泷泷ii） | 较前一定弦 |
 | --- | --- | --- |
 | 0 | 100%（纯直伤队另以自己的 0 定弦为 100%） | — |
-| 1 | 104.5%（纯直伤队 103.1%；整轴多 1.5 秒，总伤高 10.9%） | +4.5% |
+| 1 | 104.5%（纯直伤队 103.1%；整轴多 1.5 秒，破韧队总伤高 10.9%，纯直伤队高 9.75%） | +4.5% |
 | 2 | 113.7%（纯直伤队 112.5%） | +8.8% |
 | 3 | 122.2%（纯直伤队 119.3%） | +7.5% |
 | 4 | 125.7%（纯直伤队 122.8%） | +2.9% |
@@ -335,6 +362,6 @@ sources:
 | [泷泷泷ii](https://www.bilibili.com/video/BV1gd1yzkEUy/) | 末音一人的进阶合轴与配装，数据出自作者留言的一图流：Lv100 毕业练度、两金配置（末音 0 定弦带厨房的秘密 1 阶），米蒂与星临者 6 定弦，毕业金装 4 件套，含奇波先天因子增益；公测安装版 1.0.0.30 |
 | [黑礼服え](https://www.bilibili.com/video/BV1tNCAzUERS/) | 红宝石一人的评测：灵子、装备、定弦、配队、破韧队友的养成与奇波，一图流也贴在置顶留言；伤害比都以 30 秒的爆发轴计算，配队的比较用深渊的爆发轴，破韧队友一轮破韧一次；灵子以月下秘仪 1 阶为 100%，队伍以姬瑟贝露与璐璐卡的队伍为 100%，奇波以 2 号位带梦华九尾为 100%（1 号位燎焰炽龙、3 号位霆羽兽不变），定弦以 0 定弦为 100% |
 | [黑礼服え](https://www.bilibili.com/video/BV1oi1JzEEsY/) | 涂山小玉一人的评测：灵子、装备、定弦、配队、奇波，一图流也贴在置顶留言；灵子与定弦的比较以 25 秒首轮的小玉个人期望伤害计算，灵子以 0 定弦小玉带花之舞 1 阶为 100%，定弦以 0 定弦为 100%（花之舞 1 阶、星月齐音、6 定弦枫糖与 2 定弦星临者）；三号位比的是与枫糖同队的首轮总伤，以米砂为 100%；奇波以森彩灵蝶为 100%；DPS 约 14.4 万是轮椅轴的初步估算 |
-| [黑礼服え](https://www.bilibili.com/video/BV1BrmfzKEC4/) | 源千代一人的评测：机制、灵子、装备、定弦、队友与奇波，一图流贴在置顶留言；伤害比以源千代 0+1、四星 6+5、装备全满计算（作者回复），倒地期间取 1.3 套循环吃满增伤；灵子以专武斩尽妖影为 100%，队伍与奇波以源千代与三只奇波的合计伤害、最高的一组为 100%，定弦是姬瑟贝露与兰香子队伍中每一定弦比前一定弦的提升 |
-| [丸子](https://www.bilibili.com/video/BV1EemRzsEUo/) | 源千代依定弦与专属灵子斩尽妖影分四种配置（00、01、10、11：前一位是定弦，后一位是有无斩尽妖影），各给配队、配装、灵子与奇波；配装以提高破韧后的爆发为目标；实战手法以 0 定弦带斩尽妖影、队友姬瑟贝露与兰香子打深渊最后一层的首领示范，姬瑟贝露破韧值约 900；灵子与定弦的提升以带兰香子的进阶轴配置理论计算 |
-| [泷泷泷ii](https://www.bilibili.com/video/BV1gBCgzgECG/) | 理论计算的单轮热启动伤害，作者说只供伤害量级参考，理想环境下增益吃满、数值会虚高：角色 Lv100，毕业金装 4 件套，五星角色 0+1，四星角色 6 定弦带满阶四星灵子，星临者 4 定弦；敌人为 Lv100 首领、防御 1000、无属性克制，破韧队的首领架势 20,000、倒地 11 秒；奇波增益取上限，不含奇波自身伤害；总伤含奇波因子，另列清空因子的数值；五星角色与五星灵子各计 1 金 |
+| [黑礼服え](https://www.bilibili.com/video/BV1BrmfzKEC4/) | 陆服；源千代一人的评测：机制、灵子、装备、定弦、队友与奇波，一图流贴在置顶留言；伤害比以五星角色 0+1、四星角色 6+5、装备全满计算（作者回复），星临者以 5 定弦计算，倒地期间取 1.3 套循环吃满增伤；灵子以专武斩尽妖影为 100%，队伍与奇波以源千代与三只奇波的合计伤害、最高的一组为 100%，定弦是姬瑟贝露与兰香子队伍中每一定弦比前一定弦的提升 |
+| [丸子](https://www.bilibili.com/video/BV1EemRzsEUo/) | 陆服；源千代依定弦与专属灵子斩尽妖影分四种配置（00、01、10、11：前一位是定弦，后一位是有无斩尽妖影），各给配队、配装、灵子与奇波；配装以提高破韧后的爆发为目标；实战手法以 0 定弦带斩尽妖影、队友姬瑟贝露与兰香子打深渊最后一层的首领示范，姬瑟贝露破韧值约 900；灵子与定弦的提升以带兰香子的进阶轴配置理论计算 |
+| [泷泷泷ii](https://www.bilibili.com/video/BV1gBCgzgECG/) | 理论计算的单轮热启动伤害，作者说只供伤害量级参考，理想环境下增益吃满、数值会虚高：角色 Lv100，毕业金装 4 件套，五星角色 0+1，四星角色 6 定弦带满阶四星灵子，星临者 4 定弦；敌人为 Lv100 首领、防御 1000、无属性克制，破韧队的首领架势 20,000、倒地 11 秒；奇波增益取上限，不含奇波自身伤害；总伤含奇波因子，另列清空因子的数值；五星角色与五星灵子各计 1 金；阿比与 3 金队的诺诺带 1 阶破坏大王；黑白无安的暴伤独立乘区，作者认为是 BUG，按修正后计算 |
