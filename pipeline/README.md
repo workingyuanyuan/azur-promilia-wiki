@@ -26,6 +26,8 @@ uv run --with opencc-python-reimplemented python3 -I scripts/to-zh-cn.py        
 | `records/launch.json` | The launch build's data and game text (Taiwan and mainland strings side by side); where an entry is here, its page rests on it and the BWIKI records give way |
 | `cache/` | Copies of sources, not committed: `bwiki/`, `promilia/`, `azurdata/`, `art-tw/`, `baha/`, `wikiru/` |
 
+The page `community/builds` opens with the default keys (`key_section` in `build_community.py`), so that one page is enough to go from an order of skills to the keys; they repeat `systems/controls`, which holds the sources. Change both together. `checkCommunity` takes that section as game facts because it links the controls page.
+
 ## Game text
 
 - `pipeline/build_archives.py` uses the Taiwan story text by id where available. The other strings use `s2tw`. `pipeline/archive_text.py` pairs complete title and text cells for each character, so `scripts/to-zh-cn.py` can restore the mainland edition without replacing short phrases elsewhere. The prose checks exclude the quoted game strings.

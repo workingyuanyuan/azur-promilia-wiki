@@ -84,6 +84,41 @@
    "answer": "29 隻有專用鞍具的奇波",
    "qualifier": "每隻要用自己專用的鞍具，要先捕捉",
    "page": "/kibo/riding/"
+  },
+  {
+   "id": "q13",
+   "q": "藍色星原電腦版星鳴技、星決技、奇波技能各按哪個鍵？",
+   "answer": "E、R、Q",
+   "qualifier": "預設鍵；星決技要星決蓄能滿 100 點才能按",
+   "page": "/systems/controls/"
+  },
+  {
+   "id": "q14",
+   "q": "藍原敵人閃黃光時要按什麼？閃紅光呢？",
+   "answer": "黃光按滑鼠右鍵反制；紅光按 Shift 閃避（移動時）",
+   "qualifier": "反制或完美閃避成功後按滑鼠左鍵反擊",
+   "page": "/systems/controls/"
+  },
+  {
+   "id": "q15",
+   "q": "藍色星原攻略寫的 QEZ 是什麼意思？",
+   "answer": "奇波技能、星鳴技、重擊，依序按",
+   "qualifier": "Z 是按住滑鼠左鍵的重擊，不是 Z 鍵；Z 鍵是召喚、收起奇波",
+   "page": "/systems/controls/"
+  },
+  {
+   "id": "q16",
+   "q": "藍色星原用 Xbox 手把怎麼捕捉奇波、怎麼騎乘？",
+   "answer": "RB + X 星結（捕捉），RB + B 騎乘",
+   "qualifier": "單按 X 是普攻、單按 B 是衝刺與閃避",
+   "page": "/systems/controls/"
+  },
+  {
+   "id": "q17",
+   "q": "姬瑟貝露的重擊第三型怎麼按出來？",
+   "answer": "普攻第四或第五段後按住滑鼠左鍵；施放星決技後按住也可以",
+   "qualifier": "第二或第三段後按住接出的是第二型",
+   "page": "/systems/controls/"
   }
  ]
 }

@@ -33,7 +33,7 @@ def yaml_str(s):
     return json.dumps(s, ensure_ascii=False)
 
 
-def front(title, description, applies, caveat, sources, aliases):
+def front(title, description, applies, caveat, sources, aliases, more=()):
     lines = ['---', f'title: {yaml_str(title)}', f'description: {yaml_str(description)}', f'appliesTo: {yaml_str(applies)}',
              f'caveat: {yaml_str(caveat)}', f"lastVerified: {max(s['read'] for s in sources)}"]
     # The Simplified title is an alias of every page: scripts/to-zh-cn.py makes it the title there.
@@ -43,6 +43,8 @@ def front(title, description, applies, caveat, sources, aliases):
     lines.append('sources:')
     for s in sources:
         lines += [f"  - title: {yaml_str(source_title(s))}", f"    url: {s['url']}"]
+    for t, u in more:
+        lines += [f"  - title: {yaml_str(t)}", f"    url: {u}"]
     return '\n'.join(lines + ['---']) + '\n'
 
 
@@ -447,10 +449,40 @@ def housing_page(srcs, claims, facilities, kibo_name):
     return head + '\n' + '\n'.join(body)
 
 
+# The default keys that open the page of builds and play order, so that one page is enough to go from an
+# order of skills to the keys. The facts are those of systems/controls.md, where every key and its
+# sources are; a change there is made here too.
+KEY_SOURCES = [  # their titles are read from the controls page's source list
+    'https://github.com/X-Zero-L/AzurPromiliaData/blob/9af959edb37ddbd432402ade149afcbf05c15963/CN/tables/optionData.json',
+    'https://github.com/X-Zero-L/AzurPromiliaData/blob/9af959edb37ddbd432402ade149afcbf05c15963/CN/tables/guide_pic.json',
+    'https://volx.jp/azur-promilia-control/', 'https://gamerch.com/azur-promilia/1036342']
+
+
+def key_section():
+    return ['## 預設按鍵', '',
+            table(['動作', 'PC 鍵盤滑鼠', 'PlayStation 手把', 'Xbox 手把'],
+                  [['普攻', '滑鼠左鍵', '□', 'X'], ['重擊', '按住滑鼠左鍵', '按住 □', '按住 X'],
+                   ['星鳴技（E、常規技）', 'E', '△', 'Y'], ['星決技（R、大招）', 'R', 'R2', 'RT'],
+                   ['奇波技能（Q、特技）', 'Q', '方向鍵左', '方向鍵左'], ['反制技（格擋）', '滑鼠右鍵', 'L1', 'LB'],
+                   ['閃避', '移動時按 Shift', '○', 'B'], ['合擊', 'F', 'R1', 'RB'],
+                   ['切換角色', '1、2、3', '方向鍵左以外的三個方向', '方向鍵左以外的三個方向']]),
+            '- 縮寫由左到右依序按：QEZ 是奇波技能、星鳴技、重擊；Z 是重擊，不是 Z 鍵；連招字母裡的 A 是打完一套普攻，「平 A」是普攻。',
+            '- 敵人閃黃光時按滑鼠右鍵反制，閃紅光時按 Shift 閃避；合擊要等敵人的架勢槽削減到合擊點才能按。',
+            '- 冷卻完畢的星攜技在戰鬥中切換角色時自動施放：入場型由切進來的角色施放，離場型由切走的角色施放（[操作方法](/systems/controls/)）。',
+            '- 星決技要星決蓄能滿 100 點才能按。', '']
+
+
+def key_sources():
+    """[(title, url)] of KEY_SOURCES as the controls page lists them."""
+    text = (DOCS / 'systems' / 'controls.md').read_text(encoding='utf-8')
+    found = {u: json.loads(t) for t, u in re.findall(r'^  - title: (".+")\n    url: (\S+)$', text, re.M)}
+    return [(found[u], u) for u in KEY_SOURCES]
+
+
 def builds_page(srcs, claims, chars, name):
     ours = [c for c in claims if c['kind'] in BUILD and any(c['source'] == s['id'] for s in srcs)]
     by_id = {s['id']: s for s in srcs}
-    body = []
+    body = key_section()
     for c in character_order(chars.values()):
         mine = [x for x in ours if x['subject'] == c['slug']]
         if not mine:
@@ -476,7 +508,7 @@ def builds_page(srcs, claims, chars, name):
     head = front('角色養成', by_creators(srcs, lambda who: f"《藍色星原：旅謠》公測 1.0 的玩家養成攻略：{who}為角色選的裝備、靈子、奇波、定弦與操作循環。"),
                  applies(srcs),
                  '裝備、套裝與靈子的名稱依公測 1.0 的遊戲資料；部分攻略的畫面取自第三次測試。',
-                 srcs, ['角色养成', '裝備推薦', '装备推荐', '配裝', '配装', '定弦推薦', '定弦推荐', '畢業裝備', '毕业装备'])
+                 srcs, ['角色养成', '裝備推薦', '装备推荐', '配裝', '配装', '定弦推薦', '定弦推荐', '畢業裝備', '毕业装备'], key_sources())
     return head + '\n' + '\n'.join(body)
 
 
