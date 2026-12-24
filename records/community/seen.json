@@ -2231,6 +2231,48 @@
    "creator": "zephyruscc",
    "title": "[攻略心得]发现蓝原战斗手感很差的一个原因",
    "reason": "不是攻略：對重擊輸入判定的抱怨與觀察；事實頁的線索見報告"
+  },
+  {
+   "id": "BV1ASUXz8EUC",
+   "published": "2026-12-23",
+   "decided": "2026-12-25 04:32",
+   "creator": "橡果栗攻略队",
+   "title": "【蓝色星原】活动本收益高于日常本？一个视频解答疑惑",
+   "reason": "限時活動副本與日常副本的收益比較（有時限的內容）"
+  },
+  {
+   "id": "BV1e8UCzHEfF",
+   "published": "2026-12-23",
+   "decided": "2026-12-25 04:32",
+   "creator": "花舞组Official",
+   "title": "末音被动误区&乘区一图流【蓝色星原】",
+   "reason": "講末音被動屬於哪個乘區與傷害乘區的分類：遊戲機制是事實頁的線索，不是社群攻略的內容"
+  },
+  {
+   "id": "nga:48158983",
+   "published": "2026-12-23",
+   "decided": "2026-12-25 04:32",
+   "creator": "coolshen",
+   "title": "[破事氵] 今天源千代活动不要套用老的攻略",
+   "reason": "不是攻略：限時活動玩法的閒聊帖（有時限的內容）"
+  },
+  {
+   "id": "nga:48160514",
+   "published": "2026-12-23",
+   "decided": "2026-12-25 04:32",
+   "creator": "黑瞳时雨",
+   "title": "[攻略心得] 给大伙推荐几只长草期想刷队伍好感度但是没有目标时适合大量抓取的奇波",
+   "reason": "NGA 論壇貼文：claims.json 的定位只有影片秒數（at）與 Bilibili／YouTube 留言（reply），要先在 pipeline/build_community.py 加上論壇樓層的定位與連結；奇波的抓取與養成也要社群攻略有奇波的頁面",
+   "held": true
+  },
+  {
+   "id": "nga:48162370",
+   "published": "2026-12-23",
+   "decided": "2026-12-25 04:32",
+   "creator": "q1174930947",
+   "title": "[攻略心得] 源千代或许装备可以选择2+2？",
+   "reason": "NGA 論壇貼文：claims.json 的定位只有影片秒數（at）與 Bilibili／YouTube 留言（reply），要先在 pipeline/build_community.py 加上論壇樓層的定位與連結",
+   "held": true
   }
  ]
 }

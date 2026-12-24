@@ -805,6 +805,68 @@
     "BV1Q8UtzKEsW#reply323476300993"
    ],
    "server": "陸服"
+  },
+  {
+   "id": "weilai-2026-12-23-kataru",
+   "creator": "未來可惜r",
+   "platform": "Bilibili",
+   "title": "[蓝色星原]卡塔露不要随便强化等级和装备，加成基本在四星专武满破和命座上",
+   "url": "https://www.bilibili.com/video/BV1rXUXztEBV/",
+   "published": "2026-12-23",
+   "read": "2026-12-25",
+   "version": "公測 1.0",
+   "conditions": "以 100 級、6+1 源千代帶璐璐卡，在汐變圜影對角鬥蜥實測有無卡塔露時星決技最後一段的傷害；卡塔露是滿定弦、47 級，作者說防禦約 530 點，攀高的幼崽在 3 階",
+   "scale": [],
+   "focus": "卡塔露的增傷",
+   "server": "陸服"
+  },
+  {
+   "id": "luoxi-2026-12-19-shalle",
+   "creator": "落兮Crimerel",
+   "platform": "Bilibili",
+   "title": "贯穿星辰！夏儿最细保姆级平民攻略/奇波与配队选择【蓝色星原】",
+   "url": "https://www.bilibili.com/video/BV1ZDU5z5EBN/",
+   "published": "2026-12-19",
+   "read": "2026-12-25",
+   "version": "公測 1.0",
+   "conditions": "以平民配置為對象，在汐變圜影對柯瑞夏示範：帶阿比與璐璐卡約一分半，帶諾諾與艾妮絲兩分多鐘；輔助的裝備幾乎沒有培養，帶艾妮絲那次夏兒的裝備約十級",
+   "scale": [],
+   "focus": "夏兒的平民養成",
+   "server": "陸服"
+  },
+  {
+   "id": "youyu-2026-12-09-morwyn",
+   "creator": "次元魷魚",
+   "platform": "Bilibili",
+   "title": "【蓝色星原】末音全方位角色攻略 输出手法详解/充能/配队/奇波推荐",
+   "url": "https://www.bilibili.com/video/BV1GkCqzHEzr/",
+   "published": "2026-12-09",
+   "read": "2026-12-25",
+   "version": "公測 1.0",
+   "conditions": "以 0 定弦末音、米蒂與星臨者在汐變圜影對 75 級霜刃狼示範；作者沒有米砂，也說自己不會列表計算傷害",
+   "scale": [],
+   "focus": "末音的手法與充能",
+   "conditions_from": [
+    "BV1GkCqzHEzr#reply322701041137"
+   ],
+   "server": "陸服"
+  },
+  {
+   "id": "weilai-2026-12-23-abyy-luruka",
+   "creator": "未來可惜r",
+   "platform": "Bilibili",
+   "title": "[蓝色星原]控制宠物发力了，露比22s必定6乘胜追击轮椅攻略，没有手法也能学会！",
+   "url": "https://www.bilibili.com/video/BV1XNUQz6Eya/",
+   "published": "2026-12-23",
+   "read": "2026-12-25",
+   "version": "公測 1.0",
+   "conditions": "以三名 100 級角色在汐變圜影對 100 級森彩靈蝶示範，為了講解流程沒有合軸；約 22 秒破韌並疊滿 6 層趁勝追擊",
+   "scale": [],
+   "focus": "阿比與璐璐卡的破韌流程",
+   "conditions_from": [
+    "BV1XNUQz6Eya#reply327885950112"
+   ],
+   "server": "陸服"
   }
  ]
 }

@@ -81,6 +81,16 @@ The texts were then reworded to read after 「建議」. A second Sonnet pass on
 
 The prose reader (Gemini via `agy -p`, started from a wrapper since the sandbox refuses an env prefix) read 106 units. It flagged 1 record that repeated the one before it (the 璐璐卡 charge), and that record was dropped.
 
+2026-12-25, unattended watch, `community/teams`, `community/builds`: four guides, 79 records. Claude Opus wrote them from the burned-in subtitles (OCR, one frame a second), the frames and the creators' comments:
+- 未來可惜r on 卡塔露 (`BV1rXUXztEBV`, 8 play records, 4 from comments).
+- 落兮Crimerel on 夏兒 (`BV1ZDU5z5EBN`, 29): 4 team rows, 6 gear choices from two cards on screen, 19 play records.
+- 次元魷魚 on 末音 (`BV1GkCqzHEzr`, 24): 3 team rows, 5 gear choices, 16 play records.
+- 未來可惜r on 阿比 and 璐璐卡 with 森境鹿 (`BV1XNUQz6Eya`, 18): 3 team rows, 1 gear choice, 14 play records.
+
+Claude Sonnet, which had written none, checked all 78 records of the first version against the frames, subtitles and comments: 70 confirmed, 8 partly, none wrong; of the four sources' conditions two had an error (a boss's name, 卡塔露's level). All were corrected (lost conditions, a rotation with one charged attack too few, two citations), which split one record in two. It checked the corrected records again: all confirmed. The date of the 卡塔露 test was added after that, because an older record of the same creator still advises strengthening her defence clothes. No one listened to the audio.
+
+The prose reader (Claude Sonnet via `claude -p`) read 84 units and flagged none.
+
 2026-12-24, unattended watch, `community/teams`, `community/builds`, `community/damage`: four guides, 68 records. Claude Opus wrote them from the pictures of the pinned comments, the burned-in subtitles (OCR, one frame a second), the frames and the creators' replies:
 - 帶俠虎 on the 深淵 after its update (`BV14cUrzeE6t`, 38): 7 team rows, 9 gear choices and 22 play records, most from five team cards.
 - 牢林丶's two teams for the 深淵 (`BV19bSPzkEGW`, 3): 2 team rows and 1 play record.
