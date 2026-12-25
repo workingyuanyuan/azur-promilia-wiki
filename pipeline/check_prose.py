@@ -53,8 +53,6 @@ PATTERNS_JAKO = {
 }
 # Pages that explain a pattern on purpose.
 ALLOW = {
-    'systems/servers-and-time.md': {'SERVER'},
-    'systems/platforms.md': {'SERVER'},
     'index.md': {'SERVER'},
     'systems/housing.md': {'SOURCE'},  # a video and the game data disagree on what the feeding spot yields
     'systems/kibo.md': {'SOURCE'},  # two players' guides disagree on mutation once a Kibo has 8 factors
