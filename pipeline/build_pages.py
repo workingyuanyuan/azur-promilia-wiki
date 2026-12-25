@@ -235,7 +235,6 @@ def table(head, rows):
     return '\n'.join(out) + '\n'
 
 
-KIBO_PAGES = set()
 # Character id -> (Taiwan name, link or plain name), for a character's own Kibo (專屬奇波); filled in main().
 OWNERS = {}
 
@@ -246,7 +245,7 @@ def own_kibo_how(name, e):
 
 
 def kibo_link(k):
-    return f"[{k['name_tw']}](/kibo/{k['slug']}/)" if k['slug'] in KIBO_PAGES else k['name_tw']
+    return f"[{k['name_tw']}](/kibo/{k['slug']}/)"
 
 
 # ---------------------------------------------------------------- characters
@@ -1611,7 +1610,6 @@ def main():
     records_kibo = kibo
     kibo = launch_kibo(records_kibo)
     by_id = {k['id']: k for k in kibo}
-    KIBO_PAGES.update(k['slug'] for k in kibo)
     pages = 0
     for k in kibo:
         write(f"kibo/{k['slug']}.md", kibo_page(k, by_id))
