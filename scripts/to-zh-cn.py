@@ -26,16 +26,15 @@ records = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'record
 # A Kibo of the launch build (records/launch.json) takes its two names from there.
 NAMES = []
 launch = os.path.join(records, 'launch.json')
-LAUNCH_KIBO = json.load(open(launch, encoding='utf-8')).get('kibo', {}) if os.path.exists(launch) else {}
+LAUNCH_KIBO = json.load(open(launch, encoding='utf-8')).get('kibo', {})
 launch_ids = {k['id'] for k in LAUNCH_KIBO.values()}
 for f in ('characters.json', 'kibo.json'):
     path = os.path.join(records, f)
-    if os.path.exists(path):
-        for r in json.load(open(path, encoding='utf-8')):
-            if f == 'kibo.json' and r['id'] in launch_ids:
-                continue
-            if cc.convert(r['name_tw']) != r['name_cn']:
-                NAMES.append((r['name_tw'], r['name_cn']))
+    for r in json.load(open(path, encoding='utf-8')):
+        if f == 'kibo.json' and r['id'] in launch_ids:
+            continue
+        if cc.convert(r['name_tw']) != r['name_cn']:
+            NAMES.append((r['name_tw'], r['name_cn']))
 for k in LAUNCH_KIBO.values():
     if cc.convert(k['name']) != k['name_cn']:
         NAMES.append((k['name'], k['name_cn']))
@@ -67,51 +66,50 @@ ARCHIVE_CELLS = translations()
 
 
 GAME = {}
-if os.path.exists(launch):
-    data = json.load(open(launch, encoding='utf-8'))
-    for c in data.get('characters', {}).values():
-        for s in c['skills'] + c['grades']:
-            GAME[one_line(s['text'])] = one_line(s['text_cn'])
-            if cc.convert(s['name']) != s['name_cn']:
-                GAME[s['name']] = s['name_cn']
-    for x in data.get('lingzi', {}).values():
-        for k in ('one', 'full'):
-            GAME[one_line(x[k])] = one_line(x[k + '_cn'])
-        for a, b in ((x['name'], x['name_cn']), (x['skill'], x['skill_cn'])):
-            if cc.convert(a) != b:
-                GAME[a] = b
-    for k in data.get('kibo', {}).values():
-        for s in k['skills'] + k['traits']:
-            GAME[one_line(s['text'])] = one_line(s['text_cn'])
-            if cc.convert(s['name']) != s['name_cn']:
-                GAME[s['name']] = s['name_cn']
-        pairs = list(zip(k['drops'], k['drops_cn']))
-        for t in k.get('talents', []):
-            GAME[one_line(t['levels'][0])] = one_line(t['levels_cn'][0])
-            pairs.append((t['name'], t['name_cn']))
-        for e in (k.get('evolves_from'), k.get('evolves_to')):
-            pairs += [(x['name'], x['name_cn']) for x in (e or {}).get('items', [])]
-        sd = k.get('mount') and k['mount']['saddle']
-        if sd:
-            pairs += [(sd['name'], sd['name_cn'])] + [(m['name'], m['name_cn']) for m in sd['materials']]
-        for a, b in pairs:
-            if cc.convert(a) != b:
-                GAME[a] = b
-    for g in data.get('home', {}).get('gathering', []):
-        for a, b in [(g['name'], g['name_cn'])] + [(x['name'], x['name_cn']) for x in g['products']]:
-            if cc.convert(a) != b:
-                GAME[a] = b
-    gear = data.get('gear', {})
-    for x in gear.get('sets', []):
-        for k in ('two', 'four'):
-            GAME[one_line(x[k])] = one_line(x[k + '_cn'])
-        if cc.convert(x['name']) != x['name_cn']:
-            GAME[x['name']] = x['name_cn']
-    for i in gear.get('items', {}).values():
-        if cc.convert(i['name']) != i['name_cn']:
-            GAME[i['name']] = i['name_cn']
-        for e in i['entries']:
-            GAME[one_line(e['text'])] = one_line(e['text_cn'])
+data = json.load(open(launch, encoding='utf-8'))
+for c in data.get('characters', {}).values():
+    for s in c['skills'] + c['grades']:
+        GAME[one_line(s['text'])] = one_line(s['text_cn'])
+        if cc.convert(s['name']) != s['name_cn']:
+            GAME[s['name']] = s['name_cn']
+for x in data.get('lingzi', {}).values():
+    for k in ('one', 'full'):
+        GAME[one_line(x[k])] = one_line(x[k + '_cn'])
+    for a, b in ((x['name'], x['name_cn']), (x['skill'], x['skill_cn'])):
+        if cc.convert(a) != b:
+            GAME[a] = b
+for k in data.get('kibo', {}).values():
+    for s in k['skills'] + k['traits']:
+        GAME[one_line(s['text'])] = one_line(s['text_cn'])
+        if cc.convert(s['name']) != s['name_cn']:
+            GAME[s['name']] = s['name_cn']
+    pairs = list(zip(k['drops'], k['drops_cn']))
+    for t in k.get('talents', []):
+        GAME[one_line(t['levels'][0])] = one_line(t['levels_cn'][0])
+        pairs.append((t['name'], t['name_cn']))
+    for e in (k.get('evolves_from'), k.get('evolves_to')):
+        pairs += [(x['name'], x['name_cn']) for x in (e or {}).get('items', [])]
+    sd = k.get('mount') and k['mount']['saddle']
+    if sd:
+        pairs += [(sd['name'], sd['name_cn'])] + [(m['name'], m['name_cn']) for m in sd['materials']]
+    for a, b in pairs:
+        if cc.convert(a) != b:
+            GAME[a] = b
+for g in data.get('home', {}).get('gathering', []):
+    for a, b in [(g['name'], g['name_cn'])] + [(x['name'], x['name_cn']) for x in g['products']]:
+        if cc.convert(a) != b:
+            GAME[a] = b
+gear = data.get('gear', {})
+for x in gear.get('sets', []):
+    for k in ('two', 'four'):
+        GAME[one_line(x[k])] = one_line(x[k + '_cn'])
+    if cc.convert(x['name']) != x['name_cn']:
+        GAME[x['name']] = x['name_cn']
+for i in gear.get('items', {}).values():
+    if cc.convert(i['name']) != i['name_cn']:
+        GAME[i['name']] = i['name_cn']
+    for e in i['entries']:
+        GAME[one_line(e['text'])] = one_line(e['text_cn'])
 GAME_KEYS = sorted(GAME, key=len, reverse=True)
 
 # Japanese is never converted: the value of a table row labelled 日文配音 (the Japanese voice
