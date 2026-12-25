@@ -1109,7 +1109,6 @@ def abyss_page(by_id):
              f"- {rot['name']}不定時開啟，通關{rot['after']}後可以進入；每一期的關卡要在該期的時間內挑戰。"]
     body += [f"- 以往{rot['name']}三星通關的關數最高達 {d['best']} 關時，新一期有 {d['skip']} 關直接三星通關。" for d in A['direct_pass']]
     body += ['']
-    total = sum(len(m['levels']) for m in fixed)
     desc = (f"日渡塵影是挑戰首領的關卡：{'、'.join(m['name'] for m in fixed)}各 {len(fixed[0]['levels'])} 關，"
             f"另有不定時開啟的{rot['name']}，每關最多 3 顆星。")
     sources = [azd_source('CN/tables/abbys_mode.json', '模式與開啟條件'),
