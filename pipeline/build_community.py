@@ -391,8 +391,6 @@ def damage_page(srcs, claims, chars, lingzi, name, kibo_name):
     return head + '\n' + '\n'.join(body)
 
 
-# ---------------------------------------------------------------- section index
-
 def housing_page(srcs, claims, facilities, kibo_name):
     ours = [c for c in claims if c['kind'] in HOME and any(c['source'] == s['id'] for s in srcs)]
     by_id = {s['id']: s for s in srcs}
