@@ -25,13 +25,10 @@ export const hastBase = defineHastPlugin({
 // would fail) and its name moves to the section's aria-label in the page's language; the
 // glyph is drawn by CSS (`.data-footnote-backref::after`), since decoration is not page text.
 const NOTES = {
-	en: ['Notes', 'Back to reference'],
 	'zh-tw': ['註解', '回到內文'],
 	'zh-cn': ['注解', '回到正文'],
-	ja: ['注', '本文に戻る'],
-	ko: ['주석', '본문으로'],
 };
-const langOf = (url) => /\/src\/content\/docs\/(zh-tw|zh-cn|ja|ko)\//.exec(url?.pathname ?? '')?.[1] ?? 'zh-tw';
+const langOf = (url) => /\/src\/content\/docs\/(zh-cn)\//.exec(url?.pathname ?? '')?.[1] ?? 'zh-tw';
 
 export const hastFootnotes = defineHastPlugin({
 	name: 'footnotes-localised',
