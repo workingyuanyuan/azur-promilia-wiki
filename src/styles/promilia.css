@@ -680,8 +680,7 @@ site-search button[data-open-modal] {
 }
 
 /* Sidebar: group names in serif; the current page is a soft pill with a star-gold edge. */
-.sidebar-content .large,
-.sidebar-content summary .large {
+.sidebar-content .large {
 	font-family: var(--ap-serif);
 	font-size: 0.95rem;
 	font-weight: 700;
@@ -692,9 +691,7 @@ site-search button[data-open-modal] {
 	font-size: var(--sl-text-sm);
 	border-radius: 999px;
 }
-.sidebar-content a[aria-current='page'],
-.sidebar-content a[aria-current='page']:hover,
-.sidebar-content a[aria-current='page']:focus {
+.sidebar-content a[aria-current='page'] {
 	background: var(--sl-color-accent-low);
 	color: var(--sl-color-white);
 	font-weight: 700;
@@ -702,7 +699,6 @@ site-search button[data-open-modal] {
 }
 
 /* Table of contents. */
-starlight-toc h2,
 mobile-starlight-toc .toggle {
 	font-size: 0.8rem;
 	font-weight: 600;
