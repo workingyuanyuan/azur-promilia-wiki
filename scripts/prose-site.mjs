@@ -50,7 +50,6 @@ export default {
 			return lines([...G.sets.flatMap((x) => [x.name, x.two, x.four]), ...Object.values(G.items).flatMap((i) => i.entries.map((e) => e.text))]);
 		}
 		if (bare === 'systems/lingzi/' && launch.lingzi) return lines(Object.values(launch.lingzi).flatMap((l) => [l.skill, l.one, l.full]));
-		if (bare === 'systems/lingzi/') return lines(Object.values(g.lingzi).flatMap((l) => [l.skill, l.one, l.full]));
 		return [];
 	},
 };
