@@ -200,11 +200,9 @@ def bwiki_source(rec):
             'url': f"{BWIKI}index.php?title={quote(src['title'])}&oldid={src['revid']}"}
 
 
-def front(title, description, applies, caveat, sources, aliases=(), effective=None, art=None, verified=None):
+def front(title, description, applies, caveat, sources, aliases=(), art=None, verified=None):
     lines = ['---', f'title: {yaml_str(title)}', f'description: {yaml_str(description)}', f'appliesTo: {yaml_str(applies)}',
              f'caveat: {yaml_str(caveat)}', f'lastVerified: {verified or TODAY}']
-    if effective:
-        lines.append(f'effectiveDate: {effective}')
     # The Simplified title is an alias of every page: scripts/to-zh-cn.py makes it the title there.
     aliases = [a for a in dict.fromkeys([*aliases, tw2s.convert(title)]) if a and a != title]
     if aliases:
