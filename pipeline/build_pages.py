@@ -237,10 +237,6 @@ def table(head, rows):
     return '\n'.join(out) + '\n'
 
 
-def stars(r):
-    return {'5星': '五星', '4星': '四星', '3星': '三星'}.get(r, r or '—')
-
-
 KIBO_PAGES = set()
 # Character id -> (Taiwan name, link or plain name), for a character's own Kibo (專屬奇波); filled in main().
 OWNERS = {}
@@ -349,7 +345,7 @@ def character_page(c, text, kibo_by_cn):
             cost.append(f"能量 {float(s['energy']):g}")
         skills.append([g['name'], kind, game_text(g['text']), lv12, '、'.join(cost)])
     facts = [
-        ['稀有度', stars(c['rarity'])], ['屬性', c['element']], ['職業', c['class']], ['武器', c['weapon']],
+        ['稀有度', STARS.get(c['rarity'], c['rarity'])], ['屬性', c['element']], ['職業', c['class']], ['武器', c['weapon']],
         ['日服名稱', NAMES_JA.get(c['slug'], {}).get('name_ja')], ['戰鬥定位', '、'.join(c['role'])], ['類型', c['type']], ['陣營', c['faction']], ['種族', c['race']],
         ['日文配音', text.get('cv_ja') or c['cv_ja']], ['加入版本', BUILD.get(c['release_version'], c['release_version'])],
     ]
@@ -444,7 +440,7 @@ def characters_index(chars, written):
     rows = []
     for c, L in sorted(chars, key=lambda x: (-int((x[0]['rarity'] or '0')[0]), ELEMENTS.index(x[0]['element'].split('、')[0]), x[0]['name_tw'])):
         name = f"[{c['name_tw']}](/characters/{c['slug']}/)" if c['slug'] in written else c['name_tw']
-        rows.append([name, c['name_cn'], c['name_en'] if L else c.get('romaji'), stars(c['rarity']), c['element'], c['class'], c['weapon'], c['type']])
+        rows.append([name, c['name_cn'], c['name_en'] if L else c.get('romaji'), STARS.get(c['rarity'], c['rarity']), c['element'], c['class'], c['weapon'], c['type']])
     rows.sort(key=lambda r: 0 if r[0].startswith('[') else 1)
     n5 = sum(c['rarity'] == '5星' for c, _ in chars)
     old = [c for c, L in chars if not L]  # in the records, not in the launch client (源千代)
