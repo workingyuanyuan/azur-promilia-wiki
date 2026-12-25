@@ -53,8 +53,6 @@ VOC = [
     ('介面操作', '界面操作'), ('R 圖示', 'R 图标'), ('倒數結束', '倒计时结束'), ('由左到右依序', '从左到右依次'),
 ]
 
-NAMES_FIX = []
-
 # Game text of the launch build (records/launch.json): the Simplified page shows the mainland
 # client's own text, not a conversion of the Taiwan client's. Each Traditional string, as the
 # page writes it (lines joined by a space, | as ／), is set aside before the conversion and the
