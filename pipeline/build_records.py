@@ -150,8 +150,6 @@ def saddles():
     """Kibo name (Simplified) -> saddles for riding it. A saddle names its Kibo in its description
     (为骑行<Kibo>准备的鞍具); a Kibo with a saddle can be ridden."""
     out = {}
-    if not (CACHE / '鞍具.json').exists():
-        return None
     for title, page in load('鞍具').items():
         f = template(page['wikitext'], '鞍具图鉴')
         m = re.search(r'为骑行(.+?)准备', (f or {}).get('描述', ''))
@@ -162,7 +160,7 @@ def saddles():
 
 
 def kibo(names_tw):
-    ride = saddles() or {}
+    ride = saddles()
     en = {k: v for k, v in json.loads((RECORDS / 'kibo_en.json').read_text(encoding='utf-8')).items() if not k.startswith('_')}
     out = []
     for title, page in load('奇波').items():
@@ -264,7 +262,6 @@ def lingzi():
 
 def main():
     names_tw = {k: v for k, v in json.loads((RECORDS / 'names_tw.json').read_text(encoding="utf-8")).items() if not k.startswith("_")}
-    RECORDS.mkdir(exist_ok=True)
     rows_kibo = kibo(names_tw)
     if not rows_kibo and (RECORDS / 'kibo.json').exists():
         rows_kibo = None  # no cache: keep the records as they are
