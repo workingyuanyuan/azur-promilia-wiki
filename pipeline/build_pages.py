@@ -1606,13 +1606,10 @@ def main():
         OWNERS[c['id']] = (c['name_tw'], f"[{c['name_tw']}](/characters/{c['slug']}/)" if c['slug'] in written else c['name_tw'], c['name_cn'])
     # 奇波: the launch build (records/launch.json), joined to records/kibo.json (launch_kibo).
     # Every Kibo of the launch build has its skill and trait text, so each has a page.
-    records_kibo = kibo
-    kibo = launch_kibo(records_kibo)
+    kibo = launch_kibo(kibo)
     by_id = {k['id']: k for k in kibo}
-    pages = 0
     for k in kibo:
         write(f"kibo/{k['slug']}.md", kibo_page(k, by_id))
-        pages += 1
     write('kibo/index.md', kibo_index(kibo))
     write('kibo/work.md', kibo_work(kibo))
     write('kibo/elements.md', kibo_elements(kibo))
@@ -1647,7 +1644,7 @@ def main():
     write('systems/lingzi-level.md', lingzi_level_page())
     write('systems/home-tech.md', home_tech_page())
     write('systems/banners.md', banners_page())
-    print('characters with pages:', len(written), 'kibo pages:', pages)
+    print('characters with pages:', len(written), 'kibo pages:', len(kibo))
     build_community.main()
 
 
