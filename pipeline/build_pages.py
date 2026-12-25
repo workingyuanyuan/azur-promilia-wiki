@@ -881,8 +881,6 @@ NGA_GEAR = {'title': '蓝原数据机制导论（NGA 玩家社區，666bj，2026
             'url': 'https://bbs.nga.cn/read.php?tid=47985685'}
 VIDEO_LAOER = {'title': '【蓝色星原：旅谣】公测入坑指南（Bilibili，打遊戲的老二，2026-11-27）：17:09 起的裝備系統',
                'url': 'https://www.bilibili.com/video/BV1Wey6z7E8p/?t=1029'}
-VIDEO_MIANBEI = {'title': '【蓝色星原】涂山小玉攻略！（Bilibili，叫我棉被，2026-11-27）：2:30 的長空協奏 4 件套畫面',
-                 'url': 'https://www.bilibili.com/video/BV1VQ1WzRER9/?t=150'}
 VIDEO_OFFICIAL = {'title': '《藍色星原：旅謠》| 公測前瞻節目回顧（YouTube，藍色星原旅謠官方頻道，2026-11-20）：31:20 起的裝備製作',
                   'url': 'https://www.youtube.com/watch?v=1mlQZJMWxOo&t=1880s'}
 STARS = {'5星': '五星', '4星': '四星', '3星': '三星', '2星': '二星', '1星': '一星'}
