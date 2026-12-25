@@ -68,7 +68,6 @@
 :root[data-theme='light'],
 [data-theme='light'] ::backdrop {
 	/* Ivory and gold, as the game's light screens (shop, outfits, observation list). */
-	--ap-night: #f8f4ec;
 	--ap-panel: #f1e9da;
 	--ap-line: #ddd0b8;
 	--ap-muted: #6c624f;
