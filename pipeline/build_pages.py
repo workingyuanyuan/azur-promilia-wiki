@@ -17,18 +17,12 @@ import re
 from pathlib import Path
 from urllib.parse import quote
 
-from opencc import OpenCC
-
 # The sibling modules are outside sys.path with `-I`.
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_community
 from archive_text import ARCHIVES, cells as archive_cells, variants
+from build_community import DOCS, ELEMENTS, RECORDS, ROOT, load, tw2s, yaml_str
 
-tw2s = OpenCC('tw2s')
-
-ROOT = Path(__file__).resolve().parent.parent
-RECORDS = ROOT / 'records'
-DOCS = ROOT / 'src' / 'content' / 'docs'
 # The character pages and their index were last read against the newest BWIKI revision of each
 # character and the launch data on this date.
 CHARS_READ = '2026-12-09'
@@ -182,15 +176,6 @@ def game_text(s):
     return ' '.join(line.strip() for line in s.split('\n') if line.strip())
 # BWIKI's names for the tests -> how pages write them.
 BUILD = {'一测': '第一次測試', '二测': '第二次測試', '三测': '第三次測試', '四测': '第四次測試', '1.0': '公測 1.0'}
-ELEMENTS = ['火', '水', '風', '雷', '冰', '木', '地', '光', '暗', '無']
-
-
-def load(name):
-    return json.loads((RECORDS / name).read_text(encoding='utf-8'))
-
-
-def yaml_str(s):
-    return json.dumps(s, ensure_ascii=False)
 
 
 def bwiki_source(rec):
