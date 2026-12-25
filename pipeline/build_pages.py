@@ -29,7 +29,6 @@ tw2s = OpenCC('tw2s')
 ROOT = Path(__file__).resolve().parent.parent
 RECORDS = ROOT / 'records'
 DOCS = ROOT / 'src' / 'content' / 'docs'
-TODAY = '2026-11-22'
 # The character pages and their index were last read against the newest BWIKI revision of each
 # character and the launch data on this date.
 CHARS_READ = '2026-12-09'
@@ -200,9 +199,9 @@ def bwiki_source(rec):
             'url': f"{BWIKI}index.php?title={quote(src['title'])}&oldid={src['revid']}"}
 
 
-def front(title, description, applies, caveat, sources, aliases=(), art=None, verified=None):
+def front(title, description, applies, caveat, sources, *, verified, aliases=(), art=None):
     lines = ['---', f'title: {yaml_str(title)}', f'description: {yaml_str(description)}', f'appliesTo: {yaml_str(applies)}',
-             f'caveat: {yaml_str(caveat)}', f'lastVerified: {verified or TODAY}']
+             f'caveat: {yaml_str(caveat)}', f'lastVerified: {verified}']
     # The Simplified title is an alias of every page: scripts/to-zh-cn.py makes it the title there.
     aliases = [a for a in dict.fromkeys([*aliases, tw2s.convert(title)]) if a and a != title]
     if aliases:
@@ -642,20 +641,18 @@ def kibo_element_page(e, ks):
     return head + '\n' + f'## {e}屬性奇波\n\n' + table(['奇波', '屬性', '階段', '定位', '家園工作', '騎乘'], rows)
 
 
-def lingzi_page(items, texts, intro, launch=False):
+def lingzi_page(items, texts, intro):
     rows = [[x['name_tw'], x['class'] or '', f"{x['stat']} {x['stat_1']} → {x['stat_100']}",
              f"{x['hp_100']} / {x['atk_100']} / {x['def_100']}",
              f"**{texts[x['name_tw']]['skill']}** 一星：{game_text(texts[x['name_tw']]['one'])} 滿星：{game_text(texts[x['name_tw']]['full'])}"] for x in items]
-    sources = ([{'title': f"星原檔案室：靈子（國服公測 {LSRC['client']}，資源 {LSRC['package']}；{LSRC['read']} 讀取）",
-                 'url': 'https://promilia.wiki/zh-Hant/soulessence'}] if launch else
-               [{'title': 'BWIKI：靈子分類', 'url': BWIKI + quote('Category:灵子')}])
-    sources.append({'title': '《藍色星原：旅謠》「恆序觀測」玩法機率公告（台港澳官方網站，2026-11-26）：靈子的台服名稱',
-                    'url': 'https://azurpromilia.jimi-global.com/home/news/detail/912439441941991424'})
+    sources = [{'title': f"星原檔案室：靈子（國服公測 {LSRC['client']}，資源 {LSRC['package']}；{LSRC['read']} 讀取）",
+                'url': 'https://promilia.wiki/zh-Hant/soulessence'},
+               {'title': '《藍色星原：旅謠》「恆序觀測」玩法機率公告（台港澳官方網站，2026-11-26）：靈子的台服名稱',
+                'url': 'https://azurpromilia.jimi-global.com/home/news/detail/912439441941991424'}]
     applies = (f"公測 1.0 的遊戲資料：國服 PC 客戶端 {LSRC['client']}（資源 {LSRC['package']}），靈子名稱為台服客戶端（資源 {LSRC['tw_package']}）的原文，"
-               f"由星原檔案室解出，{LSRC['read']} 讀取；共 {len(items)} 種靈子" if launch else
-               f"BWIKI 整理的遊戲資料（三測），2026-11-22 讀取；共 {len(items)} 種靈子")
+               f"由星原檔案室解出，{LSRC['read']} 讀取；共 {len(items)} 種靈子")
     head = front('靈子', intro['description'], applies, intro['caveat'], sources,
-                 aliases=['灵子', '靈子 是什麼', '靈子列表', '靈子 專武'], verified=LSRC['read'] if launch else None)
+                 aliases=['灵子', '靈子 是什麼', '靈子列表', '靈子 專武'], verified=LSRC['read'])
     parts = [head, '\n## 數值與取得', '', intro['lead'], '']
     for r in ('SSR', 'SR', 'R'):
         group = [row for row, x in zip(rows, items) if x['rarity'] == r]
@@ -1616,18 +1613,10 @@ def main():
     for e, ks in kibo_by_element(kibo).items():
         write(f'kibo/elements/{ELEMENT_SLUG[e]}.md', kibo_element_page(e, ks))
     write('kibo/riding.md', kibo_riding(kibo))
-    # 靈子: one page, written only once every 靈子 of the records has text.
-    lz_path = RECORDS / 'lingzi.json'
-    if lz_path.exists():
-        items, texts = load('lingzi.json'), GAMETEXT['lingzi']
-        intro = json.loads((RECORDS / 'text' / 'lingzi.json').read_text(encoding='utf-8'))
-        if LAUNCH_DATA.get('lingzi'):
-            # The launch build: its 靈子 and their text (records/launch.json) replace the test's.
-            items = [{**x, 'name_tw': x['name']} for x in LAUNCH_DATA['lingzi'].values()]
-            texts = {x['name_tw']: x for x in items}
-            write('systems/lingzi.md', lingzi_page(items, texts, intro, launch=True))
-        elif all(x['name_tw'] in texts for x in items):
-            write('systems/lingzi.md', lingzi_page(items, texts, intro))
+    intro = json.loads((RECORDS / 'text' / 'lingzi.json').read_text(encoding='utf-8'))
+    items = [{**x, 'name_tw': x['name']} for x in LAUNCH_DATA['lingzi'].values()]
+    texts = {x['name_tw']: x for x in items}
+    write('systems/lingzi.md', lingzi_page(items, texts, intro))
     write('systems/elements.md', elements_page())
     write('systems/housing.md', housing_page(kibo))
     write('systems/gear.md', gear_page())
