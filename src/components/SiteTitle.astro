@@ -6,8 +6,7 @@
 import { LABELS, pageId, localeOf } from '../lib/site.mjs';
 
 const { siteTitle, siteTitleHref, id: routeId, sidebar } = Astro.locals.starlightRoute;
-// The header follows the address: on Starlight's English fallback at a Japanese or Korean
-// address it stays Japanese or Korean.
+// The header follows the address (routeId), not the entry that a Starlight fallback page shows.
 const t = LABELS[localeOf(pageId(routeId)).lang];
 const links = (entries) => entries.flatMap((e) => (e.type === 'link' ? [e] : links(e.entries)));
 const sections = sidebar
