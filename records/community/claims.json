@@ -18022,6 +18022,853 @@
    "topic": "隊伍",
    "text": "想省資源就用阿比加璐璐卡，作者說這兩人不需要專屬靈子，姬瑟貝露加蘭香子則需要",
    "reply": 327885918176
+  },
+  {
+   "source": "laoer-2026-12-24-chiyo",
+   "kind": "team",
+   "subject": "minamoto-chiyo",
+   "second": [
+    "cathbelle"
+   ],
+   "third": [
+    "lan-xiangzi"
+   ],
+   "label": "",
+   "at": 1514
+  },
+  {
+   "source": "laoer-2026-12-24-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "隊伍",
+   "text": "從理論上看用姬瑟貝露加蘭香子，因為適配度更高、傷害更好",
+   "at": 1514
+  },
+  {
+   "source": "laoer-2026-12-24-chiyo",
+   "kind": "team",
+   "subject": "minamoto-chiyo",
+   "second": [
+    "cathbelle"
+   ],
+   "third": [
+    "luruka"
+   ],
+   "label": "0 定弦，實戰示範",
+   "at": 1526
+  },
+  {
+   "source": "laoer-2026-12-24-chiyo",
+   "kind": "gear",
+   "subject": "minamoto-chiyo",
+   "stage": "推薦",
+   "set": "藏鋒破勢",
+   "pieces": {
+    "武器": "暗華繚亂"
+   },
+   "at": 1216
+  },
+  {
+   "source": "laoer-2026-12-24-chiyo",
+   "kind": "gear_order",
+   "subject": "minamoto-chiyo",
+   "order": [
+    [
+     "耳環",
+     "戒指",
+     "武器"
+    ],
+    [
+     "上裝",
+     "下裝"
+    ]
+   ],
+   "words": {
+    "耳環": "頭飾",
+    "戒指": "手飾",
+    "上裝": "衣服，可不升",
+    "下裝": "鞋子，可不升"
+   },
+   "at": 734
+  },
+  {
+   "source": "laoer-2026-12-24-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "操作",
+   "text": "一般不靠格擋攢業火，因為源千代多在敵人倒地後才進場打爆發",
+   "at": 177
+  },
+  {
+   "source": "laoer-2026-12-24-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "操作",
+   "text": "有專武時，星決技前要先多疊一層「利刃」，用星鳴技疊而不用重擊，因為作者實測星決技動畫停住戰鬥時間時星鳴技仍繼續冷卻，戰鬥只過 2 秒，冷卻卻從 9 秒跑到 3 秒",
+   "at": 468
+  },
+  {
+   "source": "laoer-2026-12-24-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "操作",
+   "text": "用普攻消耗業火前先確認至少有 2 枚暗印記，鬼手的傷害才有加成",
+   "at": 586
+  },
+  {
+   "source": "laoer-2026-12-24-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "操作",
+   "text": "敵人倒地時用閃避省時間：重擊衝出停住後，或星鳴技向前站定後立刻閃避，後段攻擊仍會自己打出；重擊停住後也可以先接星鳴技再閃避",
+   "at": 663
+  },
+  {
+   "source": "laoer-2026-12-24-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "循環",
+   "text": "基本手法：星攜技入場接星決技攢滿 6 枚業火，打完一整套普攻；再放星鳴技、長按普攻快速蓄力打出二段重擊，攢滿後打第二套普攻",
+   "at": 353
+  },
+  {
+   "source": "laoer-2026-12-24-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "循環",
+   "text": "有專武時先放一次星鳴技攢 1 枚暗印記與 3 枚業火，等冷卻好了再放第二次，攢滿業火後打一套普攻，接星決技、星鳴技，再打第二套；理由是入場直接放星決技只疊得到 3 層「利刃」，身上原有 1 枚暗印記時，兩次星鳴技就能先疊滿 4 層",
+   "at": 523
+  },
+  {
+   "source": "laoer-2026-12-24-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "循環",
+   "text": "沒有星決技時，先用星鳴技把業火攢滿並打一套普攻，打第五段時按住普攻鍵快速蓄力放重擊，再接星鳴技攢滿，打第二套普攻",
+   "at": 596
+  },
+  {
+   "source": "laoer-2026-12-24-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "循環",
+   "text": "與姬瑟貝露、璐璐卡同隊、有星決技時：姬瑟貝露放星鳴技與蓄力重擊；源千代入場放星鳴技與奇波技能；姬瑟貝露再入場放重擊；璐璐卡放星鳴技、重擊、星決技上增益；姬瑟貝露合擊後放星鳴技、星決技與三段重擊；源千代入場放星鳴技，合擊使敵人倒地，打一套普攻，接星決技、星鳴技再打一套",
+   "at": 797
+  },
+  {
+   "source": "laoer-2026-12-24-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "循環",
+   "text": "同一隊沒有星決技的一輪：姬瑟貝露分三次放重擊，疊 3 層趁勝追擊，中間由源千代放星攜技、星鳴技與普攻幫忙破韌；快破韌時璐璐卡放星鳴技與重擊，源千代再進場放奇波技能與星鳴技，合擊使敵人倒地後打普攻，接重擊、星鳴技攢滿業火，再打一套",
+   "at": 1027
+  },
+  {
+   "source": "laoer-2026-12-24-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "循環",
+   "text": "1 定弦又帶專武時，為了吃滿專武效果，仍可沿用 0 定弦的手法：源千代入場先用合擊使敵人倒地，立刻接星鳴技，直接從普攻第三段打起，打 6 下消耗完業火，接星決技、星鳴技，再打一輪",
+   "at": 1314
+  },
+  {
+   "source": "laoer-2026-12-24-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "循環",
+   "text": "2 定弦在敵人倒地後改以重擊為主：星鳴技→重擊→星決技→重擊→星鳴技→重擊，還有時間再從普攻第三段打起，消耗業火",
+   "at": 1430
+  },
+  {
+   "source": "laoer-2026-12-24-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "靈子",
+   "text": "首選斬盡妖影；沒有時找加暴擊率、暴擊傷害或攻擊力的靈子，列出碧水激浪、庭有時雨、不思議集市與今日風平浪靜",
+   "at": 1190
+  },
+  {
+   "source": "laoer-2026-12-24-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "奇波",
+   "text": "暴擊率已經較高時帶星雲伊歐，較低時帶怯影之翼",
+   "at": 1267
+  },
+  {
+   "source": "laoer-2026-12-24-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "奇波",
+   "text": "缺暴擊率時從奇波補：自己帶怯影之翼，隊友帶小黑小白、黑白無安或蘿冠靈狐",
+   "at": 1250
+  },
+  {
+   "source": "laoer-2026-12-24-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "隊伍",
+   "text": "資源先集中給源千代：作者的源千代 90 級、技能多在 7 至 9 級，兩名隊友角色等級六、七十級、技能四、五級就夠，破韌位的裝備則盡量升級",
+   "at": 718
+  },
+  {
+   "source": "laoer-2026-12-24-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "隊伍",
+   "text": "0 定弦缺暴擊率、蘭香子又練度不足時，3 號位用璐璐卡，她的星鳴技和星決技都給全隊加暴擊率，也有一些生存能力",
+   "at": 1522
+  },
+  {
+   "source": "laoer-2026-12-24-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "隊伍",
+   "text": "可以把姬瑟貝露換成阿比，但阿比疊滿 6 層趁勝追擊比較拖沓，作者一般只疊 4 層",
+   "at": 1537
+  },
+  {
+   "source": "laoer-2026-12-24-chiyo",
+   "kind": "play",
+   "subject": "cathbelle",
+   "topic": "操作",
+   "text": "每次放重擊時就切隊友，看情況切源千代或璐璐卡",
+   "team_of": "minamoto-chiyo",
+   "at": 1170
+  },
+  {
+   "source": "laoer-2026-12-24-chiyo",
+   "kind": "play",
+   "subject": "cathbelle",
+   "topic": "操作",
+   "text": "敵人在空中時先按住重擊，等牠落地再放，才打得中並疊上趁勝追擊",
+   "team_of": "minamoto-chiyo",
+   "at": 849
+  },
+  {
+   "source": "laoer-2026-12-24-chiyo",
+   "kind": "play",
+   "subject": "cathbelle",
+   "topic": "操作",
+   "text": "開場的重擊蓄力到斧頭發光再切人，打中敵人才能提高全隊的破韌效率",
+   "team_of": "minamoto-chiyo",
+   "at": 806
+  },
+  {
+   "source": "laoer-2026-12-24-chiyo",
+   "kind": "play",
+   "subject": "cathbelle",
+   "topic": "操作",
+   "text": "星決技後接重擊第三段時，按住普攻鍵不放再切人，才會打出下劈並疊 2 層趁勝追擊；先放開普攻鍵再切人，只會打出上挑",
+   "team_of": "minamoto-chiyo",
+   "at": 919
+  },
+  {
+   "source": "laoer-2026-12-24-chiyo",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "操作",
+   "text": "在敵人快要破韌時才進場放星鳴技或星決技",
+   "team_of": "minamoto-chiyo",
+   "at": 1178
+  },
+  {
+   "source": "wenhao-2026-12-24-chiyo",
+   "kind": "team",
+   "subject": "minamoto-chiyo",
+   "second": [
+    "cathbelle"
+   ],
+   "third": [
+    "lan-xiangzi"
+   ],
+   "label": "源千代帶怯影之翼時",
+   "member_kibo": [
+    [
+     "qieyingzhiyi"
+    ],
+    [
+     "xingyunyiou"
+    ],
+    [
+     "heibaiwuan"
+    ]
+   ],
+   "at": 699
+  },
+  {
+   "source": "wenhao-2026-12-24-chiyo",
+   "kind": "team",
+   "subject": "minamoto-chiyo",
+   "second": [
+    "cathbelle"
+   ],
+   "third": [
+    "lan-xiangzi"
+   ],
+   "label": "源千代帶星雲伊歐時",
+   "member_kibo": [
+    [
+     "xingyunyiou"
+    ],
+    [
+     "heibaiwuan"
+    ],
+    [
+     "luoguanlinghu"
+    ]
+   ],
+   "at": 706
+  },
+  {
+   "source": "wenhao-2026-12-24-chiyo",
+   "kind": "gear",
+   "subject": "minamoto-chiyo",
+   "stage": "推薦",
+   "set": "藏鋒破勢",
+   "pieces": {
+    "武器": "暗華繚亂",
+    "上裝": "勇者的銳意",
+    "下裝": "勇者的篇章",
+    "耳環": "彼岸之影",
+    "戒指": "散月之華"
+   },
+   "at": 611
+  },
+  {
+   "source": "wenhao-2026-12-24-chiyo",
+   "kind": "gear_order",
+   "subject": "minamoto-chiyo",
+   "order": [
+    [
+     "耳環",
+     "戒指",
+     "武器"
+    ],
+    [
+     "上裝",
+     "下裝"
+    ]
+   ],
+   "words": {
+    "耳環": "飾品",
+    "戒指": "飾品",
+    "上裝": "衣服",
+    "下裝": "鞋子"
+   },
+   "at": 619
+  },
+  {
+   "source": "wenhao-2026-12-24-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "操作",
+   "text": "星攜技入場後，等打中敵人、拿到 2 枚業火再放星決技；銜接太快，星決技會卡掉入場技，少 2 枚業火",
+   "at": 119
+  },
+  {
+   "source": "wenhao-2026-12-24-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "操作",
+   "text": "看到刀閃光就放開普攻鍵，打出的就是蓄滿的重擊；太早放開只會往前橫劈，拿不到業火",
+   "at": 181
+  },
+  {
+   "source": "wenhao-2026-12-24-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "操作",
+   "text": "重擊接在第五段普攻，或命中敵人的星鳴技、星決技之後放，因為這時蓄力快得多",
+   "at": 235
+  },
+  {
+   "source": "wenhao-2026-12-24-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "操作",
+   "text": "敵人倒地時用星決技取消星鳴技的收刀：看到她劃出裂隙就放星決技，收刀的六段傷害仍會打出，又省下倒地時間",
+   "at": 476
+  },
+  {
+   "source": "wenhao-2026-12-24-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "循環",
+   "text": "在一次倒地內打出 11 段鬼手：破韌前先讓源千代放掉星攜技與星鳴技，再切姬瑟貝露破韌；倒地後用源千代普攻，消耗 5 枚業火時放星鳴技，隨即用星決技取消後段，再用普攻打完補滿的 6 枚",
+   "at": 509
+  },
+  {
+   "source": "wenhao-2026-12-24-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "靈子",
+   "text": "首選專武斬盡妖影；下位首選大月卡的碧水激浪，與專武差約 15%，再來是庭有時雨，差約 25%",
+   "at": 584
+  },
+  {
+   "source": "wenhao-2026-12-24-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "奇波",
+   "text": "帶怯影之翼或星雲伊歐，兩隻都優先培養攻擊力",
+   "at": 629
+  },
+  {
+   "source": "wenhao-2026-12-24-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "隊伍",
+   "text": "姬瑟貝露可以換成阿比等其他破壞角色，蘭香子可以換成璐璐卡；源千代練度低、暴擊率很低時，用璐璐卡的效果可能更好",
+   "at": 682
+  },
+  {
+   "source": "heluo-2026-12-18-chiyo",
+   "kind": "team",
+   "subject": "minamoto-chiyo",
+   "second": [
+    "cathbelle"
+   ],
+   "third": [
+    "lan-xiangzi"
+   ],
+   "label": "首選",
+   "member_kibo": [
+    [
+     "qieyingzhiyi"
+    ],
+    [
+     "heibaiwuan"
+    ],
+    [
+     "xingyunyiou"
+    ]
+   ],
+   "at": 383
+  },
+  {
+   "source": "heluo-2026-12-18-chiyo",
+   "kind": "team",
+   "subject": "minamoto-chiyo",
+   "second": [
+    "abyy"
+   ],
+   "third": [
+    "luruka"
+   ],
+   "label": "次選",
+   "at": 387
+  },
+  {
+   "source": "heluo-2026-12-18-chiyo",
+   "kind": "team",
+   "subject": "minamoto-chiyo",
+   "second": [
+    "nono"
+   ],
+   "third": [
+    "starborn"
+   ],
+   "label": "平民",
+   "at": 388
+  },
+  {
+   "source": "heluo-2026-12-18-chiyo",
+   "kind": "gear",
+   "subject": "minamoto-chiyo",
+   "stage": "推薦",
+   "set": "藏鋒破勢",
+   "pieces": {},
+   "at": 647
+  },
+  {
+   "source": "heluo-2026-12-18-chiyo",
+   "kind": "gear",
+   "subject": "lan-xiangzi",
+   "stage": "源千代隊",
+   "set": "行旅磨鋒",
+   "pieces": {},
+   "at": 657
+  },
+  {
+   "source": "heluo-2026-12-18-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "操作",
+   "text": "實戰一般不放只蓄一段的重擊，因為倍率低，也沒有額外效果",
+   "at": 103
+  },
+  {
+   "source": "heluo-2026-12-18-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "操作",
+   "text": "敵人閃黃光時就格擋，作者說收益很高，因為能得 2 枚業火，還能跳過前兩段，直接從普攻第三段打起",
+   "at": 158
+  },
+  {
+   "source": "heluo-2026-12-18-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "循環",
+   "text": "入場先放星鳴技，接快速蓄滿的重擊攢滿業火，再打一整套普攻；打完再用重擊、星鳴技攢滿，如此重複；有星決技時改成星攜技入場後直接放星決技攢滿",
+   "at": 481
+  },
+  {
+   "source": "heluo-2026-12-18-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "循環",
+   "text": "與諾諾、星臨者同隊時：諾諾放星鳴技與奇波技能，星臨者放奇波技能再放星鳴技，源千代入場後放奇波技能、星鳴技與重擊，打一套普攻；接著星臨者與諾諾放星決技破韌，諾諾放奇波技能，星臨者再放奇波技能與星鳴技，源千代最後入場放星決技，打普攻、星鳴技、重擊與第二套普攻",
+   "at": 512
+  },
+  {
+   "source": "heluo-2026-12-18-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "循環",
+   "text": "練度高、傷害溢出的姬瑟貝露、蘭香子隊可以破韌一波打完：蘭香子放星決技、奇波技能與星鳴技，姬瑟貝露用重擊、星決技與兩次合擊打空架勢槽，再放奇波技能，源千代入場放星決技後打普攻；這樣耗時短，但吃不滿蘭香子的增益，後續輸出乏力",
+   "at": 554
+  },
+  {
+   "source": "heluo-2026-12-18-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "抽取",
+   "text": "先抽源千代的定弦，預算充裕再突破專武；作者保守估計靈子每突破一階的提升接近 3 或 5 定弦",
+   "at": 835
+  },
+  {
+   "source": "heluo-2026-12-18-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "抽取",
+   "text": "0+1 就能玩得順，想再抽定弦時，1、2 定弦都很強，3、4、5 定弦是穩定的數值提升，6 定弦提升最大",
+   "at": 872
+  },
+  {
+   "source": "heluo-2026-12-18-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "靈子",
+   "text": "專武斬盡妖影之外，可用補暴擊率的庭有時雨或不思議集市；碧水激浪不加暴擊率，但五星的面板較高，也能用",
+   "at": 617
+  },
+  {
+   "source": "heluo-2026-12-18-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "奇波",
+   "text": "在保得住 2 枚暗印記的前提下，最推薦星雲伊歐，自己帶或隊友帶都行；其次是怯影之翼，適合自己帶，補她最缺的暴擊率",
+   "at": 399
+  },
+  {
+   "source": "heluo-2026-12-18-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "隊伍",
+   "text": "破壞角色首選姬瑟貝露，因為她破壞架勢的效率較高，還能把隊伍多餘的暗印記轉成趁勝追擊",
+   "at": 293
+  },
+  {
+   "source": "heluo-2026-12-18-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "隊伍",
+   "text": "與姬瑟貝露同隊時用蘭香子補暗印記的缺口，她也給不少全屬性增傷；沒有蘭香子時用星臨者代替",
+   "at": 305
+  },
+  {
+   "source": "heluo-2026-12-18-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "隊伍",
+   "text": "次選阿比配璐璐卡：璐璐卡降防禦、加暴擊率與暴擊傷害，沒有 1 定弦時能讓傷害穩定，阿比則把她多餘的水印記轉成趁勝追擊",
+   "at": 325
+  },
+  {
+   "source": "heluo-2026-12-18-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "隊伍",
+   "text": "法蘭塔與諾諾比較適合搭配星臨者；法蘭塔的爆傷增益要靠精準追擊疊，考驗手法也耗時，諾諾則造價低、容易成型",
+   "at": 354
+  },
+  {
+   "source": "heluo-2026-12-18-chiyo",
+   "kind": "play",
+   "subject": "starborn",
+   "topic": "奇波",
+   "text": "帶黑白無安或笑面蝠，先放奇波技能再放星鳴技，確保產出暗印記；缺的是破壞角色屬性的印記時，改成後放奇波技能",
+   "team_of": "minamoto-chiyo",
+   "at": 423
+  },
+  {
+   "source": "heluo-2026-12-18-chiyo",
+   "kind": "play",
+   "subject": "cathbelle",
+   "topic": "奇波",
+   "text": "追求數值時帶黑白無安或笑面蝠，追求穩定破韌時帶獄鬼面",
+   "team_of": "minamoto-chiyo",
+   "at": 457
+  },
+  {
+   "source": "heluo-2026-12-18-chiyo",
+   "kind": "play",
+   "subject": "lan-xiangzi",
+   "topic": "裝備",
+   "text": "從系統推薦的套裝換成行旅磨鋒，因為前者給全隊加的是超限傷害，源千代吃不到",
+   "team_of": "minamoto-chiyo",
+   "at": 655
+  },
+  {
+   "source": "xiangguoli-2026-12-20-peipei",
+   "kind": "team",
+   "subject": "pei-pei",
+   "second": [
+    "nono"
+   ],
+   "third": [
+    "pengpeng"
+   ],
+   "label": "低成本",
+   "member_kibo": [
+    [
+     "juedouxi"
+    ],
+    [
+     "luoguanlinghu"
+    ],
+    [
+     "heibaiwuan"
+    ]
+   ],
+   "reply": 323894319745
+  },
+  {
+   "source": "xiangguoli-2026-12-20-peipei",
+   "kind": "team",
+   "subject": "pei-pei",
+   "second": [
+    "abyy"
+   ],
+   "third": [
+    "luruka"
+   ],
+   "label": "",
+   "at": 67
+  },
+  {
+   "source": "xiangguoli-2026-12-20-peipei",
+   "kind": "team",
+   "subject": "pei-pei",
+   "second": [
+    "cathbelle"
+   ],
+   "third": [
+    "lan-xiangzi"
+   ],
+   "label": "",
+   "at": 68
+  },
+  {
+   "source": "xiangguoli-2026-12-20-peipei",
+   "kind": "gear",
+   "subject": "pei-pei",
+   "stage": "推薦",
+   "set": "昂揚巡禮",
+   "pieces": {
+    "武器": "峰折川斷",
+    "上裝": "揚戈之意",
+    "下裝": "凱行之聲",
+    "耳環": "石心",
+    "戒指": "山骨"
+   },
+   "reply": 323894319745
+  },
+  {
+   "source": "xiangguoli-2026-12-20-peipei",
+   "kind": "gear",
+   "subject": "nono",
+   "stage": "佩佩隊，地屬性",
+   "set": "隙間銳影",
+   "pieces": {},
+   "at": 434
+  },
+  {
+   "source": "xiangguoli-2026-12-20-peipei",
+   "kind": "gear",
+   "subject": "pengpeng",
+   "stage": "佩佩隊",
+   "set": "行旅磨鋒",
+   "pieces": {},
+   "at": 442
+  },
+  {
+   "source": "xiangguoli-2026-12-20-peipei",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "操作",
+   "text": "讓破韌角色留少量韌性，由佩佩打掉最後一點，把倒地時間幾乎都留給她輸出",
+   "at": 349
+  },
+  {
+   "source": "xiangguoli-2026-12-20-peipei",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "操作",
+   "text": "切回佩佩時看印記，地印記或光印記至少留同類 2 枚，因為諾諾會消耗地印記",
+   "reply": 323894319745
+  },
+  {
+   "source": "xiangguoli-2026-12-20-peipei",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "操作",
+   "text": "打小怪時先用隊友進戰再切她入場，靠星攜技與星鳴技湊足地印記；星攜技還在冷卻時，芃芃的星鳴技也能補一枚",
+   "at": 243
+  },
+  {
+   "source": "xiangguoli-2026-12-20-peipei",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "循環",
+   "text": "探索與清小怪時，芃芃打三段普攻接重擊、星鳴技，切佩佩放星鳴技後連續重擊，星鳴技好了再放一次並重複",
+   "at": 149
+  },
+  {
+   "source": "xiangguoli-2026-12-20-peipei",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "循環",
+   "text": "高難戰鬥依序是：芃芃三段普攻→重擊→星鳴技→奇波技能→星決技；諾諾星鳴技→普攻→星決技→普攻→奇波技能；佩佩奇波技能→星決技→連續重擊，「陰陽聚氣」結束後再放星鳴技接重擊",
+   "reply": 323894319745
+  },
+  {
+   "source": "xiangguoli-2026-12-20-peipei",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "抽取",
+   "text": "0+0 就能玩，1 定弦的提升非常顯著",
+   "at": 479
+  },
+  {
+   "source": "xiangguoli-2026-12-20-peipei",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "抽取",
+   "text": "依自己的需求決定抽到幾定弦，列出每一定弦的提升（單體傷害期望，1、2 定弦的 10 秒增益按完整覆蓋計）：1 定弦 +24.9%、2 定弦 +23.9%、3 定弦 +7.2%、4 定弦 +10.1%、5 定弦 +8.8%、6 定弦 +17.6%",
+   "at": 490
+  },
+  {
+   "source": "xiangguoli-2026-12-20-peipei",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "靈子",
+   "text": "帶修行中，它的光屬性與重擊增傷正合佩佩以重擊為主的輸出，而且可以免費取得",
+   "at": 451
+  },
+  {
+   "source": "xiangguoli-2026-12-20-peipei",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "奇波",
+   "text": "帶角鬥蜥，因為練滿後牠一次特技就有數十萬傷害，作者說這超過多數玩家練度下增傷奇波帶來的提升",
+   "at": 116
+  },
+  {
+   "source": "xiangguoli-2026-12-20-peipei",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "奇波",
+   "text": "沒有角鬥蜥時換烈焰角牛補攻擊",
+   "reply": 323894319745
+  },
+  {
+   "source": "xiangguoli-2026-12-20-peipei",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "裝備",
+   "text": "穿地屬性的昂揚巡禮配峰折川斷，除了加攻擊力，詞條「殊死」提供的 22% 暴擊率也能補佩佩的不足",
+   "at": 419
+  },
+  {
+   "source": "xiangguoli-2026-12-20-peipei",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "隊伍",
+   "text": "養成的優先順序是佩佩、諾諾、芃芃",
+   "at": 385
+  },
+  {
+   "source": "xiangguoli-2026-12-20-peipei",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "隊伍",
+   "text": "想低成本過渡到後續版本時，用佩佩、諾諾、芃芃的隊伍",
+   "at": 72
+  },
+  {
+   "source": "xiangguoli-2026-12-20-peipei",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "隊伍",
+   "text": "下位替代：增傷位的芃芃可換成補雙爆的璐璐卡，或增傷並複製印記的星臨者；破韌位的諾諾可換成阿比",
+   "reply": 323894319745
+  },
+  {
+   "source": "xiangguoli-2026-12-20-peipei",
+   "kind": "play",
+   "subject": "nono",
+   "topic": "奇波",
+   "text": "帶蘿冠靈狐給佩佩補暴擊；換成磐甲獸時，撞擊命中可補地印記",
+   "team_of": "pei-pei",
+   "reply": 323894319745
+  },
+  {
+   "source": "xiangguoli-2026-12-20-peipei",
+   "kind": "play",
+   "subject": "nono",
+   "topic": "靈子",
+   "text": "帶提升主力輸出的破壞大王，或提升架勢破壞效率的汁石就是力量",
+   "team_of": "pei-pei",
+   "at": 462
+  },
+  {
+   "source": "xiangguoli-2026-12-20-peipei",
+   "kind": "play",
+   "subject": "pengpeng",
+   "topic": "操作",
+   "text": "進場打三段普攻後長按攻擊鍵放派生重擊，再放星鳴技，這時星鳴技會額外提高全隊的火、地屬性傷害",
+   "team_of": "pei-pei",
+   "at": 278
+  },
+  {
+   "source": "xiangguoli-2026-12-20-peipei",
+   "kind": "play",
+   "subject": "pengpeng",
+   "topic": "奇波",
+   "text": "帶黑白無安給佩佩增傷，可換成在領域內治療並加攻擊的柯瑞夏",
+   "team_of": "pei-pei",
+   "reply": 323894319745
+  },
+  {
+   "source": "xiangguoli-2026-12-20-peipei",
+   "kind": "play",
+   "subject": "pengpeng",
+   "topic": "奇波",
+   "text": "黑白無安增傷雖強，培養前仍要斟酌資源投入，因為作者在 2026-12-09 看到牠的爆傷增益按獨立乘區計算，與技能說明略有不符",
+   "team_of": "pei-pei",
+   "at": 96
+  },
+  {
+   "source": "xiangguoli-2026-12-20-peipei",
+   "kind": "play",
+   "subject": "pengpeng",
+   "topic": "靈子",
+   "text": "帶功夫是這樣的！，提升佩佩的傷害",
+   "team_of": "pei-pei",
+   "at": 471
   }
  ]
 }

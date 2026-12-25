@@ -165,7 +165,7 @@ What each source allows, how it is read, what was found in it, and what each par
   - 末音's passive 超限 damage bonus adds up with 陷陣勇志's 4-piece effect instead of multiplying with it (tested, `BV1e8UCzHEfF` 0:17–1:15, a video not taken; its chart of the damage multipliers is the picture of reply 323966895377).
   - The attack that 卡塔露's 星攜技 gives is a flat amount added in battle, which percentage attack bonuses do not raise (`BV1rXUXztEBV` 0:18–0:23, 3:09–3:14).
   - 森彩靈蝶 cannot be controlled in its second phase (`BV1XNUQz6Eya`, reply 327915428256).
-- Server of the sources read from 2026-12-21 to 2026-12-23 (`server` in `records/community/sources.json`), read off the Simplified Chinese game screens at these seconds: `BV1BrmfzKEC4` 60, `BV1xEmRzvEYS` 230, `BV1rQmZzzEfN` 221, `BV1QpmQzNE3R` 410, `BV1EemRzsEUo` 331, `BV1LCmRzEEFF` 487, `BV1mrmZzjE5d` 42, `BV1S3U7zBEmR` 28, `BV1sRUVzXEHN` 36. `BV1REm9z1E1m` and `BV1gBCgzgECG` show charts and cards only, so theirs is 未載明.
+- Server of the sources read from 2026-12-21 to 2026-12-23 (`server` in `records/community/sources.json`), read off the Simplified Chinese game screens at these seconds: `BV1BrmfzKEC4` 60, `BV1xEmRzvEYS` 230, `BV1rQmZzzEfN` 221, `BV1QpmQzNE3R` 410, `BV1EemRzsEUo` 331, `BV1LCmRzEEFF` 487, `BV1mrmZzjE5d` 42, `BV1S3U7zBEmR` 28, `BV1sRUVzXEHN` 36. Of those read on 2026-12-26: `BV1twS4z8EUr` 700, `BV1SuSHzJEXY` 588, `BV1pRUaziExb` 648, `BV1KQUpz2EHZ` 113. `BV1REm9z1E1m` and `BV1gBCgzgECG` show charts and cards only, so theirs is 未載明.
 
 ## What the pages rest on
 

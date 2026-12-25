@@ -867,6 +867,65 @@
     "BV1XNUQz6Eya#reply327885950112"
    ],
    "server": "陸服"
+  },
+  {
+   "id": "laoer-2026-12-24-chiyo",
+   "creator": "打遊戲的老二",
+   "platform": "Bilibili",
+   "title": "【蓝色星原1.0】源千代详细攻略",
+   "url": "https://www.bilibili.com/video/BV1twS4z8EUr/",
+   "published": "2026-12-24",
+   "read": "2026-12-26",
+   "version": "公測 1.0",
+   "conditions": "實戰以 90 級 0+1 源千代、姬瑟貝露、璐璐卡打汐變圜影 VII 的森彩靈蝶；靈子依效果文字推薦",
+   "scale": [],
+   "focus": "源千代的操作、循環與養成",
+   "server": "陸服"
+  },
+  {
+   "id": "wenhao-2026-12-24-chiyo",
+   "creator": "問號七月三",
+   "platform": "Bilibili",
+   "title": "【蓝色星原】源千代全方位角色攻略",
+   "url": "https://www.bilibili.com/video/BV1SuSHzJEXY/",
+   "published": "2026-12-24",
+   "read": "2026-12-26",
+   "version": "公測 1.0",
+   "conditions": "源千代一人的攻略：業火的攢取與消耗、倒地期間打出 11 段鬼手的手法、靈子、裝備、奇波與配隊；影片把業火簡稱為能量",
+   "scale": [],
+   "focus": "源千代的操作、養成與配隊",
+   "server": "陸服"
+  },
+  {
+   "id": "heluo-2026-12-18-chiyo",
+   "creator": "赫籮的蘋果",
+   "platform": "Bilibili",
+   "title": "【蓝色星原】操作简单，爆发高！暗系直伤大C-源千代角色测评攻略",
+   "url": "https://www.bilibili.com/video/BV1pRUaziExb/",
+   "published": "2026-12-18",
+   "read": "2026-12-26",
+   "version": "公測 1.0",
+   "conditions": "源千代一人的測評：技能、三支配隊、奇波、輸出手法、靈子、裝備與每一定弦的效果；定弦與靈子突破的提升是作者的估計；影片把星臨者叫作主角",
+   "scale": [],
+   "focus": "源千代的配隊、手法與抽取",
+   "server": "陸服"
+  },
+  {
+   "id": "xiangguoli-2026-12-20-peipei",
+   "creator": "橡果栗攻略隊",
+   "platform": "Bilibili",
+   "title": "【蓝色星原】萝莉队保姆级轮椅攻略，呜呜哇不要电我口牙！",
+   "url": "https://www.bilibili.com/video/BV1KQUpz2EHZ/",
+   "published": "2026-12-20",
+   "read": "2026-12-26",
+   "version": "公測 1.0",
+   "conditions": "佩佩的攻略，以佩佩、諾諾、芃芃的低成本隊伍示範，稿件寫於 2026-12-09；定弦的提升以單體傷害期望計算，1、2 定弦的 10 秒增益按完整覆蓋計",
+   "scale": [],
+   "focus": "佩佩隊的養成、配隊與手法",
+   "server": "陸服",
+   "conditions_from": [
+    "BV1KQUpz2EHZ#reply323894319745"
+   ]
   }
  ]
 }
