@@ -33,7 +33,7 @@ H,W=a.shape; pad=int(0.02*H)
 box=(max(0,x0-pad),max(0,y0-pad),min(W,x1+pad),min(H,y1+pad))
 edges=[n for n,c in (('top',y0<4),('bottom',y1>H-5),('left',x0<4),('right',x1>W-5)) if c]
 c=rgba.crop(box)
-# fade the alpha over the last 8% where the figure runs off the source canvas
+# fade the alpha over the last 16% where the figure runs off the source canvas
 al=np.asarray(c.getchannel('A')).astype(np.float32); h,w=al.shape
 def ramp(n):  # smoothstep from 0 to 1 over n pixels
     t=np.linspace(0,1,n); return t*t*(3-2*t)
