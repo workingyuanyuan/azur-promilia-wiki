@@ -31,7 +31,6 @@
 	--ap-link: #b7c6ff;
 	/* Mint: the game's colour for the active item. */
 	--ap-mint: #7fd6b8;
-	--ap-rule-dot: #f0d58c;
 	--ap-frame: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Cpath d='M.5 0V24M23.5 0V24M0 .5H24M0 23.5H24' stroke='%232c3768' fill='none'/%3E%3Cpath d='M.75 9V.75H9M15 .75H23.25V9M23.25 15V23.25H15M9 23.25H.75V15' stroke='%23c9d3ff' stroke-width='1.5' fill='none'/%3E%3C/svg%3E");
 	/* Serif for names and headings, as the official site sets its titles: Noto Serif TC / SC
 	   (SIL OFL 1.1, from Fontsource, weight 700, loaded per Unicode range). */
@@ -77,7 +76,6 @@
 	--ap-star: #b8892e;
 	--ap-link: #2c46a8;
 	--ap-mint: #1f7a63;
-	--ap-rule-dot: #b8892e;
 	--ap-frame: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Cpath d='M.5 0V24M23.5 0V24M0 .5H24M0 23.5H24' stroke='%23ddd0b8' fill='none'/%3E%3Cpath d='M.75 9V.75H9M15 .75H23.25V9M23.25 15V23.25H15M9 23.25H.75V15' stroke='%23b8892e' stroke-width='1.5' fill='none'/%3E%3C/svg%3E");
 
 	--sl-color-accent-low: #efe4cd;
@@ -483,8 +481,8 @@ site-search button[data-open-modal] {
 	padding-top: 1.5rem;
 	border-top: 0;
 	background:
-		radial-gradient(circle, var(--ap-rule-dot) 0 1.6px, transparent 2.2px) left 0 top 0 / 6px 6px no-repeat,
-		radial-gradient(circle, var(--ap-rule-dot) 0 1.6px, transparent 2.2px) right 0 top 0 / 6px 6px no-repeat,
+		radial-gradient(circle, var(--ap-star) 0 1.6px, transparent 2.2px) left 0 top 0 / 6px 6px no-repeat,
+		radial-gradient(circle, var(--ap-star) 0 1.6px, transparent 2.2px) right 0 top 0 / 6px 6px no-repeat,
 		linear-gradient(var(--ap-line), var(--ap-line)) center top 2.5px / calc(100% - 8px) 1px no-repeat;
 }
 /* The diamond at the centre of the title rule: a square turned by a clip. */
@@ -498,7 +496,7 @@ site-search button[data-open-modal] {
 	left: calc(50% - 4px);
 	width: 8px;
 	height: 8px;
-	background: var(--ap-rule-dot);
+	background: var(--ap-star);
 	clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
 }
 
@@ -516,7 +514,7 @@ site-search button[data-open-modal] {
 	border-top: 0;
 	/* A constellation line: a gold dot, a hairline that fades out, and one node along it. */
 	background:
-		radial-gradient(circle, var(--ap-rule-dot) 0 1.6px, transparent 2.2px) left 0 top 0 / 6px 6px no-repeat,
+		radial-gradient(circle, var(--ap-star) 0 1.6px, transparent 2.2px) left 0 top 0 / 6px 6px no-repeat,
 		radial-gradient(circle, var(--ap-line) 0 1.6px, transparent 2.2px) left 62% top 0 / 6px 6px no-repeat,
 		linear-gradient(90deg, var(--ap-line) 70%, transparent) left 6px top 2.5px / calc(100% - 6px) 1px no-repeat;
 }
