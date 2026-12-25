@@ -322,7 +322,7 @@ def archive_sections(hero):
     return body
 
 
-def character_page(c, text, kibo_by_cn):
+def character_page(c, text):
     c, L = launch_character(c)
     skills = []
     for s in (L['skills'] if L else []):
@@ -1596,11 +1596,10 @@ def main():
     kibo = load('kibo.json')
     text_dir = RECORDS / 'text' / 'characters'
     written = set()
-    kibo_by_cn = {k['name_cn']: k for k in kibo}
     for c in filter(released, chars):
         f = text_dir / f"{c['slug']}.json"
         if f.exists():
-            write(f"characters/{c['slug']}.md", character_page(c, json.loads(f.read_text(encoding='utf-8')), kibo_by_cn))
+            write(f"characters/{c['slug']}.md", character_page(c, json.loads(f.read_text(encoding='utf-8'))))
             written.add(c['slug'])
     write('characters/index.md', characters_index(chars, written))
     for c in chars:
