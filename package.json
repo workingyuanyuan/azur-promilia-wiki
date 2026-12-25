@@ -20,7 +20,6 @@
     "@fontsource/noto-serif-tc": "^5.3.1",
     "astro": "^7.3.6",
     "satteri": "0.11.7",
-    "sharp": "^0.35.3",
     "starlight-links-validator": "^0.27.0",
     "yaml": "^2.9.1"
   },
