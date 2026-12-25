@@ -29,7 +29,7 @@ sources:
 
 ## 各角色的梯度
 
-| 角色 | 职业 | [叫我棉被](https://www.bilibili.com/video/BV1A4ymzKEmY/?t=10) | [春风满马](https://www.bilibili.com/video/BV11R17ztEXK/?t=835) | [丸子](https://www.bilibili.com/video/BV1qwySzcEkk/?t=3) | [带侠虎](https://www.bilibili.com/video/BV13216zAEq2/?t=105) | [树池来了](https://www.bilibili.com/video/BV1BgyyzJEmC/?t=29) | [白星去尘](https://www.bilibili.com/video/BV1QKkYziE1E/?t=13) | [绝不是dd](https://www.bilibili.com/video/BV1REm9z1E1m/?t=26) |
+| 角色 | 职业 | [叫我棉被](https://www.bilibili.com/video/BV1A4ymzKEmY/?t=10) | [春风满马](https://www.bilibili.com/video/BV11R17ztEXK/?t=835) | [丸子](https://www.bilibili.com/video/BV1qwySzcEkk/?t=3) | [带侠虎](https://www.bilibili.com/video/BV13216zAEq2/) | [树池来了](https://www.bilibili.com/video/BV1BgyyzJEmC/) | [白星去尘](https://www.bilibili.com/video/BV1QKkYziE1E/) | [绝不是dd](https://www.bilibili.com/video/BV1REm9z1E1m/) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 洛卿 | 赋予 | — | — | — | — | — | — | T1 |
 | [源千代](/zh-cn/characters/minamoto-chiyo/) | 爆发 | — | — | — | — | — | — | T0 |
@@ -74,7 +74,7 @@ sources:
 | [叫我棉被](https://www.bilibili.com/video/BV1A4ymzKEmY/?t=10) | 开荒期角色强度榜，依攻略组在公测环境的实战表现排定 | T0、T0.5、T1、T1.5 |
 | [春风满马](https://www.bilibili.com/video/BV11R17ztEXK/?t=835) | 以高难深渊的毕业水准评估：五星角色 0 定弦、四星角色 6 定弦、星临者 4 定弦；同一梯度内不分先后 | T0、T1、T2、T3 |
 | [丸子](https://www.bilibili.com/video/BV1qwySzcEkk/?t=3) | 沿用第三次测试强度榜的评分准则；对角色后期的表现有所保留 | T0、T0.5、T1、T2、T3 |
-| [带侠虎](https://www.bilibili.com/video/BV13216zAEq2/?t=105) | 以公测版本开荒到打满深渊为目标，结合内测体验与公测一周实战排名，兼顾角色的泛用与保值；T0 为无可替代的限定角色，T1 以常驻五星主C能马上组成的队伍来评，T2 只作开荒过渡或深渊第二队缺五星主C时使用。 | T0、T0.5、T1、T1.5、T2 |
-| [树池来了](https://www.bilibili.com/video/BV1BgyyzJEmC/?t=29) | 开荒期的全角色排行，结合二测、三测的经验与收集到的公测改动排定；作者说部分角色改动太大，还没能实测；画面部分取自恒序测试 | 夯、顶级、人上人、NPC、拉完了 |
-| [白星去尘](https://www.bilibili.com/video/BV1QKkYziE1E/?t=13) | 开服强度榜，看的是泛用性、抽到能不能用得上，不代表辅助能力的高低；作者是深渊主播，说每支队伍都在深渊实测过，并说这是纯个人意见 | 夯、顶级、人上人、NPC、拉完了 |
-| [绝不是dd](https://www.bilibili.com/video/BV1REm9z1E1m/?t=26) | 公测 1.0 下半（源千代上线后）全角色强度榜，标明为作者个人理解，依开服半个月各角色在队伍中的实际就业排定；T0 为强度与保值率极高，T0.5 为 1.0 下半强势、就业不错，T1 为有一定强度、刷本够用，T2 为自身有一定强度但发挥不稳定或属对策角色；洛卿的 T1 依榜上的图 | T0、T0.5、T1、T2 |
+| [带侠虎](https://www.bilibili.com/video/BV13216zAEq2/) | 以公测版本开荒到打满深渊为目标，结合内测体验与公测一周实战排名，兼顾角色的泛用与保值；T0 为无可替代的限定角色，T1 以常驻五星主C能马上组成的队伍来评，T2 只作开荒过渡或深渊第二队缺五星主C时使用。 | T0、T0.5、T1、T1.5、T2 |
+| [树池来了](https://www.bilibili.com/video/BV1BgyyzJEmC/) | 开荒期的全角色排行，结合二测、三测的经验与收集到的公测改动排定；作者说部分角色改动太大，还没能实测；画面部分取自恒序测试 | 夯、顶级、人上人、NPC、拉完了 |
+| [白星去尘](https://www.bilibili.com/video/BV1QKkYziE1E/) | 开服强度榜，看的是泛用性、抽到能不能用得上，不代表辅助能力的高低；作者是深渊主播，说每支队伍都在深渊实测过，并说这是纯个人意见 | 夯、顶级、人上人、NPC、拉完了 |
+| [绝不是dd](https://www.bilibili.com/video/BV1REm9z1E1m/) | 公测 1.0 下半（源千代上线后）全角色强度榜，标明为作者个人理解，依开服半个月各角色在队伍中的实际就业排定；T0 为强度与保值率极高，T0.5 为 1.0 下半强势、就业不错，T1 为有一定强度、刷本够用，T2 为自身有一定强度但发挥不稳定或属对策角色；洛卿的 T1 依榜上的图 | T0、T0.5、T1、T2 |

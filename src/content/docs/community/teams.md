@@ -299,7 +299,7 @@ sources:
 | 瀧瀧瀧ii（3 金破韌的 DPS 第一，諾諾帶 1 階破壞大王） | [諾諾](/characters/nono/) | [星臨者](/characters/starborn/) | [阿瑪爾蒂亞](/kibo/amaerdiya/)；[馱馱龍](/kibo/tuotuolong/)；[加杜](/kibo/jiadu/) |
 | [落兮Crimerel](https://www.bilibili.com/video/BV1ZDU5z5EBN/)（姬瑟貝露有徹底清理！時） | [姬瑟貝露](/characters/cathbelle/) | [璐璐卡](/characters/luruka/) | [角鬥蜥](/kibo/juedouxi/)或[黃羽阿爾比](/kibo/huangyuaerbi/)；[黑白無安](/kibo/heibaiwuan/)；[洛伊萊](/kibo/luoyilai/)或[阿瑪爾蒂亞](/kibo/amaerdiya/) |
 | 落兮Crimerel（姬瑟貝露沒有徹底清理！時） | [阿比](/characters/abyy/) | [璐璐卡](/characters/luruka/) | [角鬥蜥](/kibo/juedouxi/)或[黃羽阿爾比](/kibo/huangyuaerbi/)；[黑白無安](/kibo/heibaiwuan/)；[洛伊萊](/kibo/luoyilai/)或[阿瑪爾蒂亞](/kibo/amaerdiya/) |
-| 落兮Crimerel（沒有上面兩名破壞角色時） | [諾諾](/characters/nono/) | [璐璐卡](/characters/luruka/) | [角鬥蜥](/kibo/juedouxi/)或[黃羽阿爾比](/kibo/huangyuaerbi/)；[黑白無安](/kibo/heibaiwuan/)；[洛伊萊](/kibo/luoyilai/)或[阿瑪爾蒂亞](/kibo/amaerdiya/) |
+| 落兮Crimerel（姬瑟貝露沒有徹底清理！，也沒有阿比時） | [諾諾](/characters/nono/) | [璐璐卡](/characters/luruka/) | [角鬥蜥](/kibo/juedouxi/)或[黃羽阿爾比](/kibo/huangyuaerbi/)；[黑白無安](/kibo/heibaiwuan/)；[洛伊萊](/kibo/luoyilai/)或[阿瑪爾蒂亞](/kibo/amaerdiya/) |
 | 落兮Crimerel（3 號位用艾妮絲時） | [姬瑟貝露](/characters/cathbelle/)、[阿比](/characters/abyy/)、[諾諾](/characters/nono/) | [艾妮絲](/characters/anais/) | [角鬥蜥](/kibo/juedouxi/)或[黃羽阿爾比](/kibo/huangyuaerbi/)；[馱馱龍](/kibo/tuotuolong/)；[黑白無安](/kibo/heibaiwuan/) |
 
 ## 末音

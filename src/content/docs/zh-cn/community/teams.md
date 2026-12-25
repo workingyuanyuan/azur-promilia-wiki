@@ -299,7 +299,7 @@ sources:
 | 泷泷泷ii（3 金破韧的 DPS 第一，诺诺带 1 阶破坏大王） | [诺诺](/zh-cn/characters/nono/) | [星临者](/zh-cn/characters/starborn/) | [阿玛尔蒂亚](/zh-cn/kibo/amaerdiya/)；[驮驮龙](/zh-cn/kibo/tuotuolong/)；[加杜](/zh-cn/kibo/jiadu/) |
 | [落兮Crimerel](https://www.bilibili.com/video/BV1ZDU5z5EBN/)（姬瑟贝露有彻底清理！时） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [璐璐卡](/zh-cn/characters/luruka/) | [角斗蜥](/zh-cn/kibo/juedouxi/)或[黄羽阿尔比](/zh-cn/kibo/huangyuaerbi/)；[黑白无安](/zh-cn/kibo/heibaiwuan/)；[洛伊莱](/zh-cn/kibo/luoyilai/)或[阿玛尔蒂亚](/zh-cn/kibo/amaerdiya/) |
 | 落兮Crimerel（姬瑟贝露没有彻底清理！时） | [阿比](/zh-cn/characters/abyy/) | [璐璐卡](/zh-cn/characters/luruka/) | [角斗蜥](/zh-cn/kibo/juedouxi/)或[黄羽阿尔比](/zh-cn/kibo/huangyuaerbi/)；[黑白无安](/zh-cn/kibo/heibaiwuan/)；[洛伊莱](/zh-cn/kibo/luoyilai/)或[阿玛尔蒂亚](/zh-cn/kibo/amaerdiya/) |
-| 落兮Crimerel（没有上面两名破坏角色时） | [诺诺](/zh-cn/characters/nono/) | [璐璐卡](/zh-cn/characters/luruka/) | [角斗蜥](/zh-cn/kibo/juedouxi/)或[黄羽阿尔比](/zh-cn/kibo/huangyuaerbi/)；[黑白无安](/zh-cn/kibo/heibaiwuan/)；[洛伊莱](/zh-cn/kibo/luoyilai/)或[阿玛尔蒂亚](/zh-cn/kibo/amaerdiya/) |
+| 落兮Crimerel（姬瑟贝露没有彻底清理！，也没有阿比时） | [诺诺](/zh-cn/characters/nono/) | [璐璐卡](/zh-cn/characters/luruka/) | [角斗蜥](/zh-cn/kibo/juedouxi/)或[黄羽阿尔比](/zh-cn/kibo/huangyuaerbi/)；[黑白无安](/zh-cn/kibo/heibaiwuan/)；[洛伊莱](/zh-cn/kibo/luoyilai/)或[阿玛尔蒂亚](/zh-cn/kibo/amaerdiya/) |
 | 落兮Crimerel（3 号位用艾妮丝时） | [姬瑟贝露](/zh-cn/characters/cathbelle/)、[阿比](/zh-cn/characters/abyy/)、[诺诺](/zh-cn/characters/nono/) | [艾妮丝](/zh-cn/characters/anais/) | [角斗蜥](/zh-cn/kibo/juedouxi/)或[黄羽阿尔比](/zh-cn/kibo/huangyuaerbi/)；[驮驮龙](/zh-cn/kibo/tuotuolong/)；[黑白无安](/zh-cn/kibo/heibaiwuan/) |
 
 ## 末音
