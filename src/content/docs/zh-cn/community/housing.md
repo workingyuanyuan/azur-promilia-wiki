@@ -82,7 +82,7 @@ sources:
 | [耕作](/zh-cn/kibo/work/#耕作) | [驮驮龙](/zh-cn/kibo/tuotuolong/) |
 | [锻造](/zh-cn/kibo/work/#锻造) | [库库](/zh-cn/kibo/kuku/)、[库库尔](/zh-cn/kibo/kukuer/)、[库库尔克](/zh-cn/kibo/kukuerke/) |
 
-- [黑礼服え](https://www.bilibili.com/video/BV12n1yziEXe/)的家园毕业奇波列的是各工作评分上限最高的奇波；前期是第一张地图新芽山谷抓得到的，后期指到第二张地图弗利斯之后。
+- [黑礼服え](https://www.bilibili.com/video/BV12n1yziEXe/?t=18)的家园毕业奇波列的是各工作评分上限最高的奇波；前期是第一张地图新芽山谷抓得到的，后期指到第二张地图弗利斯之后。
 
 | 工作 | 前期（黑礼服え） | 后期 |
 | --- | --- | --- |

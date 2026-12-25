@@ -67,9 +67,6 @@ def at(s, claim):
     return f"{s['url']}?t={claim['at']}"
 
 
-COMMENT = ('#reply', '?lc=')
-
-
 def cite(s, claim, text=None):
     return f"[{text or s['creator']}]({at(s, claim)})"
 
@@ -163,8 +160,8 @@ def main():
 
 def once_per_section(text):
     """Each h2 section links each of its sources once, at its first mention (COMMUNITY.md): to the
-    creator's comment when every link of the section to that video goes to that comment, else to
-    the video. Later mentions keep the creator's name without a link; the records keep each
+    second or the creator's comment when every link of the section to that video goes there, else
+    to the video. Later mentions keep the creator's name without a link; the records keep each
     claim's second or comment."""
     head, sep, body = text.partition('\n---\n')
     link = re.compile(r'\[([^\]]+)\]\((https?://[^)\s]+)\)')
@@ -182,7 +179,7 @@ def once_per_section(text):
                 return m.group(1)
             done.add(b)
             us = targets[b]
-            u = us.pop() if len(us) == 1 and any(k in next(iter(us)) for k in COMMENT) else b
+            u = us.pop() if len(us) == 1 else b
             return f'[{m.group(1)}]({u})'
         out.append(link.sub(one, part))
     return head + sep + ''.join(out)

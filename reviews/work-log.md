@@ -81,6 +81,18 @@ The texts were then reworded to read after 「建議」. A second Sonnet pass on
 
 The prose reader (Gemini via `agy -p`, started from a wrapper since the sandbox refuses an env prefix) read 106 units. It flagged 1 record that repeated the one before it (the 璐璐卡 charge), and that record was dropped.
 
+2026-12-25, attended correction of the two unattended runs below, before their merge. GPT-6.2 Sol and Gemini 4 Neon reviewed the pull request; Claude Opus 5.6 checked each finding against the videos (frames and subtitles), the creators' comments and `records/launch.json`, and wrote the corrections. 147 records became 148:
+- 瀧瀧瀧ii (`BV1Q8UtzKEsW`): 璐璐卡's 20% from the 星鳴技 needs 16,000 *base* HP (the skill text in the launch data; the video's card says only 1.6 萬生命). The 134 points of 破韌值 hold: the card at 2:06 shows 46 at level 0 and 180 at level 15, which is the launch data's 23 and 90 times the 2 of the 傳奇 grade; the record now gives both values and the grade. A closing remark on what the creator had not worked out is gone.
+- 未來可惜r on Kibo (`BV1GQUhzUEw5`): the condition that 角鬥蜥 must be fully raised stands in the pinned comment, so it is a record of its own that cites that comment.
+- 未來可惜r on 阿比 and 璐璐卡 (`BV1XNUQz6Eya`): the 合擊 of 阿比 knocks the boss down with about four tenths of the 架勢槽 left (1:40 to 1:50) and does not break it; 紅寶石 does that at the end. The source's conditions say so too.
+- 帶俠虎 (`BV14cUrzeE6t`): the second choice 惡作劇前奏 for 紅寶石 now carries its date, because the same creator's advice of 2026-12-07 on the same page rejects it.
+- 未來可惜r on 卡塔露 (`BV1rXUXztEBV`): the date is that of the video, not of the test. 次元魷魚's conditions lose a remark on the creator that has no bearing on play.
+- `build_community.py` links a source at its second when every link of a section to that video goes to the same second, as it did for comments; 牢林丶's teams open at 2:06.
+
+The three records changed after the last check of the 2026-12-24 run (帶俠虎's two on 破壞 characters, 璐璐卡's 40%) and the one of the 2026-12-25 run (卡塔露's test) were read against their sources again. No one listened to the audio. Second-model check of the changed claims: see the pull request.
+
+The prose reader (Claude Sonnet via `claude -p`) read 10 units and flagged none.
+
 2026-12-25, unattended watch, `community/teams`, `community/builds`: four guides, 79 records. Claude Opus wrote them from the burned-in subtitles (OCR, one frame a second), the frames and the creators' comments:
 - 未來可惜r on 卡塔露 (`BV1rXUXztEBV`, 8 play records, 4 from comments).
 - 落兮Crimerel on 夏兒 (`BV1ZDU5z5EBN`, 29): 4 team rows, 6 gear choices from two cards on screen, 19 play records.

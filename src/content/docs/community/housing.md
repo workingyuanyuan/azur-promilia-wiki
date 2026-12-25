@@ -82,7 +82,7 @@ sources:
 | [耕作](/kibo/work/#耕作) | [馱馱龍](/kibo/tuotuolong/) |
 | [鍛造](/kibo/work/#鍛造) | [庫庫](/kibo/kuku/)、[庫庫爾](/kibo/kukuer/)、[庫庫爾克](/kibo/kukuerke/) |
 
-- [黑禮服え](https://www.bilibili.com/video/BV12n1yziEXe/)的家園畢業奇波列的是各工作評分上限最高的奇波；前期是第一張地圖新芽山谷抓得到的，後期指到第二張地圖弗利斯之後。
+- [黑禮服え](https://www.bilibili.com/video/BV12n1yziEXe/?t=18)的家園畢業奇波列的是各工作評分上限最高的奇波；前期是第一張地圖新芽山谷抓得到的，後期指到第二張地圖弗利斯之後。
 
 | 工作 | 前期（黑禮服え） | 後期 |
 | --- | --- | --- |

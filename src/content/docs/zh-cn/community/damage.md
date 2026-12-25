@@ -90,7 +90,7 @@ sources:
 
 ## 源千代的队友
 
-- [黑礼服え](https://www.bilibili.com/video/BV1BrmfzKEC4/)比较源千代与三只奇波的合计伤害（固定源千代、各队择优配装、不计队友自身伤害，用星携入场接星决技再普攻的循环），以[姬瑟贝露](/zh-cn/characters/cathbelle/)、[兰香子](/zh-cn/characters/lan-xiangzi/)的队伍为 100%。
+- [黑礼服え](https://www.bilibili.com/video/BV1BrmfzKEC4/?t=576)比较源千代与三只奇波的合计伤害（固定源千代、各队择优配装、不计队友自身伤害，用星携入场接星决技再普攻的循环），以[姬瑟贝露](/zh-cn/characters/cathbelle/)、[兰香子](/zh-cn/characters/lan-xiangzi/)的队伍为 100%。
 
 | 分组 | 队友 | 伤害比（黑礼服え） |
 | --- | --- | --- |
@@ -103,7 +103,7 @@ sources:
 
 ## 源千代的定弦
 
-- [丸子](https://www.bilibili.com/video/BV1EemRzsEUo/)比较源千代各定弦的伤害，带斩尽妖影，以带兰香子的进阶轴配置理论计算，以 0 定弦为 100%。
+- [丸子](https://www.bilibili.com/video/BV1EemRzsEUo/?t=440)比较源千代各定弦的伤害，带斩尽妖影，以带兰香子的进阶轴配置理论计算，以 0 定弦为 100%。
 
 | 定弦 | 伤害比（丸子） | 较前一定弦 |
 | --- | --- | --- |
@@ -152,7 +152,7 @@ sources:
 | 猛攻对决 | SSR | 1 | 92.9% | 89,558 |
 | 折纸寄情 | SR | 5 | 87.4% | 84,294 |
 
-- [叫我棉被](https://www.bilibili.com/video/BV1VQ1WzRER9/)比较涂山小玉带各灵子的伤害，以花之舞 1 阶为 100%。
+- [叫我棉被](https://www.bilibili.com/video/BV1VQ1WzRER9/?t=144)比较涂山小玉带各灵子的伤害，以花之舞 1 阶为 100%。
 
 | 灵子 | 稀有度 | 阶 | 伤害比（叫我棉被） |
 | --- | --- | --- | --- |
@@ -165,7 +165,7 @@ sources:
 | 折纸寄情 | SR | 满 | 80.6% |
 | 折纸寄情 | SR | 1 | 76.6% |
 
-- [黑礼服え](https://www.bilibili.com/video/BV1oi1JzEEsY/)比较涂山小玉带各灵子的伤害，以花之舞 1 阶为 100%。
+- [黑礼服え](https://www.bilibili.com/video/BV1oi1JzEEsY/?t=540)比较涂山小玉带各灵子的伤害，以花之舞 1 阶为 100%。
 
 | 灵子 | 稀有度 | 阶 | 伤害比（黑礼服え） |
 | --- | --- | --- | --- |
@@ -177,7 +177,7 @@ sources:
 
 ## 涂山小玉的队友
 
-- [黑礼服え](https://www.bilibili.com/video/BV1oi1JzEEsY/)比较涂山小玉、枫糖与各三号位队友的首轮总伤，以[枫糖](/zh-cn/characters/maple/)、[米砂](/zh-cn/characters/metsa/)的队伍为 100%。
+- [黑礼服え](https://www.bilibili.com/video/BV1oi1JzEEsY/?t=764)比较涂山小玉、枫糖与各三号位队友的首轮总伤，以[枫糖](/zh-cn/characters/maple/)、[米砂](/zh-cn/characters/metsa/)的队伍为 100%。
 
 | 分组 | 队友 | 伤害比（黑礼服え） |
 | --- | --- | --- |
@@ -203,7 +203,7 @@ sources:
 
 ## 涂山小玉的定弦
 
-- [黑礼服え](https://www.bilibili.com/video/BV1oi1JzEEsY/)比较涂山小玉各定弦的首轮个人伤害，以 0 定弦为 100%。
+- [黑礼服え](https://www.bilibili.com/video/BV1oi1JzEEsY/?t=1079)比较涂山小玉各定弦的首轮个人伤害，以 0 定弦为 100%。
 
 | 定弦 | 伤害比（黑礼服え） | 较前一定弦 |
 | --- | --- | --- |
@@ -266,7 +266,7 @@ sources:
 
 ## 红宝石的灵子
 
-- [黑礼服え](https://www.bilibili.com/video/BV1tNCAzUERS/)比较红宝石带各灵子的伤害，以月下秘仪 1 阶为 100%。
+- [黑礼服え](https://www.bilibili.com/video/BV1tNCAzUERS/?t=330)比较红宝石带各灵子的伤害，以月下秘仪 1 阶为 100%。
 
 | 灵子 | 稀有度 | 阶 | 伤害比（黑礼服え） |
 | --- | --- | --- | --- |
@@ -296,7 +296,7 @@ sources:
 
 ## 红宝石的队友
 
-- [黑礼服え](https://www.bilibili.com/video/BV1tNCAzUERS/)比较红宝石在各队伍的首轮个人伤害，以[姬瑟贝露](/zh-cn/characters/cathbelle/)、[璐璐卡](/zh-cn/characters/luruka/)的队伍为 100%。
+- [黑礼服え](https://www.bilibili.com/video/BV1tNCAzUERS/?t=490)比较红宝石在各队伍的首轮个人伤害，以[姬瑟贝露](/zh-cn/characters/cathbelle/)、[璐璐卡](/zh-cn/characters/luruka/)的队伍为 100%。
 
 | 分组 | 队友 | 伤害比（黑礼服え） |
 | --- | --- | --- |
@@ -312,7 +312,7 @@ sources:
 
 ## 红宝石的奇波
 
-- [黑礼服え](https://www.bilibili.com/video/BV1tNCAzUERS/)比较红宝石的个人伤害，1 号位燎焰炽龙与 3 号位霆羽兽不变，只换 2 号位的奇波，以 2 号位带[梦华九尾](/zh-cn/kibo/menghuajiuwei/)为 100%。
+- [黑礼服え](https://www.bilibili.com/video/BV1tNCAzUERS/?t=564)比较红宝石的个人伤害，1 号位燎焰炽龙与 3 号位霆羽兽不变，只换 2 号位的奇波，以 2 号位带[梦华九尾](/zh-cn/kibo/menghuajiuwei/)为 100%。
 
 | 2 号位的奇波 | 伤害比（黑礼服え） | 个人伤害 |
 | --- | --- | --- |
@@ -322,7 +322,7 @@ sources:
 
 ## 红宝石的定弦
 
-- [黑礼服え](https://www.bilibili.com/video/BV1tNCAzUERS/)比较红宝石各定弦的伤害，固定打 12 枪，打完第 12 段回到第 7 段，以 0 定弦为 100%。
+- [黑礼服え](https://www.bilibili.com/video/BV1tNCAzUERS/?t=740)比较红宝石各定弦的伤害，固定打 12 枪，打完第 12 段回到第 7 段，以 0 定弦为 100%。
 
 | 定弦 | 伤害比（黑礼服え） | 较前一定弦 |
 | --- | --- | --- |
