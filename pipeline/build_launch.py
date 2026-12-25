@@ -48,18 +48,9 @@ from opencc import OpenCC
 
 # The slug rule of the records (pipeline/build_records.py) and the fingerprints
 # (pipeline/launch_signature.py); `-I` leaves this folder off sys.path.
-import importlib.util
-
-
-def _sibling(name):
-    spec = importlib.util.spec_from_file_location(name, Path(__file__).with_name(f'{name}.py'))
-    mod = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(mod)
-    return mod
-
-
-build_records = _sibling('build_records')
-launch_signature = _sibling('launch_signature').launch_signature
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import build_records
+from launch_signature import launch_signature
 
 ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / 'cache' / 'promilia'
