@@ -31,249 +31,33 @@
 // Being found: title, description, canonical, hreflang and sitemap (scripts/check-found.mjs).
 
 //
-// Speed (scripts/check-pool.mjs): the checks that parse a page's HTML run in worker threads, and
-// their result is kept under a hash of the page's files and these scripts, so an
-// unchanged page is not parsed again. The checks that compare a page with the rest of the site
-// (llms.txt, index.json, bundles, other languages) run on every page every time.
+// Speed (scripts/check-pool.mjs): the checks that parse a page's HTML are in
+// scripts/check-page.mjs. They run in worker threads, and their result is kept under a hash of
+// the page's files and the code they run, so an unchanged page is not parsed again. The checks
+// here compare a page with the rest of the site (llms.txt, index.json, bundles, other languages,
+// links, pending pages, the sidebar, what the home page reaches) and run on every page every
+// time.
 
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { createRequire } from 'node:module';
-import { SITE, LOCALES, LLMS_NOTES, localeOf, bareId, idInLocale, htmlPath, mdPath, llmsPath, withBase } from '../src/lib/site.mjs';
+import { SITE, LOCALES, LLMS_NOTES, localeOf, bareId, idInLocale, htmlPath, mdPath, llmsPath } from '../src/lib/site.mjs';
 import { bundlePath } from '../src/lib/llms.mjs';
-import { readPages, readPending } from '../src/lib/content-index.mjs';
-import { checkFound, headFacts } from './check-found.mjs';
-import { checkHeaderAndOutputs, checkSelfReference, checkOpening, checkCommunity, checkFootnotes } from './check-page-text.mjs';
-import { checkProse } from './prose-review.mjs';
-import { runPool, servePool, poolTask, PageCache, hash, fileHash, codeHash } from './check-pool.mjs';
+import { readPages, readPending, pageFiles } from '../src/lib/content-index.mjs';
+import { checkFound } from './check-found.mjs';
+import { TASKS, HEAD_TEXT, REACH, COMMUNITY, DECORATION, LIMIT, fileOf, isHome, isCommunity, normalize, required } from './check-page.mjs';
+import { checkProse, openUnits } from './prose-review.mjs';
+import { rawUnits } from './prose-units.mjs';
+import { runPool, servePool, poolTask, PageCache, hash, codeHash } from './check-pool.mjs';
+import { pageParts, readParts } from './check-parts.mjs';
 
 const ROOT = fileURLToPath(new URL('../', import.meta.url));
 const DIST = fileURLToPath(new URL('../dist/', import.meta.url));
-const LIMIT = 5000;
-// The top-level sidebar groups, in order, by the id of their first page (astro.config.mjs).
-const SECTIONS = ['characters', 'kibo', 'systems', 'community'];
 
 const read = (path) => readFileSync(join(DIST, path), 'utf8');
-const normalize = (text) => text.replace(/\s+/g, ' ').trim();
-const fileOf = (id) => (htmlPath(id) + 'index.html').slice(1);
-const isHome = (id) => id === 'index' || LOCALES.some((l) => l.dir === id);
-
-/** Fenced code blocks of a Markdown string, as trimmed strings. */
-function codeBlocks(markdown) {
-	return [...markdown.matchAll(/^```[^\n]*\n([\s\S]*?)^```/gm)].map((m) => m[1].trim());
-}
-/** ATX headings of a Markdown string outside code blocks, as `level text`. */
-function headings(markdown) {
-	const withoutCode = markdown.replace(/^```[^\n]*\n[\s\S]*?^```/gm, '');
-	return [...withoutCode.matchAll(/^(#{1,6}) (.+)$/gm)].map((m) => `${m[1].length} ${m[2].trim()}`);
-}
-
-// jsdom, Readability and Turndown load only where a page is parsed: a run whose pages are all
-// cached does without them.
-const require = createRequire(import.meta.url);
-let parser;
-const loadParser = () => {
-	if (!parser) {
-		const TurndownService = require('turndown');
-		parser = {
-			JSDOM: require('jsdom').JSDOM,
-			Readability: require('@mozilla/readability').Readability,
-			turndown: new TurndownService({ headingStyle: 'atx', codeBlockStyle: 'fenced' }),
-		};
-	}
-	return parser;
-};
-// A JSDOM window holds its whole document until it is closed and the event loop has turned;
-// the checks run out of memory unless each page's windows are closed and the loop yields
-// before the next page (scripts/check-pool.mjs yields).
-const openWindows = [];
-const jsdom = (html, options) => {
-	const dom = new (loadParser().JSDOM)(html, options);
-	openWindows.push(dom.window);
-	return dom;
-};
-const closeWindows = () => {
-	while (openWindows.length) openWindows.pop().close();
-};
-
-/**
- * The checks of one page that parse its HTML. They read the page's HTML and Markdown twin,
- * its frontmatter and, on a home page, the pages of its language that it may link: the cache
- * key covers exactly these. Returns the problems and the <head> facts for check-found.
- */
-function checkPageHtml({ id, data, mine }) {
-	const out = [];
-	const fail = (page, message) => out.push(`${page}: ${message}`);
-	const { Readability, turndown } = loadParser();
-	const md = read(mdPath(id).slice(1));
-	const html = read(fileOf(id));
-	const dom = jsdom(html, { url: SITE + htmlPath(id) });
-	const doc = dom.window.document;
-	const head = headFacts(doc.head);
-
-	// 1. Pairing
-	const alternate = doc.querySelector('link[rel="alternate"][type="text/markdown"]');
-	if (alternate?.getAttribute('href') !== SITE + mdPath(id)) fail(id, 'missing or wrong <link rel="alternate" type="text/markdown">');
-	if (!doc.querySelector(`main a[href="${withBase(mdPath(id))}"]`)) fail(id, 'no visible link to the Markdown twin inside <main>');
-	if (!doc.querySelector('script[type="application/ld+json"]')) fail(id, 'missing JSON-LD');
-
-	// 7. The pointer for agents
-	const note = doc.querySelector('main .agent-note');
-	if (!note?.textContent.includes(SITE + mdPath(id)) || !note.textContent.includes(SITE + llmsPath(localeOf(id)))) fail(id, 'missing hidden pointer to the Markdown twin and the page list');
-	if (note && (note.hasAttribute('hidden') || note.getAttribute('aria-hidden') === 'true' || note.getAttribute('style'))) {
-		fail(id, 'the pointer for agents must be hidden by CSS class only, or extractors drop it');
-	}
-
-	// 3. First 5,000 characters of the HTML.
-	const required = [
-		['answer', data.description],
-		['scope', data.appliesTo],
-		['caveat', data.caveat],
-	];
-	// Readability changes the document it reads: it reads a copy made before anything is removed.
-	const pristine = doc.cloneNode(true);
-	// Worst case for HTML: a fetch tool that keeps the whole body, navigation included.
-	for (const el of doc.querySelectorAll('script, style, template, svg')) el.remove();
-	const bodyHead = normalize(doc.body.textContent).slice(0, LIMIT);
-	for (const [name, text] of required) {
-		if (!bodyHead.includes(normalize(String(text)))) fail(id, `${name} not within the first ${LIMIT} characters of the full HTML text`);
-	}
-
-	// 4. Equivalence, on the article that a readability-style extractor keeps.
-	const article = new Readability(pristine).parse();
-	const mainEl = doc.querySelector('main');
-	const extracted = turndown.turndown(mainEl.innerHTML);
-	const mdBody = md.slice(md.indexOf('\n---\n') + 5);
-	const wantHeadings = headings(mdBody).map((h) => normalize(h.replace(/`/g, '')));
-	const gotHeadings = headings(extracted)
-		.filter((h) => !h.startsWith('1 '))
-		.map((h) => normalize(h.replace(/\\/g, '').replace(/`/g, '')));
-	if (JSON.stringify(wantHeadings) !== JSON.stringify(gotHeadings)) {
-		fail(id, `headings differ between HTML and Markdown twin\n    md:   ${wantHeadings.join(' | ')}\n    html: ${gotHeadings.join(' | ')}`);
-	}
-	// The same headings on the article a readability-style extractor keeps: a heading it
-	// drops leaves the rows below it under the previous heading (Starlight's anchor label as
-	// link text did this to short headings; src/lib/anchor-label.mjs moves it to aria-label).
-	const keptHeadings = article ? headings(turndown.turndown(article.content))
-		.filter((h) => !h.startsWith('1 '))
-		.map((h) => normalize(h.replace(/\\/g, '').replace(/`/g, ''))) : [];
-	if (JSON.stringify(wantHeadings) !== JSON.stringify(keptHeadings)) {
-		fail(id, `a readability-style extractor drops headings\n    md:   ${wantHeadings.join(' | ')}\n    kept: ${keptHeadings.join(' | ')}`);
-	}
-	const wantCode = codeBlocks(mdBody).map(normalize);
-	const gotCode = [...mainEl.querySelectorAll('pre')].map((pre) => {
-		const lines = [...pre.querySelectorAll('.ec-line')];
-		const text = lines.length ? lines.map((l) => l.textContent).join('\n') : pre.textContent;
-		return normalize(text);
-	});
-	if (JSON.stringify(wantCode) !== JSON.stringify(gotCode)) {
-		fail(id, `code blocks differ between HTML (${gotCode.length}) and Markdown twin (${wantCode.length})`);
-		for (let i = 0; i < Math.max(wantCode.length, gotCode.length); i++) {
-			if (wantCode[i] !== gotCode[i]) {
-				out.push(`    block ${i + 1}\n      md:   ${wantCode[i]}\n      html: ${gotCode[i]}`);
-				break;
-			}
-		}
-	}
-	if (!article || !normalize(article.textContent).includes(normalize(String(data.description)))) {
-		fail(id, 'a readability-style extractor does not keep the answer');
-	}
-	if (article && !article.textContent.includes(SITE + mdPath(id))) {
-		fail(id, 'a readability-style extractor does not keep the pointer to the Markdown twin');
-	}
-
-	// The home page reaches every page of its language in at most two steps: it links the
-	// page itself, or an index page that links it, each within the first 5,000 characters
-	// an extractor returns. A page that neither lists is one an agent cannot find.
-	if (isHome(id)) {
-		// A game wiki's home page shows an official key visual of the game (root AGENTS.md, Visible page).
-		if (!/<img[^>]+src="[^"]*\/art\/key-visual\.webp"/.test(html)) fail(id, 'the home page shows no key visual (/art/key-visual.webp)');
-		// A game wiki's home page says in its answer line what the game is: its name and when it came out,
-		// not a list of what the site holds (root AGENTS.md, Content contract).
-		{
-			const game = String(data.title).replace(/\s*(wiki|위키)$/i, '');
-			if (!String(data.description).includes(game) || !/\d{4}-\d{2}-\d{2}/.test(String(data.description)))
-				fail(id, `the home page's description does not say what ${game} is (its name and its release date)`);
-		}
-		const head = turndown.turndown(article?.content ?? '').slice(0, LIMIT);
-		const direct = mine.filter((other) => head.includes(`(${withBase(htmlPath(other))})`) || head.includes(`(${SITE}${htmlPath(other)})`));
-		const indexHeads = direct.map((other) => {
-			const parsed = new Readability(jsdom(read(fileOf(other)), { url: SITE + htmlPath(other) }).window.document).parse();
-			return turndown.turndown(parsed?.content ?? '').slice(0, LIMIT);
-		});
-		for (const other of mine) {
-			if (direct.includes(other)) continue;
-			const link = [`(${withBase(htmlPath(other))})`, `(${SITE}${htmlPath(other)})`];
-			if (!indexHeads.some((h) => link.some((l) => h.includes(l)))) {
-				fail(id, `${htmlPath(other)} is linked neither from the home page nor from an index page it links, within the first ${LIMIT} extracted characters`);
-			}
-		}
-	}
-
-	// Header, page notes and page text (scripts/check-page-text.mjs): the header links the
-	// sections in the sidebar's order, the page notes link the twin, llms.txt and index.json,
-	// and no text in <main> is about the site or the page.
-	checkHeaderAndOutputs(doc, id, fail, {
-		sections: SECTIONS.map((s) => withBase(htmlPath(idInLocale(s, localeOf(id))))),
-		outputs: [withBase(mdPath(id)), withBase(llmsPath(localeOf(id))), withBase('/index.json')],
-	});
-	checkSelfReference(doc, id, fail);
-	checkOpening(doc, id, fail);
-	checkFootnotes(doc, id, fail, (data.sources || []).map((s) => s.url.replace(/\/$/, '')));
-	// The community section: every judgment links its source or names one its h2 section linked.
-	if (bareId(id) === 'community' || bareId(id).startsWith('community/')) {
-		checkCommunity(doc, id, fail, (data.sources || []).map((s) => s.url.replace(/\/$/, '')));
-	}
-
-	// 5. No decoration leak into extracted text.
-	const visible = normalize(doc.body.textContent);
-	for (const [name, pattern] of [
-		['footnote back-link glyph', /↩/],
-		// Add a pattern here for every piece of text the skin draws with CSS `content`.
-		['four-point star before a section name or the site name', /\u2726/],
-	]) {
-		if (pattern.test(visible)) fail(id, `decoration leaked into page text: ${name}`);
-	}
-	// The skin draws a star before each section heading. It may not be typed into one.
-	for (const h of doc.querySelectorAll('main h1, main h2, main h3')) {
-		if (/^[\u2726\u2727\u2605\u2606]/.test(h.textContent.trim())) fail(id, `decoration typed into a heading: ${h.textContent.trim().slice(0, 40)}`);
-	}
-
-	closeWindows();
-	return { failures: out, head };
-}
-
-// A Starlight English fallback at the address of a pending page is not a page of its language:
-// noindex, no hreflang, no JSON-LD, not searched.
-function checkFallback({ file }) {
-	const out = [];
-	const head = jsdom(read(file)).window.document;
-	if (head.querySelector('meta[name="robots"]')?.getAttribute('content') !== 'noindex') out.push(`${file}: fallback page without <meta name="robots" content="noindex">`);
-	if (head.querySelector('link[hreflang]')) out.push(`${file}: fallback page with hreflang links`);
-	if (head.querySelector('script[type="application/ld+json"]')) out.push(`${file}: fallback page with JSON-LD`);
-	if (head.querySelector('[data-pagefind-body]')) out.push(`${file}: fallback page in the site search`);
-	closeWindows();
-	return { failures: out };
-}
-
-// 9. A wrong URL is not a dead end: the 404 page links each language's home and page list.
-function checkNotFound() {
-	const out = [];
-	const notFound = jsdom(read('404.html')).window.document;
-	for (const locale of LOCALES) {
-		for (const href of [locale.dir ? `/${locale.dir}/` : '/', llmsPath(locale)].map(withBase)) {
-			if (!notFound.querySelector(`main a[href="${href}"]`)) out.push(`404.html: no link to ${href}`);
-		}
-	}
-	closeWindows();
-	return { failures: out };
-}
-
-const TASKS = { page: checkPageHtml, fallback: checkFallback, notFound: checkNotFound };
 
 if (poolTask('check-dist')) {
-	await servePool((item) => TASKS[item.task](item));
+	await servePool((item) => TASKS[item.task](item, rawUnits));
 } else {
 	await main();
 }
@@ -287,16 +71,38 @@ async function main() {
 		process.exit(1);
 	}
 
+	function htmlFiles(dir) {
+		return readdirSync(dir, { withFileTypes: true }).flatMap((e) =>
+			e.isDirectory()
+				? e.name.startsWith('_') || e.name === 'pagefind'
+					? []
+					: htmlFiles(join(dir, e.name))
+				: e.name.endsWith('.html')
+					? [relative(DIST, join(dir, e.name)).replace(/\\/g, '/')]
+					: []
+		);
+	}
+	const files = htmlFiles(DIST);
+	const PAGE = 'scripts/check-page.mjs';
+	// Every page's three files: HTML, twin, source.
+	const twinOf = (file) => (file === 'index.html' ? 'index.md' : file.replace(/\/index\.html$/, '.md'));
+	const reading = readParts([...files.flatMap((file) => [join(DIST, file), join(DIST, twinOf(file))]).filter((path) => path.endsWith('.html') || existsSync(path)), ...pageFiles()]);
+	// The threads start once this one pauses; the kept results are read while they work.
+	await new Promise((resolve) => setImmediate(resolve));
 	const cache = new PageCache(ROOT, 'check-dist');
-	const code = codeHash(ROOT);
-	const pages = readPages({ cache, key: (text) => hash(code, text) });
+	const [readCode, pageCode, markdownCode, communityCode, open] = await Promise.all([
+		codeHash(ROOT, 'src/lib/content-index.mjs', ['readPages']),
+		codeHash(ROOT, PAGE, ['checkPageHtml', 'checkFallback', 'checkNotFound', 'readSidebar']),
+		codeHash(ROOT, PAGE, ['readMarkdown']),
+		codeHash(ROOT, PAGE, ['checkCommunityPage']),
+		// 12. The prose ledger reads every page too: where both need a page, it is parsed once.
+		openUnits(DIST, reading),
+		reading,
+	]);
+	const pages = readPages({ cache, key: (file) => hash(readCode, pageParts(file).rest) });
 	const byId = new Map(pages.map((p) => [p.id, p]));
 	const ids = new Set(byId.keys());
 	const english = pages.filter((p) => localeOf(p.id) === LOCALES[0]);
-
-	// The prose ledger reads every page in threads of its own; it runs alongside the checks below.
-	const prose = [];
-	const proseDone = checkProse((page, message) => prose.push(`${page}: ${message}`), DIST).catch((error) => error);
 
 	// Partial languages. records/pending.json lists, per content folder, the English pages that
 	// language does not have yet. Every other English page must exist in every language.
@@ -326,8 +132,6 @@ async function main() {
 		if (!ids.has(bareId(id))) fail(id, `no English page ${bareId(id)}`);
 	}
 
-	/** Prose of a Markdown body: code blocks removed. */
-	const prose_ = (body) => body.replace(/^```[^\n]*\n[\s\S]*?^```/gm, '');
 	/** Whether an internal link names a file (an image) rather than a page. */
 	const isFile = (path) => /\.[a-z0-9]+$/i.test(path);
 	/** Page id named by an internal link path: `/ja/operators/` -> `ja/operators`, `/` -> `index`. */
@@ -335,11 +139,6 @@ async function main() {
 		const trimmed = path.replace(/^\/+|\/+$/g, '');
 		return trimmed === '' ? 'index' : trimmed;
 	}
-	/** Internal link paths of a body outside code, in order. */
-	const internalLinks = (body) => [...prose_(body).matchAll(/\]\((\/[^)\s#]*)/g)].map((m) => m[1]);
-	/** Link targets of a body: pages without their language prefix, files as written. */
-	const linkTargets = (body) => new Set(internalLinks(body).map((path) => (isFile(path) ? path : bareId(idFromLink(path)))));
-
 	/** Each language's llms.txt, by locale. */
 	const llmsTxt = new Map(LOCALES.map((l) => [l, read(llmsPath(l).slice(1))]));
 	const indexJson = JSON.parse(read('index.json'));
@@ -365,25 +164,7 @@ async function main() {
 		b.collapsed ??= normalize(b.raw);
 		return b.collapsed.includes(text);
 	};
-	/** Markdown twins, each read once. */
-	const twins = new Map();
-	const readTwin = (id) => {
-		if (!twins.has(id)) twins.set(id, read(mdPath(id).slice(1)));
-		return twins.get(id);
-	};
-
 	// Every HTML file in dist must belong to a known page (or be the 404 page).
-	function htmlFiles(dir) {
-		return readdirSync(dir, { withFileTypes: true }).flatMap((e) =>
-			e.isDirectory()
-				? e.name.startsWith('_') || e.name === 'pagefind'
-					? []
-					: htmlFiles(join(dir, e.name))
-				: e.name.endsWith('.html')
-					? [relative(DIST, join(dir, e.name)).replace(/\\/g, '/')]
-					: []
-		);
-	}
 	const expectedHtml = new Set(pages.map((p) => fileOf(p.id)));
 	/** Starlight's English fallbacks at the addresses of pending pages: file -> locale page id. */
 	const fallbackHtml = new Map(
@@ -391,13 +172,13 @@ async function main() {
 	);
 	/** Work for the threads: each item with the key of its cached result. */
 	const work = [];
-	for (const file of htmlFiles(DIST)) {
+	for (const file of files) {
 		if (file === '404.html' || expectedHtml.has(file)) continue;
 		if (!fallbackHtml.has(file)) {
 			fail(file, 'HTML page without a content entry');
 			continue;
 		}
-		work.push({ item: { task: 'fallback', file }, key: hash(code, 'fallback', file, readFileSync(join(DIST, file))) });
+		work.push({ item: { task: 'fallback', file }, key: hash(pageCode, 'fallback', file, readFileSync(join(DIST, file))) });
 	}
 	// No output for agents names a fallback address or a twin of one.
 	const fallbackUrls = [...fallbackHtml.values()].flatMap((id) => [SITE + htmlPath(id), SITE + mdPath(id)]);
@@ -416,7 +197,7 @@ async function main() {
 	// the page's HTML in the threads, unless the cache holds their result.
 	/** Page id -> problems found here, in page order; the threads' problems follow each page's. */
 	const own = new Map();
-	const htmlHash = new Map();
+	const parts = new Map();
 	const present = pages.filter(({ id }) => {
 		if (!existsSync(join(DIST, fileOf(id)))) {
 			fail(id, `missing HTML page ${fileOf(id)}`);
@@ -426,14 +207,53 @@ async function main() {
 			fail(id, `missing Markdown twin ${mdPath(id).slice(1)}`);
 			return false;
 		}
-		htmlHash.set(id, fileHash(join(DIST, fileOf(id))));
+		parts.set(id, { ...pageParts(join(DIST, fileOf(id))), twin: pageParts(join(DIST, mdPath(id).slice(1))).rest });
 		return true;
 	});
-	for (const { id, data, body } of present) {
+	/** The pages of each language, by locale. */
+	const ofLocale = new Map(LOCALES.map((l) => [l, pages.filter((p) => localeOf(p.id) === l).map((p) => p.id)]));
+	const cached = async (list) => {
+		const todo = list.filter((w) => !cache.has(w.key));
+		const results = await runPool(new URL(import.meta.url), 'check-dist', todo.map((w) => w.item));
+		const fresh = new Map(todo.map((w, n) => [w, results[n]]));
+		for (const [w, r] of fresh) cache.set(w.key, r);
+		return list.map((w) => (fresh.has(w) ? fresh.get(w) : cache.get(w.key)));
+	};
+	// The text of each sidebar. The key of a page's checks leaves its sidebar out but for what the
+	// patterns of DECORATION find in it, ends included, where a match could reach into the page.
+	const sidebarList = [...new Set([...parts.values()].map((p) => p.sidebar))].filter(Boolean);
+	const sidebarTexts = await cached(sidebarList.map((sidebar) => ({ item: { task: 'sidebar', sidebar }, key: hash(pageCode, 'sidebar', sidebar) })));
+	const sidebars = new Map(sidebarList.map((sidebar, n) => {
+		const text = sidebarTexts[n];
+		const marks = DECORATION.map(([, pattern]) => text.match(new RegExp(pattern.source, `${pattern.flags.replace('g', '')}g`)) ?? []);
+		return [sidebar, { text, key: hash(marks, text.slice(0, 8), text.slice(-8)) }];
+	}));
+	sidebars.set('', { text: '', key: '' });
+	// What the checks read of each page's Markdown (scripts/check-page.mjs, readMarkdown).
+	// A page without its HTML is compared with the other languages all the same.
+	const withTwin = pages.filter(({ id }) => existsSync(join(DIST, mdPath(id).slice(1))));
+	const markdownTexts = await cached(withTwin.map(({ id, data, file }) => ({ item: { task: 'markdown', id, data, file }, key: hash(markdownCode, 'markdown', id, required(data), pageParts(file).rest, pageParts(join(DIST, mdPath(id).slice(1))).rest) })));
+	const markdown = new Map(withTwin.map(({ id }, n) => [id, markdownTexts[n]]));
+	/** Link targets of a page, sorted, each once: pages without their language prefix, files as written. */
+	const targetsOf = new Map();
+	const linkTargetsOf = (id) => {
+		if (!targetsOf.has(id)) targetsOf.set(id, [...new Set(markdown.get(id).links.map((path) => (isFile(path) ? path : bareId(idFromLink(path)))))].sort());
+		return targetsOf.get(id);
+	};
+	/** What the languages of a page must share, as strings, computed once per page. */
+	const json = (value) => JSON.stringify(value ?? null);
+	const shared = new Map(pages.map(({ id, data }) => [id, {
+		lastVerified: json(data.lastVerified),
+		effectiveDate: json(data.effectiveDate),
+		// The page title in one language is an alias in the other, so compare the whole set of names.
+		names: data.aliases ? json([data.title, ...data.aliases].map(String).sort()) : null,
+		sources: json(data.sources?.map((s) => s.url)),
+	}]));
+	for (const { id, data } of present) {
 		const out = [];
 		own.set(id, out);
 		const failHere = (page, message) => out.push(`${page}: ${message}`);
-		const md = readTwin(id);
+		const text = markdown.get(id);
 
 		// 1. Pairing, 7. Bundles
 		if (!llmsTxt.get(localeOf(id)).includes(SITE + mdPath(id))) failHere(id, `Markdown twin not listed in ${llmsPath(localeOf(id))}`);
@@ -445,10 +265,7 @@ async function main() {
 		}
 
 		// 2. Clean Markdown
-		const mdProse = md.replace(/^```[^\n]*\n[\s\S]*?^```/gm, '').replace(/`[^`\n]*`/g, '');
-		if (/<[A-Z][A-Za-z]*[\s/>]/.test(mdProse)) failHere(id, 'JSX component tag in Markdown twin');
-		if (/^import\s.+from\s/m.test(mdProse)) failHere(id, 'MDX import in Markdown twin');
-		if (/^:::/m.test(mdProse)) failHere(id, '`:::` directive in Markdown twin');
+		out.push(...text.unclean);
 
 		// The answer under the title is one short sentence: LOCALES gives each language's limit
 		// (English 110, Chinese 70, Japanese 70, Korean 90 characters).
@@ -468,19 +285,12 @@ async function main() {
 		if (String(data.description).length > maxAnswer) failHere(id, `description is ${String(data.description).length} characters; the limit is ${maxAnswer}`);
 
 		// 3. First 5,000 characters of the Markdown twin.
-		const mdHead = normalize(md.slice(0, LIMIT));
-		for (const [name, text] of [
-			['answer', data.description],
-			['scope', data.appliesTo],
-			['caveat', data.caveat],
-		]) {
-			if (!mdHead.includes(normalize(String(text)))) failHere(id, `${name} not within the first ${LIMIT} characters of the Markdown twin`);
-		}
+		out.push(...text.late);
 
 		// 6. Language parity
 		const mine = localeOf(id);
 		// Links stay inside the page's language and never lead to a page that language lacks.
-		for (const path of internalLinks(body).filter((path) => !isFile(path))) {
+		for (const path of text.links.filter((path) => !isFile(path))) {
 			if (localeOf(idFromLink(path)) !== mine) failHere(id, `link ${path} leaves the page's language`);
 			else if (isPending(bareId(idFromLink(path)), mine)) failHere(id, `link ${path} leads to a page ${mine.label} does not have yet (records/pending.json)`);
 			else if (!ids.has(idFromLink(path))) failHere(id, `link ${path} leads to no page`);
@@ -492,49 +302,119 @@ async function main() {
 				// Reported once, above, for each English page a language lacks.
 				continue;
 			}
-			const twin = byId.get(otherId).data;
-			const same = (a, b) => JSON.stringify(a ?? null) === JSON.stringify(b ?? null);
-			if (!same(data.lastVerified, twin.lastVerified)) failHere(id, `lastVerified differs from ${otherId}`);
-			if (!same(data.effectiveDate, twin.effectiveDate)) failHere(id, `effectiveDate differs from ${otherId}`);
-			// The page title in one language is an alias in the other, so compare the whole set of names.
-			const names = (d) => (d.aliases ? [d.title, ...d.aliases].map(String).sort() : null);
-			if (Boolean(data.aliases) !== Boolean(twin.aliases)) failHere(id, `aliases present in only one of ${id} and ${otherId}`);
-			else if (data.aliases && !same(names(data), names(twin))) failHere(id, `title and aliases do not name the same set as ${otherId}`);
-			if (!same(data.sources?.map((s) => s.url), twin.sources?.map((s) => s.url))) failHere(id, `source URLs differ from ${otherId}`);
-			const otherMd = readTwin(otherId);
-			if (!same(codeBlocks(md), codeBlocks(otherMd))) failHere(id, `code blocks differ from ${otherId}`);
-			if (headings(md).length !== headings(otherMd).length) failHere(id, `number of headings differs from ${otherId}`);
+			const here = shared.get(id);
+			const there = shared.get(otherId);
+			if (here.lastVerified !== there.lastVerified) failHere(id, `lastVerified differs from ${otherId}`);
+			if (here.effectiveDate !== there.effectiveDate) failHere(id, `effectiveDate differs from ${otherId}`);
+			if ((here.names === null) !== (there.names === null)) failHere(id, `aliases present in only one of ${id} and ${otherId}`);
+			else if (here.names !== there.names) failHere(id, `title and aliases do not name the same set as ${otherId}`);
+			if (here.sources !== there.sources) failHere(id, `source URLs differ from ${otherId}`);
+			// The twin of a page in another language; a missing one stops the run, as it did before.
+			const otherText = markdown.get(otherId);
+			if (text.code !== otherText.code) failHere(id, `code blocks differ from ${otherId}`);
+			if (text.headings !== otherText.headings) failHere(id, `number of headings differs from ${otherId}`);
 			// The same link targets, except links to pages that either language lacks.
 			const lacking = (bare) => isPending(bare, mine) || isPending(bare, other);
-			const targets = (pageId) => [...linkTargets(byId.get(pageId).body)].filter((t) => !lacking(t)).sort();
+			const targets = (pageId) => linkTargetsOf(pageId).filter((t) => !lacking(t));
 			const a = targets(id);
 			const b = targets(otherId);
-			if (!same(a, b)) {
+			if (json(a) !== json(b)) {
 				failHere(id, `link targets differ from ${otherId}: only here ${a.filter((t) => !b.includes(t)).join(' ') || '-'}; only there ${b.filter((t) => !a.includes(t)).join(' ') || '-'}`);
 			}
 		}
 
-		// A home page's check reads the pages of its language that it links.
-		const mineIds = isHome(id) ? pages.filter((p) => p.id !== id && localeOf(p.id) === mine).map((p) => p.id) : [];
+		const { rest, sidebar, twin } = parts.get(id);
 		work.push({
-			item: { task: 'page', id, data, mine: mineIds },
-			key: hash(code, 'page', id, data, htmlHash.get(id), md, mineIds.map((other) => [other, htmlHash.get(other)])),
+			item: { task: 'page', id, data, split: Boolean(sidebar) },
+			key: hash(pageCode, 'page', id, data, rest, sidebars.get(sidebar).key, twin),
+			sidebar,
 		});
+		if (isCommunity(id)) {
+			const sources = (data.sources || []).map((s) => s.url);
+			work.push({ item: { task: 'community', id, sources }, key: hash(communityCode, 'community', id, sources, rest) });
+		}
 	}
-	work.push({ item: { task: 'notFound' }, key: hash(code, 'notFound', readFileSync(join(DIST, '404.html'))) });
+	work.push({ item: { task: 'notFound' }, key: hash(pageCode, 'notFound', readFileSync(join(DIST, '404.html'))) });
 
-	const todo = work.filter((w) => !cache.has(w.key));
-	const results = await runPool(new URL(import.meta.url), 'check-dist', todo.map((w) => w.item));
-	todo.forEach((w, n) => cache.set(w.key, results[n]));
-	const fresh = new Map(todo.map((w, n) => [w, results[n]]));
-	const resultOf = (w) => (fresh.has(w) ? fresh.get(w) : cache.get(w.key));
-	const heads = new Map();
+	// A page whose article an extractor may take the sidebar into is kept under its sidebar too:
+	// its first key then holds that alone.
+	const keyWith = (w) => hash(w.key, w.sidebar);
+	const needsSidebar = (w) => Boolean(w.sidebar) && cache.has(w.key) && cache.get(w.key).sidebar === true;
+	// The first time a sidebar is seen, the three shortest pages that carry it are checked with it:
+	// there an extractor is most likely to take in what is around the article.
+	const again = new Set();
+	const carriers = new Map();
 	for (const w of work) {
-		const result = resultOf(w);
-		if (w.item.task === 'page') {
-			failures.push(...own.get(w.item.id), ...result.failures);
-			heads.set(w.item.id, result.head);
-		} else failures.push(...result.failures);
+		if (!w.sidebar) continue;
+		if (!carriers.has(w.sidebar)) carriers.set(w.sidebar, []);
+		carriers.get(w.sidebar).push(w);
+	}
+	for (const [sidebar, list] of carriers) {
+		const key = hash(pageCode, 'seen', sidebar);
+		if (cache.has(key)) {
+			cache.get(key);
+			continue;
+		}
+		for (const w of list.sort((a, b) => markdown.get(a.item.id).length - markdown.get(b.item.id).length).slice(0, 3)) again.add(w);
+		cache.set(key, true);
+	}
+	const keyOf = (w) => (needsSidebar(w) ? keyWith(w) : w.key);
+	const todo = work.filter((w) => again.has(w) || !cache.has(keyOf(w)));
+	for (const { item } of todo) if (item.task === 'page') item.prose = open.todo.get(htmlPath(item.id).slice(1))?.page;
+	const results = await runPool(new URL(import.meta.url), 'check-dist', todo.map((w) => w.item));
+	const fresh = new Map(todo.map((w, n) => [w, results[n]]));
+	for (const [w, { units, own, ...result }] of fresh) {
+		if (units) open.add(w.item.prose.path, units);
+		if (w.item.task === 'page' && own !== hash(sidebars.get(w.sidebar).text)) throw new Error(`${w.item.id}: its sidebar's text is not what scripts/check-pool.mjs reads`);
+		if (result.sidebar) {
+			cache.set(w.key, { sidebar: true });
+			cache.set(keyWith(w), result);
+		} else cache.set(w.key, result);
+		fresh.set(w, result);
+	}
+	/** Page id -> result of its checks, with its sidebar; of the checks of the community section. */
+	const pageResults = new Map();
+	const communityResults = new Map();
+	const resultOf = new Map(work.map((w) => [w, fresh.get(w) ?? cache.get(keyOf(w))]));
+	for (const [w, result] of resultOf) {
+		if (w.item.task === 'page') pageResults.set(w.item.id, { ...result, sidebar: w.sidebar });
+		else if (w.item.task === 'community') communityResults.set(w.item.id, result);
+	}
+
+	// What a page's own check leaves to this one.
+	// 3. First 5,000 characters of the HTML: what is required comes `to` characters in and the
+	// sidebar's text; where that is too far, or not known, the page itself is read.
+	const far = work.filter((w) => w.item.task === 'page').filter(({ item: { id } }) => {
+		const { to, sidebar } = pageResults.get(id);
+		return to === null || to + sidebars.get(sidebar).text.length > LIMIT;
+	});
+	const farResults = await runPool(new URL(import.meta.url), 'check-dist', far.map(({ item: { id, data } }) => ({ task: 'headText', id, data })));
+	const headTextOf = new Map(far.map(({ item }, n) => [item.id, farResults[n].failures]));
+
+	// The home page reaches every page of its language in at most two steps: it links the
+	// page itself, or an index page that links it, each within the first 5,000 characters
+	// an extractor returns. A page that neither lists is one an agent cannot find.
+	const linksOf = (list) => new Set(list.flatMap((id) => pageResults.get(id)?.links ?? []));
+	const checkReach = (id) => {
+		const mine = ofLocale.get(localeOf(id)).filter((other) => other !== id);
+		const linked = linksOf([id]);
+		const fromIndexes = linksOf(mine.filter((other) => linked.has(htmlPath(other))));
+		return mine
+			.map(htmlPath)
+			.filter((path) => !linked.has(path) && !fromIndexes.has(path))
+			.map((path) => `${id}: ${path} is linked neither from the home page nor from an index page it links, within the first ${LIMIT} extracted characters`);
+	};
+	const FINDERS = {
+		[HEAD_TEXT.find]: (id) => headTextOf.get(id) ?? [],
+		[REACH.find]: checkReach,
+		[COMMUNITY.find]: (id) => communityResults.get(id).failures,
+	};
+	const heads = new Map();
+	for (const [{ item }, result] of resultOf) {
+		if (item.task === 'page') {
+			failures.push(...own.get(item.id), ...result.failures.flatMap((f) => (typeof f === 'string' ? [f] : FINDERS[f.find](item.id))));
+			heads.set(item.id, result.head);
+		} else if (item.task !== 'community') failures.push(...result.failures);
 	}
 
 	// 8. llms.txt: what an agent must know before it answers, the bundles and the other
@@ -564,9 +444,7 @@ async function main() {
 	if (!/^Content-Signal: /m.test(robots)) fail('robots.txt', 'no Content-Signal line');
 
 	// 12. Prose ledger: text the site writes itself, read once by a reader.
-	const proseError = await proseDone;
-	if (proseError) throw proseError;
-	failures.push(...prose);
+	await checkProse(fail, DIST, open);
 
 	checkFound(DIST, pages, fail, { heads });
 	cache.save();
