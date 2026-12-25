@@ -126,7 +126,6 @@ def characters(names_tw):
             'name_tw': (official or {}).get('name') or s2tw.convert(cn),
             'name_tw_source': 'official-tw' if official else 'converted',
             'romaji': romaji,
-            'romaji_source': 'official-tw' if official else 'bwiki-english',
             'romaji_former': former(prev.get(f.get('id')), romaji),
             'rarity': f.get('稀有度'),
             'class': s2tw.convert(f.get('职业', '')),
@@ -139,7 +138,6 @@ def characters(names_tw):
             'release_version': f.get('实装版本'),
             'release_date': f.get('实装日期'),
             'cv_ja': f.get('日语CV') or None,
-            'cv_zh': f.get('汉语CV') or None,
             'skills': skills,
             'source': {'title': title, 'revid': page['revid'], 'timestamp': page['timestamp']},
         })
@@ -201,9 +199,7 @@ def kibo(names_tw):
             'line': s2tw.convert(f.get('进化系列', '')) or None,
             'evolves_from': s2tw.convert(f.get('进化上级', '')) or None,
             'evolves_to': s2tw.convert(f.get('进化下级', '')) or None,
-            'evolve_level': f.get('进化下级等级') or None,
             'saddles': ride.get(cn, []),
-            'page': True,
             'source': {'title': title, 'revid': page['revid'], 'timestamp': page['timestamp']},
         })
     seen = {}
@@ -249,7 +245,6 @@ def lingzi():
             'class': s2tw.convert(f.get('职业', '')) or None,
             'stat': s2tw.convert(f.get('属性', '')),
             'stat_1': f.get('属性值'), 'stat_100': f.get('100属性值'),
-            'hp_1': f.get('基础生命'), 'atk_1': f.get('基础攻击'), 'def_1': f.get('基础防御'),
             'hp_100': f.get('100基础生命'), 'atk_100': f.get('100基础攻击'), 'def_100': f.get('100基础防御'),
             'skill': lingzi_name_tw(f.get('技能', ''), names),
             'skill_fp': hashlib.sha1(((f.get('技能描述') or '') + (f.get('满星技能描述') or '')).encode()).hexdigest()[:8],
