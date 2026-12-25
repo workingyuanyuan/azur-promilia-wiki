@@ -29,8 +29,6 @@ s2tw = OpenCC('s2tw')
 ELEMENTS = ['火', '水', '風', '雷', '冰', '木', '地', '光', '暗', '無']
 # Element of a page as the game names it (mainland text) -> Traditional.
 ELEMENT_TW = {'火': '火', '水': '水', '风': '風', '雷': '雷', '冰': '冰', '木': '木', '地': '地', '光': '光', '暗': '暗', '无': '無'}
-# Test names in the mainland community (BWIKI 实装版本) -> how pages write them.
-BUILD = {'一测': '第一次測試', '二测': '第二次測試', '三测': '第三次測試（星至測試）', '四测': '第四次測試（恆序測試）', '1.0': '公測 1.0'}
 
 
 def template(wikitext, name):
@@ -221,9 +219,6 @@ def kibo(names_tw):
     return sorted(out, key=lambda k: (order.get(k['element'].split('、')[0], 99), k['slug']))
 
 
-RARITY = {}  # R, SR, SSR as the game writes them
-
-
 def lingzi_names_tw():
     """Mainland 靈子 name -> Taiwan service name, where it differs from the conversion."""
     d = json.loads((RECORDS / 'names_tw_lingzi.json').read_text(encoding='utf-8'))
@@ -252,7 +247,7 @@ def lingzi():
             'name_cn': cn,
             'name_tw': lingzi_name_tw(cn, names),
             'name_tw_source': 'official-tw' if cn in names else 'converted',
-            'rarity': RARITY.get(f.get('稀有度'), f.get('稀有度')),
+            'rarity': f.get('稀有度'),
             'class': s2tw.convert(f.get('职业', '')) or None,
             'stat': s2tw.convert(f.get('属性', '')),
             'stat_1': f.get('属性值'), 'stat_100': f.get('100属性值'),
