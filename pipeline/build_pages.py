@@ -21,7 +21,7 @@ from urllib.parse import quote
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_community
 from archive_text import ARCHIVES, cells as archive_cells, variants
-from build_community import DOCS, ELEMENTS, RECORDS, ROOT, load, tw2s, yaml_str
+from build_community import DOCS, ELEMENTS, RECORDS, ROOT, load, page_front as front, table, tw2s
 
 # The character pages and their index were last read against the newest BWIKI revision of each
 # character and the launch data on this date.
@@ -184,39 +184,10 @@ def bwiki_source(rec):
             'url': f"{BWIKI}index.php?title={quote(src['title'])}&oldid={src['revid']}"}
 
 
-def front(title, description, applies, caveat, sources, *, verified, aliases=(), art=None):
-    lines = ['---', f'title: {yaml_str(title)}', f'description: {yaml_str(description)}', f'appliesTo: {yaml_str(applies)}',
-             f'caveat: {yaml_str(caveat)}', f'lastVerified: {verified}']
-    # The Simplified title is an alias of every page: scripts/to-zh-cn.py makes it the title there.
-    aliases = [a for a in dict.fromkeys([*aliases, tw2s.convert(title)]) if a and a != title]
-    if aliases:
-        lines.append('aliases:')
-        lines += [f'  - {yaml_str(a)}' for a in aliases]
-    if art:
-        lines += ['art:']
-        for a in (art if isinstance(art, list) else [art]):
-            lines += [f"  - title: {yaml_str(a['title'])}", f"    url: {a['url']}"]
-    lines.append('sources:')
-    for s in sources:
-        lines += [f"  - title: {yaml_str(s['title'])}", f"    url: {s['url']}"]
-    lines.append('---')
-    return '\n'.join(lines) + '\n'
-
-
 def write(path, text):
     out = DOCS / path
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(text, encoding='utf-8')
-
-
-def cell(s):
-    return str(s if s not in (None, '') else '—').replace('|', '／').replace('\n', ' ')
-
-
-def table(head, rows):
-    out = ['| ' + ' | '.join(head) + ' |', '| ' + ' | '.join('---' for _ in head) + ' |']
-    out += ['| ' + ' | '.join(cell(c) for c in r) + ' |' for r in rows]
-    return '\n'.join(out) + '\n'
 
 
 # Character id -> (Taiwan name, link or plain name), for a character's own Kibo (專屬奇波); filled in main().
