@@ -53,15 +53,11 @@ PATTERNS_JAKO = {
 }
 # Pages that explain a pattern on purpose.
 ALLOW = {
-    'systems/servers-and-time.md': {'SERVER'},
-    'systems/platforms.md': {'SERVER'},
     'index.md': {'SERVER'},
     'systems/housing.md': {'SOURCE'},  # a video and the game data disagree on what the feeding spot yields
     'systems/kibo.md': {'SOURCE'},  # two players' guides disagree on mutation once a Kibo has 8 factors
 }
 
-
-ALL_PAGES = False
 
 # The game's own text of the launch build (records/launch.json, pipeline/build_launch.py) is shown
 # as the game gives it and is not the site's prose: its words (目前 in a skill text) are not hedges.
@@ -94,10 +90,6 @@ def check(path):
     norm = path.replace(os.sep, '/')
     rel = re.sub(r'^.*?src/content/docs/(zh-tw/|ja/|ko/)?', '', norm)
     allowed = ALLOW.get(rel, set())
-    # Run on every page (no argument): operator profiles are restated game text, checked by
-    # check_text.py and jako_text.py, and the story words there (目前, 現在) are not hedges.
-    if ALL_PAGES and re.match(r'characters/(?!index)', rel) and False:
-        allowed = allowed | (set(PATTERNS) - {'SELF'})
     jako = re.search(r'src/content/docs/(ja|ko)/', norm) is not None
     hits = []
     for n, line in enumerate(body_of(open(path, encoding='utf8').read()).split('\n'), 1):
@@ -122,7 +114,6 @@ def check(path):
 
 if __name__ == '__main__':
     bad = False
-    ALL_PAGES = not sys.argv[1:]
     paths = sys.argv[1:] or sorted(str(f) for f in pathlib.Path('src/content/docs').rglob('*.md') if 'zh-cn' not in f.parts)
     for path in paths:
         hits = check(path)

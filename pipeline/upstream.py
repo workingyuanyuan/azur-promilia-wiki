@@ -367,12 +367,11 @@ def main():
     else:
         for cat in CATEGORIES:
             members[cat] = category(cat)
-        written = recs
-        outside = {t for cat in CATEGORIES for t in written[cat] if t not in members[cat]} | set(page_only)
+        outside = {t for cat in CATEGORIES for t in recs[cat] if t not in members[cat]} | set(page_only)
         elsewhere = revisions(outside) if outside else {}
         changed = 0
         for cat in CATEGORIES:
-            for title, (old, slug) in sorted(written[cat].items()):
+            for title, (old, slug) in sorted(recs[cat].items()):
                 new = members[cat].get(title, elsewhere.get(title))
                 where = f'{cat}/{title}' + (f' ({slug})' if slug else '')
                 if new is None:
@@ -382,10 +381,10 @@ def main():
                     differences.append(f'bwiki page changed: {where}: r{old}..r{new} {diff_link(title, old, new)}')
                 if new is not None and title not in members[cat]:
                     differences.append(f'bwiki entry left the category: {where}: still a page, no longer in Category:{cat}')
-            seen = set(written[cat]) | set(entries.get(cat, []))
+            seen = set(recs[cat]) | set(entries.get(cat, []))
             for title in sorted(set(members[cat]) - seen):
                 differences.append(f'new bwiki entry: {cat}/{title}: https://wiki.biligame.com/ap/{urllib.parse.quote(title)}')
-            for title in sorted(set(entries.get(cat, [])) - set(written[cat]) - set(members[cat])):
+            for title in sorted(set(entries.get(cat, [])) - set(recs[cat]) - set(members[cat])):
                 notes.append(f'note: bwiki entry gone: {cat}/{title} (known, no page here)')
         for title, by_oldid in sorted(page_only.items()):
             new = elsewhere.get(title)
@@ -444,7 +443,6 @@ def main():
         manifest['notices'] = {**known, **{k: v for k, v in notices.items() if k not in held_ids}}
         new_prints = {k: v for k, v in new_prints.items() if k not in held_ids}
         manifest['cited'] = {**{k: v for k, v in fingerprints.items() if k in cited}, **new_prints}
-        manifest.pop('saddles', None)
         if members:
             manifest['entries'] = {cat: sorted(t for t in members[cat] if f'{cat}/{t}' not in held_ids or t in entries.get(cat, [])) for cat in CATEGORIES}
         MANIFEST.parent.mkdir(exist_ok=True)

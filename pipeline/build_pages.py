@@ -17,19 +17,12 @@ import re
 from pathlib import Path
 from urllib.parse import quote
 
-from opencc import OpenCC
-
 # The sibling modules are outside sys.path with `-I`.
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_community
 from archive_text import ARCHIVES, cells as archive_cells, variants
+from build_community import DOCS, ELEMENTS, RECORDS, ROOT, load, page_front as front, table, tw2s
 
-tw2s = OpenCC('tw2s')
-
-ROOT = Path(__file__).resolve().parent.parent
-RECORDS = ROOT / 'records'
-DOCS = ROOT / 'src' / 'content' / 'docs'
-TODAY = '2026-11-22'
 # The character pages and their index were last read against the newest BWIKI revision of each
 # character and the launch data on this date.
 CHARS_READ = '2026-12-09'
@@ -183,15 +176,6 @@ def game_text(s):
     return ' '.join(line.strip() for line in s.split('\n') if line.strip())
 # BWIKI's names for the tests -> how pages write them.
 BUILD = {'一测': '第一次測試', '二测': '第二次測試', '三测': '第三次測試', '四测': '第四次測試', '1.0': '公測 1.0'}
-ELEMENTS = ['火', '水', '風', '雷', '冰', '木', '地', '光', '暗', '無']
-
-
-def load(name):
-    return json.loads((RECORDS / name).read_text(encoding='utf-8'))
-
-
-def yaml_str(s):
-    return json.dumps(s, ensure_ascii=False)
 
 
 def bwiki_source(rec):
@@ -200,48 +184,12 @@ def bwiki_source(rec):
             'url': f"{BWIKI}index.php?title={quote(src['title'])}&oldid={src['revid']}"}
 
 
-def front(title, description, applies, caveat, sources, aliases=(), effective=None, art=None, verified=None):
-    lines = ['---', f'title: {yaml_str(title)}', f'description: {yaml_str(description)}', f'appliesTo: {yaml_str(applies)}',
-             f'caveat: {yaml_str(caveat)}', f'lastVerified: {verified or TODAY}']
-    if effective:
-        lines.append(f'effectiveDate: {effective}')
-    # The Simplified title is an alias of every page: scripts/to-zh-cn.py makes it the title there.
-    aliases = [a for a in dict.fromkeys([*aliases, tw2s.convert(title)]) if a and a != title]
-    if aliases:
-        lines.append('aliases:')
-        lines += [f'  - {yaml_str(a)}' for a in aliases]
-    if art:
-        lines += ['art:']
-        for a in (art if isinstance(art, list) else [art]):
-            lines += [f"  - title: {yaml_str(a['title'])}", f"    url: {a['url']}"]
-    lines.append('sources:')
-    for s in sources:
-        lines += [f"  - title: {yaml_str(s['title'])}", f"    url: {s['url']}"]
-    lines.append('---')
-    return '\n'.join(lines) + '\n'
-
-
 def write(path, text):
     out = DOCS / path
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(text, encoding='utf-8')
 
 
-def cell(s):
-    return str(s if s not in (None, '') else '—').replace('|', '／').replace('\n', ' ')
-
-
-def table(head, rows):
-    out = ['| ' + ' | '.join(head) + ' |', '| ' + ' | '.join('---' for _ in head) + ' |']
-    out += ['| ' + ' | '.join(cell(c) for c in r) + ' |' for r in rows]
-    return '\n'.join(out) + '\n'
-
-
-def stars(r):
-    return {'5星': '五星', '4星': '四星', '3星': '三星'}.get(r, r or '—')
-
-
-KIBO_PAGES = set()
 # Character id -> (Taiwan name, link or plain name), for a character's own Kibo (專屬奇波); filled in main().
 OWNERS = {}
 
@@ -252,7 +200,7 @@ def own_kibo_how(name, e):
 
 
 def kibo_link(k):
-    return f"[{k['name_tw']}](/kibo/{k['slug']}/)" if k['slug'] in KIBO_PAGES else k['name_tw']
+    return f"[{k['name_tw']}](/kibo/{k['slug']}/)"
 
 
 # ---------------------------------------------------------------- characters
@@ -329,7 +277,7 @@ def archive_sections(hero):
     return body
 
 
-def character_page(c, text, kibo_by_cn):
+def character_page(c, text):
     c, L = launch_character(c)
     skills = []
     for s in (L['skills'] if L else []):
@@ -349,7 +297,7 @@ def character_page(c, text, kibo_by_cn):
             cost.append(f"能量 {float(s['energy']):g}")
         skills.append([g['name'], kind, game_text(g['text']), lv12, '、'.join(cost)])
     facts = [
-        ['稀有度', stars(c['rarity'])], ['屬性', c['element']], ['職業', c['class']], ['武器', c['weapon']],
+        ['稀有度', STARS.get(c['rarity'], c['rarity'])], ['屬性', c['element']], ['職業', c['class']], ['武器', c['weapon']],
         ['日服名稱', NAMES_JA.get(c['slug'], {}).get('name_ja')], ['戰鬥定位', '、'.join(c['role'])], ['類型', c['type']], ['陣營', c['faction']], ['種族', c['race']],
         ['日文配音', text.get('cv_ja') or c['cv_ja']], ['加入版本', BUILD.get(c['release_version'], c['release_version'])],
     ]
@@ -444,7 +392,7 @@ def characters_index(chars, written):
     rows = []
     for c, L in sorted(chars, key=lambda x: (-int((x[0]['rarity'] or '0')[0]), ELEMENTS.index(x[0]['element'].split('、')[0]), x[0]['name_tw'])):
         name = f"[{c['name_tw']}](/characters/{c['slug']}/)" if c['slug'] in written else c['name_tw']
-        rows.append([name, c['name_cn'], c['name_en'] if L else c.get('romaji'), stars(c['rarity']), c['element'], c['class'], c['weapon'], c['type']])
+        rows.append([name, c['name_cn'], c['name_en'] if L else c.get('romaji'), STARS.get(c['rarity'], c['rarity']), c['element'], c['class'], c['weapon'], c['type']])
     rows.sort(key=lambda r: 0 if r[0].startswith('[') else 1)
     n5 = sum(c['rarity'] == '5星' for c, _ in chars)
     old = [c for c, L in chars if not L]  # in the records, not in the launch client (源千代)
@@ -649,20 +597,18 @@ def kibo_element_page(e, ks):
     return head + '\n' + f'## {e}屬性奇波\n\n' + table(['奇波', '屬性', '階段', '定位', '家園工作', '騎乘'], rows)
 
 
-def lingzi_page(items, texts, intro, launch=False):
+def lingzi_page(items, texts, intro):
     rows = [[x['name_tw'], x['class'] or '', f"{x['stat']} {x['stat_1']} → {x['stat_100']}",
              f"{x['hp_100']} / {x['atk_100']} / {x['def_100']}",
              f"**{texts[x['name_tw']]['skill']}** 一星：{game_text(texts[x['name_tw']]['one'])} 滿星：{game_text(texts[x['name_tw']]['full'])}"] for x in items]
-    sources = ([{'title': f"星原檔案室：靈子（國服公測 {LSRC['client']}，資源 {LSRC['package']}；{LSRC['read']} 讀取）",
-                 'url': 'https://promilia.wiki/zh-Hant/soulessence'}] if launch else
-               [{'title': 'BWIKI：靈子分類', 'url': BWIKI + quote('Category:灵子')}])
-    sources.append({'title': '《藍色星原：旅謠》「恆序觀測」玩法機率公告（台港澳官方網站，2026-11-26）：靈子的台服名稱',
-                    'url': 'https://azurpromilia.jimi-global.com/home/news/detail/912439441941991424'})
+    sources = [{'title': f"星原檔案室：靈子（國服公測 {LSRC['client']}，資源 {LSRC['package']}；{LSRC['read']} 讀取）",
+                'url': 'https://promilia.wiki/zh-Hant/soulessence'},
+               {'title': '《藍色星原：旅謠》「恆序觀測」玩法機率公告（台港澳官方網站，2026-11-26）：靈子的台服名稱',
+                'url': 'https://azurpromilia.jimi-global.com/home/news/detail/912439441941991424'}]
     applies = (f"公測 1.0 的遊戲資料：國服 PC 客戶端 {LSRC['client']}（資源 {LSRC['package']}），靈子名稱為台服客戶端（資源 {LSRC['tw_package']}）的原文，"
-               f"由星原檔案室解出，{LSRC['read']} 讀取；共 {len(items)} 種靈子" if launch else
-               f"BWIKI 整理的遊戲資料（三測），2026-11-22 讀取；共 {len(items)} 種靈子")
+               f"由星原檔案室解出，{LSRC['read']} 讀取；共 {len(items)} 種靈子")
     head = front('靈子', intro['description'], applies, intro['caveat'], sources,
-                 aliases=['灵子', '靈子 是什麼', '靈子列表', '靈子 專武'], verified=LSRC['read'] if launch else None)
+                 aliases=['灵子', '靈子 是什麼', '靈子列表', '靈子 專武'], verified=LSRC['read'])
     parts = [head, '\n## 數值與取得', '', intro['lead'], '']
     for r in ('SSR', 'SR', 'R'):
         group = [row for row, x in zip(rows, items) if x['rarity'] == r]
@@ -881,8 +827,6 @@ NGA_GEAR = {'title': '蓝原数据机制导论（NGA 玩家社區，666bj，2026
             'url': 'https://bbs.nga.cn/read.php?tid=47985685'}
 VIDEO_LAOER = {'title': '【蓝色星原：旅谣】公测入坑指南（Bilibili，打遊戲的老二，2026-11-27）：17:09 起的裝備系統',
                'url': 'https://www.bilibili.com/video/BV1Wey6z7E8p/?t=1029'}
-VIDEO_MIANBEI = {'title': '【蓝色星原】涂山小玉攻略！（Bilibili，叫我棉被，2026-11-27）：2:30 的長空協奏 4 件套畫面',
-                 'url': 'https://www.bilibili.com/video/BV1VQ1WzRER9/?t=150'}
 VIDEO_OFFICIAL = {'title': '《藍色星原：旅謠》| 公測前瞻節目回顧（YouTube，藍色星原旅謠官方頻道，2026-11-20）：31:20 起的裝備製作',
                   'url': 'https://www.youtube.com/watch?v=1mlQZJMWxOo&t=1880s'}
 STARS = {'5星': '五星', '4星': '四星', '3星': '三星', '2星': '二星', '1星': '一星'}
@@ -1111,7 +1055,6 @@ def abyss_page(by_id):
              f"- {rot['name']}不定時開啟，通關{rot['after']}後可以進入；每一期的關卡要在該期的時間內挑戰。"]
     body += [f"- 以往{rot['name']}三星通關的關數最高達 {d['best']} 關時，新一期有 {d['skip']} 關直接三星通關。" for d in A['direct_pass']]
     body += ['']
-    total = sum(len(m['levels']) for m in fixed)
     desc = (f"日渡塵影是挑戰首領的關卡：{'、'.join(m['name'] for m in fixed)}各 {len(fixed[0]['levels'])} 關，"
             f"另有不定時開啟的{rot['name']}，每關最多 3 顆星。")
     sources = [azd_source('CN/tables/abbys_mode.json', '模式與開啟條件'),
@@ -1569,8 +1512,6 @@ def banners_page():
         return name + ('（限定）' if u.get('limited') else '')
     rows, sources, checked = [], [], 0
     for b in sorted(BANNERS, key=lambda b: (b['opens'], list(BANNER_TYPES).index(b['type']))):
-        if b['type'] not in BANNER_TYPES:
-            sys.exit(f"banners: type {b['type']}")
         g = AZD['gacha'].get(b.get('client') or '')
         if b.get('client'):
             if not g or g['type_cn'] != BANNER_TYPES[b['type']] or g['name_cn'] != tw2s.convert(b['name']):
@@ -1608,49 +1549,33 @@ def main():
     kibo = load('kibo.json')
     text_dir = RECORDS / 'text' / 'characters'
     written = set()
-    kibo_by_cn = {k['name_cn']: k for k in kibo}
     for c in filter(released, chars):
         f = text_dir / f"{c['slug']}.json"
         if f.exists():
-            write(f"characters/{c['slug']}.md", character_page(c, json.loads(f.read_text(encoding='utf-8')), kibo_by_cn))
+            write(f"characters/{c['slug']}.md", character_page(c, json.loads(f.read_text(encoding='utf-8'))))
             written.add(c['slug'])
     write('characters/index.md', characters_index(chars, written))
     for c in chars:
         OWNERS[c['id']] = (c['name_tw'], f"[{c['name_tw']}](/characters/{c['slug']}/)" if c['slug'] in written else c['name_tw'], c['name_cn'])
     # 奇波: the launch build (records/launch.json), joined to records/kibo.json (launch_kibo).
     # Every Kibo of the launch build has its skill and trait text, so each has a page.
-    records_kibo = kibo
-    kibo = launch_kibo(records_kibo)
+    kibo = launch_kibo(kibo)
     by_id = {k['id']: k for k in kibo}
-    KIBO_PAGES.update(k['slug'] for k in kibo)
-    pages = 0
     for k in kibo:
         write(f"kibo/{k['slug']}.md", kibo_page(k, by_id))
-        pages += 1
     write('kibo/index.md', kibo_index(kibo))
     write('kibo/work.md', kibo_work(kibo))
     write('kibo/elements.md', kibo_elements(kibo))
     for e, ks in kibo_by_element(kibo).items():
         write(f'kibo/elements/{ELEMENT_SLUG[e]}.md', kibo_element_page(e, ks))
     write('kibo/riding.md', kibo_riding(kibo))
-    # 靈子: one page, written only once every 靈子 of the records has text.
-    lz_path = RECORDS / 'lingzi.json'
-    if lz_path.exists():
-        items, texts = load('lingzi.json'), GAMETEXT['lingzi']
-        intro = json.loads((RECORDS / 'text' / 'lingzi.json').read_text(encoding='utf-8'))
-        if LAUNCH_DATA.get('lingzi'):
-            # The launch build: its 靈子 and their text (records/launch.json) replace the test's.
-            items = [{**x, 'name_tw': x['name']} for x in LAUNCH_DATA['lingzi'].values()]
-            texts = {x['name_tw']: x for x in items}
-            write('systems/lingzi.md', lingzi_page(items, texts, intro, launch=True))
-        elif all(x['name_tw'] in texts for x in items):
-            write('systems/lingzi.md', lingzi_page(items, texts, intro))
+    intro = json.loads((RECORDS / 'text' / 'lingzi.json').read_text(encoding='utf-8'))
+    items = [{**x, 'name_tw': x['name']} for x in LAUNCH_DATA['lingzi'].values()]
+    texts = {x['name_tw']: x for x in items}
+    write('systems/lingzi.md', lingzi_page(items, texts, intro))
     write('systems/elements.md', elements_page())
-    # The home page rests on the third test's records (its appliesTo says so), not on the launch build.
-    # Its Kibo carry the launch build's names, and a Kibo absent from the launch build is left out.
     write('systems/housing.md', housing_page(kibo))
-    if LAUNCH_DATA.get('gear'):
-        write('systems/gear.md', gear_page())
+    write('systems/gear.md', gear_page())
     write('systems/entrust.md', entrust_page())
     write('systems/abyss.md', abyss_page(by_id))
     write('systems/player-level.md', player_level_page())
@@ -1664,7 +1589,7 @@ def main():
     write('systems/lingzi-level.md', lingzi_level_page())
     write('systems/home-tech.md', home_tech_page())
     write('systems/banners.md', banners_page())
-    print('characters with pages:', len(written), 'kibo pages:', pages)
+    print('characters with pages:', len(written), 'kibo pages:', len(kibo))
     build_community.main()
 
 

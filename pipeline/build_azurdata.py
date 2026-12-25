@@ -30,6 +30,7 @@ The script stops when a table is not what it expects. What it reads:
   profiles        CN/tables/char_data.json (birthdays), char_plot.json (titles and unlock requirements)
 """
 import json
+import re
 import subprocess
 import sys
 from collections import Counter
@@ -239,7 +240,6 @@ def build_eggs():
 
     aff = table('egg_affix')
     at = aff['texts']['zh-CN']
-    import re
     affix = {}
     for r in aff['rows']:
         if r['type'] not in (1, 2):
@@ -370,7 +370,6 @@ def build_kibo_more():
     """Per Kibo of the catalogue: the Japanese name (JP/tables/pet.json `name`, the Japanese PC 1.0.2) and the
     place the codex names for a Kibo not yet found (CN pet `exploreNotice`, column comment 奇波获取途径), where
     the text names one: '可前往<地圖>-<地區>[-<方位>]寻找'; the parts are kept, by s2tw."""
-    import re
     listed = {k['id'] for k in load(RECORDS / 'launch.json')['kibo'].values()}
     jp = load(AZD / 'JP' / 'tables' / 'pet.json')
     jt = jp['texts']['ja-JP']
@@ -466,7 +465,6 @@ def build_entrust():
     if {f'往厄殘影-{n}' for n in weekly} != tokens:
         sys.exit(f'weekly: {sorted(weekly)} against the tokens {sorted(tokens)}')
 
-    import re
     c = table('dungeon_crisiscrusade')
     ct = c['texts']['zh-CN']
     crisis = []
@@ -481,7 +479,6 @@ def build_entrust():
                        'elements': [ELEMENT_CODE[int(x)] for x in str(r['recommendedelement']).split('|') if x],
                        'cost': {'name': name_currency(key, None), 'count': int(n)}, **rewards(r['rewardShow'])})
     # Which material entrusts are 日常委託: the item and currency names 日常委托-<name><difficulty>.
-    import re
     texts = [v for t in (ci, table('currency')) for v in t['texts']['zh-CN'].values() if isinstance(v, str)]
     for e in material:
         e['daily'] = any(v.startswith('日常委托-') and s2tw.convert(v[5:]).rstrip('ⅠⅡⅢⅣⅤⅥ') == e['name'] for v in texts)
@@ -513,7 +510,6 @@ def build_abyss():
     abbys_direct_pass (汐变圜影: the levels a new period clears at three stars). Unlock conditions are
     common_condition 13111 AbbysLevelPass#<level>. The help text (introduction.json) gives the story unlock,
     the 汐变圜影 rules and the character for three stars on 塑流圜影 VII; it is checked, not paraphrased."""
-    import re
     L, M = table('abbys_level'), table('abbys_mode')
     lt = L['texts']['zh-CN']
     en_t = table('enemy')
@@ -595,7 +591,6 @@ def build_abyss():
 def main_story(task, names):
     """Follow CompleteTask links, not numeric order. Only list main-tab tasks in the
     release environment, excluding type 11 substeps and iOS review-only variants."""
-    import re
     conditions = {r['id']: r['name'] for r in table('common_condition')['rows']}
     if conditions[2004] != 'Level' or conditions[2007] != 'CompleteTask' or name_currency('10', None) != '星識經驗':
         sys.exit('main story: condition or currency codes changed')
@@ -629,7 +624,6 @@ def build_player_level():
     解锁且条件 joins conditions with && and names a level (common_condition 2004 Level, shown 星识等级需达到{playerlevel}级),
     with their tasks (12045 CompleteTaskStep and 2007 CompleteTask, task.json names). Levels 999 and 9999 lock a
     system, level 1 is every player's; both are left out, and so is a system whose locked text says 暂未开放."""
-    import re
     pl = table('player_level')
     levels = []
     for r in pl['rows']:
@@ -680,7 +674,6 @@ def build_favorability():
     and unlocks are checked to be the same for every character, except the level-10 item and the 剧情 parts, which
     are kept per character. The describing text is parsed only to count letters and stories and to read the
     剧情's reward, and is checked against the attribute column."""
-    import re
     ex = sorted(table('hero_favorability_exp')['rows'], key=lambda r: r['favorabilityLevel'])
     if [r['favorabilityLevel'] for r in ex] != list(range(len(ex))) or ex[-1]['favorabilityExp'] != 0:
         sys.exit('hero_favorability_exp: levels')
@@ -763,7 +756,6 @@ def build_favorability():
 
 def build_profiles(favor):
     """Read birthdays and actual plot rows. Check plot conditions against their hints and favorability levels."""
-    import re
 
     data = table('char_data')
     characters = {r['id']: r for r in data['rows']}
@@ -845,7 +837,6 @@ def build_home_tech():
     kept in the records but not shown: whether play_level is the player's level or a category's 熟练度 is not stated. system_unlock 702 家园心得 gives when it opens. Left out: seven nodes named only by a
     number with no effect text (19050 … 29060), the effect text of 工业's root (it says 测试配置), the buff columns, and
     which pool the points go to (each category names its own currency, 201 202 204, whose names do not match it)."""
-    import re
     ht, tree, typ = table('home_technology'), table('home_technology_tree'), table('home_technology_type')
     tx, tt = ht['texts']['zh-CN'], typ['texts']['zh-CN']
     tr = {r['id']: r for r in tree['rows']}
@@ -1189,7 +1180,6 @@ def build_world_difficulty():
     whole task, 12045 a step of it). world_difficulty's 难度简述 gives other level ranges than the city rows and is
     kept to show the difference. Left out: its taskId (not in task.json) and lock columns (0 everywhere), 因子库, and
     world_difficulty_obj_level (monster levels per area group, whose groups the page cannot tie to a player's state)."""
-    import re
     wd = table('world_difficulty')
     wt = wd['texts']['zh-CN']
     levels = []

@@ -48,18 +48,9 @@ from opencc import OpenCC
 
 # The slug rule of the records (pipeline/build_records.py) and the fingerprints
 # (pipeline/launch_signature.py); `-I` leaves this folder off sys.path.
-import importlib.util
-
-
-def _sibling(name):
-    spec = importlib.util.spec_from_file_location(name, Path(__file__).with_name(f'{name}.py'))
-    mod = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(mod)
-    return mod
-
-
-build_records = _sibling('build_records')
-launch_signature = _sibling('launch_signature').launch_signature
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import build_records
+from launch_signature import launch_signature
 
 ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / 'cache' / 'promilia'
@@ -492,7 +483,7 @@ def totems():
         if sum(lv['to_next'] or 0 for lv in levels) != t['totalUpgradeCost']:
             sys.exit(f"home {it['id']}: totem costs do not add up")
         out.append({'id': it['id'], 'name': s2tw.convert(d['title']), 'name_cn': d['title'],
-                    'effect': s2tw.convert(effect), 'effect_cn': effect, 'ratio': ratio, 'levels': levels})
+                    'effect': s2tw.convert(effect), 'ratio': ratio, 'levels': levels})
     return out
 
 
@@ -528,8 +519,7 @@ def permit():
     if not (f and f['status'] == 'official' and coin and coin['status'] == 'official'):
         sys.exit(f"home {it['id']}: permit or coin without a Taiwan name")
     return {'id': it['id'], 'name': f['value'], 'name_cn': d['title'], 'shop': s2tw.convert(a['店铺']),
-            'shop_cn': a['店铺'], 'price': mats[0]['quantity'], 'currency': coin['value'],
-            'currency_cn': mats[0]['name'], 'unlock_level': int(m.group(1))}
+            'price': mats[0]['quantity'], 'currency': coin['value'], 'unlock_level': int(m.group(1))}
 
 
 def gear():
@@ -600,7 +590,7 @@ def main():
         '_about': 'Written by pipeline/build_launch.py from cache/promilia/; do not edit by hand.',
         'source': {'name': '星原檔案室', 'url': 'https://promilia.wiki/', 'read': READ,
                    'client': m['clientVersion'], 'package': m['packageVersion'],
-                   'tw_client': tw['clientVersion'], 'tw_package': tw['packageVersion']},
+                   'tw_package': tw['packageVersion']},
         # What pnpm upstream compares (pipeline/upstream.py): the fingerprints promilia publishes
         # of the files this was built from, in its Taiwan-text manifest.
         'signature': launch_signature(load(TW / 'manifest.json')),

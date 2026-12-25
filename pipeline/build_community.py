@@ -33,28 +33,42 @@ def yaml_str(s):
     return json.dumps(s, ensure_ascii=False)
 
 
-def front(title, description, applies, caveat, sources, aliases, more=()):
+def page_front(title, description, applies, caveat, sources, *, verified, aliases=(), art=None):
     lines = ['---', f'title: {yaml_str(title)}', f'description: {yaml_str(description)}', f'appliesTo: {yaml_str(applies)}',
-             f'caveat: {yaml_str(caveat)}', f"lastVerified: {max(s['read'] for s in sources)}"]
+             f'caveat: {yaml_str(caveat)}', f'lastVerified: {verified}']
     # The Simplified title is an alias of every page: scripts/to-zh-cn.py makes it the title there.
     aliases = [a for a in dict.fromkeys([*aliases, tw2s.convert(title)]) if a and a != title]
     if aliases:
-        lines += ['aliases:', *[f'  - {yaml_str(a)}' for a in aliases]]
+        lines.append('aliases:')
+        lines += [f'  - {yaml_str(a)}' for a in aliases]
+    if art:
+        lines += ['art:']
+        for a in (art if isinstance(art, list) else [art]):
+            lines += [f"  - title: {yaml_str(a['title'])}", f"    url: {a['url']}"]
     lines.append('sources:')
     for s in sources:
-        lines += [f"  - title: {yaml_str(source_title(s))}", f"    url: {s['url']}"]
-    for t, u in more:
-        lines += [f"  - title: {yaml_str(t)}", f"    url: {u}"]
-    return '\n'.join(lines + ['---']) + '\n'
+        lines += [f"  - title: {yaml_str(s['title'])}", f"    url: {s['url']}"]
+    lines.append('---')
+    return '\n'.join(lines) + '\n'
 
 
 def source_title(s):
     return f"{s['title']}（{s['platform']}，{s['creator']}，{s['published']}）"
 
 
+def front(title, description, applies, caveat, srcs, aliases, more=()):
+    """page_front() of a page that rests on guides: their titles, and the newest day one was read."""
+    sources = [{'title': source_title(s), 'url': s['url']} for s in srcs] + [{'title': t, 'url': u} for t, u in more]
+    return page_front(title, description, applies, caveat, sources, verified=max(s['read'] for s in srcs), aliases=aliases)
+
+
+def cell(s):
+    return str(s if s not in (None, '') else '—').replace('|', '／').replace('\n', ' ')
+
+
 def table(head, rows):
     out = ['| ' + ' | '.join(head) + ' |', '| ' + ' | '.join('---' for _ in head) + ' |']
-    out += ['| ' + ' | '.join(str(c).replace('|', '／') for c in r) + ' |' for r in rows]
+    out += ['| ' + ' | '.join(cell(c) for c in r) + ' |' for r in rows]
     return '\n'.join(out) + '\n'
 
 
@@ -390,8 +404,6 @@ def damage_page(srcs, claims, chars, lingzi, name, kibo_name):
                  srcs, ['伤害计算', '配隊傷害', 'DPS', '靈子對比', '灵子对比', 'Azur Promilia damage calculation'])
     return head + '\n' + '\n'.join(body)
 
-
-# ---------------------------------------------------------------- section index
 
 def housing_page(srcs, claims, facilities, kibo_name):
     ours = [c for c in claims if c['kind'] in HOME and any(c['source'] == s['id'] for s in srcs)]

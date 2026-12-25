@@ -29,8 +29,6 @@ s2tw = OpenCC('s2tw')
 ELEMENTS = ['火', '水', '風', '雷', '冰', '木', '地', '光', '暗', '無']
 # Element of a page as the game names it (mainland text) -> Traditional.
 ELEMENT_TW = {'火': '火', '水': '水', '风': '風', '雷': '雷', '冰': '冰', '木': '木', '地': '地', '光': '光', '暗': '暗', '无': '無'}
-# Test names in the mainland community (BWIKI 实装版本) -> how pages write them.
-BUILD = {'一测': '第一次測試', '二测': '第二次測試', '三测': '第三次測試（星至測試）', '四测': '第四次測試（恆序測試）', '1.0': '公測 1.0'}
 
 
 def template(wikitext, name):
@@ -128,7 +126,6 @@ def characters(names_tw):
             'name_tw': (official or {}).get('name') or s2tw.convert(cn),
             'name_tw_source': 'official-tw' if official else 'converted',
             'romaji': romaji,
-            'romaji_source': 'official-tw' if official else 'bwiki-english',
             'romaji_former': former(prev.get(f.get('id')), romaji),
             'rarity': f.get('稀有度'),
             'class': s2tw.convert(f.get('职业', '')),
@@ -141,7 +138,6 @@ def characters(names_tw):
             'release_version': f.get('实装版本'),
             'release_date': f.get('实装日期'),
             'cv_ja': f.get('日语CV') or None,
-            'cv_zh': f.get('汉语CV') or None,
             'skills': skills,
             'source': {'title': title, 'revid': page['revid'], 'timestamp': page['timestamp']},
         })
@@ -152,8 +148,6 @@ def saddles():
     """Kibo name (Simplified) -> saddles for riding it. A saddle names its Kibo in its description
     (为骑行<Kibo>准备的鞍具); a Kibo with a saddle can be ridden."""
     out = {}
-    if not (CACHE / '鞍具.json').exists():
-        return None
     for title, page in load('鞍具').items():
         f = template(page['wikitext'], '鞍具图鉴')
         m = re.search(r'为骑行(.+?)准备', (f or {}).get('描述', ''))
@@ -164,7 +158,7 @@ def saddles():
 
 
 def kibo(names_tw):
-    ride = saddles() or {}
+    ride = saddles()
     en = {k: v for k, v in json.loads((RECORDS / 'kibo_en.json').read_text(encoding='utf-8')).items() if not k.startswith('_')}
     out = []
     for title, page in load('奇波').items():
@@ -205,9 +199,7 @@ def kibo(names_tw):
             'line': s2tw.convert(f.get('进化系列', '')) or None,
             'evolves_from': s2tw.convert(f.get('进化上级', '')) or None,
             'evolves_to': s2tw.convert(f.get('进化下级', '')) or None,
-            'evolve_level': f.get('进化下级等级') or None,
             'saddles': ride.get(cn, []),
-            'page': True,
             'source': {'title': title, 'revid': page['revid'], 'timestamp': page['timestamp']},
         })
     seen = {}
@@ -219,9 +211,6 @@ def kibo(names_tw):
                 k['slug'] = f"{slug}-{k['id']}"
     order = {e: i for i, e in enumerate(ELEMENTS)}
     return sorted(out, key=lambda k: (order.get(k['element'].split('、')[0], 99), k['slug']))
-
-
-RARITY = {}  # R, SR, SSR as the game writes them
 
 
 def lingzi_names_tw():
@@ -252,11 +241,10 @@ def lingzi():
             'name_cn': cn,
             'name_tw': lingzi_name_tw(cn, names),
             'name_tw_source': 'official-tw' if cn in names else 'converted',
-            'rarity': RARITY.get(f.get('稀有度'), f.get('稀有度')),
+            'rarity': f.get('稀有度'),
             'class': s2tw.convert(f.get('职业', '')) or None,
             'stat': s2tw.convert(f.get('属性', '')),
             'stat_1': f.get('属性值'), 'stat_100': f.get('100属性值'),
-            'hp_1': f.get('基础生命'), 'atk_1': f.get('基础攻击'), 'def_1': f.get('基础防御'),
             'hp_100': f.get('100基础生命'), 'atk_100': f.get('100基础攻击'), 'def_100': f.get('100基础防御'),
             'skill': lingzi_name_tw(f.get('技能', ''), names),
             'skill_fp': hashlib.sha1(((f.get('技能描述') or '') + (f.get('满星技能描述') or '')).encode()).hexdigest()[:8],
@@ -269,7 +257,6 @@ def lingzi():
 
 def main():
     names_tw = {k: v for k, v in json.loads((RECORDS / 'names_tw.json').read_text(encoding="utf-8")).items() if not k.startswith("_")}
-    RECORDS.mkdir(exist_ok=True)
     rows_kibo = kibo(names_tw)
     if not rows_kibo and (RECORDS / 'kibo.json').exists():
         rows_kibo = None  # no cache: keep the records as they are

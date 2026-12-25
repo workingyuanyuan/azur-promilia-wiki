@@ -31,7 +31,6 @@
 	--ap-link: #b7c6ff;
 	/* Mint: the game's colour for the active item. */
 	--ap-mint: #7fd6b8;
-	--ap-rule-dot: #f0d58c;
 	--ap-frame: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Cpath d='M.5 0V24M23.5 0V24M0 .5H24M0 23.5H24' stroke='%232c3768' fill='none'/%3E%3Cpath d='M.75 9V.75H9M15 .75H23.25V9M23.25 15V23.25H15M9 23.25H.75V15' stroke='%23c9d3ff' stroke-width='1.5' fill='none'/%3E%3C/svg%3E");
 	/* Serif for names and headings, as the official site sets its titles: Noto Serif TC / SC
 	   (SIL OFL 1.1, from Fontsource, weight 700, loaded per Unicode range). */
@@ -68,7 +67,6 @@
 :root[data-theme='light'],
 [data-theme='light'] ::backdrop {
 	/* Ivory and gold, as the game's light screens (shop, outfits, observation list). */
-	--ap-night: #f8f4ec;
 	--ap-panel: #f1e9da;
 	--ap-line: #ddd0b8;
 	--ap-muted: #6c624f;
@@ -78,7 +76,6 @@
 	--ap-star: #b8892e;
 	--ap-link: #2c46a8;
 	--ap-mint: #1f7a63;
-	--ap-rule-dot: #b8892e;
 	--ap-frame: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Cpath d='M.5 0V24M23.5 0V24M0 .5H24M0 23.5H24' stroke='%23ddd0b8' fill='none'/%3E%3Cpath d='M.75 9V.75H9M15 .75H23.25V9M23.25 15V23.25H15M9 23.25H.75V15' stroke='%23b8892e' stroke-width='1.5' fill='none'/%3E%3C/svg%3E");
 
 	--sl-color-accent-low: #efe4cd;
@@ -481,17 +478,14 @@ site-search button[data-open-modal] {
 }
 /* The rule under the title spans the text column, not the space between the sidebars. */
 .content-panel + .content-panel > .sl-container {
+	position: relative;
 	padding-top: 1.5rem;
-	border-top: 0;
 	background:
-		radial-gradient(circle, var(--ap-rule-dot) 0 1.6px, transparent 2.2px) left 0 top 0 / 6px 6px no-repeat,
-		radial-gradient(circle, var(--ap-rule-dot) 0 1.6px, transparent 2.2px) right 0 top 0 / 6px 6px no-repeat,
+		radial-gradient(circle, var(--ap-star) 0 1.6px, transparent 2.2px) left 0 top 0 / 6px 6px no-repeat,
+		radial-gradient(circle, var(--ap-star) 0 1.6px, transparent 2.2px) right 0 top 0 / 6px 6px no-repeat,
 		linear-gradient(var(--ap-line), var(--ap-line)) center top 2.5px / calc(100% - 8px) 1px no-repeat;
 }
 /* The diamond at the centre of the title rule: a square turned by a clip. */
-.content-panel + .content-panel > .sl-container {
-	position: relative;
-}
 .content-panel + .content-panel > .sl-container::before {
 	content: '';
 	position: absolute;
@@ -499,7 +493,7 @@ site-search button[data-open-modal] {
 	left: calc(50% - 4px);
 	width: 8px;
 	height: 8px;
-	background: var(--ap-rule-dot);
+	background: var(--ap-star);
 	clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
 }
 
@@ -507,17 +501,15 @@ site-search button[data-open-modal] {
 .sl-markdown-content .answer {
 	padding: 0.2rem 0 0.2rem 1rem;
 	border-inline-start: 3px solid var(--ap-star);
-	font-weight: 600;
 }
 
 /* Section headings: serif, a hairline above, and a four-point star drawn before the name. */
 .sl-markdown-content .sl-heading-wrapper.level-h2 {
 	margin-top: 2.75rem;
 	padding-top: 1.1rem;
-	border-top: 0;
 	/* A constellation line: a gold dot, a hairline that fades out, and one node along it. */
 	background:
-		radial-gradient(circle, var(--ap-rule-dot) 0 1.6px, transparent 2.2px) left 0 top 0 / 6px 6px no-repeat,
+		radial-gradient(circle, var(--ap-star) 0 1.6px, transparent 2.2px) left 0 top 0 / 6px 6px no-repeat,
 		radial-gradient(circle, var(--ap-line) 0 1.6px, transparent 2.2px) left 62% top 0 / 6px 6px no-repeat,
 		linear-gradient(90deg, var(--ap-line) 70%, transparent) left 6px top 2.5px / calc(100% - 6px) 1px no-repeat;
 }
@@ -559,7 +551,6 @@ site-search button[data-open-modal] {
 	border-spacing: 0;
 	border: 1px solid var(--ap-line);
 	border-image: var(--ap-frame) 9 / 9px / 0 stretch;
-	border-radius: 0;
 	font-size: var(--sl-text-sm);
 	line-height: 1.6;
 }
@@ -657,7 +648,6 @@ site-search button[data-open-modal] {
 .sl-markdown-content p:has(img[src*='/art/characters/'], img[src*='/art/key-visual.']) + .sl-heading-wrapper.level-h2 {
 	margin-top: 1.5rem;
 	padding-top: 0;
-	border-top: 0;
 	background: none;
 }
 
@@ -666,7 +656,6 @@ site-search button[data-open-modal] {
 	clear: both;
 	border: 1px solid var(--ap-line);
 	border-image: var(--ap-frame) 9 / 9px / 0 stretch;
-	border-radius: 0;
 	background: var(--ap-panel);
 }
 .sl-markdown-content .facts dt {
@@ -683,8 +672,7 @@ site-search button[data-open-modal] {
 }
 
 /* Sidebar: group names in serif; the current page is a soft pill with a star-gold edge. */
-.sidebar-content .large,
-.sidebar-content summary .large {
+.sidebar-content .large {
 	font-family: var(--ap-serif);
 	font-size: 0.95rem;
 	font-weight: 700;
@@ -695,9 +683,7 @@ site-search button[data-open-modal] {
 	font-size: var(--sl-text-sm);
 	border-radius: 999px;
 }
-.sidebar-content a[aria-current='page'],
-.sidebar-content a[aria-current='page']:hover,
-.sidebar-content a[aria-current='page']:focus {
+.sidebar-content a[aria-current='page'] {
 	background: var(--sl-color-accent-low);
 	color: var(--sl-color-white);
 	font-weight: 700;
@@ -705,7 +691,6 @@ site-search button[data-open-modal] {
 }
 
 /* Table of contents. */
-starlight-toc h2,
 mobile-starlight-toc .toggle {
 	font-size: 0.8rem;
 	font-weight: 600;
