@@ -1642,8 +1642,7 @@ def main():
             write('systems/lingzi.md', lingzi_page(items, texts, intro))
     write('systems/elements.md', elements_page())
     write('systems/housing.md', housing_page(kibo))
-    if LAUNCH_DATA.get('gear'):
-        write('systems/gear.md', gear_page())
+    write('systems/gear.md', gear_page())
     write('systems/entrust.md', entrust_page())
     write('systems/abyss.md', abyss_page(by_id))
     write('systems/player-level.md', player_level_page())
