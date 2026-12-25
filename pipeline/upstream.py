@@ -444,7 +444,6 @@ def main():
         manifest['notices'] = {**known, **{k: v for k, v in notices.items() if k not in held_ids}}
         new_prints = {k: v for k, v in new_prints.items() if k not in held_ids}
         manifest['cited'] = {**{k: v for k, v in fingerprints.items() if k in cited}, **new_prints}
-        manifest.pop('saddles', None)
         if members:
             manifest['entries'] = {cat: sorted(t for t in members[cat] if f'{cat}/{t}' not in held_ids or t in entries.get(cat, [])) for cat in CATEGORIES}
         MANIFEST.parent.mkdir(exist_ok=True)
