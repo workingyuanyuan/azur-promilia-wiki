@@ -29,7 +29,7 @@ sources:
 
 ## 各角色的梯度
 
-| 角色 | 职业 | [叫我棉被](https://www.bilibili.com/video/BV1A4ymzKEmY/) | [春风满马](https://www.bilibili.com/video/BV11R17ztEXK/) | [丸子](https://www.bilibili.com/video/BV1qwySzcEkk/) | [带侠虎](https://www.bilibili.com/video/BV13216zAEq2/) | [树池来了](https://www.bilibili.com/video/BV1BgyyzJEmC/) | [白星去尘](https://www.bilibili.com/video/BV1QKkYziE1E/) | [绝不是dd](https://www.bilibili.com/video/BV1REm9z1E1m/) |
+| 角色 | 职业 | [叫我棉被](https://www.bilibili.com/video/BV1A4ymzKEmY/?t=10) | [春风满马](https://www.bilibili.com/video/BV11R17ztEXK/?t=835) | [丸子](https://www.bilibili.com/video/BV1qwySzcEkk/?t=3) | [带侠虎](https://www.bilibili.com/video/BV13216zAEq2/) | [树池来了](https://www.bilibili.com/video/BV1BgyyzJEmC/) | [白星去尘](https://www.bilibili.com/video/BV1QKkYziE1E/) | [绝不是dd](https://www.bilibili.com/video/BV1REm9z1E1m/) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 洛卿 | 赋予 | — | — | — | — | — | — | T1 |
 | [源千代](/zh-cn/characters/minamoto-chiyo/) | 爆发 | — | — | — | — | — | — | T0 |
@@ -58,7 +58,7 @@ sources:
 
 ## 几份榜的共同处
 
-- [涂山小玉](/zh-cn/characters/tushan-xiaoyu/)：7 份榜排在最高一级（[叫我棉被](https://www.bilibili.com/video/BV1A4ymzKEmY/) T0、[春风满马](https://www.bilibili.com/video/BV11R17ztEXK/) T0、[丸子](https://www.bilibili.com/video/BV1qwySzcEkk/) T0、[带侠虎](https://www.bilibili.com/video/BV13216zAEq2/) T0、[树池来了](https://www.bilibili.com/video/BV1BgyyzJEmC/) 夯、[白星去尘](https://www.bilibili.com/video/BV1QKkYziE1E/) 夯、[绝不是dd](https://www.bilibili.com/video/BV1REm9z1E1m/) T0）。
+- [涂山小玉](/zh-cn/characters/tushan-xiaoyu/)：7 份榜排在最高一级（[叫我棉被](https://www.bilibili.com/video/BV1A4ymzKEmY/?t=10) T0、[春风满马](https://www.bilibili.com/video/BV11R17ztEXK/?t=835) T0、[丸子](https://www.bilibili.com/video/BV1qwySzcEkk/?t=3) T0、[带侠虎](https://www.bilibili.com/video/BV13216zAEq2/) T0、[树池来了](https://www.bilibili.com/video/BV1BgyyzJEmC/) 夯、[白星去尘](https://www.bilibili.com/video/BV1QKkYziE1E/) 夯、[绝不是dd](https://www.bilibili.com/video/BV1REm9z1E1m/) T0）。
 - [红宝石](/zh-cn/characters/ruby/)：2 份榜排在最高一级（白星去尘 夯、绝不是dd T0）；叫我棉被排在 T0.5；春风满马排在 T1；丸子排在 T1；带侠虎排在 T1；树池来了排在 人上人。
 - [星临者](/zh-cn/characters/starborn/)：5 份榜排在最高一级（春风满马 T0、丸子 T0、树池来了 夯、白星去尘 夯、绝不是dd T0）；叫我棉被排在 T1；带侠虎排在 T0.5。
 - [诺诺](/zh-cn/characters/nono/)：5 份榜排在最低一级（叫我棉被 T1.5、春风满马 T3、丸子 T3、带侠虎 T2、树池来了 拉完了）；白星去尘排在 NPC；绝不是dd排在 T1。
@@ -71,9 +71,9 @@ sources:
 
 | 创作者 | 评估条件 | 梯度（高到低） |
 | --- | --- | --- |
-| [叫我棉被](https://www.bilibili.com/video/BV1A4ymzKEmY/) | 开荒期角色强度榜，依攻略组在公测环境的实战表现排定 | T0、T0.5、T1、T1.5 |
-| [春风满马](https://www.bilibili.com/video/BV11R17ztEXK/) | 以高难深渊的毕业水准评估：五星角色 0 定弦、四星角色 6 定弦、星临者 4 定弦；同一梯度内不分先后 | T0、T1、T2、T3 |
-| [丸子](https://www.bilibili.com/video/BV1qwySzcEkk/) | 沿用第三次测试强度榜的评分准则；对角色后期的表现有所保留 | T0、T0.5、T1、T2、T3 |
+| [叫我棉被](https://www.bilibili.com/video/BV1A4ymzKEmY/?t=10) | 开荒期角色强度榜，依攻略组在公测环境的实战表现排定 | T0、T0.5、T1、T1.5 |
+| [春风满马](https://www.bilibili.com/video/BV11R17ztEXK/?t=835) | 以高难深渊的毕业水准评估：五星角色 0 定弦、四星角色 6 定弦、星临者 4 定弦；同一梯度内不分先后 | T0、T1、T2、T3 |
+| [丸子](https://www.bilibili.com/video/BV1qwySzcEkk/?t=3) | 沿用第三次测试强度榜的评分准则；对角色后期的表现有所保留 | T0、T0.5、T1、T2、T3 |
 | [带侠虎](https://www.bilibili.com/video/BV13216zAEq2/) | 以公测版本开荒到打满深渊为目标，结合内测体验与公测一周实战排名，兼顾角色的泛用与保值；T0 为无可替代的限定角色，T1 以常驻五星主C能马上组成的队伍来评，T2 只作开荒过渡或深渊第二队缺五星主C时使用。 | T0、T0.5、T1、T1.5、T2 |
 | [树池来了](https://www.bilibili.com/video/BV1BgyyzJEmC/) | 开荒期的全角色排行，结合二测、三测的经验与收集到的公测改动排定；作者说部分角色改动太大，还没能实测；画面部分取自恒序测试 | 夯、顶级、人上人、NPC、拉完了 |
 | [白星去尘](https://www.bilibili.com/video/BV1QKkYziE1E/) | 开服强度榜，看的是泛用性、抽到能不能用得上，不代表辅助能力的高低；作者是深渊主播，说每支队伍都在深渊实测过，并说这是纯个人意见 | 夯、顶级、人上人、NPC、拉完了 |

@@ -1,9 +1,9 @@
 ---
 title: "伤害计算"
 description: "《蓝色星原：旅谣》公测 1.0 的玩家伤害计算：4 位创作者为 7 名主力算的队伍伤害与灵子、队友、奇波、定弦的伤害比。"
-appliesTo: "公测 1.0；8 部 Bilibili 视频（2026-11-26 至 2026-12-17 发布，2026-11-27、2026-11-28、2026-12-02、2026-12-10、2026-12-21、2026-12-22、2026-12-23 读取）"
-caveat: "DPS 只在同一来源的条件内可比：泷泷泷ii算的是毕业练度的热启动伤害，敌人为 Lv100 首领、防御 1000，不含先天因子特性；叫我棉被算的是开荒期的涂山小玉，灵子以花之舞 1 阶为 100%，满阶与 1 阶并列；泷泷泷ii算的是毕业练度的末音合轴，末音 0 定弦带厨房的秘密 1 阶、辅助 6 定弦，含奇波先天因子增益；黑礼服え算的是红宝石的直伤配置，伤害比以 30 秒爆发轴计算，破韧队友一轮破韧一次；黑礼服え算的是公测的涂山小玉，灵子与定弦以 25 秒首轮的小玉个人期望伤害计算；黑礼服え算的是源千代的直伤配置，伤害比以五星角色 0+1、四星角色 6+5、装备全满、倒地期间 1.3 套循环计算，不计队友自身伤害；丸子算的是源千代的配队、配装与轮轴，定弦的伤害比以带斩尽妖影、队友兰香子的进阶轴配置理论计算，以 0 定弦为 100%；泷泷泷ii算的是红宝石、佩佩、夏儿的直伤队与修正后的涂山小玉队，敌人为 Lv100 首领、防御 1000，含奇波因子，不含奇波自身伤害。"
-lastVerified: 2026-12-23
+appliesTo: "公测 1.0；9 部 Bilibili 视频（2026-11-26 至 2026-12-18 发布，2026-11-27、2026-11-28、2026-12-02、2026-12-10、2026-12-21、2026-12-22、2026-12-23、2026-12-24 读取）"
+caveat: "DPS 只在同一来源的条件内可比：泷泷泷ii算的是毕业练度的热启动伤害，敌人为 Lv100 首领、防御 1000，不含先天因子特性；叫我棉被算的是开荒期的涂山小玉，灵子以花之舞 1 阶为 100%，满阶与 1 阶并列；泷泷泷ii算的是毕业练度的末音合轴，末音 0 定弦带厨房的秘密 1 阶、辅助 6 定弦，含奇波先天因子增益；黑礼服え算的是红宝石的直伤配置，伤害比以 30 秒爆发轴计算，破韧队友一轮破韧一次；黑礼服え算的是公测的涂山小玉，灵子与定弦以 25 秒首轮的小玉个人期望伤害计算；黑礼服え算的是源千代的直伤配置，伤害比以五星角色 0+1、四星角色 6+5、装备全满、倒地期间 1.3 套循环计算，不计队友自身伤害；丸子算的是源千代的配队、配装与轮轴，定弦的伤害比以带斩尽妖影、队友兰香子的进阶轴配置理论计算，以 0 定弦为 100%；泷泷泷ii算的是红宝石、佩佩、夏儿的直伤队与修正后的涂山小玉队，敌人为 Lv100 首领、防御 1000，含奇波因子，不含奇波自身伤害；泷泷泷ii算的是源千代队的合轴与轮切轴，敌人为 Lv100 首领、防御 1000，含奇波先天因子，不含奇波自身伤害。"
+lastVerified: 2026-12-24
 aliases:
   - "傷害計算"
   - "配隊傷害"
@@ -28,12 +28,16 @@ sources:
     url: https://www.bilibili.com/video/BV1EemRzsEUo/
   - title: "【蓝色星原】强度榜前瞻02：直伤36队热启动单轮伤害拉表大横评|附伤害一图流和计算过程展示（Bilibili，泷泷泷ii，2026-12-06）"
     url: https://www.bilibili.com/video/BV1gBCgzgECG/
+  - title: "【蓝色星原】源千代详评前瞻01：4金合轴1000万？！|热启动实战&伤害计算&1弦抽取建议（Bilibili，泷泷泷ii，2026-12-18）"
+    url: https://www.bilibili.com/video/BV1Q8UtzKEsW/
 ---
 
 ## 队伍伤害
 
 | 队伍与奇波（主力在前） | 轴长（秒） | 总伤害 | 轴内 DPS | 来源 |
 | --- | --- | --- | --- | --- |
+| [源千代](/zh-cn/characters/minamoto-chiyo/)（[怯影之翼](/zh-cn/kibo/qieyingzhiyi/)）、[姬瑟贝露](/zh-cn/characters/cathbelle/)（[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)）、[星临者](/zh-cn/characters/starborn/)（[黑白无安](/zh-cn/kibo/heibaiwuan/)） | 29.1 | 1,023.8万 | 35.16万 | [泷泷泷ii](https://www.bilibili.com/video/BV1Q8UtzKEsW/#reply323476300993)（4 金，合轴；源千代个人 937.6 万） |
+| [源千代](/zh-cn/characters/minamoto-chiyo/)（[怯影之翼](/zh-cn/kibo/qieyingzhiyi/)）、[姬瑟贝露](/zh-cn/characters/cathbelle/)（[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)）、[星临者](/zh-cn/characters/starborn/)（[黑白无安](/zh-cn/kibo/heibaiwuan/)） | 31.3 | 819.1万 | 26.20万 | 泷泷泷ii（4 金，轮切轴；源千代个人 736.2 万） |
 | [佩佩](/zh-cn/characters/pei-pei/)（[角斗蜥](/zh-cn/kibo/juedouxi/)）、[姬瑟贝露](/zh-cn/characters/cathbelle/)（[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)）、[兰香子](/zh-cn/characters/lan-xiangzi/)（[黑白无安](/zh-cn/kibo/heibaiwuan/)） | 27.68 | 727.0万 | 26.26万 | [泷泷泷ii](https://www.bilibili.com/video/BV1gBCgzgECG/)（6 金破韧；清空奇波因子时 661.2 万、23.88 万） |
 | [佩佩](/zh-cn/characters/pei-pei/)（[角斗蜥](/zh-cn/kibo/juedouxi/)）、[阿比](/zh-cn/characters/abyy/)（[黑白无安](/zh-cn/kibo/heibaiwuan/)）、[璐璐卡](/zh-cn/characters/luruka/)（[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)） | 26.00 | 628.3万 | 24.17万 | 泷泷泷ii（6 金破韧；清空奇波因子时 565.9 万、21.76 万） |
 | [佩佩](/zh-cn/characters/pei-pei/)（[角斗蜥](/zh-cn/kibo/juedouxi/)）、[姬瑟贝露](/zh-cn/characters/cathbelle/)（[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)）、[星临者](/zh-cn/characters/starborn/)（[黑白无安](/zh-cn/kibo/heibaiwuan/)） | 28.32 | 608.4万 | 21.49万 | 泷泷泷ii（4 金破韧；清空奇波因子时 553.5 万、19.55 万） |
@@ -86,7 +90,7 @@ sources:
 
 ## 源千代的队友
 
-- [黑礼服え](https://www.bilibili.com/video/BV1BrmfzKEC4/)比较源千代与三只奇波的合计伤害（固定源千代、各队择优配装、不计队友自身伤害，用星携入场接星决技再普攻的循环），以[姬瑟贝露](/zh-cn/characters/cathbelle/)、[兰香子](/zh-cn/characters/lan-xiangzi/)的队伍为 100%。
+- [黑礼服え](https://www.bilibili.com/video/BV1BrmfzKEC4/?t=576)比较源千代与三只奇波的合计伤害（固定源千代、各队择优配装、不计队友自身伤害，用星携入场接星决技再普攻的循环），以[姬瑟贝露](/zh-cn/characters/cathbelle/)、[兰香子](/zh-cn/characters/lan-xiangzi/)的队伍为 100%。
 
 | 分组 | 队友 | 伤害比（黑礼服え） |
 | --- | --- | --- |
@@ -99,7 +103,7 @@ sources:
 
 ## 源千代的定弦
 
-- [丸子](https://www.bilibili.com/video/BV1EemRzsEUo/)比较源千代各定弦的伤害，带斩尽妖影，以带兰香子的进阶轴配置理论计算，以 0 定弦为 100%。
+- [丸子](https://www.bilibili.com/video/BV1EemRzsEUo/?t=440)比较源千代各定弦的伤害，带斩尽妖影，以带兰香子的进阶轴配置理论计算，以 0 定弦为 100%。
 
 | 定弦 | 伤害比（丸子） | 较前一定弦 |
 | --- | --- | --- |
@@ -148,7 +152,7 @@ sources:
 | 猛攻对决 | SSR | 1 | 92.9% | 89,558 |
 | 折纸寄情 | SR | 5 | 87.4% | 84,294 |
 
-- [叫我棉被](https://www.bilibili.com/video/BV1VQ1WzRER9/)比较涂山小玉带各灵子的伤害，以花之舞 1 阶为 100%。
+- [叫我棉被](https://www.bilibili.com/video/BV1VQ1WzRER9/?t=144)比较涂山小玉带各灵子的伤害，以花之舞 1 阶为 100%。
 
 | 灵子 | 稀有度 | 阶 | 伤害比（叫我棉被） |
 | --- | --- | --- | --- |
@@ -161,7 +165,7 @@ sources:
 | 折纸寄情 | SR | 满 | 80.6% |
 | 折纸寄情 | SR | 1 | 76.6% |
 
-- [黑礼服え](https://www.bilibili.com/video/BV1oi1JzEEsY/)比较涂山小玉带各灵子的伤害，以花之舞 1 阶为 100%。
+- [黑礼服え](https://www.bilibili.com/video/BV1oi1JzEEsY/?t=540)比较涂山小玉带各灵子的伤害，以花之舞 1 阶为 100%。
 
 | 灵子 | 稀有度 | 阶 | 伤害比（黑礼服え） |
 | --- | --- | --- | --- |
@@ -173,7 +177,7 @@ sources:
 
 ## 涂山小玉的队友
 
-- [黑礼服え](https://www.bilibili.com/video/BV1oi1JzEEsY/)比较涂山小玉、枫糖与各三号位队友的首轮总伤，以[枫糖](/zh-cn/characters/maple/)、[米砂](/zh-cn/characters/metsa/)的队伍为 100%。
+- [黑礼服え](https://www.bilibili.com/video/BV1oi1JzEEsY/?t=764)比较涂山小玉、枫糖与各三号位队友的首轮总伤，以[枫糖](/zh-cn/characters/maple/)、[米砂](/zh-cn/characters/metsa/)的队伍为 100%。
 
 | 分组 | 队友 | 伤害比（黑礼服え） |
 | --- | --- | --- |
@@ -199,7 +203,7 @@ sources:
 
 ## 涂山小玉的定弦
 
-- [黑礼服え](https://www.bilibili.com/video/BV1oi1JzEEsY/)比较涂山小玉各定弦的首轮个人伤害，以 0 定弦为 100%。
+- [黑礼服え](https://www.bilibili.com/video/BV1oi1JzEEsY/?t=1079)比较涂山小玉各定弦的首轮个人伤害，以 0 定弦为 100%。
 
 | 定弦 | 伤害比（黑礼服え） | 较前一定弦 |
 | --- | --- | --- |
@@ -262,7 +266,7 @@ sources:
 
 ## 红宝石的灵子
 
-- [黑礼服え](https://www.bilibili.com/video/BV1tNCAzUERS/)比较红宝石带各灵子的伤害，以月下秘仪 1 阶为 100%。
+- [黑礼服え](https://www.bilibili.com/video/BV1tNCAzUERS/?t=330)比较红宝石带各灵子的伤害，以月下秘仪 1 阶为 100%。
 
 | 灵子 | 稀有度 | 阶 | 伤害比（黑礼服え） |
 | --- | --- | --- | --- |
@@ -292,7 +296,7 @@ sources:
 
 ## 红宝石的队友
 
-- [黑礼服え](https://www.bilibili.com/video/BV1tNCAzUERS/)比较红宝石在各队伍的首轮个人伤害，以[姬瑟贝露](/zh-cn/characters/cathbelle/)、[璐璐卡](/zh-cn/characters/luruka/)的队伍为 100%。
+- [黑礼服え](https://www.bilibili.com/video/BV1tNCAzUERS/?t=490)比较红宝石在各队伍的首轮个人伤害，以[姬瑟贝露](/zh-cn/characters/cathbelle/)、[璐璐卡](/zh-cn/characters/luruka/)的队伍为 100%。
 
 | 分组 | 队友 | 伤害比（黑礼服え） |
 | --- | --- | --- |
@@ -308,7 +312,7 @@ sources:
 
 ## 红宝石的奇波
 
-- [黑礼服え](https://www.bilibili.com/video/BV1tNCAzUERS/)比较红宝石的个人伤害，1 号位燎焰炽龙与 3 号位霆羽兽不变，只换 2 号位的奇波，以 2 号位带[梦华九尾](/zh-cn/kibo/menghuajiuwei/)为 100%。
+- [黑礼服え](https://www.bilibili.com/video/BV1tNCAzUERS/?t=564)比较红宝石的个人伤害，1 号位燎焰炽龙与 3 号位霆羽兽不变，只换 2 号位的奇波，以 2 号位带[梦华九尾](/zh-cn/kibo/menghuajiuwei/)为 100%。
 
 | 2 号位的奇波 | 伤害比（黑礼服え） | 个人伤害 |
 | --- | --- | --- |
@@ -318,7 +322,7 @@ sources:
 
 ## 红宝石的定弦
 
-- [黑礼服え](https://www.bilibili.com/video/BV1tNCAzUERS/)比较红宝石各定弦的伤害，固定打 12 枪，打完第 12 段回到第 7 段，以 0 定弦为 100%。
+- [黑礼服え](https://www.bilibili.com/video/BV1tNCAzUERS/?t=740)比较红宝石各定弦的伤害，固定打 12 枪，打完第 12 段回到第 7 段，以 0 定弦为 100%。
 
 | 定弦 | 伤害比（黑礼服え） | 较前一定弦 |
 | --- | --- | --- |
@@ -365,3 +369,4 @@ sources:
 | [黑礼服え](https://www.bilibili.com/video/BV1BrmfzKEC4/) | 陆服；源千代一人的评测：机制、灵子、装备、定弦、队友与奇波；伤害比以五星角色 0+1、四星角色 6+5、装备全满计算（作者回复），星临者以 5 定弦计算，倒地期间取 1.3 套循环吃满增伤；灵子以专武斩尽妖影为 100%，队伍与奇波以源千代与三只奇波的合计伤害、最高的一组为 100%，定弦是姬瑟贝露（不带灵子）与兰香子队伍中，源千代穿 4 件藏锋破势时，每一定弦比前一定弦的提升 |
 | [丸子](https://www.bilibili.com/video/BV1EemRzsEUo/) | 陆服；源千代依定弦与专属灵子斩尽妖影分四种配置（00、01、10、11：前一位是定弦，后一位是有无斩尽妖影），各给配队、配装、灵子与奇波；配装以提高破韧后的爆发为目标；实战手法以 0 定弦带斩尽妖影、队友姬瑟贝露与兰香子打深渊最后一层的首领示范，姬瑟贝露破韧值约 900；灵子与定弦的提升以带兰香子的进阶轴配置理论计算 |
 | [泷泷泷ii](https://www.bilibili.com/video/BV1gBCgzgECG/) | 理论计算的单轮热启动伤害，作者说只供伤害量级参考，理想环境下增益吃满、数值会虚高：角色 Lv100，毕业金装 4 件套，五星角色 0+1，四星角色 6 定弦带满阶四星灵子，星临者 4 定弦；敌人为 Lv100 首领、防御 1000、无属性克制，破韧队的首领架势 20,000、倒地 11 秒；奇波增益取上限，不含奇波自身伤害；总伤含奇波因子，另列清空因子的数值；五星角色与五星灵子各计 1 金；阿比与 3 金队的诺诺带 1 阶破坏大王；黑白无安的暴伤独立乘区，作者认为是 BUG，按修正后计算 |
+| [泷泷泷ii](https://www.bilibili.com/video/BV1Q8UtzKEsW/) | 陆服；理论计算的热启动单轮伤害，作者说仅供配装排轴参考：角色 Lv100 毕业练度，敌人为 Lv100、防御 1000、架势 20,000、无属性克制的单体首领，含奇波先天因子、不含奇波自身伤害；4 金指 0 定弦源千代带斩尽妖影 1 阶、0 定弦姬瑟贝露带彻底清理！1 阶，另有 4 定弦星临者带今日风平浪静 5 阶；姬瑟贝露的落雷的裁决压在 0 级；作者说这不是最优的配队与手法（置顶留言） |

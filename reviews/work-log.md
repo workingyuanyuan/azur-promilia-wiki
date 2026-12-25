@@ -81,6 +81,38 @@ The texts were then reworded to read after 「建議」. A second Sonnet pass on
 
 The prose reader (Gemini via `agy -p`, started from a wrapper since the sandbox refuses an env prefix) read 106 units. It flagged 1 record that repeated the one before it (the 璐璐卡 charge), and that record was dropped.
 
+2026-12-25, attended correction of the two unattended runs below, before their merge. GPT-6.2 Sol and Gemini 4 Neon reviewed the pull request; Claude Opus 5.6 checked each finding against the videos (frames and subtitles), the creators' comments and `records/launch.json`, and wrote the corrections. 147 records became 148:
+- 瀧瀧瀧ii (`BV1Q8UtzKEsW`): 璐璐卡's 20% from the 星鳴技 needs 16,000 *base* HP (the skill text in the launch data; the video's card says only 1.6 萬生命). The 134 points of 破韌值 hold: the card at 2:06 shows 46 at level 0 and 180 at level 15, which is the launch data's 23 and 90 times the 2 of the 傳奇 grade; the record now gives both values and the grade. A closing remark on what the creator had not worked out is gone.
+- 未來可惜r on Kibo (`BV1GQUhzUEw5`): the condition that 角鬥蜥 must be fully raised stands in the pinned comment, so it is a record of its own that cites that comment.
+- 未來可惜r on 阿比 and 璐璐卡 (`BV1XNUQz6Eya`): the 合擊 of 阿比 knocks the boss down with about four tenths of the 架勢槽 left (1:40 to 1:50) and does not break it; 紅寶石 does that at the end. The source's conditions say so too.
+- 帶俠虎 (`BV14cUrzeE6t`): the second choice 惡作劇前奏 for 紅寶石 now carries its date, because the same creator's advice of 2026-12-07 on the same page rejects it.
+- 未來可惜r on 卡塔露 (`BV1rXUXztEBV`): the date is that of the video, not of the test. 次元魷魚's conditions lose a remark on the creator that has no bearing on play.
+- `build_community.py` links a source at its second when every link of a section to that video goes to the same second, as it did for comments; 牢林丶's teams open at 2:06.
+
+The three records changed after the last check of the 2026-12-24 run (帶俠虎's two on 破壞 characters, 璐璐卡's 40%) and the one of the 2026-12-25 run (卡塔露's test) were read against their sources again. No one listened to the audio. Second-model check of the changed claims: see the pull request.
+
+The prose reader (Claude Sonnet via `claude -p`) read 10 units and flagged none.
+
+2026-12-25, unattended watch, `community/teams`, `community/builds`: four guides, 79 records. Claude Opus wrote them from the burned-in subtitles (OCR, one frame a second), the frames and the creators' comments:
+- 未來可惜r on 卡塔露 (`BV1rXUXztEBV`, 8 play records, 4 from comments).
+- 落兮Crimerel on 夏兒 (`BV1ZDU5z5EBN`, 29): 4 team rows, 6 gear choices from two cards on screen, 19 play records.
+- 次元魷魚 on 末音 (`BV1GkCqzHEzr`, 24): 3 team rows, 5 gear choices, 16 play records.
+- 未來可惜r on 阿比 and 璐璐卡 with 森境鹿 (`BV1XNUQz6Eya`, 18): 3 team rows, 1 gear choice, 14 play records.
+
+Claude Sonnet, which had written none, checked all 78 records of the first version against the frames, subtitles and comments: 70 confirmed, 8 partly, none wrong; of the four sources' conditions two had an error (a boss's name, 卡塔露's level). All were corrected (lost conditions, a rotation with one charged attack too few, two citations), which split one record in two. It checked the corrected records again: all confirmed. The date of the 卡塔露 test was added after that, because an older record of the same creator still advises strengthening her defence clothes. No one listened to the audio.
+
+The prose reader (Claude Sonnet via `claude -p`) read 84 units and flagged none.
+
+2026-12-24, unattended watch, `community/teams`, `community/builds`, `community/damage`: four guides, 68 records. Claude Opus wrote them from the pictures of the pinned comments, the burned-in subtitles (OCR, one frame a second), the frames and the creators' replies:
+- 帶俠虎 on the 深淵 after its update (`BV14cUrzeE6t`, 38): 7 team rows, 9 gear choices and 22 play records, most from five team cards.
+- 牢林丶's two teams for the 深淵 (`BV19bSPzkEGW`, 3): 2 team rows and 1 play record.
+- 未來可惜r on the Kibo of 源千代's team (`BV1GQUhzUEw5`, 12 play records, 3 from comments).
+- 瀧瀧瀧ii's damage calculation for 源千代 (`BV1Q8UtzKEsW`, 15): 2 damage rows, 3 gear choices and 10 play records.
+
+Claude Sonnet, which had written none, checked all 67 records of the first version against the cards, frames, subtitles and replies: 59 confirmed, 8 partly, none wrong. The 8, and a ninth whose wording went past the speech, were corrected (a lost condition, a boss of 850 defence given as 1,000, who carries 角鬥蜥, three seconds). It checked those 9 again: 7 confirmed, 2 with a small defect, fixed after that by the writer (one split into two records, the conditions of 璐璐卡's 40% added) and not checked a third time. No one listened to the audio.
+
+The prose reader (Claude Sonnet via `claude -p`) flagged two source conditions that said what the pinned comment holds; both were reworded and passed.
+
 2026-12-23, attended review of the three unattended runs below, before their merge: all 438 records of the eleven sources, after the scheduled review had found seven defects. Four Claude Opus subagents that had written none of the records read each one against the subtitles, frames, charts and replies; Claude Opus decided on their findings and corrected 131 records, now 136 (438 became 443), and 7 sources' conditions or notes. What was wrong:
 - `damage_page` skipped a main without 靈子 comparisons, so 13 rows (6 of 黑禮服え's teammates, 7 of 丸子's 定弦 for 源千代) had never reached the page.
 - Conditions lost: a team row offered as free alternatives what the creator assigns by crit rate, 定弦 or a teammate's 靈子 (春風滿馬, 牢林丶, 丸子, 黑禮服え's rotation); the gear of 源千代's teammates stood as general advice; figures lacked their base (特技 at its top level, the 靈子 that 諾諾 and 阿比 carry, 姬瑟貝露 without a 靈子 in the 定弦 chart).
@@ -192,3 +224,5 @@ The Taiwan list contained 40 notices. The 2026-12-11 repair notice is already ci
 
 2026-12-23, second check of `systems/controls` and the keys section: a second Claude session, which had not written them, opened the game tables of both editions, the launch skill texts and the six key guides again. Every key cell held. BWIKI could not be opened and the two videos were not watched, so the lock key rests on GamePlayerZX here, and the abbreviations on `claims.json`.
 Corrected: an attack with the red cue cannot be parried (added); dodges and parries are limited in number (added, one test-build source); 紅寶石 holds the button only after certain moves; 姬瑟貝露's charged 重擊 is held until full; the take-off keys need a flying mount; A means a full string only in letter sequences, not in 「平 A」; 星攜技 needs its cooldown over. The setting 空中騎乘快捷操作 is no longer tied to 苗雞. Two Simplified terms (图标, 倒计时) follow mainland usage. The same session read the 11 changed prose units.
+
+2026-12-25, second-model check of the guides added on 2026-12-25: GPT-6.2 Sol and Gemini 4 Neon read the claims against the launch data and the subtitles; Claude Opus 5.6 confirmed each point there and corrected 14 claims: conditions of 卡塔露's, 璐璐卡's and 徹底清理！'s effects, 非超限傷害 for 趁勝追擊, 超限傷害 for 陷陣勇志, 卡塔露 added to the test team instead of swapped in, the 木印記 of 森境鹿. Kept: 阿比 and 璐璐卡 need no signature 靈子 (the comment's 「仆兰要专武，露比不要」 names the two pairs). A table that a video fills at several places links the video, one place links its second (`cite_all`).

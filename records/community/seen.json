@@ -2060,6 +2060,15 @@
    "reason": "玩家自製的自動化腳本；玩家做的工具不是本站的主題"
   },
   {
+   "id": "nga:48139210",
+   "published": "2026-12-19",
+   "decided": "2026-12-24 04:19",
+   "creator": "lambdapress",
+   "title": "[攻略心得] 分享佩佩过3-7上半的思路",
+   "reason": "NGA 論壇貼文：claims.json 的定位只有影片秒數（at）與 Bilibili／YouTube 留言（reply），要先在 pipeline/build_community.py 加上論壇樓層的定位與連結",
+   "held": true
+  },
+  {
    "id": "BV1fAUWzMEm9",
    "published": "2026-12-20",
    "decided": "2026-12-22 04:10",
@@ -2165,6 +2174,105 @@
    "creator": "三思水寒",
    "title": "[杂谈氵]有没有兄弟一点攻略没看自己跑的大世界",
    "reason": "不是攻略：心得、評論或雜談"
+  },
+  {
+   "id": "BV18GSAzvEaF",
+   "published": "2026-12-22",
+   "decided": "2026-12-24 04:46",
+   "creator": "老登的二次元世界",
+   "title": "【蓝色星原】213只奇波全梯度，T0只有21只",
+   "reason": "奇波的強度榜：社群攻略沒有奇波的頁面，要先在 pipeline/build_community.py 加頁",
+   "held": true
+  },
+  {
+   "id": "BV1kDSPztEex",
+   "published": "2026-12-22",
+   "decided": "2026-12-24 04:46",
+   "creator": "未来可惜r",
+   "title": "[蓝色星原]上下合计1450w血量，深渊大膨胀，平民玩家要难受了……不过钻石奖励随便拿",
+   "reason": "通關演示與新一期深淵血量的感想，沒有講解配隊、配裝或手法；不是攻略"
+  },
+  {
+   "id": "BV1opSPz2ENB",
+   "published": "2026-12-22",
+   "decided": "2026-12-24 04:46",
+   "creator": "未来可惜r",
+   "title": "[蓝色星原]佩露比奇波直伤队（），还能继续舞，至少还能用",
+   "reason": "通關演示短片，沒有講解配隊、配裝或手法；不是攻略"
+  },
+  {
+   "id": "BV1tjU6zeEtk",
+   "published": "2026-12-22",
+   "decided": "2026-12-24 04:46",
+   "creator": "未来可惜r",
+   "title": "[蓝色星原]无需主c，角斗蜥逆属性借过深渊蝴蝶（），最后一舞",
+   "reason": "通關演示：作者說僅供演示、平民玩家不要照著練；不是攻略"
+  },
+  {
+   "id": "nga:48152049",
+   "published": "2026-12-22",
+   "decided": "2026-12-24 04:19",
+   "creator": "ATOMCIAPP",
+   "title": "[攻略心得][破事氵]鉴于有些玩家打深渊对于奖励的要求不同来开个投票",
+   "reason": "不是攻略：深淵獎勵目標的投票帖"
+  },
+  {
+   "id": "nga:48155092",
+   "published": "2026-12-22",
+   "decided": "2026-12-24 04:19",
+   "creator": "今天吃顿KFC",
+   "title": "[破事氵]诚招一位蓝原战斗养成高手与我互帮互助",
+   "reason": "不是攻略：徵人互助的閒聊帖"
+  },
+  {
+   "id": "nga:48155799",
+   "published": "2026-12-22",
+   "decided": "2026-12-24 04:19",
+   "creator": "zephyruscc",
+   "title": "[攻略心得]发现蓝原战斗手感很差的一个原因",
+   "reason": "不是攻略：對重擊輸入判定的抱怨與觀察；事實頁的線索見報告"
+  },
+  {
+   "id": "BV1ASUXz8EUC",
+   "published": "2026-12-23",
+   "decided": "2026-12-25 04:32",
+   "creator": "橡果栗攻略队",
+   "title": "【蓝色星原】活动本收益高于日常本？一个视频解答疑惑",
+   "reason": "限時活動副本與日常副本的收益比較（有時限的內容）"
+  },
+  {
+   "id": "BV1e8UCzHEfF",
+   "published": "2026-12-23",
+   "decided": "2026-12-25 04:32",
+   "creator": "花舞组Official",
+   "title": "末音被动误区&乘区一图流【蓝色星原】",
+   "reason": "講末音被動屬於哪個乘區與傷害乘區的分類：遊戲機制是事實頁的線索，不是社群攻略的內容"
+  },
+  {
+   "id": "nga:48158983",
+   "published": "2026-12-23",
+   "decided": "2026-12-25 04:32",
+   "creator": "coolshen",
+   "title": "[破事氵] 今天源千代活动不要套用老的攻略",
+   "reason": "不是攻略：限時活動玩法的閒聊帖（有時限的內容）"
+  },
+  {
+   "id": "nga:48160514",
+   "published": "2026-12-23",
+   "decided": "2026-12-25 04:32",
+   "creator": "黑瞳时雨",
+   "title": "[攻略心得] 给大伙推荐几只长草期想刷队伍好感度但是没有目标时适合大量抓取的奇波",
+   "reason": "NGA 論壇貼文：claims.json 的定位只有影片秒數（at）與 Bilibili／YouTube 留言（reply），要先在 pipeline/build_community.py 加上論壇樓層的定位與連結；奇波的抓取與養成也要社群攻略有奇波的頁面",
+   "held": true
+  },
+  {
+   "id": "nga:48162370",
+   "published": "2026-12-23",
+   "decided": "2026-12-25 04:32",
+   "creator": "q1174930947",
+   "title": "[攻略心得] 源千代或许装备可以选择2+2？",
+   "reason": "NGA 論壇貼文：claims.json 的定位只有影片秒數（at）與 Bilibili／YouTube 留言（reply），要先在 pipeline/build_community.py 加上論壇樓層的定位與連結",
+   "held": true
   }
  ]
 }

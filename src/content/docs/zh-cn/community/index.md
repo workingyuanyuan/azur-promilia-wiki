@@ -1,9 +1,9 @@
 ---
 title: "社群攻略"
-description: "《蓝色星原：旅谣》公测 1.0 攻略：强度榜、配队、伤害计算、家园配置与角色养成，出自 19 位 Bilibili、YouTube 创作者。"
-appliesTo: "公测 1.0；50 部 Bilibili 视频、1 部 YouTube 视频（2026-11-26 至 2026-12-19 发布，2026-11-27、2026-11-28、2026-11-30、2026-12-01、2026-12-02、2026-12-09、2026-12-10、2026-12-12、2026-12-14、2026-12-16、2026-12-17、2026-12-18、2026-12-21、2026-12-22、2026-12-23 读取）"
+description: "《蓝色星原：旅谣》公测 1.0 攻略：强度榜、配队、伤害计算、家园配置与角色养成，出自 21 位 Bilibili、YouTube 创作者。"
+appliesTo: "公测 1.0；58 部 Bilibili 视频、1 部 YouTube 视频（2026-11-26 至 2026-12-23 发布，2026-11-27、2026-11-28、2026-11-30、2026-12-01、2026-12-02、2026-12-09、2026-12-10、2026-12-12、2026-12-14、2026-12-16、2026-12-17、2026-12-18、2026-12-21、2026-12-22、2026-12-23、2026-12-24、2026-12-25 读取）"
 caveat: "每项评价都是具名创作者的看法，各有自己的梯度与评估条件，不是游戏资料。"
-lastVerified: 2026-12-23
+lastVerified: 2026-12-25
 aliases:
   - "攻略"
   - "Azur Promilia guides"
@@ -110,6 +110,22 @@ sources:
     url: https://www.bilibili.com/video/BV1S3U7zBEmR/
   - title: "[蓝色星原]辅助记得稍微强化一下生命装备，技能要求基础面板就是角色面板（Bilibili，未来可惜r，2026-12-19）"
     url: https://www.bilibili.com/video/BV1sRUVzXEHN/
+  - title: "【蓝色星原】深渊更新后打不过？平民玩家需要什幺配置才能打满（Bilibili，带侠虎，2026-12-22）"
+    url: https://www.bilibili.com/video/BV14cUrzeE6t/
+  - title: "【蓝色星原】新深渊下半735W血！依然16秒轻松借过！红宝石+源千代深渊配队及手法分享（Bilibili，牢林丶，2026-12-22）"
+    url: https://www.bilibili.com/video/BV19bSPzkEGW/
+  - title: "[蓝色星原]源千代队伍毕业奇波推荐，简单好练，提升很大（Bilibili，未来可惜r，2026-12-18）"
+    url: https://www.bilibili.com/video/BV1GQUhzUEw5/
+  - title: "【蓝色星原】源千代详评前瞻01：4金合轴1000万？！|热启动实战&伤害计算&1弦抽取建议（Bilibili，泷泷泷ii，2026-12-18）"
+    url: https://www.bilibili.com/video/BV1Q8UtzKEsW/
+  - title: "[蓝色星原]卡塔露不要随便强化等级和装备，加成基本在四星专武满破和命座上（Bilibili，未来可惜r，2026-12-23）"
+    url: https://www.bilibili.com/video/BV1rXUXztEBV/
+  - title: "贯穿星辰！夏儿最细保姆级平民攻略/奇波与配队选择【蓝色星原】（Bilibili，落兮Crimerel，2026-12-19）"
+    url: https://www.bilibili.com/video/BV1ZDU5z5EBN/
+  - title: "【蓝色星原】末音全方位角色攻略 输出手法详解/充能/配队/奇波推荐（Bilibili，次元鱿鱼，2026-12-09）"
+    url: https://www.bilibili.com/video/BV1GkCqzHEzr/
+  - title: "[蓝色星原]控制宠物发力了，露比22s必定6乘胜追击轮椅攻略，没有手法也能学会！（Bilibili，未来可惜r，2026-12-23）"
+    url: https://www.bilibili.com/video/BV1XNUQz6Eya/
 ---
 
 ## 主题
@@ -117,10 +133,10 @@ sources:
 | 主题 | 内容 |
 | --- | --- |
 | [强度榜](/zh-cn/community/tier-list/) | 叫我棉被、春风满马、丸子、带侠虎、树池来了、白星去尘、绝不是dd的 7 份公测 1.0 强度榜，24 名角色在各榜的梯度 |
-| [配队](/zh-cn/community/teams/) | 叫我棉被、春风满马、泷泷泷ii、打游戏的老二、牢林丶、树池来了、黑礼服え、带侠虎、未来可惜r、问号七月三、白星去尘、龙煞_在蓝色星原养老、阿酷Cool、橡果栗攻略队、居居汪、蓝哲秽土转生版、花舞组Official、绝不是dd、丸子为 9 名主力排的三人队伍 |
+| [配队](/zh-cn/community/teams/) | 叫我棉被、春风满马、泷泷泷ii、打游戏的老二、牢林丶、树池来了、黑礼服え、带侠虎、未来可惜r、问号七月三、白星去尘、龙煞_在蓝色星原养老、阿酷Cool、橡果栗攻略队、居居汪、蓝哲秽土转生版、花舞组Official、绝不是dd、丸子、落兮Crimerel、次元鱿鱼为 9 名主力排的三人队伍 |
 | [伤害计算](/zh-cn/community/damage/) | 泷泷泷ii、叫我棉被、黑礼服え、丸子为 7 名主力算出的队伍伤害，与灵子、队友、奇波、定弦的伤害比 |
 | [家园配置](/zh-cn/community/housing/) | 春风满马、打游戏的老二、黑礼服え、丸子的家园设施建设先后、各工作与设施的奇波、经营建议 |
-| [角色养成](/zh-cn/community/builds/) | 叫我棉被、牢林丶、泷泷泷ii、树池来了、黑礼服え、带侠虎、未来可惜r、问号七月三、白星去尘、龙煞_在蓝色星原养老、阿酷Cool、橡果栗攻略队、居居汪、蓝哲秽土转生版、花舞组Official、春风满马、绝不是dd、丸子为角色选的装备、灵子、奇波、定弦与操作循环 |
+| [角色养成](/zh-cn/community/builds/) | 叫我棉被、牢林丶、泷泷泷ii、树池来了、黑礼服え、带侠虎、未来可惜r、问号七月三、白星去尘、龙煞_在蓝色星原养老、阿酷Cool、橡果栗攻略队、居居汪、蓝哲秽土转生版、花舞组Official、春风满马、绝不是dd、丸子、落兮Crimerel、次元鱿鱼为角色选的装备、灵子、奇波、定弦与操作循环 |
 
 ## 来源
 
@@ -177,3 +193,11 @@ sources:
 | 未来可惜r | Bilibili | [[蓝色星原]新增四星强力专武，竟然有专武80%水平?平民源千代专武非刚需！](https://www.bilibili.com/video/BV1mrmZzjE5d/) | 2026-12-17 | 公测 1.0（陆服） |
 | 黑礼服え | Bilibili | [【蓝色星原】源·千代11秒破盾轮椅轴 姬瑟贝露&兰香子 配队配装&手法循环攻略](https://www.bilibili.com/video/BV1S3U7zBEmR/) | 2026-12-19 | 公测 1.0（陆服） |
 | 未来可惜r | Bilibili | [[蓝色星原]辅助记得稍微强化一下生命装备，技能要求基础面板就是角色面板](https://www.bilibili.com/video/BV1sRUVzXEHN/) | 2026-12-19 | 公测 1.0（陆服） |
+| 带侠虎 | Bilibili | [【蓝色星原】深渊更新后打不过？平民玩家需要什幺配置才能打满](https://www.bilibili.com/video/BV14cUrzeE6t/) | 2026-12-22 | 公测 1.0（陆服） |
+| 牢林丶 | Bilibili | [【蓝色星原】新深渊下半735W血！依然16秒轻松借过！红宝石+源千代深渊配队及手法分享](https://www.bilibili.com/video/BV19bSPzkEGW/) | 2026-12-22 | 公测 1.0（陆服） |
+| 未来可惜r | Bilibili | [[蓝色星原]源千代队伍毕业奇波推荐，简单好练，提升很大](https://www.bilibili.com/video/BV1GQUhzUEw5/) | 2026-12-18 | 公测 1.0（陆服） |
+| 泷泷泷ii | Bilibili | [【蓝色星原】源千代详评前瞻01：4金合轴1000万？！／热启动实战&伤害计算&1弦抽取建议](https://www.bilibili.com/video/BV1Q8UtzKEsW/) | 2026-12-18 | 公测 1.0（陆服） |
+| 未来可惜r | Bilibili | [[蓝色星原]卡塔露不要随便强化等级和装备，加成基本在四星专武满破和命座上](https://www.bilibili.com/video/BV1rXUXztEBV/) | 2026-12-23 | 公测 1.0（陆服） |
+| 落兮Crimerel | Bilibili | [贯穿星辰！夏儿最细保姆级平民攻略/奇波与配队选择【蓝色星原】](https://www.bilibili.com/video/BV1ZDU5z5EBN/) | 2026-12-19 | 公测 1.0（陆服） |
+| 次元鱿鱼 | Bilibili | [【蓝色星原】末音全方位角色攻略 输出手法详解/充能/配队/奇波推荐](https://www.bilibili.com/video/BV1GkCqzHEzr/) | 2026-12-09 | 公测 1.0（陆服） |
+| 未来可惜r | Bilibili | [[蓝色星原]控制宠物发力了，露比22s必定6乘胜追击轮椅攻略，没有手法也能学会！](https://www.bilibili.com/video/BV1XNUQz6Eya/) | 2026-12-23 | 公测 1.0（陆服） |

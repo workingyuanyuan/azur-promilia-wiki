@@ -16461,6 +16461,1567 @@
    "topic": "裝備",
    "text": "滿定弦的卡塔露帶 4 件行旅磨鋒，只強化加防禦的衣服就行",
    "reply": 327496727696
+  },
+  {
+   "source": "daixiahu-2026-12-22-abyss",
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "cathbelle"
+   ],
+   "third": [
+    "lan-xiangzi"
+   ],
+   "label": "最推薦",
+   "member_kibo": [
+    [
+     "liaoyanchilong"
+    ],
+    [
+     "menghuajiuwei"
+    ],
+    [
+     "heibaiwuan",
+     "liuguangjinmiexingmiao"
+    ]
+   ],
+   "reply": 323911938497
+  },
+  {
+   "source": "daixiahu-2026-12-22-abyss",
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "cathbelle"
+   ],
+   "third": [
+    "starborn",
+    "mitty"
+   ],
+   "label": "3 號位的下位替代",
+   "reply": 323911938497
+  },
+  {
+   "source": "daixiahu-2026-12-22-abyss",
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "faridah"
+   ],
+   "third": [
+    "mitty"
+   ],
+   "label": "沒有姬瑟貝露時",
+   "member_kibo": [
+    [
+     "liaoyanchilong"
+    ],
+    [
+     "menghuajiuwei"
+    ],
+    [
+     "heibaiwuan",
+     "liuguangjinmiexingmiao"
+    ]
+   ],
+   "reply": 323911938497
+  },
+  {
+   "source": "daixiahu-2026-12-22-abyss",
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "faridah"
+   ],
+   "third": [
+    "starborn"
+   ],
+   "label": "沒有姬瑟貝露時，3 號位改用星臨者",
+   "member_kibo": [
+    [
+     "liaoyanchilong"
+    ],
+    [
+     "menghuajiuwei"
+    ],
+    [
+     "tingyushou"
+    ]
+   ],
+   "reply": 323911938497
+  },
+  {
+   "source": "daixiahu-2026-12-22-abyss",
+   "kind": "team",
+   "subject": "minamoto-chiyo",
+   "second": [
+    "nono"
+   ],
+   "third": [
+    "starborn"
+   ],
+   "label": "新手沒有隊友時的低配隊",
+   "member_kibo": [
+    [
+     "xingyunyiou"
+    ],
+    [
+     "luoguanlinghu"
+    ],
+    [
+     "panjiashou"
+    ]
+   ],
+   "reply": 323911938497
+  },
+  {
+   "source": "daixiahu-2026-12-22-abyss",
+   "kind": "team",
+   "subject": "minamoto-chiyo",
+   "second": [
+    "cathbelle"
+   ],
+   "third": [
+    "lan-xiangzi"
+   ],
+   "label": "1 定弦以上",
+   "member_kibo": [
+    [
+     "xingyunyiou"
+    ],
+    [
+     "luoguanlinghu"
+    ],
+    [
+     "heibaiwuan"
+    ]
+   ],
+   "reply": 323911938497
+  },
+  {
+   "source": "daixiahu-2026-12-22-abyss",
+   "kind": "team",
+   "subject": "minamoto-chiyo",
+   "second": [
+    "cathbelle"
+   ],
+   "third": [
+    "luruka"
+   ],
+   "label": "0 定弦",
+   "member_kibo": [
+    [
+     "xingyunyiou"
+    ],
+    [
+     "luoguanlinghu",
+     "liuguangjinmiexingmiao"
+    ],
+    [
+     "heibaiwuan"
+    ]
+   ],
+   "reply": 323911938497
+  },
+  {
+   "source": "daixiahu-2026-12-22-abyss",
+   "kind": "gear",
+   "subject": "ruby",
+   "stage": "推薦",
+   "set": "藏鋒破勢",
+   "pieces": {
+    "武器": "曠野烈陽"
+   },
+   "reply": 323911938497
+  },
+  {
+   "source": "daixiahu-2026-12-22-abyss",
+   "kind": "gear",
+   "subject": "faridah",
+   "stage": "紅寶石隊",
+   "set": "摧鋒",
+   "pieces": {
+    "武器": "深庭箴言"
+   },
+   "reply": 323911938497
+  },
+  {
+   "source": "daixiahu-2026-12-22-abyss",
+   "kind": "gear",
+   "subject": "mitty",
+   "stage": "紅寶石隊",
+   "set": "行旅磨鋒",
+   "pieces": {
+    "武器": "深庭箴言"
+   },
+   "reply": 323911938497
+  },
+  {
+   "source": "daixiahu-2026-12-22-abyss",
+   "kind": "gear",
+   "subject": "cathbelle",
+   "stage": "紅寶石隊與源千代隊",
+   "set": "摧鋒",
+   "pieces": {
+    "武器": "迅霆斷嶽"
+   },
+   "reply": 323911938497
+  },
+  {
+   "source": "daixiahu-2026-12-22-abyss",
+   "kind": "gear",
+   "subject": "lan-xiangzi",
+   "stage": "紅寶石隊與源千代隊",
+   "set": "行旅磨鋒",
+   "pieces": {
+    "武器": "霜雪萬年"
+   },
+   "reply": 323911938497
+  },
+  {
+   "source": "daixiahu-2026-12-22-abyss",
+   "kind": "gear",
+   "subject": "minamoto-chiyo",
+   "stage": "推薦",
+   "set": "藏鋒破勢",
+   "pieces": {
+    "武器": "暗華繚亂"
+   },
+   "reply": 323911938497
+  },
+  {
+   "source": "daixiahu-2026-12-22-abyss",
+   "kind": "gear",
+   "subject": "nono",
+   "stage": "源千代低配隊",
+   "set": "摧鋒",
+   "pieces": {
+    "武器": "深庭箴言"
+   },
+   "reply": 323911938497
+  },
+  {
+   "source": "daixiahu-2026-12-22-abyss",
+   "kind": "gear",
+   "subject": "starborn",
+   "stage": "源千代低配隊",
+   "set": "行旅磨鋒",
+   "pieces": {
+    "武器": "深庭箴言"
+   },
+   "reply": 323911938497
+  },
+  {
+   "source": "daixiahu-2026-12-22-abyss",
+   "kind": "gear",
+   "subject": "luruka",
+   "stage": "源千代隊",
+   "set": "愈傷的慈悲",
+   "pieces": {
+    "武器": "潮汐聖典"
+   },
+   "reply": 323911938497
+  },
+  {
+   "source": "daixiahu-2026-12-22-abyss",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "靈子",
+   "text": "打更新後的深淵時首選月下秘儀，其次惡作劇前奏；這是 12 月 22 日的配隊圖，晚於作者 12 月 7 日不用惡作劇前奏代替月下秘儀的建議",
+   "reply": 323911938497
+  },
+  {
+   "source": "daixiahu-2026-12-22-abyss",
+   "kind": "play",
+   "subject": "faridah",
+   "topic": "靈子",
+   "text": "首選破壞大王，其次碧空之下與歸來",
+   "team_of": "ruby",
+   "reply": 323911938497
+  },
+  {
+   "source": "daixiahu-2026-12-22-abyss",
+   "kind": "play",
+   "subject": "mitty",
+   "topic": "靈子",
+   "text": "首選今日風平浪靜，其次星之意志",
+   "team_of": "ruby",
+   "reply": 323911938497
+  },
+  {
+   "source": "daixiahu-2026-12-22-abyss",
+   "kind": "play",
+   "subject": "cathbelle",
+   "topic": "靈子",
+   "text": "首選破壞大王，其次徹底清理！與女僕的療養日",
+   "team_of": "ruby",
+   "reply": 323911938497
+  },
+  {
+   "source": "daixiahu-2026-12-22-abyss",
+   "kind": "play",
+   "subject": "cathbelle",
+   "topic": "靈子",
+   "text": "首選徹底清理！，其次破壞大王與女僕的療養日",
+   "team_of": "minamoto-chiyo",
+   "reply": 323911938497
+  },
+  {
+   "source": "daixiahu-2026-12-22-abyss",
+   "kind": "play",
+   "subject": "lan-xiangzi",
+   "topic": "靈子",
+   "text": "首選一夢千約，其次今日風平浪靜",
+   "reply": 323911938497
+  },
+  {
+   "source": "daixiahu-2026-12-22-abyss",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "靈子",
+   "text": "首選斬盡妖影，其次碧水激浪與庭有時雨",
+   "reply": 323911938497
+  },
+  {
+   "source": "daixiahu-2026-12-22-abyss",
+   "kind": "play",
+   "subject": "nono",
+   "topic": "靈子",
+   "text": "首選破壞大王，其次汁石就是力量",
+   "team_of": "minamoto-chiyo",
+   "reply": 323911938497
+  },
+  {
+   "source": "daixiahu-2026-12-22-abyss",
+   "kind": "play",
+   "subject": "starborn",
+   "topic": "靈子",
+   "text": "首選今日風平浪靜，其次星之意志",
+   "team_of": "minamoto-chiyo",
+   "reply": 323911938497
+  },
+  {
+   "source": "daixiahu-2026-12-22-abyss",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "靈子",
+   "text": "首選喚靈，其次林間舞會與藥草大豐收",
+   "team_of": "minamoto-chiyo",
+   "reply": 323911938497
+  },
+  {
+   "source": "daixiahu-2026-12-22-abyss",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "循環",
+   "text": "帶法蘭塔與米蒂時第一輪：米蒂星決技；法蘭塔星攜技入場追擊三次、星決技、星鳴技再追擊三次、奇波技能、合擊破韌；米蒂星鳴技與奇波技能；紅寶石用星決技打斷星攜技，普攻打完子彈，星鳴技後再普攻打完子彈",
+   "reply": 323911938497
+  },
+  {
+   "source": "daixiahu-2026-12-22-abyss",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "循環",
+   "text": "帶法蘭塔與米蒂時第二輪：米蒂星鳴技；法蘭塔星攜技入場追擊三次；米蒂蓄力重擊與奇波技能；法蘭塔星鳴技追擊三次、奇波技能、合擊破韌；紅寶石星攜技入場吃雷印記，普攻打完子彈，星鳴技後再普攻打完子彈",
+   "reply": 323911938497
+  },
+  {
+   "source": "daixiahu-2026-12-22-abyss",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "循環",
+   "text": "帶姬瑟貝露與蘭香子時第一輪：姬瑟貝露星鳴技接重擊；蘭香子星鳴技、星決技、奇波技能；姬瑟貝露星攜技入場、重擊、星鳴技、星決技、重擊、奇波技能後破韌；紅寶石用星決技打斷星攜技，奇波技能後普攻打完子彈，星鳴技後再普攻打完子彈",
+   "reply": 323911938497
+  },
+  {
+   "source": "daixiahu-2026-12-22-abyss",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "循環",
+   "text": "帶姬瑟貝露與蘭香子時第二輪：姬瑟貝露星攜技入場、重擊、星鳴技、重擊；蘭香子星鳴技、普攻 4 下、奇波技能；姬瑟貝露普攻兩下接重擊（途中可防禦反擊再接重擊），切紅寶石前一定要用星鳴技收尾，再放奇波技能破韌；紅寶石星攜技入場、奇波技能，普攻打完子彈，星鳴技後再普攻打完子彈",
+   "reply": 323911938497
+  },
+  {
+   "source": "daixiahu-2026-12-22-abyss",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "循環",
+   "text": "帶姬瑟貝露與蘭香子時第一輪：姬瑟貝露星鳴技接重擊；蘭香子星鳴技、星決技、奇波技能；姬瑟貝露重擊、星鳴技、星決技、重擊、奇波技能後破韌；源千代星決技、奇波技能，普攻打完鬼手，星鳴技接重擊，再普攻打完鬼手，最後放星鳴技",
+   "reply": 323911938497
+  },
+  {
+   "source": "daixiahu-2026-12-22-abyss",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "循環",
+   "text": "帶姬瑟貝露與蘭香子時第二輪：姬瑟貝露出場、重擊、星鳴技、重擊；蘭香子星鳴技、普攻 4 下、奇波技能；姬瑟貝露普攻兩下接重擊（途中可防禦反擊再接重擊）、奇波技能後破韌；源千代奇波技能，普攻打完鬼手，星鳴技接重擊，再普攻打完鬼手",
+   "reply": 323911938497
+  },
+  {
+   "source": "daixiahu-2026-12-22-abyss",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "循環",
+   "text": "帶姬瑟貝露與璐璐卡時第一輪：姬瑟貝露星鳴技接重擊；源千代星鳴技；璐璐卡星鳴技、重擊、星決技、奇波技能；姬瑟貝露星攜技入場、重擊、星鳴技、星決技、重擊、奇波技能後破韌；源千代星決技、奇波技能，普攻打完鬼手，星鳴技接重擊，再普攻打完鬼手，最後放星鳴技",
+   "reply": 323911938497
+  },
+  {
+   "source": "daixiahu-2026-12-22-abyss",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "循環",
+   "text": "帶姬瑟貝露與璐璐卡時第二輪：姬瑟貝露星攜技入場、重擊、星鳴技、重擊；璐璐卡星鳴技、重擊、奇波技能；姬瑟貝露普攻兩下接重擊（途中可防禦反擊再接重擊）、奇波技能後破韌；源千代星攜技入場、奇波技能，普攻打完鬼手，星鳴技接重擊，再普攻打完鬼手",
+   "reply": 323911938497
+  },
+  {
+   "source": "daixiahu-2026-12-22-abyss",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "深淵最後一關下半打首領用直傷隊，並帶破壞角色，因為直傷隊很吃破壞角色",
+   "at": 242
+  },
+  {
+   "source": "daixiahu-2026-12-22-abyss",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "沒有姬瑟貝露也要帶別的破壞角色；作者說改帶輔助、不帶破壞角色會覺得打不動",
+   "at": 149
+  },
+  {
+   "source": "daixiahu-2026-12-22-abyss",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "裝備",
+   "text": "以 90 級、武器與首飾強化到滿級 15 級為練度的目標",
+   "at": 193
+  },
+  {
+   "source": "daixiahu-2026-12-22-abyss",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "奇波",
+   "text": "優先把燎焰熾龍的源脈升上去，因為升源脈提高技能等級，給的暴擊率與暴擊傷害更高；作者說牠自身的屬性沒那麼關鍵",
+   "at": 272
+  },
+  {
+   "source": "laolin-2026-12-22-abyss",
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "faridah"
+   ],
+   "third": [
+    "starborn"
+   ],
+   "label": "深淵其中一隊，另一隊用源千代",
+   "at": 126
+  },
+  {
+   "source": "laolin-2026-12-22-abyss",
+   "kind": "team",
+   "subject": "minamoto-chiyo",
+   "second": [
+    "cathbelle"
+   ],
+   "third": [
+    "lan-xiangzi",
+    "luruka"
+   ],
+   "label": "深淵其中一隊，另一隊用紅寶石",
+   "at": 126
+  },
+  {
+   "source": "laolin-2026-12-22-abyss",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "打群怪時用紅寶石配法蘭塔，作者說她對群好用，法蘭塔的星鳴技還能小範圍聚怪",
+   "at": 134
+  },
+  {
+   "source": "weilai-2026-12-18-chiyo-kibo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "奇波",
+   "text": "自己帶星雲伊歐，作者說沒有下位能替代；用 6+1 源千代實測，已有蘭香子增益時，星決技最後一段的傷害還能再提高約 17%",
+   "at": 20
+  },
+  {
+   "source": "weilai-2026-12-18-chiyo-kibo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "奇波",
+   "text": "星雲伊歐由源千代自己帶，不要交給隊友：牠給的攻擊加成看自身的基礎攻擊力，而主 C 練度最高，8 級羈絆時源千代給牠 576 點攻擊力，90 級的阿比只給約 190 點",
+   "at": 135
+  },
+  {
+   "source": "weilai-2026-12-18-chiyo-kibo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "奇波",
+   "text": "星雲伊歐不必挑資質，隨便抓一隻給源千代帶就行，因為源千代能給牠大量攻擊力；技能 4 級時約要 2,400 點攻擊力才吃滿加成",
+   "at": 185
+  },
+  {
+   "source": "weilai-2026-12-18-chiyo-kibo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "奇波",
+   "text": "隊裡必帶黑白無安並升到源脈 4：牠自身的暴擊率達 70% 時給滿 13.4% 暴擊傷害，特性加的 9.5% 暴擊率會顯示在面板上，但不算在這 70% 內",
+   "at": 256
+  },
+  {
+   "source": "weilai-2026-12-18-chiyo-kibo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "奇波",
+   "text": "1+1 以上時第三隻帶流光燼滅星喵，因為這時不必再帶璐璐卡，隊伍缺減防；作者用防禦 850 的巨刺凶鳥實測，說對 100 級首領常見的 1000 防禦，提升接近 10%",
+   "at": 290
+  },
+  {
+   "source": "weilai-2026-12-18-chiyo-kibo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "奇波",
+   "text": "0+1 時暴擊率不足、要帶璐璐卡，第三隻練蘿冠靈狐：牠提高全隊暴擊率與暴擊傷害，還給一枚木印記",
+   "at": 364
+  },
+  {
+   "source": "weilai-2026-12-18-chiyo-kibo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "奇波",
+   "text": "蘿冠靈狐不必挑資質，用因子突變刷到帶暴擊詞條的因子就可以",
+   "at": 396
+  },
+  {
+   "source": "weilai-2026-12-18-chiyo-kibo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "奇波",
+   "text": "0+1 時讓破壞角色帶一隻角鬥蜥，破韌的同時把牠放出來",
+   "at": 416
+  },
+  {
+   "source": "weilai-2026-12-18-chiyo-kibo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "奇波",
+   "text": "0+1 時用的角鬥蜥先練滿再帶上場，作者說牠要練滿才能用",
+   "reply": 327430872960
+  },
+  {
+   "source": "weilai-2026-12-18-chiyo-kibo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "奇波",
+   "text": "1+1 以上沒有流光燼滅星喵時用笑面蝠代替，牠的技能 4 級時加 8.1% 攻擊力",
+   "reply": 327430872960
+  },
+  {
+   "source": "weilai-2026-12-18-chiyo-kibo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "隊伍",
+   "text": "0+1 時配璐璐卡，作者說幾乎離不開她；實在沒有她就帶三隻加暴擊的奇波",
+   "reply": 327430872960
+  },
+  {
+   "source": "weilai-2026-12-18-chiyo-kibo",
+   "kind": "play",
+   "subject": "cathbelle",
+   "topic": "奇波",
+   "text": "源千代 1+1、隊裡沒有流光燼滅星喵時，也可以帶霆羽獸，讓她吃雷印記",
+   "team_of": "minamoto-chiyo",
+   "reply": 327437653328
+  },
+  {
+   "source": "weilai-2026-12-18-chiyo-kibo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "奇波",
+   "text": "已練好怯影之翼的繼續用就行，沒練的不必再花資源去練",
+   "at": 434
+  },
+  {
+   "source": "longlonglong-2026-12-18-chiyo",
+   "kind": "damage",
+   "subject": "minamoto-chiyo",
+   "team": [
+    "minamoto-chiyo",
+    "cathbelle",
+    "starborn"
+   ],
+   "kibo": [
+    "qieyingzhiyi",
+    "luoguanlinghu",
+    "heibaiwuan"
+   ],
+   "seconds": "29.1",
+   "total": "1,023.8萬",
+   "dps": "35.16萬",
+   "note": "4 金，合軸；源千代個人 937.6 萬",
+   "reply": 323476300993
+  },
+  {
+   "source": "longlonglong-2026-12-18-chiyo",
+   "kind": "damage",
+   "subject": "minamoto-chiyo",
+   "team": [
+    "minamoto-chiyo",
+    "cathbelle",
+    "starborn"
+   ],
+   "kibo": [
+    "qieyingzhiyi",
+    "luoguanlinghu",
+    "heibaiwuan"
+   ],
+   "seconds": "31.3",
+   "total": "819.1萬",
+   "dps": "26.20萬",
+   "note": "4 金，輪切軸；源千代個人 736.2 萬",
+   "reply": 323476300993
+  },
+  {
+   "source": "longlonglong-2026-12-18-chiyo",
+   "kind": "gear",
+   "subject": "minamoto-chiyo",
+   "stage": "計算用的畢業配置",
+   "set": "藏鋒破勢",
+   "pieces": {
+    "武器": "暗華繚亂",
+    "上裝": "勇者的銳意",
+    "下裝": "勇者的篇章",
+    "耳環": "彼岸之影",
+    "戒指": "散月之華"
+   },
+   "at": 34
+  },
+  {
+   "source": "longlonglong-2026-12-18-chiyo",
+   "kind": "gear",
+   "subject": "cathbelle",
+   "stage": "源千代隊，落雷的裁決壓在 0 級",
+   "set": "摧鋒",
+   "pieces": {
+    "武器": "迅霆斷嶽",
+    "上裝": "破阻長歌",
+    "下裝": "破風之鋒",
+    "耳環": "落雷的裁決",
+    "戒指": "驚霆的判罰"
+   },
+   "at": 34
+  },
+  {
+   "source": "longlonglong-2026-12-18-chiyo",
+   "kind": "gear",
+   "subject": "starborn",
+   "stage": "源千代隊",
+   "set": "行旅磨鋒",
+   "pieces": {
+    "武器": "無瑕重刃",
+    "上裝": "戰風盈身",
+    "下裝": "戰意徵痕",
+    "耳環": "負嶽之印",
+    "戒指": "磐途遺痕"
+   },
+   "at": 34
+  },
+  {
+   "source": "longlonglong-2026-12-18-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "循環",
+   "text": "用合軸代替輪切軸，同一套 4 金配置的全隊總傷提高約 25%、軸內 DPS 提高約 34%；作者說關鍵是黑白無安延到破韌前才放，並先攢滿業火，讓第二套普攻趕上破韌",
+   "at": 226
+  },
+  {
+   "source": "longlonglong-2026-12-18-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "循環",
+   "text": "帶姬瑟貝露與星臨者的合軸：源千代星鳴技；星臨者星鳴技、星決技，離場帶出星攜技；姬瑟貝露星攜技入場接滿蓄重擊；源千代星攜技入場；姬瑟貝露星鳴技接滿蓄重擊；源千代星鳴技接速蓄重擊；姬瑟貝露星決技接滿蓄重擊；星臨者放黑白無安的奇波技能；姬瑟貝露合擊破韌；源千代奇波技能與普攻、星鳴技、星決技，再打一套五段普攻",
+   "at": 405
+  },
+  {
+   "source": "longlonglong-2026-12-18-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "循環",
+   "text": "帶姬瑟貝露與星臨者的輪切軸：源千代星鳴技；星臨者星鳴技、星決技；姬瑟貝露星攜技入場；星臨者放黑白無安的奇波技能；姬瑟貝露星鳴技接重擊、星決技接滿蓄重擊、合擊破韌；源千代奇波技能、星決技、五段普攻、星鳴技接滿蓄重擊，再打一套五段普攻",
+   "at": 159
+  },
+  {
+   "source": "longlonglong-2026-12-18-chiyo",
+   "kind": "play",
+   "subject": "cathbelle",
+   "topic": "裝備",
+   "text": "練度高時壓低破韌值，免得趁勝追擊還沒疊滿 6 層就先破韌；作者把傳奇品級的落雷的裁決留在 0 級，破韌值是 46 點，比 15 級的 180 點少 134 點",
+   "team_of": "minamoto-chiyo",
+   "at": 129
+  },
+  {
+   "source": "longlonglong-2026-12-18-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "操作",
+   "text": "0 定弦時用「普攻、閃避、普攻、閃避」快速跳過沒有鬼手的前兩段普攻，作者說閃避不會中斷普攻連段，理論上可行",
+   "at": 236
+  },
+  {
+   "source": "longlonglong-2026-12-18-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "操作",
+   "text": "放完星鳴技或第五段普攻後可以先切人，重擊加速會保留到切回來，閃避與走位也不會清掉，只有按一次普攻才會清掉",
+   "at": 249
+  },
+  {
+   "source": "longlonglong-2026-12-18-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "操作",
+   "text": "蓄力重擊後要合軸切人時，等源千代轉完身再切，切早了後續傷害打不出來",
+   "at": 261
+  },
+  {
+   "source": "longlonglong-2026-12-18-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "奇波",
+   "text": "0 定弦、暴擊率不足時也用星雲伊歐而不是怯影之翼；作者說星雲伊歐讓角色傷害與特技傷害都更高，計算先用怯影之翼，是因為星雲伊歐難抓，怯影之翼又有皮膚",
+   "reply": 323556447617
+  },
+  {
+   "source": "longlonglong-2026-12-18-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "隊伍",
+   "text": "0 定弦時帶璐璐卡補暴擊率，她能給 40%（星鳴技 20%，要 1.6 萬基礎生命值上限，「智慧之靈」在場時才有；星決技 11 級時 20%，要消耗水印記或冰印記）；作者說源千代有藏鋒破勢的 2 件效果、裝備詞條畢業、1 階斬盡妖影疊滿利刃，不靠隊友與奇波也只有 49%",
+   "at": 353
+  },
+  {
+   "source": "longlonglong-2026-12-18-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "抽取",
+   "text": "想加抽時選 1+1，作者認為性價比較高：1 定弦獲得業火時最多疊 30% 暴擊率，星攜技又直接給 3 層業火，接蓄滿的重擊或星鳴技，都命中就湊滿 6 層",
+   "at": 378
+  },
+  {
+   "source": "weilai-2026-12-23-kataru",
+   "kind": "play",
+   "subject": "kataru",
+   "topic": "抽取",
+   "text": "6 定弦才拿來用，因為她的提升主要是星鳴技的 20% 增傷（要先有重擊、精準防禦或星決技給的護盾，並消耗一枚火印記或地印記）與 2 定弦的 10% 增傷（主控角色身上要留著她給的護盾）",
+   "reply": 327920576816
+  },
+  {
+   "source": "weilai-2026-12-23-kataru",
+   "kind": "play",
+   "subject": "kataru",
+   "topic": "靈子",
+   "text": "攀高的幼崽至少突破兩次才練她，因為她在場獲得護盾時給全隊的攻擊力加成，滿階有 20%，沒突破只有 10%；沒突破就不必投入資源",
+   "at": 51
+  },
+  {
+   "source": "weilai-2026-12-23-kataru",
+   "kind": "play",
+   "subject": "kataru",
+   "topic": "裝備",
+   "text": "不要為了把防禦轉成攻擊力而強化裝備：作者在 12 月 23 日的影片用 6+1 源千代實測，隊伍加上卡塔露後，星決技最後一段的傷害約多 14%；作者扣掉 10% 增傷，估計防禦轉攻擊力帶來的不到 4%",
+   "at": 196
+  },
+  {
+   "source": "weilai-2026-12-23-kataru",
+   "kind": "play",
+   "subject": "kataru",
+   "topic": "裝備",
+   "text": "不升臨階與靈子等級也行，作者說這樣她給的加成就已經滿額",
+   "reply": 327920576816
+  },
+  {
+   "source": "weilai-2026-12-23-kataru",
+   "kind": "play",
+   "subject": "kataru",
+   "topic": "隊伍",
+   "text": "源千代 1+1 以上、沒有蘭香子、攀高的幼崽又高階時才考慮她，因為她不加暴擊率，暴擊率不足的主 C 用不了",
+   "at": 89
+  },
+  {
+   "source": "weilai-2026-12-23-kataru",
+   "kind": "play",
+   "subject": "kataru",
+   "topic": "隊伍",
+   "text": "小心印記不夠：作者說她的星鳴技與星決技各給一枚地印記，但星鳴技那枚她自己要用掉，等於只產一枚，很難塞進別的隊伍",
+   "at": 65
+  },
+  {
+   "source": "weilai-2026-12-23-kataru",
+   "kind": "play",
+   "subject": "kataru",
+   "topic": "隊伍",
+   "text": "1+1 源千代沒有蘭香子時，用滿定弦的卡塔露，不用璐璐卡",
+   "team_of": "minamoto-chiyo",
+   "reply": 327977113920
+  },
+  {
+   "source": "weilai-2026-12-23-kataru",
+   "kind": "play",
+   "subject": "nono",
+   "topic": "裝備",
+   "text": "不必練她，不倒下就行，破韌值靠裝備補",
+   "reply": 327921016464
+  },
+  {
+   "source": "luoxi-2026-12-19-shalle",
+   "kind": "team",
+   "subject": "shalle",
+   "second": [
+    "cathbelle"
+   ],
+   "third": [
+    "luruka"
+   ],
+   "label": "姬瑟貝露有徹底清理！時",
+   "member_kibo": [
+    [
+     "juedouxi",
+     "huangyuaerbi"
+    ],
+    [
+     "heibaiwuan"
+    ],
+    [
+     "luoyilai",
+     "amaerdiya"
+    ]
+   ],
+   "at": 158
+  },
+  {
+   "source": "luoxi-2026-12-19-shalle",
+   "kind": "team",
+   "subject": "shalle",
+   "second": [
+    "abyy"
+   ],
+   "third": [
+    "luruka"
+   ],
+   "label": "姬瑟貝露沒有徹底清理！時",
+   "member_kibo": [
+    [
+     "juedouxi",
+     "huangyuaerbi"
+    ],
+    [
+     "heibaiwuan"
+    ],
+    [
+     "luoyilai",
+     "amaerdiya"
+    ]
+   ],
+   "at": 164
+  },
+  {
+   "source": "luoxi-2026-12-19-shalle",
+   "kind": "team",
+   "subject": "shalle",
+   "second": [
+    "nono"
+   ],
+   "third": [
+    "luruka"
+   ],
+   "label": "姬瑟貝露沒有徹底清理！，也沒有阿比時",
+   "member_kibo": [
+    [
+     "juedouxi",
+     "huangyuaerbi"
+    ],
+    [
+     "heibaiwuan"
+    ],
+    [
+     "luoyilai",
+     "amaerdiya"
+    ]
+   ],
+   "at": 166
+  },
+  {
+   "source": "luoxi-2026-12-19-shalle",
+   "kind": "team",
+   "subject": "shalle",
+   "second": [
+    "cathbelle",
+    "abyy",
+    "nono"
+   ],
+   "third": [
+    "anais"
+   ],
+   "label": "3 號位用艾妮絲時",
+   "member_kibo": [
+    [
+     "juedouxi",
+     "huangyuaerbi"
+    ],
+    [
+     "tuotuolong"
+    ],
+    [
+     "heibaiwuan"
+    ]
+   ],
+   "at": 250
+  },
+  {
+   "source": "luoxi-2026-12-19-shalle",
+   "kind": "gear",
+   "subject": "shalle",
+   "stage": "推薦",
+   "set": "藏鋒破勢",
+   "pieces": {
+    "武器": "破曉之光",
+    "上裝": "勇者的銳意",
+    "下裝": "勇者的篇章",
+    "耳環": "曙光墜臨",
+    "戒指": "晨星將升"
+   },
+   "at": 133
+  },
+  {
+   "source": "luoxi-2026-12-19-shalle",
+   "kind": "gear",
+   "subject": "abyy",
+   "stage": "夏兒隊",
+   "set": "隙間銳影",
+   "pieces": {
+    "武器": "潮汐聖典",
+    "上裝": "青霄決意",
+    "下裝": "青霄奏鳴",
+    "耳環": "深葬之淵",
+    "戒指": "沉溺之崖"
+   },
+   "at": 300
+  },
+  {
+   "source": "luoxi-2026-12-19-shalle",
+   "kind": "gear",
+   "subject": "luruka",
+   "stage": "夏兒隊",
+   "set": "愈傷的慈悲",
+   "pieces": {
+    "武器": "潮汐聖典",
+    "上裝": "樹海之蔭",
+    "下裝": "朝露之嬉",
+    "耳環": "湧泉之禮",
+    "戒指": "漣漪不息"
+   },
+   "at": 300
+  },
+  {
+   "source": "luoxi-2026-12-19-shalle",
+   "kind": "gear",
+   "subject": "cathbelle",
+   "stage": "夏兒隊",
+   "set": "摧鋒",
+   "pieces": {
+    "武器": "迅霆斷嶽",
+    "上裝": "破阻長歌",
+    "下裝": "破風之鋒",
+    "耳環": "落雷的裁決",
+    "戒指": "驚霆的判罰"
+   },
+   "at": 300
+  },
+  {
+   "source": "luoxi-2026-12-19-shalle",
+   "kind": "gear",
+   "subject": "anais",
+   "stage": "夏兒隊",
+   "set": "愈傷的慈悲",
+   "pieces": {
+    "武器": "輝光裂痕",
+    "上裝": "樹海之蔭",
+    "下裝": "朝露之嬉",
+    "耳環": "聖輝迴響",
+    "戒指": "聖輝恩祝"
+   },
+   "at": 300
+  },
+  {
+   "source": "luoxi-2026-12-19-shalle",
+   "kind": "gear",
+   "subject": "nono",
+   "stage": "夏兒隊",
+   "set": "隙間銳影",
+   "pieces": {
+    "武器": "峰折川斷",
+    "上裝": "青霄決意",
+    "下裝": "青霄奏鳴",
+    "耳環": "幽月印",
+    "戒指": "寒日照"
+   },
+   "at": 300
+  },
+  {
+   "source": "luoxi-2026-12-19-shalle",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "操作",
+   "text": "重擊的光槍打出後普攻兩下就能放水槍，水槍又能再接光槍，如此一直循環",
+   "at": 60
+  },
+  {
+   "source": "luoxi-2026-12-19-shalle",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "操作",
+   "text": "放星鳴技時等最後一下橫掃打出來再閃避或格擋，否則拿不到加攻擊力的效果",
+   "at": 92
+  },
+  {
+   "source": "luoxi-2026-12-19-shalle",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "操作",
+   "text": "重擊蓄滿、聽到提示聲後就可以換人，她會自己把重擊打出來",
+   "at": 120
+  },
+  {
+   "source": "luoxi-2026-12-19-shalle",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "裝備",
+   "text": "升星先升武器與戒指，因為這兩件升星能再提高暴擊率",
+   "at": 135
+  },
+  {
+   "source": "luoxi-2026-12-19-shalle",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "靈子",
+   "text": "優先帶專屬的羽夜的思念，也可以用免費的修行中；四星選庭有時雨或陪伴",
+   "at": 143
+  },
+  {
+   "source": "luoxi-2026-12-19-shalle",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "靈子",
+   "text": "破壞位優先帶角色的專屬靈子，大月卡的破壞大王也很強；容易取得的是家園開出來的加大火力",
+   "at": 275
+  },
+  {
+   "source": "luoxi-2026-12-19-shalle",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "靈子",
+   "text": "3 號位優先帶專屬靈子或大月卡的靈子，其次是藥草大豐收、暗中觀察、一點都不痛，都沒有時用今日風平浪靜",
+   "at": 284
+  },
+  {
+   "source": "luoxi-2026-12-19-shalle",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "奇波",
+   "text": "養成還不夠好時帶角鬥蜥，因為牠的傷害佔比很高；練度高了再換黃羽阿爾比，牠是固定加成，作者說抓到閃光的就算畢業",
+   "at": 187
+  },
+  {
+   "source": "luoxi-2026-12-19-shalle",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "奇波",
+   "text": "3 號位是璐璐卡時，破壞位不用帶碧羽靈龍這類加破壞效率的，裝備與靈子給的已經夠；改帶黑白無安，固定多 9.5% 暴擊率",
+   "at": 207
+  },
+  {
+   "source": "luoxi-2026-12-19-shalle",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "奇波",
+   "text": "3 號位是璐璐卡時，她先帶夏兒好感度 6 級送的洛伊萊，不必培養；阿瑪爾蒂亞上限更高但很花資源，每週抓一隻累積源脈，練得差不多再換上",
+   "at": 219
+  },
+  {
+   "source": "luoxi-2026-12-19-shalle",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "奇波",
+   "text": "帶艾妮絲時湊兩枚光印記而不是水印記；絨心布里尼用起來省事，但沒有增傷，印記也能靠手法解決",
+   "at": 250
+  },
+  {
+   "source": "luoxi-2026-12-19-shalle",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "奇波",
+   "text": "打群怪時讓夏兒帶庫庫爾克，因為黃羽阿爾比的技能會把怪打散",
+   "at": 267
+  },
+  {
+   "source": "luoxi-2026-12-19-shalle",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "隊伍",
+   "text": "一定要帶破壞角色：姬瑟貝露有徹底清理！時最適合，因為她的星決技消耗雷印記或暗印記時，它給全隊 12% 暴擊率（滿階 24%），對夏兒很重要；沒有就用阿比，都沒有時用諾諾也能打深淵",
+   "at": 152
+  },
+  {
+   "source": "luoxi-2026-12-19-shalle",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "隊伍",
+   "text": "有璐璐卡就放 3 號位，因為夏兒很缺暴擊率",
+   "at": 175
+  },
+  {
+   "source": "luoxi-2026-12-19-shalle",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "循環",
+   "text": "帶阿比與璐璐卡的開場：阿比星鳴技；璐璐卡星鳴技，再蓄力到一半放開，拿水印記；夏兒普攻打出水槍再拿一枚，蓄力放光槍；阿比上場放星決技",
+   "at": 316
+  },
+  {
+   "source": "luoxi-2026-12-19-shalle",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "循環",
+   "text": "帶阿比與璐璐卡開場後：璐璐卡星鳴技、蓄力重擊、星決技、奇波技能；切破壞角色打完架勢槽，要用合擊就先合擊再放奇波技能；夏兒奇波技能、星鳴技、重擊、星決技、重擊",
+   "at": 346
+  },
+  {
+   "source": "luoxi-2026-12-19-shalle",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "循環",
+   "text": "帶艾妮絲時：艾妮絲星鳴技（有 2 定弦就接重擊）；破壞角色打架勢槽並放馱馱龍；架勢槽快空時艾妮絲星決技、星鳴技、奇波技能；切破壞角色破韌；夏兒奇波技能、星鳴技、重擊、星決技、重擊",
+   "at": 412
+  },
+  {
+   "source": "luoxi-2026-12-19-shalle",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "循環",
+   "text": "打沒有架勢槽的小怪時，先拿齊印記，輔助放個技能就換夏兒重複同一套",
+   "at": 303
+  },
+  {
+   "source": "luoxi-2026-12-19-shalle",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "抽取",
+   "text": "在她和紅寶石之間選時先練紅寶石；作者說夏兒打站著不動的目標才舒服，打森彩靈蝶很難受",
+   "reply": 327876735696
+  },
+  {
+   "source": "youyu-2026-12-09-morwyn",
+   "kind": "team",
+   "subject": "morwyn-halkon",
+   "second": [
+    "mitty"
+   ],
+   "third": [
+    "starborn"
+   ],
+   "label": "輸出循環順手",
+   "at": 336
+  },
+  {
+   "source": "youyu-2026-12-09-morwyn",
+   "kind": "team",
+   "subject": "morwyn-halkon",
+   "second": [
+    "mitty"
+   ],
+   "third": [
+    "metsa"
+   ],
+   "label": "要補能量回復時",
+   "at": 340
+  },
+  {
+   "source": "youyu-2026-12-09-morwyn",
+   "kind": "team",
+   "subject": "morwyn-halkon",
+   "second": [
+    "mitty"
+   ],
+   "third": [
+    "cathbelle",
+    "abyy",
+    "faridah"
+   ],
+   "label": "3 號位改帶破壞角色",
+   "member_kibo": [
+    [
+     "dianjutang"
+    ],
+    [
+     "yinbawa"
+    ],
+    [
+     "yinbawa"
+    ]
+   ],
+   "at": 343
+  },
+  {
+   "source": "youyu-2026-12-09-morwyn",
+   "kind": "gear",
+   "subject": "morwyn-halkon",
+   "stage": "推薦",
+   "set": "星月齊音",
+   "pieces": {},
+   "at": 313
+  },
+  {
+   "source": "youyu-2026-12-09-morwyn",
+   "kind": "gear",
+   "subject": "mitty",
+   "stage": "末音隊",
+   "set": "行旅磨鋒",
+   "pieces": {},
+   "at": 331
+  },
+  {
+   "source": "youyu-2026-12-09-morwyn",
+   "kind": "gear",
+   "subject": "mitty",
+   "stage": "末音隊，要補充能時",
+   "set": "復奏之章",
+   "pieces": {},
+   "at": 331
+  },
+  {
+   "source": "youyu-2026-12-09-morwyn",
+   "kind": "gear",
+   "subject": "starborn",
+   "stage": "末音隊",
+   "set": "陷陣勇志",
+   "pieces": {},
+   "at": 338
+  },
+  {
+   "source": "youyu-2026-12-09-morwyn",
+   "kind": "gear",
+   "subject": "metsa",
+   "stage": "末音隊",
+   "set": "陷陣勇志",
+   "pieces": {},
+   "at": 342
+  },
+  {
+   "source": "youyu-2026-12-09-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "操作",
+   "text": "用星鳴技或星攜技入場後接派生追擊，再一直普攻打出第 4、5 段；至少有 2 枚雷印記再起手，因為整套吃兩枚、回一枚",
+   "at": 57
+  },
+  {
+   "source": "youyu-2026-12-09-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "操作",
+   "text": "第二輪後米蒂與星臨者補好印記、末音再入場時，可趁璀璨 8 秒的後 5 秒打完整五段普攻，消耗並產出雷印記",
+   "at": 247
+  },
+  {
+   "source": "youyu-2026-12-09-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "靈子",
+   "text": "專屬的廚房的秘密、大月卡的猛攻對決與塗山小玉專屬的花之舞都合適，作者說差距不大；不建議四星的星晚的追憶，加成太低",
+   "at": 316
+  },
+  {
+   "source": "youyu-2026-12-09-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "靈子",
+   "text": "讓一名隊友帶今日風平浪靜",
+   "at": 354
+  },
+  {
+   "source": "youyu-2026-12-09-morwyn",
+   "kind": "play",
+   "subject": "mitty",
+   "topic": "靈子",
+   "text": "別帶飛行試驗，因為她在這隊很少蓄力；有大月卡的夜棲鴞語就帶它",
+   "team_of": "morwyn-halkon",
+   "reply": 322746399329
+  },
+  {
+   "source": "youyu-2026-12-09-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "奇波",
+   "text": "自己帶電鋸螳；隊友要產印記兼增傷選音霸蛙、電音花、霆羽獸，要增傷選鐵鬃霸主，要聚怪選庫庫爾克",
+   "at": 360
+  },
+  {
+   "source": "youyu-2026-12-09-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "裝備",
+   "text": "帶星月齊音 4 件而不是 2+1+1 的散件：作者認為散件捨棄防禦穿透、超限會心與縮短冷卻，只換到首輪爆發，但沒有算過兩者的傷害",
+   "reply": 322701041137
+  },
+  {
+   "source": "youyu-2026-12-09-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "隊伍",
+   "text": "米蒂必帶，因為末音要靠她產大量雷印記",
+   "at": 329
+  },
+  {
+   "source": "youyu-2026-12-09-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "隊伍",
+   "text": "缺星決技能量時把星臨者換成米砂，她能補風印記與能量，重擊還能聚怪",
+   "at": 270
+  },
+  {
+   "source": "youyu-2026-12-09-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "隊伍",
+   "text": "缺能量時讓隊友改穿復奏之章 4 件，作者認為放棄陷陣勇志的 20% 超限傷害加成、換來整體循環是值得的",
+   "at": 286
+  },
+  {
+   "source": "youyu-2026-12-09-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "隊伍",
+   "text": "3 號位別用莉莉：作者試過，說末音首輪爆發時莉莉的效果用不上，她只剩補風印記，不如增益多的星臨者",
+   "reply": 322769018593
+  },
+  {
+   "source": "youyu-2026-12-09-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "循環",
+   "text": "帶米蒂與星臨者的開場：米蒂星鳴技接星決技、取消後搖後離場，回滿 5 枚雷印記；星臨者普攻兩下等米蒂的離場技，再依序放音霸蛙的奇波技能、星鳴技、星決技後離場，複製出共 4 枚風印記",
+   "at": 166
+  },
+  {
+   "source": "youyu-2026-12-09-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "循環",
+   "text": "開場後末音入場：先打一套連段，用電鋸螳補一枚雷印記，再放星鳴技連段，接星決技吃兩雷兩風並回滿星鳴技，再打一套星鳴技連段，接著補一擊破韌",
+   "at": 183
+  },
+  {
+   "source": "youyu-2026-12-09-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "循環",
+   "text": "第二輪：米蒂放星鳴技後離場；星臨者入場放音霸蛙的奇波技能、星鳴技後離場；末音用電鋸螳補雷印記，入場連段後再打兩套星鳴技連段",
+   "at": 210
+  },
+  {
+   "source": "youyu-2026-12-09-morwyn",
+   "kind": "play",
+   "subject": "starborn",
+   "topic": "操作",
+   "text": "開場一定要等米蒂的離場技產完雷印記再放技能，否則會複製錯印記或少拿印記",
+   "team_of": "morwyn-halkon",
+   "reply": 322746399329
+  },
+  {
+   "source": "youyu-2026-12-09-morwyn",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "抽取",
+   "text": "2 定弦提升很大，因為既加傷害又回能量",
+   "at": 369
+  },
+  {
+   "source": "weilai-2026-12-23-abyy-luruka",
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "abyy"
+   ],
+   "third": [
+    "luruka"
+   ],
+   "label": "阿比用森境鹿控制首領",
+   "member_kibo": [
+    [
+     "liaoyanchilong"
+    ],
+    [
+     "senjinglu"
+    ],
+    [
+     "tingyushou"
+    ]
+   ],
+   "at": 39
+  },
+  {
+   "source": "weilai-2026-12-23-abyy-luruka",
+   "kind": "team",
+   "subject": "minamoto-chiyo",
+   "second": [
+    "abyy"
+   ],
+   "third": [
+    "luruka"
+   ],
+   "label": "帶森境鹿控制首領",
+   "at": 49
+  },
+  {
+   "source": "weilai-2026-12-23-abyy-luruka",
+   "kind": "team",
+   "subject": "pei-pei",
+   "second": [
+    "abyy"
+   ],
+   "third": [
+    "luruka"
+   ],
+   "label": "帶森境鹿控制首領",
+   "at": 54
+  },
+  {
+   "source": "weilai-2026-12-23-abyy-luruka",
+   "kind": "gear",
+   "subject": "abyy",
+   "stage": "森境鹿流程",
+   "set": "摧鋒",
+   "pieces": {
+    "耳環": "乘風巡空"
+   },
+   "reply": 327886446544
+  },
+  {
+   "source": "weilai-2026-12-23-abyy-luruka",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "奇波",
+   "text": "帶森境鹿：牠給全隊一枚木印記，正好供阿比消耗，又把首領束縛 5 秒，阿比的噴水不會落空",
+   "at": 8
+  },
+  {
+   "source": "weilai-2026-12-23-abyy-luruka",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "奇波",
+   "text": "森境鹿隨便抓一隻就行，不需要練度，添幾條充能詞條即可",
+   "reply": 327884843920
+  },
+  {
+   "source": "weilai-2026-12-23-abyy-luruka",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "奇波",
+   "text": "森彩靈蝶進入第二階段後別指望森境鹿，作者說牠這時有霸體，控制無效",
+   "reply": 327915428256
+  },
+  {
+   "source": "weilai-2026-12-23-abyy-luruka",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "奇波",
+   "text": "帶阿比與璐璐卡時，全隊三隻用星雲伊歐、森境鹿與黑白無安",
+   "at": 50
+  },
+  {
+   "source": "weilai-2026-12-23-abyy-luruka",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "奇波",
+   "text": "帶阿比與璐璐卡時，全隊三隻用角鬥蜥、森境鹿與黑白無安",
+   "at": 55
+  },
+  {
+   "source": "weilai-2026-12-23-abyy-luruka",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "裝備",
+   "text": "破韌值別疊太高，免得趁勝追擊還沒疊滿 6 層就提前破韌",
+   "reply": 327891001856
+  },
+  {
+   "source": "weilai-2026-12-23-abyy-luruka",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "靈子",
+   "text": "帶破壞大王",
+   "reply": 327886446544
+  },
+  {
+   "source": "weilai-2026-12-23-abyy-luruka",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "靈子",
+   "text": "帶暗中觀察",
+   "reply": 327886446544
+  },
+  {
+   "source": "weilai-2026-12-23-abyy-luruka",
+   "kind": "play",
+   "subject": "abyy",
+   "topic": "操作",
+   "text": "普攻四下後再長按放噴水，太早長按會變成另一種重擊",
+   "reply": 327893487856
+  },
+  {
+   "source": "weilai-2026-12-23-abyy-luruka",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "循環",
+   "text": "帶阿比與璐璐卡的前半：阿比放森境鹿的奇波技能拿一枚木印記，放星鳴技拿兩枚水印記；璐璐卡放星鳴技接蓄力到第二段就放開的重擊，連做兩次，再拿兩枚水印記",
+   "at": 62
+  },
+  {
+   "source": "weilai-2026-12-23-abyy-luruka",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "循環",
+   "text": "帶阿比與璐璐卡的後半：阿比星攜技入場時長按普攻噴水，接星決技與合擊讓首領倒地，這時還沒破韌，架勢槽剩約四成；再普攻三下接蓄力重擊，蓄力中首領起身時再放一次森境鹿的奇波技能，讓噴水把印記用完；切璐璐卡補印記，最後由紅寶石清空架勢槽破韌並爆發",
+   "at": 79
+  },
+  {
+   "source": "weilai-2026-12-23-abyy-luruka",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "循環",
+   "text": "傷害不夠時把軸拉長到約 22 秒，換趁勝追擊疊滿 6 層的爆發；作者說平民玩家缺的是傷害，不是速度",
+   "at": 130
+  },
+  {
+   "source": "weilai-2026-12-23-abyy-luruka",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "循環",
+   "text": "趁勝追擊疊滿 6 層再爆發，作者算破韌後的非超限傷害 6 層是 2.4 倍，4 層只有 2.1 倍",
+   "reply": 327890978672
+  },
+  {
+   "source": "weilai-2026-12-23-abyy-luruka",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "想省資源就用阿比加璐璐卡，作者說這兩人不需要專屬靈子，姬瑟貝露加蘭香子則需要",
+   "reply": 327885918176
   }
  ]
 }

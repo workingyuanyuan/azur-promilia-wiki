@@ -67,11 +67,14 @@ def at(s, claim):
     return f"{s['url']}?t={claim['at']}"
 
 
-COMMENT = ('#reply', '?lc=')
-
-
 def cite(s, claim, text=None):
     return f"[{text or s['creator']}]({at(s, claim)})"
+
+
+def cite_all(s, claims):
+    """The link of a whole table: to the one place all its claims share, else to the video."""
+    places = {at(s, c) for c in claims}
+    return f"[{s['creator']}]({places.pop() if len(places) == 1 else s['url']})"
 
 
 ELEMENTS = ['火', '水', '風', '雷', '冰', '木', '地', '光', '暗', '無']
@@ -163,8 +166,8 @@ def main():
 
 def once_per_section(text):
     """Each h2 section links each of its sources once, at its first mention (COMMUNITY.md): to the
-    creator's comment when every link of the section to that video goes to that comment, else to
-    the video. Later mentions keep the creator's name without a link; the records keep each
+    second or the creator's comment when every link of the section to that video goes there, else
+    to the video. Later mentions keep the creator's name without a link; the records keep each
     claim's second or comment."""
     head, sep, body = text.partition('\n---\n')
     link = re.compile(r'\[([^\]]+)\]\((https?://[^)\s]+)\)')
@@ -182,7 +185,7 @@ def once_per_section(text):
                 return m.group(1)
             done.add(b)
             us = targets[b]
-            u = us.pop() if len(us) == 1 and any(k in next(iter(us)) for k in COMMENT) else b
+            u = us.pop() if len(us) == 1 else b
             return f'[{m.group(1)}]({u})'
         out.append(link.sub(one, part))
     return head + sep + ''.join(out)
@@ -238,7 +241,8 @@ def applies(srcs):
 def tier_page(srcs, claims, chars, name):
     tier = {(c['source'], c['subject']): c for c in claims if c['kind'] == 'tier'}
     subjects = [c for c in character_order(chars.values()) if any((s['id'], c['slug']) in tier for s in srcs)]
-    lists = [[cite(s, tier[next(k for k in tier if k[0] == s['id'])]), terms(s), '、'.join(s['scale'])] for s in srcs]
+    whole = {s['id']: cite_all(s, [c for (sid, _), c in tier.items() if sid == s['id']]) for s in srcs}
+    lists = [[whole[s['id']], terms(s), '、'.join(s['scale'])] for s in srcs]
     rows = []
     for c in subjects:
         row = [name(c['slug']), c['class']]
@@ -261,7 +265,7 @@ def tier_page(srcs, claims, chars, name):
                  applies(srcs),
                  '梯度只在各自的榜內有意義：' + '；'.join(f"{s['creator']}分 {len(s['scale'])} 級（{s['scale'][0]} 到 {s['scale'][-1]}）" for s in srcs) + '。各榜的評估條件也不同。',
                  srcs, ['强度榜', '角色強度榜', '節奏榜', 'tier list', 'Azur Promilia tier list'])
-    body = ['## 各角色的梯度', '', table(['角色', '職業', *[cite(s, tier[next(k for k in tier if k[0] == s['id'])]) for s in srcs]], rows),
+    body = ['## 各角色的梯度', '', table(['角色', '職業', *[whole[s['id']] for s in srcs]], rows),
             '## 幾份榜的共同處', '', *agree, '',
             '## 各榜的評估條件', '', table(['創作者', '評估條件', '梯度（高到低）'], lists)]
     return head + '\n' + '\n'.join(body)
@@ -353,12 +357,12 @@ def damage_page(srcs, claims, chars, lingzi, name, kibo_name):
             base_name = f"{lingzi[base['lingzi']]['name_tw']} {base['step']} 階"
             if base.get('team'):
                 team = '、'.join(name(x) for x in base['team'])
-                body += [f"- {cite(s, base)}在{team}的隊伍中比較主力的靈子，以{base_name}的隊伍傷害為 100%。", '',
-                         table(['靈子', '稀有度', '階', f"隊伍傷害比（{cite(s, base)}）", '軸內 DPS'],
+                body += [f"- {cite_all(s, lz)}在{team}的隊伍中比較主力的靈子，以{base_name}的隊伍傷害為 100%。", '',
+                         table(['靈子', '稀有度', '階', f"隊伍傷害比（{cite_all(s, lz)}）", '軸內 DPS'],
                                [[lingzi[c['lingzi']]['name_tw'], lingzi[c['lingzi']]['rarity'], c['step'], c['ratio'], c['dps']] for c in lz])]
             else:
-                body += [f"- {cite(s, base)}比較{m['name_tw']}帶各靈子的傷害，以{base_name}為 100%。", '',
-                         table(['靈子', '稀有度', '階', f"傷害比（{cite(s, base)}）"],
+                body += [f"- {cite_all(s, lz)}比較{m['name_tw']}帶各靈子的傷害，以{base_name}為 100%。", '',
+                         table(['靈子', '稀有度', '階', f"傷害比（{cite_all(s, lz)}）"],
                                [[lingzi[c['lingzi']]['name_tw'], lingzi[c['lingzi']]['rarity'], c['step'], ratio(c)] for c in lz])]
         for what in COMPARE:
             cs = [c for c in ours if c['kind'] == 'compare' and c['subject'] == m['slug'] and c['what'] == what]
@@ -368,7 +372,7 @@ def damage_page(srcs, claims, chars, lingzi, name, kibo_name):
             for s in (s for s in srcs if any(c['source'] == s['id'] for c in cs)):
                 mine = [c for c in cs if c['source'] == s['id']]
                 base = next(c for c in mine if c['ratio'] in ('100%', '100.00%'))
-                share = f"傷害比（{cite(s, base)}）"
+                share = f"傷害比（{cite_all(s, mine)}）"
                 if what == '隊友':
                     basis = f"{'、'.join(name(x) for x in base['team'][1:])}的隊伍"
                     head_row, rows = ['分組', '隊友', share], [[c.get('group', '—'), '、'.join(name(x) for x in c['team'][1:]), ratio(c)] for c in mine]
@@ -378,7 +382,7 @@ def damage_page(srcs, claims, chars, lingzi, name, kibo_name):
                 else:
                     basis = f"{base['dingxian']} 定弦"
                     head_row, rows = ['定弦', share, '較前一定弦'], [[c['dingxian'], ratio(c), c.get('gain', '—')] for c in mine]
-                body += [f"- {cite(s, base)}比較{base['measure']}，以{spaced(basis)}為 100%。", '', table(head_row, rows)]
+                body += [f"- {cite_all(s, mine)}比較{base['measure']}，以{spaced(basis)}為 100%。", '', table(head_row, rows)]
     body += ['## 各來源的條件', '', table(['創作者', '評估條件'], [[f"[{s['creator']}]({s['url']})", terms(s)] for s in srcs])]
     head = front('傷害計算', by_creators(srcs, lambda who: f"《藍色星原：旅謠》公測 1.0 的玩家傷害計算：{who}為 {len(mains)} 名主力算的隊伍傷害與靈子、隊友、奇波、定弦的傷害比。"),
                  applies(srcs),
@@ -409,8 +413,8 @@ def housing_page(srcs, claims, facilities, kibo_name):
         tiers = [c for c in mine if c['kind'] == 'facility']
         if tiers:
             body += ['## 設施的建設先後', '',
-                     f"- {cite(s, tiers[0])}把家園設施分 {len(s['scale'])} 級（{'、'.join(s['scale'])}），排的是建設先後，不是重要程度。", '',
-                     table(['類別', '設施', f"建設先後（{cite(s, tiers[0])}）", '圖上的建議'],
+                     f"- {cite_all(s, tiers)}把家園設施分 {len(s['scale'])} 級（{'、'.join(s['scale'])}），排的是建設先後，不是重要程度。", '',
+                     table(['類別', '設施', f"建設先後（{cite_all(s, tiers)}）", '圖上的建議'],
                            [[c['group'], fac(c['facility']), c['tier'], c.get('note', '—')] for c in tiers])]
     # Each source's Kibo for each work, under one heading: the source's own note says what its early and late mean.
     for kind, heading in (('job', '各工作的奇波'), ('post', '各設施派駐的奇波')):
@@ -420,7 +424,7 @@ def housing_page(srcs, claims, facilities, kibo_name):
             mine = [c for c in ours if c['source'] == s['id'] and c['kind'] == kind]
             if not mine:
                 continue
-            body += [f"- {cite(s, mine[0])}的{s[kind + '_note']}。", '']
+            body += [f"- {cite_all(s, mine)}的{s[kind + '_note']}。", '']
             if kind == 'job':
                 late = any(c['late'] for c in mine)  # a source on the early game alone has no late column
                 body.append(table(['工作', f"前期（{s['creator']}）", *(['後期'] if late else [])],

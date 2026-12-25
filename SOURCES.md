@@ -137,6 +137,34 @@ What each source allows, how it is read, what was found in it, and what each par
   - 塗山小玉's first three wind marks miss 結緣 when 星決技 opens without it; 黑白無安's crit damage works as a separate multiplier, which the creator suspects is a bug (pinned comment 322493516241 of `BV1gBCgzgECG`).
 
   瀧瀧瀧ii's reply 323757087649 names no 靈子: it answers a question about the four-star one of 源千代's 靈子 banner for 夏兒. The records say 庭有時雨: the banner's other two four-star 靈子 are a 破壞 one (汁石就是力量) and one that needs a shield (攀高的幼崽).
+- Read on 2026-12-24 by the unattended watch (`pnpm scout read` for each, with the pinned comment and the creator's replies):
+  - 帶俠虎 on what an ordinary player needs for the 深淵 after its update (`BV14cUrzeE6t`, 2026-12-22, five team cards in the pinned comment)
+  - 牢林丶's two teams for the same 深淵 (`BV19bSPzkEGW`, 2026-12-22)
+  - 未來可惜r on the Kibo of 源千代's team (`BV1GQUhzUEw5`, 2026-12-18, advice per 定弦 in the pinned comment)
+  - 瀧瀧瀧ii's damage calculation for 源千代 (`BV1Q8UtzKEsW`, 2026-12-18, a one-image chart in the pinned comment)
+
+  How they were read: `bili-dl`, `subs --ocr` (burned-in subtitles, one frame a second), the frames; team cards and damage figures from the pictures of the pinned comments. 帶俠虎's cards also name a next-version character, which the records leave out. All four show Simplified Chinese game screens (`BV14cUrzeE6t` 190, `BV19bSPzkEGW` 126, `BV1GQUhzUEw5` 88, `BV1Q8UtzKEsW` 407), so their server is 陸服.
+
+  Leads for the fact pages, not yet checked against game data:
+  - The 深淵 runs in 14-day periods since 2026-12-22 (`BV14cUrzeE6t` 0:12–0:26).
+  - The 深淵 effect 暴勢 says 30 s and lasts 24 s, and also counts for 鬼手 (`BV19bSPzkEGW` 1:21–1:50).
+  - 重擊 stays sped up through a change of character after 星鳴技 or the fifth 普攻, until the next 普攻 (`BV1Q8UtzKEsW` 4:09–4:19).
+  - 源千代 at 1 定弦 gets 3 業火 from 星攜技 instead of 2, and 5% crit rate per 業火 gained, up to 6 stacks for 15 s (`BV1Q8UtzKEsW` 4:49, chart).
+  - 黑白無安's own 9.5% crit trait shows on its panel but does not count for its 特技 (`BV1GQUhzUEw5` 4:24–4:43).
+  - 夜鴞衝擊's Kibo (the owl) adds a 暗印記 that its text lacks (`BV1NhUyz6ENP` 0:00–0:08, a video not taken).
+  - Whether a 重擊 comes out alone or after one more 普攻 depends on when the button is held (NGA `tid=48155799`).
+- Read on 2026-12-25 by the unattended watch (`pnpm scout read` for each, with the pinned comment and the creator's replies):
+  - 未來可惜r on what 卡塔露 adds (`BV1rXUXztEBV`, 2026-12-23)
+  - 落兮Crimerel (new) on 夏兒 for ordinary players (`BV1ZDU5z5EBN`, 2026-12-19, gear cards on screen at 2:13 and 5:00)
+  - 次元魷魚 (new) on 末音 (`BV1GkCqzHEzr`, 2026-12-09)
+  - 未來可惜r on 阿比 and 璐璐卡 with 森境鹿 (`BV1XNUQz6Eya`, 2026-12-23; part 1 of 2: part 2, 36 s on overlapping skills, was not read, since a claim's `at` cannot name a part)
+
+  How they were read: `bili-dl`, `subs --ocr` (burned-in subtitles, one frame a second), the frames. All four show Simplified Chinese game screens (`BV1rXUXztEBV` 16, `BV1ZDU5z5EBN` 304, `BV1GkCqzHEzr` 172, `BV1XNUQz6Eya` 37), so their server is 陸服.
+
+  Leads for the fact pages, not yet checked against game data:
+  - 末音's passive 超限 damage bonus adds up with 陷陣勇志's 4-piece effect instead of multiplying with it (tested, `BV1e8UCzHEfF` 0:17–1:15, a video not taken; its chart of the damage multipliers is the picture of reply 323966895377).
+  - The attack that 卡塔露's 星攜技 gives is a flat amount added in battle, which percentage attack bonuses do not raise (`BV1rXUXztEBV` 0:18–0:23, 3:09–3:14).
+  - 森彩靈蝶 cannot be controlled in its second phase (`BV1XNUQz6Eya`, reply 327915428256).
 - Server of the sources read from 2026-12-21 to 2026-12-23 (`server` in `records/community/sources.json`), read off the Simplified Chinese game screens at these seconds: `BV1BrmfzKEC4` 60, `BV1xEmRzvEYS` 230, `BV1rQmZzzEfN` 221, `BV1QpmQzNE3R` 410, `BV1EemRzsEUo` 331, `BV1LCmRzEEFF` 487, `BV1mrmZzjE5d` 42, `BV1S3U7zBEmR` 28, `BV1sRUVzXEHN` 36. `BV1REm9z1E1m` and `BV1gBCgzgECG` show charts and cards only, so theirs is 未載明.
 
 ## What the pages rest on
