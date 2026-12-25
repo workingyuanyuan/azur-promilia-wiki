@@ -1641,8 +1641,6 @@ def main():
         elif all(x['name_tw'] in texts for x in items):
             write('systems/lingzi.md', lingzi_page(items, texts, intro))
     write('systems/elements.md', elements_page())
-    # The home page rests on the third test's records (its appliesTo says so), not on the launch build.
-    # Its Kibo carry the launch build's names, and a Kibo absent from the launch build is left out.
     write('systems/housing.md', housing_page(kibo))
     if LAUNCH_DATA.get('gear'):
         write('systems/gear.md', gear_page())
