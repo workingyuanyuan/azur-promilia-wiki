@@ -1566,8 +1566,6 @@ def banners_page():
         return name + ('（限定）' if u.get('limited') else '')
     rows, sources, checked = [], [], 0
     for b in sorted(BANNERS, key=lambda b: (b['opens'], list(BANNER_TYPES).index(b['type']))):
-        if b['type'] not in BANNER_TYPES:
-            sys.exit(f"banners: type {b['type']}")
         g = AZD['gacha'].get(b.get('client') or '')
         if b.get('client'):
             if not g or g['type_cn'] != BANNER_TYPES[b['type']] or g['name_cn'] != tw2s.convert(b['name']):
