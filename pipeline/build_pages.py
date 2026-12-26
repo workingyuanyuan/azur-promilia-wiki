@@ -33,9 +33,6 @@ ART = json.loads((ROOT / 'records' / 'art.json').read_text(encoding='utf-8'))
 # (pipeline/gametext.py). Shown as it is, never restated.
 NAMES_JA = json.loads((ROOT / 'records' / 'names_ja.json').read_text(encoding='utf-8'))
 GAMETEXT = json.loads((ROOT / 'records' / 'gametext.json').read_text(encoding='utf-8'))
-# Changes of the launch build (公測 1.0) against the third test, per character, read from a
-# player's video while the game text above is still the test build's (records/launch_changes.json).
-LAUNCH = json.loads((ROOT / 'records' / 'launch_changes.json').read_text(encoding='utf-8'))
 # The launch build's data and game text (pipeline/build_launch.py, owner decision 2026-12-08).
 # Where an entry is here, its page rests on the launch build and the records above give way.
 LAUNCH_DATA = json.loads((ROOT / 'records' / 'launch.json').read_text(encoding='utf-8'))
@@ -329,20 +326,6 @@ def character_page(c, text):
     if L:
         body += ['## 定弦', '', table(['定弦', '名稱', '效果'], [[g['grade'], g['name'], game_text(g['text'])] for g in L['grades']])]
     body += archive_sections(c['id'])
-    changes = None if L else LAUNCH['characters'].get(c['slug'])
-    if changes:
-        # A skill kind becomes the skill's name on this page; slot 5 is the passive.
-        slot = {'普攻': 1, '星鳴技': 2, '星決技': 3, '星攜技': 4, '被動': 5}
-        names = {s['n']: GAMETEXT['characters'].get(c['slug'], {}).get(str(s['n']), {}).get('name') for s in c['skills']}
-        def item(label):
-            return '、'.join(f"{names[slot[k]]}（{k}）" if names.get(slot.get(k)) else k for k in label.split('、'))
-        src = LAUNCH['sources']['wanzi']
-        # One video stands alone for these rows, so the header carries a footnote that links it.
-        body += ['## 公測改動', '',
-                 # The header names the direction only where a row gives a value before and after.
-                 table(['技能', ('改動（第三次測試 → 公測 1.0）' if any('→' in v for _, v in changes) else '公測 1.0 的改動') + '[^1]'],
-                       [[item(k), v] for k, v in changes]),
-                 f"[^1]: [{src['title']}]({src['url']})", '']
     if text.get('kibo'):
         body += ['## 奇波', '', text['kibo'], '']
     sources = ([launch_source('hero', L['id'], c['name_tw'])] if L else []) + [bwiki_source(c)]
@@ -368,9 +351,6 @@ def character_page(c, text):
     if profile['plots']:
         sources += [PLOT_SOURCE, azd_source('CN/tables/hero_favorability_info.json', '個人劇情獎勵')]
         applies += '，個人劇情名稱與解鎖條件依同版國服設定'
-    if changes:
-        sources.append({'title': src['title'], 'url': src['url']})
-        applies += f"；公測改動讀自 {src['label']} 的 Bilibili 影片（{src['date']}）"
     ja = NAMES_JA.get(c['slug'])
     if ja:
         sources.append({'title': f"アズールプロミリア有志Wiki：{ja['name_ja']}（日服名稱，2026-11-25 讀取）", 'url': ja['page']})
