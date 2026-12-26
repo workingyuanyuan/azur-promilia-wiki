@@ -1349,6 +1349,14 @@
    "held": true
   },
   {
+   "id": "BV1sC1azAEho",
+   "published": "2026-12-01",
+   "decided": "2026-12-27 05:01",
+   "creator": "落兮Crimerel",
+   "title": "三产物会影响产量吗？家园牧场问题解答【蓝色星原】",
+   "reason": "牧場產量規則的實測：遊戲機制是事實頁（systems/housing）的線索，不是社群攻略的內容"
+  },
+  {
    "id": "BV1sT1ezvEpJ",
    "published": "2026-12-01",
    "decided": "2026-12-14 04:02",
@@ -2393,6 +2401,14 @@
    "held": true
   },
   {
+   "id": "BV1ZWSKz9EvK",
+   "published": "2026-12-22",
+   "decided": "2026-12-27 05:01",
+   "creator": "次元鱿鱼",
+   "title": "【蓝色星原】100级的灵蝶你怕不怕！日渡尘影12月22日攻略解析",
+   "reason": "當期深淵的血量、增益與屬性的心得（有時限的內容），沒有講解配隊、配裝或手法"
+  },
+  {
    "id": "BV1kDSPztEex",
    "published": "2026-12-22",
    "decided": "2026-12-24 04:46",
@@ -2515,6 +2531,15 @@
    "reason": "不是攻略：封禁外掛帳號的消息"
   },
   {
+   "id": "BV1kpSHz6Evv",
+   "published": "2026-12-24",
+   "decided": "2026-12-27 05:01",
+   "creator": "长夜HanaZono",
+   "title": "【蓝色星原旅谣】6级世界变化与近期高频问题合集",
+   "reason": "角色與奇波的養成材料、星識經驗來源與常見問答：社群攻略沒有養成資源的頁面，待決定是否收",
+   "held": true
+  },
+  {
    "id": "nga:48166588",
    "published": "2026-12-24",
    "decided": "2026-12-26 04:33",
@@ -2538,6 +2563,48 @@
    "creator": "打遊戲的老二",
    "title": "【蓝色星原1.0】源千代详细攻略",
    "reason": "已收來源的另一份上傳：同一部影片的 Bilibili 版 BV1twS4z8EUr 已是來源 laoer-2026-12-24-chiyo"
+  },
+  {
+   "id": "BV1idSuz8EKp",
+   "published": "2026-12-25",
+   "decided": "2026-12-27 05:01",
+   "creator": "橡果栗攻略队",
+   "title": "【蓝色星原】源千代活动本浅析，一个视频带你拿满奖励",
+   "reason": "限時活動的攻略；社群攻略不收限時內容"
+  },
+  {
+   "id": "BV1xLSgz2EP2",
+   "published": "2026-12-25",
+   "decided": "2026-12-27 05:01",
+   "creator": "未来可惜r",
+   "title": "[蓝色星原]蓝原官网好像有新地图介绍，以及韩服冬日PV出现新角色",
+   "reason": "不是攻略：官網新地圖與韓服 PV 的消息"
+  },
+  {
+   "id": "nga:48171099",
+   "published": "2026-12-25",
+   "decided": "2026-12-27 05:01",
+   "creator": "lambdapress",
+   "title": "[攻略心得] 1定兰香子可以让红宝石两轮一大",
+   "reason": "NGA 論壇貼文：claims.json 的定位只有影片秒數（at）與 Bilibili／YouTube 留言（reply），要先在 pipeline/build_community.py 加上論壇樓層的定位與連結",
+   "held": true
+  },
+  {
+   "id": "nga:48172130",
+   "published": "2026-12-25",
+   "decided": "2026-12-27 05:01",
+   "creator": "jb-seven",
+   "title": "[互助][攻略心得][杂谈氵]羁绊10了，开始磨损了……",
+   "reason": "不是攻略：奇波羈絆滿級後的雜談；羈絆繼承的加成是事實頁的線索，見報告"
+  },
+  {
+   "id": "nga:48173102",
+   "published": "2026-12-25",
+   "decided": "2026-12-27 05:01",
+   "creator": "天线蛋蛋",
+   "title": "[攻略心得][纯分享]跳过千代，只练了小玉的深渊3-7满星90级低配思路",
+   "reason": "NGA 論壇貼文：claims.json 的定位只有影片秒數（at）與 Bilibili／YouTube 留言（reply），要先在 pipeline/build_community.py 加上論壇樓層的定位與連結",
+   "held": true
   }
  ]
 }

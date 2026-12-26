@@ -926,6 +926,62 @@
    "conditions_from": [
     "BV1KQUpz2EHZ#reply323894319745"
    ]
+  },
+  {
+   "id": "longsha-2026-12-23-chiyo",
+   "creator": "龍煞_在藍色星原養老",
+   "platform": "Bilibili",
+   "title": "研究源千代快一周，做出了全网最齐全的源千代攻略【蓝色星原旅谣】没人看下次就不做这么详细了",
+   "url": "https://www.bilibili.com/video/BV14wUXzaEsH/",
+   "published": "2026-12-23",
+   "read": "2026-12-27",
+   "version": "公測 1.0",
+   "conditions": "源千代一人的攻略：連招的用時、0 定弦與 1 定弦以上的隊伍、奇波、裝備、靈子、定弦與實戰的操作順序；暴擊率以 0+0 源千代裝備畢業後面板 29% 起算，奇波特技按升滿計",
+   "scale": [],
+   "focus": "源千代各定弦的隊伍與循環",
+   "server": "陸服"
+  },
+  {
+   "id": "lanzhe-2026-12-18-chiyo",
+   "creator": "藍哲穢土轉生版",
+   "platform": "Bilibili",
+   "title": "【蓝色星原】0+0到6+1源千代三套配队（含低配）",
+   "url": "https://www.bilibili.com/video/BV1cBUYzTEm2/",
+   "published": "2026-12-18",
+   "read": "2026-12-27",
+   "version": "公測 1.0",
+   "conditions": "源千代的三支配隊與配裝；配裝與定弦的提升由 GPT 計算，以角色 100 級、傳奇 0 星、防具與飾品 +15、武器滿級的蘭香子隊計，不含靈子與奇波，並假設普攻後三段占 75%；作者另以 1+1 實測，並參考他人 0+1、2+1、6+1 的測試；參數取自 2026-12-17",
+   "scale": [],
+   "focus": "源千代的配隊與配裝",
+   "server": "陸服"
+  },
+  {
+   "id": "laolin-2026-12-25-chiyo",
+   "creator": "牢林丶",
+   "platform": "Bilibili",
+   "title": "【蓝色星原】源千代焚决！倒地打满13鬼手喂饭级教学！一个视频成为太刀高手！",
+   "url": "https://www.bilibili.com/video/BV1wHSgzkEVp/",
+   "published": "2026-12-25",
+   "read": "2026-12-27",
+   "version": "公測 1.0",
+   "conditions": "敵人倒地期間打出 13 次鬼手的手法教學；實戰以 90 級 0+1 源千代、姬瑟貝露、璐璐卡打深淵 3-7 下半的 100 級森彩靈蝶，用時 22 秒",
+   "scale": [],
+   "focus": "源千代倒地期間的手法",
+   "server": "陸服"
+  },
+  {
+   "id": "daixiahu-2026-12-06-ruby",
+   "creator": "帶俠虎",
+   "platform": "Bilibili",
+   "title": "【蓝色星原】红宝石配队误区答疑：为什么最佳配队是法兰塔+米蒂",
+   "url": "https://www.bilibili.com/video/BV16fCgzREcu/",
+   "published": "2026-12-06",
+   "read": "2026-12-27",
+   "version": "公測 1.0",
+   "conditions": "紅寶石配隊的答疑，以實戰對比帶米蒂與帶星臨者：兩人都帶今日風平浪靜與行旅磨鋒，長軸以 80 級 0+1 紅寶石、0+1 法蘭塔示範；影片把星臨者叫作主角",
+   "scale": [],
+   "focus": "紅寶石的隊友取捨",
+   "server": "陸服"
   }
  ]
 }
