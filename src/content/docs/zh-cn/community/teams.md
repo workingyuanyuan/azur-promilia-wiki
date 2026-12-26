@@ -1,9 +1,9 @@
 ---
 title: "配队"
-description: "《蓝色星原：旅谣》公测 1.0 的玩家配队：21 位创作者为 9 名主力排的三人队伍。"
-appliesTo: "公测 1.0；43 部 Bilibili 视频（2026-11-26 至 2026-12-23 发布，2026-11-27、2026-11-28、2026-12-01、2026-12-02、2026-12-09、2026-12-10、2026-12-12、2026-12-14、2026-12-16、2026-12-17、2026-12-18、2026-12-21、2026-12-22、2026-12-23、2026-12-24、2026-12-25 读取）"
+description: "《蓝色星原：旅谣》公测 1.0 的玩家配队：22 位创作者为 9 名主力排的三人队伍。"
+appliesTo: "公测 1.0；51 部 Bilibili 视频（2026-11-26 至 2026-12-25 发布，2026-11-27、2026-11-28、2026-12-01、2026-12-02、2026-12-09、2026-12-10、2026-12-12、2026-12-14、2026-12-16、2026-12-17、2026-12-18、2026-12-21、2026-12-22、2026-12-23、2026-12-24、2026-12-25、2026-12-26、2026-12-27 读取）"
 caveat: "一列的 3 号队友是择一，不是同时上场；各创作者的评估条件不同，从新手开荒到毕业练度都有。"
-lastVerified: 2026-12-25
+lastVerified: 2026-12-27
 aliases:
   - "配隊"
   - "隊伍搭配"
@@ -97,24 +97,41 @@ sources:
     url: https://www.bilibili.com/video/BV1GkCqzHEzr/
   - title: "[蓝色星原]控制宠物发力了，露比22s必定6乘胜追击轮椅攻略，没有手法也能学会！（Bilibili，未来可惜r，2026-12-23）"
     url: https://www.bilibili.com/video/BV1XNUQz6Eya/
+  - title: "【蓝色星原1.0】源千代详细攻略（Bilibili，打游戏的老二，2026-12-24）"
+    url: https://www.bilibili.com/video/BV1twS4z8EUr/
+  - title: "【蓝色星原】源千代全方位角色攻略（Bilibili，问号七月三，2026-12-24）"
+    url: https://www.bilibili.com/video/BV1SuSHzJEXY/
+  - title: "【蓝色星原】操作简单，爆发高！暗系直伤大C-源千代角色测评攻略（Bilibili，赫箩的苹果，2026-12-18）"
+    url: https://www.bilibili.com/video/BV1pRUaziExb/
+  - title: "【蓝色星原】萝莉队保姆级轮椅攻略，呜呜哇不要电我口牙！（Bilibili，橡果栗攻略队，2026-12-20）"
+    url: https://www.bilibili.com/video/BV1KQUpz2EHZ/
+  - title: "研究源千代快一周，做出了全网最齐全的源千代攻略【蓝色星原旅谣】没人看下次就不做这幺详细了（Bilibili，龙煞_在蓝色星原养老，2026-12-23）"
+    url: https://www.bilibili.com/video/BV14wUXzaEsH/
+  - title: "【蓝色星原】0+0到6+1源千代三套配队（含低配）（Bilibili，蓝哲秽土转生版，2026-12-18）"
+    url: https://www.bilibili.com/video/BV1cBUYzTEm2/
+  - title: "【蓝色星原】源千代焚决！倒地打满13鬼手喂饭级教学！一个视频成为太刀高手！（Bilibili，牢林丶，2026-12-25）"
+    url: https://www.bilibili.com/video/BV1wHSgzkEVp/
+  - title: "【蓝色星原】红宝石配队误区答疑：为什幺最佳配队是法兰塔+米蒂（Bilibili，带侠虎，2026-12-06）"
+    url: https://www.bilibili.com/video/BV16fCgzREcu/
 ---
 
 ## 两份以上都列出的队伍
 
 | 主力 | 队友 | 列出的创作者 |
 | --- | --- | --- |
-| [源千代](/zh-cn/characters/minamoto-chiyo/) | [姬瑟贝露](/zh-cn/characters/cathbelle/)、[星临者](/zh-cn/characters/starborn/) | [黑礼服え](https://www.bilibili.com/video/BV1BrmfzKEC4/#reply327308136944)、[牢林丶](https://www.bilibili.com/video/BV1rQmZzzEfN/?t=441)、[阿酷Cool](https://www.bilibili.com/video/BV1QpmQzNE3R/)、[叫我棉被](https://www.bilibili.com/video/BV1LCmRzEEFF/?t=21) |
-| [源千代](/zh-cn/characters/minamoto-chiyo/) | [姬瑟贝露](/zh-cn/characters/cathbelle/)、[璐璐卡](/zh-cn/characters/luruka/) | 黑礼服え、[春风满马](https://www.bilibili.com/video/BV1xEmRzvEYS/)、牢林丶、[丸子](https://www.bilibili.com/video/BV1EemRzsEUo/)、叫我棉被、[带侠虎](https://www.bilibili.com/video/BV14cUrzeE6t/#reply323911938497) |
-| [源千代](/zh-cn/characters/minamoto-chiyo/) | [姬瑟贝露](/zh-cn/characters/cathbelle/)、[兰香子](/zh-cn/characters/lan-xiangzi/) | 黑礼服え、春风满马、牢林丶、[绝不是dd](https://www.bilibili.com/video/BV1REm9z1E1m/)、阿酷Cool、丸子、叫我棉被、带侠虎 |
+| [源千代](/zh-cn/characters/minamoto-chiyo/) | [姬瑟贝露](/zh-cn/characters/cathbelle/)、[星临者](/zh-cn/characters/starborn/) | [黑礼服え](https://www.bilibili.com/video/BV1BrmfzKEC4/#reply327308136944)、[牢林丶](https://www.bilibili.com/video/BV1rQmZzzEfN/?t=441)、[阿酷Cool](https://www.bilibili.com/video/BV1QpmQzNE3R/)、[叫我棉被](https://www.bilibili.com/video/BV1LCmRzEEFF/?t=21)、[龙煞_在蓝色星原养老](https://www.bilibili.com/video/BV14wUXzaEsH/) |
+| [源千代](/zh-cn/characters/minamoto-chiyo/) | [姬瑟贝露](/zh-cn/characters/cathbelle/)、[璐璐卡](/zh-cn/characters/luruka/) | 黑礼服え、[春风满马](https://www.bilibili.com/video/BV1xEmRzvEYS/)、牢林丶、[丸子](https://www.bilibili.com/video/BV1EemRzsEUo/)、叫我棉被、[带侠虎](https://www.bilibili.com/video/BV14cUrzeE6t/#reply323911938497)、[打游戏的老二](https://www.bilibili.com/video/BV1twS4z8EUr/)、龙煞_在蓝色星原养老、[蓝哲秽土转生版](https://www.bilibili.com/video/BV1cBUYzTEm2/#reply327423587872) |
+| [源千代](/zh-cn/characters/minamoto-chiyo/) | [姬瑟贝露](/zh-cn/characters/cathbelle/)、[兰香子](/zh-cn/characters/lan-xiangzi/) | 黑礼服え、春风满马、牢林丶、[绝不是dd](https://www.bilibili.com/video/BV1REm9z1E1m/)、阿酷Cool、丸子、叫我棉被、带侠虎、打游戏的老二、[问号七月三](https://www.bilibili.com/video/BV1SuSHzJEXY/?t=699)、[赫箩的苹果](https://www.bilibili.com/video/BV1pRUaziExb/)、龙煞_在蓝色星原养老、蓝哲秽土转生版 |
 | [源千代](/zh-cn/characters/minamoto-chiyo/) | [法兰塔](/zh-cn/characters/faridah/)、[星临者](/zh-cn/characters/starborn/) | 黑礼服え、叫我棉被 |
+| [源千代](/zh-cn/characters/minamoto-chiyo/) | [诺诺](/zh-cn/characters/nono/)、[星临者](/zh-cn/characters/starborn/) | 带侠虎、赫箩的苹果、龙煞_在蓝色星原养老、蓝哲秽土转生版 |
 | [源千代](/zh-cn/characters/minamoto-chiyo/) | [阿比](/zh-cn/characters/abyy/)、[星临者](/zh-cn/characters/starborn/) | 黑礼服え、叫我棉被 |
 | [源千代](/zh-cn/characters/minamoto-chiyo/) | [法兰塔](/zh-cn/characters/faridah/)、[璐璐卡](/zh-cn/characters/luruka/) | 黑礼服え、叫我棉被 |
 | [源千代](/zh-cn/characters/minamoto-chiyo/) | [法兰塔](/zh-cn/characters/faridah/)、[兰香子](/zh-cn/characters/lan-xiangzi/) | 黑礼服え、叫我棉被 |
-| [源千代](/zh-cn/characters/minamoto-chiyo/) | [阿比](/zh-cn/characters/abyy/)、[璐璐卡](/zh-cn/characters/luruka/) | 黑礼服え、春风满马、丸子、叫我棉被、[未来可惜r](https://www.bilibili.com/video/BV1XNUQz6Eya/) |
+| [源千代](/zh-cn/characters/minamoto-chiyo/) | [阿比](/zh-cn/characters/abyy/)、[璐璐卡](/zh-cn/characters/luruka/) | 黑礼服え、春风满马、丸子、叫我棉被、[未来可惜r](https://www.bilibili.com/video/BV1XNUQz6Eya/)、赫箩的苹果、龙煞_在蓝色星原养老 |
 | [源千代](/zh-cn/characters/minamoto-chiyo/) | [阿比](/zh-cn/characters/abyy/)、[兰香子](/zh-cn/characters/lan-xiangzi/) | 黑礼服え、叫我棉被 |
-| [佩佩](/zh-cn/characters/pei-pei/) | [兰香子](/zh-cn/characters/lan-xiangzi/)、[姬瑟贝露](/zh-cn/characters/cathbelle/) | [叫我棉被](https://www.bilibili.com/video/BV1A4ymzKEmY/)、[蓝哲秽土转生版](https://www.bilibili.com/video/BV1WdC2zYExe/)、[龙煞_在蓝色星原养老](https://www.bilibili.com/video/BV1qtmUzNEhf/) |
+| [佩佩](/zh-cn/characters/pei-pei/) | [兰香子](/zh-cn/characters/lan-xiangzi/)、[姬瑟贝露](/zh-cn/characters/cathbelle/) | [叫我棉被](https://www.bilibili.com/video/BV1A4ymzKEmY/)、[蓝哲秽土转生版](https://www.bilibili.com/video/BV1WdC2zYExe/)、[龙煞_在蓝色星原养老](https://www.bilibili.com/video/BV1qtmUzNEhf/)、[橡果栗攻略队](https://www.bilibili.com/video/BV1KQUpz2EHZ/) |
 | [佩佩](/zh-cn/characters/pei-pei/) | [璐璐卡](/zh-cn/characters/luruka/)、[兰香子](/zh-cn/characters/lan-xiangzi/) | [花舞组Official](https://www.bilibili.com/video/BV1j1kqzxEmd/)、[泷泷泷ii](https://www.bilibili.com/video/BV1gBCgzgECG/#reply322413364961) |
-| [佩佩](/zh-cn/characters/pei-pei/) | [阿比](/zh-cn/characters/abyy/)、[璐璐卡](/zh-cn/characters/luruka/) | 叫我棉被、[带侠虎](https://www.bilibili.com/video/BV13216zAEq2/)、蓝哲秽土转生版、龙煞_在蓝色星原养老、花舞组Official、未来可惜r |
+| [佩佩](/zh-cn/characters/pei-pei/) | [阿比](/zh-cn/characters/abyy/)、[璐璐卡](/zh-cn/characters/luruka/) | 叫我棉被、[带侠虎](https://www.bilibili.com/video/BV13216zAEq2/)、蓝哲秽土转生版、龙煞_在蓝色星原养老、花舞组Official、未来可惜r、橡果栗攻略队 |
 | [佩佩](/zh-cn/characters/pei-pei/) | [诺诺](/zh-cn/characters/nono/)、[艾妮丝](/zh-cn/characters/anais/) | [春风满马](https://www.bilibili.com/video/BV11R17ztEXK/)、[龙煞_在蓝色星原养老](https://www.bilibili.com/video/BV1ogCizWEXT/?t=132)、[橡果栗攻略队](https://www.bilibili.com/video/BV14q1XzoE9m/) |
 | [佩佩](/zh-cn/characters/pei-pei/) | [诺诺](/zh-cn/characters/nono/)、[芃芃](/zh-cn/characters/pengpeng/) | 叫我棉被、春风满马、带侠虎、[白星去尘](https://www.bilibili.com/video/BV1QKkYziE1E/)、橡果栗攻略队、龙煞_在蓝色星原养老、绝不是dd |
 | [涂山小玉](/zh-cn/characters/tushan-xiaoyu/) | [枫糖](/zh-cn/characters/maple/)、[星临者](/zh-cn/characters/starborn/) | 叫我棉被、春风满马、[泷泷泷ii](https://www.bilibili.com/video/BV1KH1HzqECe/)、[黑礼服え](https://www.bilibili.com/video/BV1oi1JzEEsY/?t=700)、白星去尘、[阿酷Cool](https://www.bilibili.com/video/BV1kN1nzbEyQ/)、蓝哲秽土转生版、[问号七月三](https://www.bilibili.com/video/BV1mPCyz8EPw/?t=780)、龙煞_在蓝色星原养老、花舞组Official |
@@ -192,6 +209,27 @@ sources:
 | 带侠虎（0 定弦） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [璐璐卡](/zh-cn/characters/luruka/) | [星云伊欧](/zh-cn/kibo/xingyunyiou/)；[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)或[流光烬灭星喵](/zh-cn/kibo/liuguangjinmiexingmiao/)；[黑白无安](/zh-cn/kibo/heibaiwuan/) |
 | [牢林丶](https://www.bilibili.com/video/BV19bSPzkEGW/?t=126)（深渊其中一队，另一队用红宝石） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [兰香子](/zh-cn/characters/lan-xiangzi/)、[璐璐卡](/zh-cn/characters/luruka/) | — |
 | [未来可惜r](https://www.bilibili.com/video/BV1XNUQz6Eya/?t=49)（带森境鹿控制首领） | [阿比](/zh-cn/characters/abyy/) | [璐璐卡](/zh-cn/characters/luruka/) | — |
+| [打游戏的老二](https://www.bilibili.com/video/BV1twS4z8EUr/) | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [兰香子](/zh-cn/characters/lan-xiangzi/) | — |
+| 打游戏的老二（0 定弦，实战示范） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [璐璐卡](/zh-cn/characters/luruka/) | — |
+| [问号七月三](https://www.bilibili.com/video/BV1SuSHzJEXY/)（源千代带怯影之翼时） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [兰香子](/zh-cn/characters/lan-xiangzi/) | [怯影之翼](/zh-cn/kibo/qieyingzhiyi/)；[星云伊欧](/zh-cn/kibo/xingyunyiou/)；[黑白无安](/zh-cn/kibo/heibaiwuan/) |
+| 问号七月三（源千代带星云伊欧时） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [兰香子](/zh-cn/characters/lan-xiangzi/) | [星云伊欧](/zh-cn/kibo/xingyunyiou/)；[黑白无安](/zh-cn/kibo/heibaiwuan/)；[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/) |
+| [赫箩的苹果](https://www.bilibili.com/video/BV1pRUaziExb/)（首选） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [兰香子](/zh-cn/characters/lan-xiangzi/) | [怯影之翼](/zh-cn/kibo/qieyingzhiyi/)；[黑白无安](/zh-cn/kibo/heibaiwuan/)；[星云伊欧](/zh-cn/kibo/xingyunyiou/) |
+| 赫箩的苹果（次选） | [阿比](/zh-cn/characters/abyy/) | [璐璐卡](/zh-cn/characters/luruka/) | — |
+| 赫箩的苹果（平民） | [诺诺](/zh-cn/characters/nono/) | [星临者](/zh-cn/characters/starborn/) | — |
+| [龙煞_在蓝色星原养老](https://www.bilibili.com/video/BV14wUXzaEsH/)（0 定弦，1.0 最佳） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [兰香子](/zh-cn/characters/lan-xiangzi/) | [星云伊欧](/zh-cn/kibo/xingyunyiou/)；[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)或[流光烬灭星喵](/zh-cn/kibo/liuguangjinmiexingmiao/)；[黑白无安](/zh-cn/kibo/heibaiwuan/) |
+| 龙煞_在蓝色星原养老（0 定弦，没有兰香子时） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [璐璐卡](/zh-cn/characters/luruka/) | [星云伊欧](/zh-cn/kibo/xingyunyiou/)；[霆羽兽](/zh-cn/kibo/tingyushou/)或[笑面蝠](/zh-cn/kibo/xiaomianfu/)或[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)或[流光烬灭星喵](/zh-cn/kibo/liuguangjinmiexingmiao/)；[黑白无安](/zh-cn/kibo/heibaiwuan/) |
+| 龙煞_在蓝色星原养老（0 定弦） | [阿比](/zh-cn/characters/abyy/) | [璐璐卡](/zh-cn/characters/luruka/) | [星云伊欧](/zh-cn/kibo/xingyunyiou/)；[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)或[碧羽灵龙](/zh-cn/kibo/biyulinglong/)或[流光烬灭星喵](/zh-cn/kibo/liuguangjinmiexingmiao/)；[黑白无安](/zh-cn/kibo/heibaiwuan/)或[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/) |
+| 龙煞_在蓝色星原养老（0 定弦） | [诺诺](/zh-cn/characters/nono/) | [璐璐卡](/zh-cn/characters/luruka/) | [星云伊欧](/zh-cn/kibo/xingyunyiou/)；[磐甲兽](/zh-cn/kibo/panjiashou/)或[流光烬灭星喵](/zh-cn/kibo/liuguangjinmiexingmiao/)或[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)；[黑白无安](/zh-cn/kibo/heibaiwuan/) |
+| 龙煞_在蓝色星原养老（0 定弦） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [星临者](/zh-cn/characters/starborn/) | [星云伊欧](/zh-cn/kibo/xingyunyiou/)；[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)或[流光烬灭星喵](/zh-cn/kibo/liuguangjinmiexingmiao/)；[黑白无安](/zh-cn/kibo/heibaiwuan/) |
+| 龙煞_在蓝色星原养老（0 定弦，最低配置） | [诺诺](/zh-cn/characters/nono/) | [星临者](/zh-cn/characters/starborn/) | [星云伊欧](/zh-cn/kibo/xingyunyiou/)；[黑白无安](/zh-cn/kibo/heibaiwuan/)或[流光烬灭星喵](/zh-cn/kibo/liuguangjinmiexingmiao/)或[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)；[磐甲兽](/zh-cn/kibo/panjiashou/) |
+| 龙煞_在蓝色星原养老（1 定弦以上，1.0 最佳） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [兰香子](/zh-cn/characters/lan-xiangzi/) | [星云伊欧](/zh-cn/kibo/xingyunyiou/)；[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)或[霆羽兽](/zh-cn/kibo/tingyushou/)或[笑面蝠](/zh-cn/kibo/xiaomianfu/)或[流光烬灭星喵](/zh-cn/kibo/liuguangjinmiexingmiao/)；[黑白无安](/zh-cn/kibo/heibaiwuan/) |
+| 龙煞_在蓝色星原养老（1 定弦以上，没有姬瑟贝露时） | [诺诺](/zh-cn/characters/nono/) | [兰香子](/zh-cn/characters/lan-xiangzi/) | [星云伊欧](/zh-cn/kibo/xingyunyiou/)；[磐甲兽](/zh-cn/kibo/panjiashou/)或[流光烬灭星喵](/zh-cn/kibo/liuguangjinmiexingmiao/)或[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)；[黑白无安](/zh-cn/kibo/heibaiwuan/) |
+| 龙煞_在蓝色星原养老（1 定弦以上） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [星临者](/zh-cn/characters/starborn/) | [星云伊欧](/zh-cn/kibo/xingyunyiou/)；[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)或[流光烬灭星喵](/zh-cn/kibo/liuguangjinmiexingmiao/)；[黑白无安](/zh-cn/kibo/heibaiwuan/) |
+| 龙煞_在蓝色星原养老（1 定弦以上，性价比最高） | [诺诺](/zh-cn/characters/nono/) | [星临者](/zh-cn/characters/starborn/) | [星云伊欧](/zh-cn/kibo/xingyunyiou/)；[黑白无安](/zh-cn/kibo/heibaiwuan/)或[流光烬灭星喵](/zh-cn/kibo/liuguangjinmiexingmiao/)或[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)；[磐甲兽](/zh-cn/kibo/panjiashou/) |
+| [蓝哲秽土转生版](https://www.bilibili.com/video/BV1cBUYzTEm2/#reply327423587872)（1+1 的源千代） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [兰香子](/zh-cn/characters/lan-xiangzi/) | [星云伊欧](/zh-cn/kibo/xingyunyiou/)或[怯影之翼](/zh-cn/kibo/qieyingzhiyi/)；[黑白无安](/zh-cn/kibo/heibaiwuan/)；[夜猫鸮](/zh-cn/kibo/yemaoxiao/) |
+| 蓝哲秽土转生版（0+0 或 0+1 的源千代） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [璐璐卡](/zh-cn/characters/luruka/) | [星云伊欧](/zh-cn/kibo/xingyunyiou/)或[怯影之翼](/zh-cn/kibo/qieyingzhiyi/)；[黑白无安](/zh-cn/kibo/heibaiwuan/)；[夜猫鸮](/zh-cn/kibo/yemaoxiao/) |
+| 蓝哲秽土转生版（低配，过渡用） | [诺诺](/zh-cn/characters/nono/) | [星临者](/zh-cn/characters/starborn/) | [星云伊欧](/zh-cn/kibo/xingyunyiou/)或[怯影之翼](/zh-cn/kibo/qieyingzhiyi/)；[夜猫鸮](/zh-cn/kibo/yemaoxiao/)；[黑白无安](/zh-cn/kibo/heibaiwuan/) |
+| [牢林丶](https://www.bilibili.com/video/BV1wHSgzkEVp/?t=208)（90 级 0+1，深渊 3-7 下半实战） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [璐璐卡](/zh-cn/characters/luruka/) | — |
 
 ## 佩佩
 
@@ -223,6 +261,9 @@ sources:
 | [绝不是dd](https://www.bilibili.com/video/BV1REm9z1E1m/?t=167)（免费队） | [诺诺](/zh-cn/characters/nono/) | [芃芃](/zh-cn/characters/pengpeng/) | — |
 | [泷泷泷ii](https://www.bilibili.com/video/BV1gBCgzgECG/#reply322413364961)（6 金纯直伤的 DPS 第一） | [兰香子](/zh-cn/characters/lan-xiangzi/) | [璐璐卡](/zh-cn/characters/luruka/) | [角斗蜥](/zh-cn/kibo/juedouxi/)；[黑白无安](/zh-cn/kibo/heibaiwuan/)；[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/) |
 | [未来可惜r](https://www.bilibili.com/video/BV1XNUQz6Eya/?t=54)（带森境鹿控制首领） | [阿比](/zh-cn/characters/abyy/) | [璐璐卡](/zh-cn/characters/luruka/) | — |
+| [橡果栗攻略队](https://www.bilibili.com/video/BV1KQUpz2EHZ/)（低成本） | [诺诺](/zh-cn/characters/nono/) | [芃芃](/zh-cn/characters/pengpeng/) | [角斗蜥](/zh-cn/kibo/juedouxi/)；[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)；[黑白无安](/zh-cn/kibo/heibaiwuan/) |
+| 橡果栗攻略队 | [阿比](/zh-cn/characters/abyy/) | [璐璐卡](/zh-cn/characters/luruka/) | — |
+| 橡果栗攻略队 | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [兰香子](/zh-cn/characters/lan-xiangzi/) | — |
 
 ## 涂山小玉
 
@@ -384,6 +425,7 @@ sources:
 | 带侠虎（没有姬瑟贝露时，3 号位改用星临者） | [法兰塔](/zh-cn/characters/faridah/) | [星临者](/zh-cn/characters/starborn/) | [燎焰炽龙](/zh-cn/kibo/liaoyanchilong/)；[梦华九尾](/zh-cn/kibo/menghuajiuwei/)；[霆羽兽](/zh-cn/kibo/tingyushou/) |
 | [牢林丶](https://www.bilibili.com/video/BV19bSPzkEGW/?t=126)（深渊其中一队，另一队用源千代） | [法兰塔](/zh-cn/characters/faridah/) | [星临者](/zh-cn/characters/starborn/) | — |
 | [未来可惜r](https://www.bilibili.com/video/BV1XNUQz6Eya/?t=39)（阿比用森境鹿控制首领） | [阿比](/zh-cn/characters/abyy/) | [璐璐卡](/zh-cn/characters/luruka/) | [燎焰炽龙](/zh-cn/kibo/liaoyanchilong/)；[森境鹿](/zh-cn/kibo/senjinglu/)；[霆羽兽](/zh-cn/kibo/tingyushou/) |
+| [带侠虎](https://www.bilibili.com/video/BV16fCgzREcu/?t=238)（打 BOSS，12 月 6 日的推荐） | [法兰塔](/zh-cn/characters/faridah/) | [米蒂](/zh-cn/characters/mitty/) | [燎焰炽龙](/zh-cn/kibo/liaoyanchilong/)；[梦华九尾](/zh-cn/kibo/menghuajiuwei/)；[黑白无安](/zh-cn/kibo/heibaiwuan/) |
 
 ## 阿比
 
@@ -466,3 +508,11 @@ sources:
 | [落兮Crimerel](https://www.bilibili.com/video/BV1ZDU5z5EBN/) | 陆服；以平民配置为对象，在汐变圜影对柯瑞夏示范：带阿比与璐璐卡约一分半，带诺诺与艾妮丝两分多钟；辅助的装备几乎没有培养，带艾妮丝那次夏儿的装备约十级 |
 | [次元鱿鱼](https://www.bilibili.com/video/BV1GkCqzHEzr/) | 陆服；以 0 定弦末音、米蒂与星临者在汐变圜影对 75 级霜刃狼示范；作者没有米砂 |
 | [未来可惜r](https://www.bilibili.com/video/BV1XNUQz6Eya/) | 陆服；以三名 100 级角色在汐变圜影对 100 级森彩灵蝶示范，为了讲解流程没有合轴；整套约 22 秒，先叠满 6 层趁胜追击，再由主力破韧 |
+| [打游戏的老二](https://www.bilibili.com/video/BV1twS4z8EUr/) | 陆服；实战以 90 级 0+1 源千代、姬瑟贝露、璐璐卡打汐变圜影 VII 的森彩灵蝶；灵子依效果文字推荐 |
+| [问号七月三](https://www.bilibili.com/video/BV1SuSHzJEXY/) | 陆服；源千代一人的攻略：业火的攒取与消耗、倒地期间打出 11 段鬼手的手法、灵子、装备、奇波与配队；视频把业火简称为能量 |
+| [赫箩的苹果](https://www.bilibili.com/video/BV1pRUaziExb/) | 陆服；源千代一人的测评：技能、三支配队、奇波、输出手法、灵子、装备与每一定弦的效果；定弦与灵子突破的提升是作者的估计；视频把星临者叫作主角 |
+| [橡果栗攻略队](https://www.bilibili.com/video/BV1KQUpz2EHZ/) | 陆服；佩佩的攻略，以佩佩、诺诺、芃芃的低成本队伍示范，稿件写于 2026-12-09；定弦的提升以单体伤害期望计算，1、2 定弦的 10 秒增益按完整覆盖计 |
+| [龙煞_在蓝色星原养老](https://www.bilibili.com/video/BV14wUXzaEsH/) | 陆服；源千代一人的攻略：连招的用时、0 定弦与 1 定弦以上的队伍、奇波、装备、灵子、定弦与实战的操作顺序；暴击率以 0+0 源千代装备毕业后面板 29% 起算，奇波特技按升满计 |
+| [蓝哲秽土转生版](https://www.bilibili.com/video/BV1cBUYzTEm2/) | 陆服；源千代的三支配队与配装；配装与定弦的提升由 GPT 计算，以角色 100 级、传奇 0 星、防具与饰品 +15、武器满级的兰香子队计，不含灵子与奇波，并假设普攻后三段占 75%；作者另以 1+1 实测，并参考他人 0+1、2+1、6+1 的测试；参数取自 2026-12-17 |
+| [牢林丶](https://www.bilibili.com/video/BV1wHSgzkEVp/) | 陆服；敌人倒地期间打出 13 次鬼手的手法教学；实战以 90 级 0+1 源千代、姬瑟贝露、璐璐卡打深渊 3-7 下半的 100 级森彩灵蝶，用时 22 秒 |
+| [带侠虎](https://www.bilibili.com/video/BV16fCgzREcu/) | 陆服；红宝石配队的答疑，以实战对比带米蒂与带星临者：两人都带今日风平浪静与行旅磨锋，长轴以 80 级 0+1 红宝石、0+1 法兰塔示范；视频把星临者叫作主角 |
