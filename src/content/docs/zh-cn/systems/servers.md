@@ -42,6 +42,8 @@ sources:
     url: https://azurpromilia.jimi-global.com/home/news/detail/912424101560324096
   - title: 《蓝色星原：旅谣》公平营运说明（港澳台官网公告，2026-11-24）
     url: https://azurpromilia.jimi-global.com/home/news/detail/912420390872158208
+  - title: 《蓝色星原：旅谣》外挂违规行为处理情况及风险提醒公告（港澳台官网公告，2026-12-25）
+    url: https://azurpromilia.jimi-global.com/home/news/detail/924754041387487232
   - title: 『アズールプロミリア』正式サービス开始に関するよくあるご质问（日服官网，2026-11-24）
     url: https://azurpromilia.jp/news/5190
   - title: アズールプロミリア 利用规约（日服官网，2026-11-26 读取）
@@ -81,6 +83,7 @@ sources:
 | --- | --- |
 | 跨平台 | 同一服之内，PC、Android、iOS 用同一账号登录，进度相同 |
 | 转让与交易 | 台服与日服都禁止转让、出借或交易账号；日服也禁止把付费货币移到自己的另一个账号 |
+| 台服外挂与修改器 | 禁止使用外挂、脚本、修改器等违规工具[^4]。依情节可扣除违规收益、冻结或封停账号，处分可并用[^5]。违规窜改游戏资料造成的任务进度异常无法修复[^4] |
 | 陆服换绑手机号 | 不能在游戏内直接换绑。要换绑，须先到电信营业厅注销原手机号，并提供新手机号的实名认证、手持身分证照片、储值纪录、注册时间与装置等资料[^3] |
 
 ## 英文版
@@ -90,3 +93,5 @@ sources:
 [^1]: [PTT C_Chat，日服确认无中文字幕的讨论串，日服设定画面截图（2026-11-24）](https://www.ptt.cc/bbs/C_Chat/M.1795508022.A.982.html)
 [^2]: [NGA 玩家社区，日服能设置中文幺的讨论串（简体中文，2026-11-26）](https://bbs.nga.cn/read.php?tid=47986731)
 [^3]: [NGA 玩家社区，陆服客服回复截图的讨论串（简体中文，2026-11-26）](https://bbs.nga.cn/read.php?tid=47986855)
+[^4]: [外挂违规行为处理情况及风险提醒公告，〈违规工具使用风险提醒〉第 1、2、4 段（2026-12-25）](https://azurpromilia.jimi-global.com/home/news/detail/924754041387487232)
+[^5]: [公平营运说明，第 1 项（2026-11-24）](https://azurpromilia.jimi-global.com/home/news/detail/912420390872158208)
