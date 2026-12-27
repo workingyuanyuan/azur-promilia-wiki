@@ -174,14 +174,17 @@ def main():
     write('community/damage.md', damage_page(damage_sources, claims, chars, lingzi, name, kibo_name))
     write('community/housing.md', housing_page(home_sources, claims, facilities, kibo_name))
     build_sources = [s for s in sources.values() if any(c['source'] == s['id'] and c['kind'] in BUILD for c in claims)]
-    write('community/builds.md', builds_page(build_sources, claims, chars, name))
+    # A pinned chart can specify a different rotation from the spoken one.
+    charts = {(f"## {chars[c['subject']]['name_tw']}", at(sources[c['source']], c))
+              for c in claims if c.get('pinned_chart') and 'reply' in c}
+    write('community/builds.md', builds_page(build_sources, claims, chars, name), charts)
     write('community/index.md', index_page(sources, tier_sources, team_sources, damage_sources, home_sources, build_sources, claims, chars))
 
 
-def once_per_section(text):
+def once_per_section(text, charts=()):
     """Each h2 section links each of its sources once, at its first mention (COMMUNITY.md): to the
     second or the creator's comment when every link of the section to that video goes there, else
-    to the video. Later mentions keep the creator's name without a link; the records keep each
+    to the pinned chart if cited, otherwise to the video. Later mentions keep the creator's name without a link; the records keep each
     claim's second or comment."""
     head, sep, body = text.partition('\n---\n')
     link = re.compile(r'\[([^\]]+)\]\((https?://[^)\s]+)\)')
@@ -199,14 +202,15 @@ def once_per_section(text):
                 return m.group(1)
             done.add(b)
             us = targets[b]
-            u = us.pop() if len(us) == 1 else b
+            preferred = {url for url in us if (part.partition('\n')[0], url) in charts}
+            u = us.pop() if len(us) == 1 else (preferred.pop() if len(preferred) == 1 else b)
             return f'[{m.group(1)}]({u})'
         out.append(link.sub(one, part))
     return head + sep + ''.join(out)
 
 
-def write(path, text):
-    text = once_per_section(text)
+def write(path, text, charts=()):
+    text = once_per_section(text, charts)
     out = DOCS / path
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(text, encoding='utf-8')

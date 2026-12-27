@@ -218,7 +218,7 @@ sources:
 | 赫籮的蘋果（平民） | [諾諾](/characters/nono/) | [星臨者](/characters/starborn/) | — |
 | [龍煞_在藍色星原養老](https://www.bilibili.com/video/BV14wUXzaEsH/)（0 定弦，1.0 最佳） | [姬瑟貝露](/characters/cathbelle/) | [蘭香子](/characters/lan-xiangzi/) | [星雲伊歐](/kibo/xingyunyiou/)；[蘿冠靈狐](/kibo/luoguanlinghu/)或[流光燼滅星喵](/kibo/liuguangjinmiexingmiao/)；[黑白無安](/kibo/heibaiwuan/) |
 | 龍煞_在藍色星原養老（0 定弦，沒有蘭香子時） | [姬瑟貝露](/characters/cathbelle/) | [璐璐卡](/characters/luruka/) | [星雲伊歐](/kibo/xingyunyiou/)；[霆羽獸](/kibo/tingyushou/)或[笑面蝠](/kibo/xiaomianfu/)或[蘿冠靈狐](/kibo/luoguanlinghu/)或[流光燼滅星喵](/kibo/liuguangjinmiexingmiao/)；[黑白無安](/kibo/heibaiwuan/) |
-| 龍煞_在藍色星原養老（0 定弦） | [阿比](/characters/abyy/) | [璐璐卡](/characters/luruka/) | [星雲伊歐](/kibo/xingyunyiou/)；[蘿冠靈狐](/kibo/luoguanlinghu/)或[碧羽靈龍](/kibo/biyulinglong/)或[流光燼滅星喵](/kibo/liuguangjinmiexingmiao/)；[黑白無安](/kibo/heibaiwuan/)或[蘿冠靈狐](/kibo/luoguanlinghu/) |
+| 龍煞_在藍色星原養老（0 定弦，短軸中阿比帶碧羽靈龍時，璐璐卡須帶蘿冠靈狐；璐璐卡帶黑白無安時，阿比須帶蘿冠靈狐） | [阿比](/characters/abyy/) | [璐璐卡](/characters/luruka/) | [星雲伊歐](/kibo/xingyunyiou/)；[蘿冠靈狐](/kibo/luoguanlinghu/)或[碧羽靈龍](/kibo/biyulinglong/)或[流光燼滅星喵](/kibo/liuguangjinmiexingmiao/)；[黑白無安](/kibo/heibaiwuan/)或[蘿冠靈狐](/kibo/luoguanlinghu/) |
 | 龍煞_在藍色星原養老（0 定弦） | [諾諾](/characters/nono/) | [璐璐卡](/characters/luruka/) | [星雲伊歐](/kibo/xingyunyiou/)；[磐甲獸](/kibo/panjiashou/)或[流光燼滅星喵](/kibo/liuguangjinmiexingmiao/)或[蘿冠靈狐](/kibo/luoguanlinghu/)；[黑白無安](/kibo/heibaiwuan/) |
 | 龍煞_在藍色星原養老（0 定弦） | [姬瑟貝露](/characters/cathbelle/) | [星臨者](/characters/starborn/) | [星雲伊歐](/kibo/xingyunyiou/)；[蘿冠靈狐](/kibo/luoguanlinghu/)或[流光燼滅星喵](/kibo/liuguangjinmiexingmiao/)；[黑白無安](/kibo/heibaiwuan/) |
 | 龍煞_在藍色星原養老（0 定弦，最低配置） | [諾諾](/characters/nono/) | [星臨者](/characters/starborn/) | [星雲伊歐](/kibo/xingyunyiou/)；[黑白無安](/kibo/heibaiwuan/)或[流光燼滅星喵](/kibo/liuguangjinmiexingmiao/)或[蘿冠靈狐](/kibo/luoguanlinghu/)；[磐甲獸](/kibo/panjiashou/) |
@@ -509,10 +509,10 @@ sources:
 | [次元魷魚](https://www.bilibili.com/video/BV1GkCqzHEzr/) | 陸服；以 0 定弦末音、米蒂與星臨者在汐變圜影對 75 級霜刃狼示範；作者沒有米砂 |
 | [未來可惜r](https://www.bilibili.com/video/BV1XNUQz6Eya/) | 陸服；以三名 100 級角色在汐變圜影對 100 級森彩靈蝶示範，為了講解流程沒有合軸；整套約 22 秒，先疊滿 6 層趁勝追擊，再由主力破韌 |
 | [打遊戲的老二](https://www.bilibili.com/video/BV1twS4z8EUr/) | 陸服；實戰以 90 級 0+1 源千代、姬瑟貝露、璐璐卡打汐變圜影 VII 的森彩靈蝶；靈子依效果文字推薦 |
-| [問號七月三](https://www.bilibili.com/video/BV1SuSHzJEXY/) | 陸服；源千代一人的攻略：業火的攢取與消耗、倒地期間打出 11 段鬼手的手法、靈子、裝備、奇波與配隊；影片把業火簡稱為能量 |
-| [赫籮的蘋果](https://www.bilibili.com/video/BV1pRUaziExb/) | 陸服；源千代一人的測評：技能、三支配隊、奇波、輸出手法、靈子、裝備與每一定弦的效果；定弦與靈子突破的提升是作者的估計；影片把星臨者叫作主角 |
-| [橡果栗攻略隊](https://www.bilibili.com/video/BV1KQUpz2EHZ/) | 陸服；佩佩的攻略，以佩佩、諾諾、芃芃的低成本隊伍示範，稿件寫於 2026-12-09；定弦的提升以單體傷害期望計算，1、2 定弦的 10 秒增益按完整覆蓋計 |
-| [龍煞_在藍色星原養老](https://www.bilibili.com/video/BV14wUXzaEsH/) | 陸服；源千代一人的攻略：連招的用時、0 定弦與 1 定弦以上的隊伍、奇波、裝備、靈子、定弦與實戰的操作順序；暴擊率以 0+0 源千代裝備畢業後面板 29% 起算，奇波特技按升滿計 |
-| [藍哲穢土轉生版](https://www.bilibili.com/video/BV1cBUYzTEm2/) | 陸服；源千代的三支配隊與配裝；配裝與定弦的提升由 GPT 計算，以角色 100 級、傳奇 0 星、防具與飾品 +15、武器滿級的蘭香子隊計，不含靈子與奇波，並假設普攻後三段占 75%；作者另以 1+1 實測，並參考他人 0+1、2+1、6+1 的測試；參數取自 2026-12-17 |
+| [問號七月三](https://www.bilibili.com/video/BV1SuSHzJEXY/) | 陸服；源千代在一次倒地內打出 11 段鬼手，以姬瑟貝露破韌 |
+| [赫籮的蘋果](https://www.bilibili.com/video/BV1pRUaziExb/) | 陸服；源千代定弦與靈子突破的提升為作者估計 |
+| [橡果栗攻略隊](https://www.bilibili.com/video/BV1KQUpz2EHZ/) | 陸服；佩佩、諾諾、芃芃的低成本隊伍，稿件寫於 2026-12-09 |
+| [龍煞_在藍色星原養老](https://www.bilibili.com/video/BV14wUXzaEsH/) | 陸服；暴擊率以 0+0 源千代裝備畢業後面板 29% 起算，奇波特技按升滿計 |
+| [藍哲穢土轉生版](https://www.bilibili.com/video/BV1cBUYzTEm2/) | 陸服；配裝與定弦的提升由 GPT 計算，以角色 100 級、傳奇 0 星、防具與飾品 +15、武器滿級的蘭香子隊計，不含靈子與奇波，並假設普攻後三段占 75%；作者另以 1+1 實測，並參考他人 0+1、2+1、6+1 的測試；參數取自 2026-12-17 |
 | [牢林丶](https://www.bilibili.com/video/BV1wHSgzkEVp/) | 陸服；敵人倒地期間打出 13 次鬼手的手法教學；實戰以 90 級 0+1 源千代、姬瑟貝露、璐璐卡打深淵 3-7 下半的 100 級森彩靈蝶，用時 22 秒 |
-| [帶俠虎](https://www.bilibili.com/video/BV16fCgzREcu/) | 陸服；紅寶石配隊的答疑，以實戰對比帶米蒂與帶星臨者：兩人都帶今日風平浪靜與行旅磨鋒，長軸以 80 級 0+1 紅寶石、0+1 法蘭塔示範；影片把星臨者叫作主角 |
+| [帶俠虎](https://www.bilibili.com/video/BV16fCgzREcu/) | 陸服；紅寶石配隊的答疑，以實戰對比帶米蒂與帶星臨者：兩人都帶今日風平浪靜與行旅磨鋒，長軸以 80 級 0+1 紅寶石、0+1 法蘭塔示範 |

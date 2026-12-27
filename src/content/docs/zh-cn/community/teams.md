@@ -218,7 +218,7 @@ sources:
 | 赫箩的苹果（平民） | [诺诺](/zh-cn/characters/nono/) | [星临者](/zh-cn/characters/starborn/) | — |
 | [龙煞_在蓝色星原养老](https://www.bilibili.com/video/BV14wUXzaEsH/)（0 定弦，1.0 最佳） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [兰香子](/zh-cn/characters/lan-xiangzi/) | [星云伊欧](/zh-cn/kibo/xingyunyiou/)；[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)或[流光烬灭星喵](/zh-cn/kibo/liuguangjinmiexingmiao/)；[黑白无安](/zh-cn/kibo/heibaiwuan/) |
 | 龙煞_在蓝色星原养老（0 定弦，没有兰香子时） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [璐璐卡](/zh-cn/characters/luruka/) | [星云伊欧](/zh-cn/kibo/xingyunyiou/)；[霆羽兽](/zh-cn/kibo/tingyushou/)或[笑面蝠](/zh-cn/kibo/xiaomianfu/)或[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)或[流光烬灭星喵](/zh-cn/kibo/liuguangjinmiexingmiao/)；[黑白无安](/zh-cn/kibo/heibaiwuan/) |
-| 龙煞_在蓝色星原养老（0 定弦） | [阿比](/zh-cn/characters/abyy/) | [璐璐卡](/zh-cn/characters/luruka/) | [星云伊欧](/zh-cn/kibo/xingyunyiou/)；[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)或[碧羽灵龙](/zh-cn/kibo/biyulinglong/)或[流光烬灭星喵](/zh-cn/kibo/liuguangjinmiexingmiao/)；[黑白无安](/zh-cn/kibo/heibaiwuan/)或[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/) |
+| 龙煞_在蓝色星原养老（0 定弦，短轴中阿比带碧羽灵龙时，璐璐卡须带萝冠灵狐；璐璐卡带黑白无安时，阿比须带萝冠灵狐） | [阿比](/zh-cn/characters/abyy/) | [璐璐卡](/zh-cn/characters/luruka/) | [星云伊欧](/zh-cn/kibo/xingyunyiou/)；[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)或[碧羽灵龙](/zh-cn/kibo/biyulinglong/)或[流光烬灭星喵](/zh-cn/kibo/liuguangjinmiexingmiao/)；[黑白无安](/zh-cn/kibo/heibaiwuan/)或[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/) |
 | 龙煞_在蓝色星原养老（0 定弦） | [诺诺](/zh-cn/characters/nono/) | [璐璐卡](/zh-cn/characters/luruka/) | [星云伊欧](/zh-cn/kibo/xingyunyiou/)；[磐甲兽](/zh-cn/kibo/panjiashou/)或[流光烬灭星喵](/zh-cn/kibo/liuguangjinmiexingmiao/)或[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)；[黑白无安](/zh-cn/kibo/heibaiwuan/) |
 | 龙煞_在蓝色星原养老（0 定弦） | [姬瑟贝露](/zh-cn/characters/cathbelle/) | [星临者](/zh-cn/characters/starborn/) | [星云伊欧](/zh-cn/kibo/xingyunyiou/)；[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)或[流光烬灭星喵](/zh-cn/kibo/liuguangjinmiexingmiao/)；[黑白无安](/zh-cn/kibo/heibaiwuan/) |
 | 龙煞_在蓝色星原养老（0 定弦，最低配置） | [诺诺](/zh-cn/characters/nono/) | [星临者](/zh-cn/characters/starborn/) | [星云伊欧](/zh-cn/kibo/xingyunyiou/)；[黑白无安](/zh-cn/kibo/heibaiwuan/)或[流光烬灭星喵](/zh-cn/kibo/liuguangjinmiexingmiao/)或[萝冠灵狐](/zh-cn/kibo/luoguanlinghu/)；[磐甲兽](/zh-cn/kibo/panjiashou/) |
@@ -509,10 +509,10 @@ sources:
 | [次元鱿鱼](https://www.bilibili.com/video/BV1GkCqzHEzr/) | 陆服；以 0 定弦末音、米蒂与星临者在汐变圜影对 75 级霜刃狼示范；作者没有米砂 |
 | [未来可惜r](https://www.bilibili.com/video/BV1XNUQz6Eya/) | 陆服；以三名 100 级角色在汐变圜影对 100 级森彩灵蝶示范，为了讲解流程没有合轴；整套约 22 秒，先叠满 6 层趁胜追击，再由主力破韧 |
 | [打游戏的老二](https://www.bilibili.com/video/BV1twS4z8EUr/) | 陆服；实战以 90 级 0+1 源千代、姬瑟贝露、璐璐卡打汐变圜影 VII 的森彩灵蝶；灵子依效果文字推荐 |
-| [问号七月三](https://www.bilibili.com/video/BV1SuSHzJEXY/) | 陆服；源千代一人的攻略：业火的攒取与消耗、倒地期间打出 11 段鬼手的手法、灵子、装备、奇波与配队；视频把业火简称为能量 |
-| [赫箩的苹果](https://www.bilibili.com/video/BV1pRUaziExb/) | 陆服；源千代一人的测评：技能、三支配队、奇波、输出手法、灵子、装备与每一定弦的效果；定弦与灵子突破的提升是作者的估计；视频把星临者叫作主角 |
-| [橡果栗攻略队](https://www.bilibili.com/video/BV1KQUpz2EHZ/) | 陆服；佩佩的攻略，以佩佩、诺诺、芃芃的低成本队伍示范，稿件写于 2026-12-09；定弦的提升以单体伤害期望计算，1、2 定弦的 10 秒增益按完整覆盖计 |
-| [龙煞_在蓝色星原养老](https://www.bilibili.com/video/BV14wUXzaEsH/) | 陆服；源千代一人的攻略：连招的用时、0 定弦与 1 定弦以上的队伍、奇波、装备、灵子、定弦与实战的操作顺序；暴击率以 0+0 源千代装备毕业后面板 29% 起算，奇波特技按升满计 |
-| [蓝哲秽土转生版](https://www.bilibili.com/video/BV1cBUYzTEm2/) | 陆服；源千代的三支配队与配装；配装与定弦的提升由 GPT 计算，以角色 100 级、传奇 0 星、防具与饰品 +15、武器满级的兰香子队计，不含灵子与奇波，并假设普攻后三段占 75%；作者另以 1+1 实测，并参考他人 0+1、2+1、6+1 的测试；参数取自 2026-12-17 |
+| [问号七月三](https://www.bilibili.com/video/BV1SuSHzJEXY/) | 陆服；源千代在一次倒地内打出 11 段鬼手，以姬瑟贝露破韧 |
+| [赫箩的苹果](https://www.bilibili.com/video/BV1pRUaziExb/) | 陆服；源千代定弦与灵子突破的提升为作者估计 |
+| [橡果栗攻略队](https://www.bilibili.com/video/BV1KQUpz2EHZ/) | 陆服；佩佩、诺诺、芃芃的低成本队伍，稿件写于 2026-12-09 |
+| [龙煞_在蓝色星原养老](https://www.bilibili.com/video/BV14wUXzaEsH/) | 陆服；暴击率以 0+0 源千代装备毕业后面板 29% 起算，奇波特技按升满计 |
+| [蓝哲秽土转生版](https://www.bilibili.com/video/BV1cBUYzTEm2/) | 陆服；配装与定弦的提升由 GPT 计算，以角色 100 级、传奇 0 星、防具与饰品 +15、武器满级的兰香子队计，不含灵子与奇波，并假设普攻后三段占 75%；作者另以 1+1 实测，并参考他人 0+1、2+1、6+1 的测试；参数取自 2026-12-17 |
 | [牢林丶](https://www.bilibili.com/video/BV1wHSgzkEVp/) | 陆服；敌人倒地期间打出 13 次鬼手的手法教学；实战以 90 级 0+1 源千代、姬瑟贝露、璐璐卡打深渊 3-7 下半的 100 级森彩灵蝶，用时 22 秒 |
-| [带侠虎](https://www.bilibili.com/video/BV16fCgzREcu/) | 陆服；红宝石配队的答疑，以实战对比带米蒂与带星临者：两人都带今日风平浪静与行旅磨锋，长轴以 80 级 0+1 红宝石、0+1 法兰塔示范；视频把星临者叫作主角 |
+| [带侠虎](https://www.bilibili.com/video/BV16fCgzREcu/) | 陆服；红宝石配队的答疑，以实战对比带米蒂与带星临者：两人都带今日风平浪静与行旅磨锋，长轴以 80 级 0+1 红宝石、0+1 法兰塔示范 |
