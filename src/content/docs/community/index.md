@@ -1,9 +1,9 @@
 ---
 title: "社群攻略"
-description: "《藍色星原：旅謠》公測 1.0 攻略：強度榜、配隊、傷害計算、家園配置與角色養成，出自 21 位 Bilibili、YouTube 創作者。"
-appliesTo: "公測 1.0；58 部 Bilibili 影片、1 部 YouTube 影片（2026-11-26 至 2026-12-23 發布，2026-11-27、2026-11-28、2026-11-30、2026-12-01、2026-12-02、2026-12-09、2026-12-10、2026-12-12、2026-12-14、2026-12-16、2026-12-17、2026-12-18、2026-12-21、2026-12-22、2026-12-23、2026-12-24、2026-12-25 讀取）"
+description: "《藍色星原：旅謠》公測 1.0 攻略：強度榜、配隊、傷害計算、家園配置與角色養成，出自 22 位 Bilibili、YouTube 創作者。"
+appliesTo: "公測 1.0；66 部 Bilibili 影片、1 部 YouTube 影片（2026-11-26 至 2026-12-25 發布，2026-11-27、2026-11-28、2026-11-30、2026-12-01、2026-12-02、2026-12-09、2026-12-10、2026-12-12、2026-12-14、2026-12-16、2026-12-17、2026-12-18、2026-12-21、2026-12-22、2026-12-23、2026-12-24、2026-12-25、2026-12-26、2026-12-27 讀取）"
 caveat: "每項評價都是具名創作者的看法，各有自己的梯度與評估條件，不是遊戲資料。"
-lastVerified: 2026-12-25
+lastVerified: 2026-12-27
 aliases:
   - "攻略"
   - "Azur Promilia guides"
@@ -126,6 +126,22 @@ sources:
     url: https://www.bilibili.com/video/BV1GkCqzHEzr/
   - title: "[蓝色星原]控制宠物发力了，露比22s必定6乘胜追击轮椅攻略，没有手法也能学会！（Bilibili，未來可惜r，2026-12-23）"
     url: https://www.bilibili.com/video/BV1XNUQz6Eya/
+  - title: "【蓝色星原1.0】源千代详细攻略（Bilibili，打遊戲的老二，2026-12-24）"
+    url: https://www.bilibili.com/video/BV1twS4z8EUr/
+  - title: "【蓝色星原】源千代全方位角色攻略（Bilibili，問號七月三，2026-12-24）"
+    url: https://www.bilibili.com/video/BV1SuSHzJEXY/
+  - title: "【蓝色星原】操作简单，爆发高！暗系直伤大C-源千代角色测评攻略（Bilibili，赫籮的蘋果，2026-12-18）"
+    url: https://www.bilibili.com/video/BV1pRUaziExb/
+  - title: "【蓝色星原】萝莉队保姆级轮椅攻略，呜呜哇不要电我口牙！（Bilibili，橡果栗攻略隊，2026-12-20）"
+    url: https://www.bilibili.com/video/BV1KQUpz2EHZ/
+  - title: "研究源千代快一周，做出了全网最齐全的源千代攻略【蓝色星原旅谣】没人看下次就不做这么详细了（Bilibili，龍煞_在藍色星原養老，2026-12-23）"
+    url: https://www.bilibili.com/video/BV14wUXzaEsH/
+  - title: "【蓝色星原】0+0到6+1源千代三套配队（含低配）（Bilibili，藍哲穢土轉生版，2026-12-18）"
+    url: https://www.bilibili.com/video/BV1cBUYzTEm2/
+  - title: "【蓝色星原】源千代焚决！倒地打满13鬼手喂饭级教学！一个视频成为太刀高手！（Bilibili，牢林丶，2026-12-25）"
+    url: https://www.bilibili.com/video/BV1wHSgzkEVp/
+  - title: "【蓝色星原】红宝石配队误区答疑：为什么最佳配队是法兰塔+米蒂（Bilibili，帶俠虎，2026-12-06）"
+    url: https://www.bilibili.com/video/BV16fCgzREcu/
 ---
 
 ## 主題
@@ -133,10 +149,10 @@ sources:
 | 主題 | 內容 |
 | --- | --- |
 | [強度榜](/community/tier-list/) | 叫我棉被、春風滿馬、丸子、帶俠虎、樹池來了、白星去塵、絕不是dd的 7 份公測 1.0 強度榜，24 名角色在各榜的梯度 |
-| [配隊](/community/teams/) | 叫我棉被、春風滿馬、瀧瀧瀧ii、打遊戲的老二、牢林丶、樹池來了、黑禮服え、帶俠虎、未來可惜r、問號七月三、白星去塵、龍煞_在藍色星原養老、阿酷Cool、橡果栗攻略隊、居居汪、藍哲穢土轉生版、花舞組Official、絕不是dd、丸子、落兮Crimerel、次元魷魚為 9 名主力排的三人隊伍 |
+| [配隊](/community/teams/) | 叫我棉被、春風滿馬、瀧瀧瀧ii、打遊戲的老二、牢林丶、樹池來了、黑禮服え、帶俠虎、未來可惜r、問號七月三、白星去塵、龍煞_在藍色星原養老、阿酷Cool、橡果栗攻略隊、居居汪、藍哲穢土轉生版、花舞組Official、絕不是dd、丸子、落兮Crimerel、次元魷魚、赫籮的蘋果為 9 名主力排的三人隊伍 |
 | [傷害計算](/community/damage/) | 瀧瀧瀧ii、叫我棉被、黑禮服え、丸子為 7 名主力算出的隊伍傷害，與靈子、隊友、奇波、定弦的傷害比 |
 | [家園配置](/community/housing/) | 春風滿馬、打遊戲的老二、黑禮服え、丸子的家園設施建設先後、各工作與設施的奇波、經營建議 |
-| [角色養成](/community/builds/) | 叫我棉被、牢林丶、瀧瀧瀧ii、樹池來了、黑禮服え、帶俠虎、未來可惜r、問號七月三、白星去塵、龍煞_在藍色星原養老、阿酷Cool、橡果栗攻略隊、居居汪、藍哲穢土轉生版、花舞組Official、春風滿馬、絕不是dd、丸子、落兮Crimerel、次元魷魚為角色選的裝備、靈子、奇波、定弦與操作循環 |
+| [角色養成](/community/builds/) | 叫我棉被、牢林丶、瀧瀧瀧ii、樹池來了、黑禮服え、帶俠虎、未來可惜r、問號七月三、白星去塵、龍煞_在藍色星原養老、阿酷Cool、橡果栗攻略隊、居居汪、藍哲穢土轉生版、花舞組Official、春風滿馬、絕不是dd、丸子、落兮Crimerel、次元魷魚、打遊戲的老二、赫籮的蘋果為角色選的裝備、靈子、奇波、定弦與操作循環 |
 
 ## 來源
 
@@ -201,3 +217,11 @@ sources:
 | 落兮Crimerel | Bilibili | [贯穿星辰！夏儿最细保姆级平民攻略/奇波与配队选择【蓝色星原】](https://www.bilibili.com/video/BV1ZDU5z5EBN/) | 2026-12-19 | 公測 1.0（陸服） |
 | 次元魷魚 | Bilibili | [【蓝色星原】末音全方位角色攻略 输出手法详解/充能/配队/奇波推荐](https://www.bilibili.com/video/BV1GkCqzHEzr/) | 2026-12-09 | 公測 1.0（陸服） |
 | 未來可惜r | Bilibili | [[蓝色星原]控制宠物发力了，露比22s必定6乘胜追击轮椅攻略，没有手法也能学会！](https://www.bilibili.com/video/BV1XNUQz6Eya/) | 2026-12-23 | 公測 1.0（陸服） |
+| 打遊戲的老二 | Bilibili | [【蓝色星原1.0】源千代详细攻略](https://www.bilibili.com/video/BV1twS4z8EUr/) | 2026-12-24 | 公測 1.0（陸服） |
+| 問號七月三 | Bilibili | [【蓝色星原】源千代全方位角色攻略](https://www.bilibili.com/video/BV1SuSHzJEXY/) | 2026-12-24 | 公測 1.0（陸服） |
+| 赫籮的蘋果 | Bilibili | [【蓝色星原】操作简单，爆发高！暗系直伤大C-源千代角色测评攻略](https://www.bilibili.com/video/BV1pRUaziExb/) | 2026-12-18 | 公測 1.0（陸服） |
+| 橡果栗攻略隊 | Bilibili | [【蓝色星原】萝莉队保姆级轮椅攻略，呜呜哇不要电我口牙！](https://www.bilibili.com/video/BV1KQUpz2EHZ/) | 2026-12-20 | 公測 1.0（陸服） |
+| 龍煞_在藍色星原養老 | Bilibili | [研究源千代快一周，做出了全网最齐全的源千代攻略【蓝色星原旅谣】没人看下次就不做这么详细了](https://www.bilibili.com/video/BV14wUXzaEsH/) | 2026-12-23 | 公測 1.0（陸服） |
+| 藍哲穢土轉生版 | Bilibili | [【蓝色星原】0+0到6+1源千代三套配队（含低配）](https://www.bilibili.com/video/BV1cBUYzTEm2/) | 2026-12-18 | 公測 1.0（陸服） |
+| 牢林丶 | Bilibili | [【蓝色星原】源千代焚决！倒地打满13鬼手喂饭级教学！一个视频成为太刀高手！](https://www.bilibili.com/video/BV1wHSgzkEVp/) | 2026-12-25 | 公測 1.0（陸服） |
+| 帶俠虎 | Bilibili | [【蓝色星原】红宝石配队误区答疑：为什么最佳配队是法兰塔+米蒂](https://www.bilibili.com/video/BV16fCgzREcu/) | 2026-12-06 | 公測 1.0（陸服） |
