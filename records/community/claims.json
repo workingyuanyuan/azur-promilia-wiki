@@ -19989,6 +19989,934 @@
    "text": "帶能給風印記或雷印記的奇波，不能帶黑白無安",
    "team_of": "ruby",
    "at": 572
+  },
+  {
+   "source": "laowa-2026-12-26-tier",
+   "kind": "tier",
+   "subject": "minamoto-chiyo",
+   "value": "夯爆了",
+   "at": 372
+  },
+  {
+   "source": "laowa-2026-12-26-tier",
+   "kind": "tier",
+   "subject": "tushan-xiaoyu",
+   "value": "夯爆了",
+   "at": 372
+  },
+  {
+   "source": "laowa-2026-12-26-tier",
+   "kind": "tier",
+   "subject": "cathbelle",
+   "value": "夯爆了",
+   "at": 372
+  },
+  {
+   "source": "laowa-2026-12-26-tier",
+   "kind": "tier",
+   "subject": "starborn",
+   "value": "夯爆了",
+   "at": 372
+  },
+  {
+   "source": "laowa-2026-12-26-tier",
+   "kind": "tier",
+   "subject": "ruby",
+   "value": "夯",
+   "at": 372
+  },
+  {
+   "source": "laowa-2026-12-26-tier",
+   "kind": "tier",
+   "subject": "lan-xiangzi",
+   "value": "夯",
+   "at": 372
+  },
+  {
+   "source": "laowa-2026-12-26-tier",
+   "kind": "tier",
+   "subject": "luruka",
+   "value": "夯",
+   "at": 372
+  },
+  {
+   "source": "laowa-2026-12-26-tier",
+   "kind": "tier",
+   "subject": "shalle",
+   "value": "人上人",
+   "at": 372
+  },
+  {
+   "source": "laowa-2026-12-26-tier",
+   "kind": "tier",
+   "subject": "pei-pei",
+   "value": "人上人",
+   "at": 372
+  },
+  {
+   "source": "laowa-2026-12-26-tier",
+   "kind": "tier",
+   "subject": "abyy",
+   "value": "人上人",
+   "at": 372
+  },
+  {
+   "source": "laowa-2026-12-26-tier",
+   "kind": "tier",
+   "subject": "nono",
+   "value": "人上人",
+   "at": 372
+  },
+  {
+   "source": "laowa-2026-12-26-tier",
+   "kind": "tier",
+   "subject": "metsa",
+   "value": "人上人",
+   "at": 372
+  },
+  {
+   "source": "laowa-2026-12-26-tier",
+   "kind": "tier",
+   "subject": "maple",
+   "value": "人上人",
+   "at": 372
+  },
+  {
+   "source": "laowa-2026-12-26-tier",
+   "kind": "tier",
+   "subject": "anais",
+   "value": "人上人",
+   "at": 372
+  },
+  {
+   "source": "laowa-2026-12-26-tier",
+   "kind": "tier",
+   "subject": "morwyn-halkon",
+   "value": "NPC",
+   "at": 372
+  },
+  {
+   "source": "laowa-2026-12-26-tier",
+   "kind": "tier",
+   "subject": "faridah",
+   "value": "NPC",
+   "at": 372
+  },
+  {
+   "source": "laowa-2026-12-26-tier",
+   "kind": "tier",
+   "subject": "lily",
+   "value": "NPC",
+   "at": 372
+  },
+  {
+   "source": "laowa-2026-12-26-tier",
+   "kind": "tier",
+   "subject": "mitty",
+   "value": "NPC",
+   "at": 372
+  },
+  {
+   "source": "laowa-2026-12-26-tier",
+   "kind": "tier",
+   "subject": "symphoria-tarandelion",
+   "value": "拉完了",
+   "at": 372
+  },
+  {
+   "source": "laowa-2026-12-26-tier",
+   "kind": "tier",
+   "subject": "terara",
+   "value": "拉完了",
+   "at": 372
+  },
+  {
+   "source": "laowa-2026-12-26-tier",
+   "kind": "tier",
+   "subject": "pengpeng",
+   "value": "拉完了",
+   "at": 372
+  },
+  {
+   "source": "laowa-2026-12-26-tier",
+   "kind": "tier",
+   "subject": "kataru",
+   "value": "拉完了",
+   "at": 372
+  },
+  {
+   "source": "laowa-2026-12-26-tier",
+   "kind": "tier",
+   "subject": "han-youyou",
+   "value": "拉完了",
+   "at": 372
+  },
+  {
+   "source": "laowa-2026-12-26-tier",
+   "kind": "play",
+   "subject": "starborn",
+   "topic": "隊伍",
+   "text": "隊伍缺印記或缺輔助時都用星臨者，因為作者認為他是哪一隊都能帶的萬能輔助",
+   "at": 212
+  },
+  {
+   "source": "laowa-2026-12-26-tier",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "隊伍",
+   "text": "前期缺暴擊時用她；到了後期要重新考慮",
+   "at": 239
+  },
+  {
+   "source": "laowa-2026-12-26-tier",
+   "kind": "play",
+   "subject": "lily",
+   "topic": "隊伍",
+   "text": "真的沒有別的選擇、第二隊又要用星臨者、也沒有米砂時才帶莉莉，因為她開了自動反擊後，若沒在塗山小玉輸出前先把反擊蹭掉，很容易在輸出途中打亂節奏，部分增益又要靠被動觸發",
+   "team_of": "tushan-xiaoyu",
+   "at": 305
+  },
+  {
+   "source": "laowa-2026-12-26-tier",
+   "kind": "play",
+   "subject": "mitty",
+   "topic": "隊伍",
+   "text": "練了末音之後再練米蒂，因為作者認為只有末音的隊伍用得上她",
+   "at": 322
+  },
+  {
+   "source": "laowa-2026-12-26-tier",
+   "kind": "play",
+   "subject": "anais",
+   "topic": "隊伍",
+   "text": "用艾妮絲而不用芃芃，因為芃芃上增益的速度太慢",
+   "team_of": "pei-pei",
+   "at": 339
+  },
+  {
+   "source": "laowa-2026-12-26-tier",
+   "kind": "play",
+   "subject": "nono",
+   "topic": "隊伍",
+   "text": "用 2 定弦的諾諾配佩佩，作者說她的擊破速度是全遊戲第一；沒有別人可用時，她也能當通用的破壞角色",
+   "at": 176
+  },
+  {
+   "source": "moyu-2026-12-27-chiyo",
+   "kind": "team",
+   "subject": "minamoto-chiyo",
+   "second": [
+    "cathbelle"
+   ],
+   "third": [
+    "lan-xiangzi"
+   ],
+   "label": "推薦",
+   "member_kibo": [
+    [
+     "qieyingzhiyi",
+     "xingyunyiou"
+    ],
+    [
+     "luoguanlinghu"
+    ],
+    [
+     "heibaiwuan"
+    ]
+   ],
+   "at": 203
+  },
+  {
+   "source": "moyu-2026-12-27-chiyo",
+   "kind": "team",
+   "subject": "minamoto-chiyo",
+   "second": [
+    "cathbelle"
+   ],
+   "third": [
+    "luruka"
+   ],
+   "label": "沒有蘭香子、帶斬盡妖影時",
+   "member_kibo": [
+    [
+     "xingyunyiou"
+    ],
+    [
+     "xiaomianfu"
+    ],
+    [
+     "heibaiwuan"
+    ]
+   ],
+   "at": 279
+  },
+  {
+   "source": "moyu-2026-12-27-chiyo",
+   "kind": "team",
+   "subject": "minamoto-chiyo",
+   "second": [
+    "nono"
+   ],
+   "third": [
+    "starborn"
+   ],
+   "label": "蘭香子與姬瑟貝露都沒有時的過渡",
+   "at": 226
+  },
+  {
+   "source": "moyu-2026-12-27-chiyo",
+   "kind": "gear",
+   "subject": "minamoto-chiyo",
+   "stage": "45 級",
+   "set": "藏鋒破勢",
+   "pieces": {
+    "武器": "暗華繚亂",
+    "上裝": "勇者的銳意",
+    "下裝": "勇者的篇章",
+    "耳環": "彼岸之影",
+    "戒指": "散月之華"
+   },
+   "at": 328
+  },
+  {
+   "source": "moyu-2026-12-27-chiyo",
+   "kind": "gear",
+   "subject": "cathbelle",
+   "stage": "源千代隊",
+   "set": "摧鋒",
+   "pieces": {},
+   "at": 406
+  },
+  {
+   "source": "moyu-2026-12-27-chiyo",
+   "kind": "gear",
+   "subject": "lan-xiangzi",
+   "stage": "源千代隊，短軸",
+   "set": "行旅磨鋒",
+   "pieces": {},
+   "at": 409
+  },
+  {
+   "source": "moyu-2026-12-27-chiyo",
+   "kind": "gear",
+   "subject": "lan-xiangzi",
+   "stage": "源千代隊，長軸",
+   "set": "復奏之章",
+   "pieces": {},
+   "at": 409
+  },
+  {
+   "source": "moyu-2026-12-27-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "操作",
+   "text": "0 定弦用「兩刀接閃」：普攻兩段，第二段一出手就閃避，再連按四次普攻打滿第三段，正好用掉 4 層業火",
+   "at": 145
+  },
+  {
+   "source": "moyu-2026-12-27-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "操作",
+   "text": "用閃避取消後搖，因為她的閃避不會打斷普攻的段數，能更快打出鬼手",
+   "reply": 324476782193
+  },
+  {
+   "source": "moyu-2026-12-27-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "操作",
+   "text": "0 定弦等業火剩 2 層時再放星決技，因為它命中回 4 層而上限是 6 層，剩得多就浪費",
+   "at": 85
+  },
+  {
+   "source": "moyu-2026-12-27-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "操作",
+   "text": "彈反成功後直接接普攻，會從第三段打起，不要從第一刀重新打",
+   "at": 108
+  },
+  {
+   "source": "moyu-2026-12-27-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "操作",
+   "text": "第五刀確認打中後就能直接切隊友，這一刀會自己打完；星鳴技也是放出去就能換人",
+   "at": 46
+  },
+  {
+   "source": "moyu-2026-12-27-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "操作",
+   "text": "看架勢槽剩多少決定何時切她上場：還沒切人怪就倒地，下次少打一次重擊；她上場後架勢槽還很長，下次讓隊友多打幾下再切",
+   "at": 212
+  },
+  {
+   "source": "moyu-2026-12-27-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "操作",
+   "text": "帶斬盡妖影時，先湊齊 2 枚暗印記再放星決技；星決技還在冷卻，就先放一次星鳴技再打兩次重擊，也能疊滿 4 層利刃",
+   "at": 369
+  },
+  {
+   "source": "moyu-2026-12-27-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "操作",
+   "text": "6 定弦放完星決技後把業火用到 0 層，因為剩 1 層也不會觸發回滿 6 層",
+   "at": 520
+  },
+  {
+   "source": "moyu-2026-12-27-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "操作",
+   "text": "2 定弦用二段蓄力起手時留意業火：全花在第三段，第五段就叫不出鬼手，也拿不到它命中回的 2 層",
+   "at": 494
+  },
+  {
+   "source": "moyu-2026-12-27-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "操作",
+   "text": "循環中斷時先看業火剩幾層，再決定用哪個技能補，不必硬背後面的按鍵",
+   "at": 658
+  },
+  {
+   "source": "moyu-2026-12-27-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "操作",
+   "text": "練習時分三遍：第一遍只看業火，第二遍加上切人，第三遍再對準破韌的時間",
+   "at": 679
+  },
+  {
+   "source": "moyu-2026-12-27-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "循環",
+   "text": "0 定弦帶姬瑟貝露與璐璐卡的起手：源千代星鳴技；姬瑟貝露星鳴技接重擊；源千代蓄到第二段的重擊；璐璐卡奇波技能、星鳴技、重擊；姬瑟貝露奇波技能、星決技、重擊；璐璐卡看準架勢槽放星決技",
+   "at": 543
+  },
+  {
+   "source": "moyu-2026-12-27-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "循環",
+   "text": "0 定弦的 13 層業火爆發，起手先備好 6 層：先放奇波技能，兩刀接閃打滿第三段；星決技回滿，再一次兩刀接閃打滿第三段；最後星鳴技接閃避，普攻打到第五段收尾",
+   "at": 574
+  },
+  {
+   "source": "moyu-2026-12-27-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "循環",
+   "text": "1、2 定弦帶姬瑟貝露與蘭香子時：源千代星鳴技；姬瑟貝露星鳴技、重擊；蘭香子奇波技能、星鳴技、星決技；姬瑟貝露奇波技能、星決技、重擊；源千代奇波技能，兩刀接閃打滿第三段，星決技後再打一輪；收尾 1 定弦用星鳴技、2 定弦用二段蓄力，命中後從第三段打到第五段，再閃避",
+   "at": 611
+  },
+  {
+   "source": "moyu-2026-12-27-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "循環",
+   "text": "6 定弦帶蘭香子與諾諾時：源千代星鳴技；蘭香子奇波技能、星鳴技、星決技；諾諾奇波技能、星決技、重擊；源千代奇波技能、星決技後打滿第三段，二段蓄力接第三段，再用星鳴技接第三段打到第五段，最後閃避收尾",
+   "at": 637
+  },
+  {
+   "source": "moyu-2026-12-27-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "靈子",
+   "text": "首選斬盡妖影；沒有時用庭有時雨過渡，但星鳴技別放太早，要讓主要傷害落在它 12 秒的暴擊率加成內",
+   "at": 352
+  },
+  {
+   "source": "moyu-2026-12-27-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "奇波",
+   "text": "0 定弦、沒有斬盡妖影又缺暴擊率時帶怯影之翼，牠的基礎攻擊要到 2700，奇波技能的暴擊率加成才滿 15%；隊友已補夠暴擊率就換星雲伊歐",
+   "at": 240
+  },
+  {
+   "source": "moyu-2026-12-27-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "奇波",
+   "text": "打單個首領時也可帶流光燼滅星喵，但牠不給暗印記，要先確認隊友補得齊；敵人一多，減防就難疊在同一個目標上",
+   "at": 299
+  },
+  {
+   "source": "moyu-2026-12-27-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "奇波",
+   "text": "遇到分散的小怪時，讓隊友帶庫庫爾克聚怪",
+   "at": 670
+  },
+  {
+   "source": "moyu-2026-12-27-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "奇波",
+   "text": "配好裝後進戰鬥看實際暴擊率再選奇波；以蘭香子隊、源千代面板 29% 為例，0 定弦沒有斬盡妖影，帶加成吃滿的怯影之翼到 64.5%；0 定弦有斬盡妖影、利刃疊滿，帶星雲伊歐到 69.5%；1 定弦有斬盡妖影，利刃與 1 定弦的加成都疊滿到 99.5%",
+   "at": 417
+  },
+  {
+   "source": "moyu-2026-12-27-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "抽取",
+   "text": "最在乎手感就優先抽 1 定弦，因為星鳴技命中後能跳過前兩刀，獲得業火還能疊暴擊率；0 定弦也能打完整套循環",
+   "at": 452
+  },
+  {
+   "source": "moyu-2026-12-27-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "隊伍",
+   "text": "沒有蘭香子時用璐璐卡補暴擊，沒有姬瑟貝露時換諾諾破韌",
+   "at": 222
+  },
+  {
+   "source": "moyu-2026-12-27-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "隊伍",
+   "text": "沒有姬瑟貝露時，2 定弦、有專屬靈子的法蘭塔也可以用",
+   "reply": 324480613793
+  },
+  {
+   "source": "moyu-2026-12-27-chiyo",
+   "kind": "play",
+   "subject": "cathbelle",
+   "topic": "靈子",
+   "text": "以徹底清理！為優先",
+   "team_of": "minamoto-chiyo",
+   "at": 404
+  },
+  {
+   "source": "moyu-2026-12-27-chiyo",
+   "kind": "play",
+   "subject": "lan-xiangzi",
+   "topic": "靈子",
+   "text": "優先帶一夢千約",
+   "team_of": "minamoto-chiyo",
+   "at": 410
+  },
+  {
+   "source": "moyu-2026-12-27-chiyo",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "靈子",
+   "text": "先用喚靈；暗中觀察到了三星以上也可以換上",
+   "team_of": "minamoto-chiyo",
+   "at": 412
+  },
+  {
+   "source": "moyu-2026-12-27-chiyo",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "裝備",
+   "text": "前期沒有資源提升輔助裝備時穿行旅磨鋒，因為給主 C 的加成更高；後期再考慮愈傷的慈悲",
+   "team_of": "minamoto-chiyo",
+   "reply": 324427403041
+  },
+  {
+   "source": "moyu-2026-12-27-chiyo",
+   "kind": "play",
+   "subject": "nono",
+   "topic": "奇波",
+   "text": "地印記不夠時帶磐甲獸，牠要衝鋒撞到敵人才補 1 枚地印記，讓諾諾多觸發追擊、更快破韌",
+   "team_of": "minamoto-chiyo",
+   "at": 309
+  },
+  {
+   "source": "laolin-2026-12-03-home",
+   "kind": "post",
+   "group": "大後期必要派駐",
+   "facility": "kuangchang",
+   "label": "五座礦場，各 1 座",
+   "kibo": [
+    "lanbaoci"
+   ],
+   "count": 5,
+   "alt": [],
+   "at": 108
+  },
+  {
+   "source": "laolin-2026-12-03-home",
+   "kind": "post",
+   "group": "大後期必要派駐",
+   "facility": "toushidian",
+   "label": "投食點",
+   "kibo": [
+    "xiaoxingmiao"
+   ],
+   "count": 1,
+   "alt": [],
+   "at": 117
+  },
+  {
+   "source": "laolin-2026-12-03-home",
+   "kind": "post",
+   "group": "大後期必要派駐",
+   "facility": "muchang",
+   "label": "牧場・照料",
+   "kibo": [
+    "xiaoxingmiao"
+   ],
+   "count": 1,
+   "alt": [],
+   "at": 117
+  },
+  {
+   "source": "laolin-2026-12-03-home",
+   "kind": "post",
+   "group": "大後期必要派駐",
+   "facility": "nongchang",
+   "label": "農場・耕作",
+   "kibo": [
+    "senfufu"
+   ],
+   "count": 2,
+   "alt": [
+    "zhongyanti"
+   ],
+   "at": 150
+  },
+  {
+   "source": "laolin-2026-12-03-home",
+   "kind": "post",
+   "group": "大後期必要派駐",
+   "facility": "nongchang",
+   "label": "農場・澆水",
+   "kibo": [
+    "shuiyanwei"
+   ],
+   "count": 1,
+   "alt": [
+    "buluda"
+   ],
+   "at": 150
+  },
+  {
+   "source": "laolin-2026-12-03-home",
+   "kind": "post",
+   "group": "大後期必要派駐",
+   "facility": "linguoyuan",
+   "label": "林果園",
+   "kibo": [
+    "leiguanmao"
+   ],
+   "count": 1,
+   "alt": [
+    "panjiashou"
+   ],
+   "at": 160
+  },
+  {
+   "source": "laolin-2026-12-03-home",
+   "kind": "post",
+   "group": "大後期必要派駐",
+   "facility": "yuansujitan",
+   "label": "元素祭壇",
+   "kibo": [
+    "shuiyanwei"
+   ],
+   "count": 1,
+   "alt": [
+    "jianyahu"
+   ],
+   "at": 165
+  },
+  {
+   "source": "laolin-2026-12-03-home",
+   "kind": "advice",
+   "topic": "加工設施",
+   "text": "工作台、工作室、熔爐、熔煉鋪等加工設施不派燃火與手工奇波，因為作者實測不派駐也吃得到家園心得的增產加成，產量不會減少，還能大幅省下飽腹度",
+   "at": 37
+  },
+  {
+   "source": "laolin-2026-12-03-home",
+   "kind": "advice",
+   "topic": "加工設施",
+   "text": "熔煉鋪、工作室、紡織鋪與製革鋪在每天上線 1 到 2 次時一次把生產排滿即可；飽腹度夠用時，熔煉鋪、紡織鋪與製革鋪也可以派有對應天賦的奇波",
+   "at": 177
+  },
+  {
+   "source": "laolin-2026-12-03-home",
+   "kind": "advice",
+   "topic": "加工設施",
+   "text": "兩座熔爐做木炭、風銅錠、塵石磚與青銅錠，但別把軟木全燒成木炭，要留一些在工作台做軟木板，再做首飾盒",
+   "at": 316
+  },
+  {
+   "source": "laolin-2026-12-03-home",
+   "kind": "advice",
+   "topic": "加工設施",
+   "text": "熔煉鋪每天只做鏡鐵錠、空鐵錠與堅岩磚",
+   "at": 349
+  },
+  {
+   "source": "laolin-2026-12-03-home",
+   "kind": "advice",
+   "facility": "gongzuotai",
+   "text": "工作室每天先做紫色商品（皮革風景畫、公正之儀擺件、岩蹄玩具、古力爐），做完再做硬木板",
+   "at": 352
+  },
+  {
+   "source": "laolin-2026-12-03-home",
+   "kind": "advice",
+   "facility": "gongzuotai",
+   "text": "45 級解鎖金色商品後，每天留一些硬木板與堅岩磚，總量和空鐵錠一樣；睡前再排音樂盒與彩窗，因為金色商品的製作時間是紫色的兩倍",
+   "at": 362
+  },
+  {
+   "source": "laolin-2026-12-03-home",
+   "kind": "advice",
+   "facility": "gongzuotai",
+   "text": "弗利斯城邦聲望到 3 級後，工作室沒有別的可做時就做靈角擺飾，材料獸靈之角由牧場產出",
+   "at": 378
+  },
+  {
+   "source": "laolin-2026-12-03-home",
+   "kind": "advice",
+   "facility": "fuhuazhuang",
+   "text": "孵化樁可以不派奇波：作者說三座樁各有四個空位，一天只上線一次也能孵 12 顆蛋",
+   "at": 119
+  },
+  {
+   "source": "laolin-2026-12-03-home",
+   "kind": "advice",
+   "facility": "nongchang",
+   "text": "40 級後每天種金麥腿扒千層與暖洋洋燉菜這兩道金色料理要用的作物",
+   "at": 226
+  },
+  {
+   "source": "laolin-2026-12-03-home",
+   "kind": "advice",
+   "facility": "nongchang",
+   "text": "做金麥腿扒千層時，每天在栗栗花小鋪買 100 個派派、250 個金麥、150 個新月薯種子，種子倉庫依派派、金麥、新月薯的順序放，數量約 1：1.5：1",
+   "at": 242
+  },
+  {
+   "source": "laolin-2026-12-03-home",
+   "kind": "advice",
+   "facility": "nongchang",
+   "text": "做暖洋洋燉菜時，玉米、紅茄、狼椒、包菜的種子約按 3：6：3：1 放",
+   "at": 270
+  },
+  {
+   "source": "laolin-2026-12-03-home",
+   "kind": "advice",
+   "facility": "pengrenguo",
+   "text": "做金色料理時用升星機制調配材料：麵粉或薯泥多了，就只有那一種用 2 星，其他仍用 1 星，有機率做出 2 星料理；做紫色、藍色料理也一樣",
+   "at": 291
+  },
+  {
+   "source": "laolin-2026-12-03-home",
+   "kind": "advice",
+   "facility": "muchang",
+   "text": "後期每種基礎材料的奇波放 1 或 2 隻，其餘位置全放森境鹿、炎灼角羊與加杜，因為牠們產獸靈之角，還附帶醇厚的奶",
+   "at": 403
+  },
+  {
+   "source": "laolin-2026-12-03-home",
+   "kind": "advice",
+   "facility": "muchang",
+   "text": "依要的產物放奇波：獸靈之角放加多利、加杜；星質原液放葉冠駝；蛋放苗雞、菜雞；寶石放紅寶蟲、赤晶甲、炎晶甲；蜜汁放雷靈苞、雷靈朵、電音花；幽光鱗片放岩甲蜥、穿甲蜥、鑽山蜥；恆定核心放跳跳稻草人、秋日守望者；元素凝質放水靈仔、水靈偶、汐靈偶；空脈葉片放菇嚕嚕",
+   "at": 416
+  },
+  {
+   "source": "laolin-2026-12-03-home",
+   "kind": "advice",
+   "topic": "奇波派駐",
+   "text": "用精準派駐把必要奇波固定在各自的設施",
+   "at": 168
+  },
+  {
+   "source": "laolin-2026-12-03-home",
+   "kind": "advice",
+   "topic": "貨品出售",
+   "text": "每天只賣漲價的商品：在訂單看板點行商手記，查今明兩天漲價的原料，當天就做用到這些原料的商品",
+   "at": 206
+  },
+  {
+   "source": "wujue-2026-12-19-teams",
+   "kind": "team",
+   "subject": "tushan-xiaoyu",
+   "second": [
+    "lily"
+   ],
+   "third": [
+    "maple"
+   ],
+   "label": "抽到米砂前",
+   "member_kibo": [
+    [
+     "sencailingdie"
+    ],
+    [
+     "yinbawa"
+    ],
+    [
+     "yinbawa"
+    ]
+   ],
+   "at": 97
+  },
+  {
+   "source": "wujue-2026-12-19-teams",
+   "kind": "team",
+   "subject": "shalle",
+   "second": [
+    "abyy"
+   ],
+   "third": [
+    "luruka"
+   ],
+   "at": 132
+  },
+  {
+   "source": "wujue-2026-12-19-teams",
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "lan-xiangzi"
+   ],
+   "third": [
+    "luruka"
+   ],
+   "label": "雙輔助",
+   "at": 180
+  },
+  {
+   "source": "wujue-2026-12-19-teams",
+   "kind": "team",
+   "subject": "ruby",
+   "second": [
+    "starborn"
+   ],
+   "third": [
+    "mitty"
+   ],
+   "label": "四星隊友",
+   "at": 184
+  },
+  {
+   "source": "wujue-2026-12-19-teams",
+   "kind": "team",
+   "subject": "pei-pei",
+   "second": [
+    "nono"
+   ],
+   "third": [
+    "pengpeng"
+   ],
+   "label": "全員軟萌角色的隊伍，打起來較辛苦",
+   "at": 200
+  },
+  {
+   "source": "wujue-2026-12-19-teams",
+   "kind": "team",
+   "subject": "morwyn-halkon",
+   "second": [
+    "mitty"
+   ],
+   "third": [
+    "starborn"
+   ],
+   "label": "前期",
+   "at": 213
+  },
+  {
+   "source": "wujue-2026-12-19-teams",
+   "kind": "team",
+   "subject": "minamoto-chiyo",
+   "second": [
+    "cathbelle"
+   ],
+   "third": [
+    "lan-xiangzi",
+    "luruka"
+   ],
+   "at": 245
+  },
+  {
+   "source": "wujue-2026-12-19-teams",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "隊伍",
+   "text": "抽到米砂後把她加進隊伍，還能再提高傷害",
+   "at": 99
+  },
+  {
+   "source": "wujue-2026-12-19-teams",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "隊伍",
+   "text": "隊友先求不死即可，因為這隊靠印記輸出，就算不培養隊友也能打出不錯的傷害",
+   "at": 118
+  },
+  {
+   "source": "wujue-2026-12-19-teams",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "奇波",
+   "text": "打群怪時帶庫庫爾克，能彌補一部分漏怪的問題",
+   "at": 150
+  },
+  {
+   "source": "wujue-2026-12-19-teams",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "抽取",
+   "text": "有一定能力又願意為上限投入再選夏兒，因為她成型晚，上限要看定弦與專武",
+   "at": 148
+  },
+  {
+   "source": "wujue-2026-12-19-teams",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "操作",
+   "text": "開局先放一次蓄力普攻，再用星鳴技消耗印記拿 12 發子彈，最後按住滑鼠左鍵打完",
+   "at": 166
+  },
+  {
+   "source": "wujue-2026-12-19-teams",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "配一名破壞角色加一名輔助即可，也可以改帶兩名輔助",
+   "at": 173
+  },
+  {
+   "source": "wujue-2026-12-19-teams",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "隊伍",
+   "text": "想用諾諾與芃芃組隊時先有準備：作者說這隊能單獨打通深淵的一路，只是會打得辛苦",
+   "at": 200
+  },
+  {
+   "source": "wujue-2026-12-19-teams",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "操作",
+   "text": "不要把群怪打散",
+   "at": 214
+  },
+  {
+   "source": "wujue-2026-12-19-teams",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "隊伍",
+   "text": "後期抽到璐璐卡、蘭香子或米砂後換上，提高隊伍上限",
+   "at": 217
   }
  ]
 }
