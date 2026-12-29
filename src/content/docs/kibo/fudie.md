@@ -48,7 +48,7 @@ sources:
 
 | 項目 | 內容 |
 | --- | --- |
-| 進化鏈 | [小浮蝶](/kibo/xiaofudie/)（幼年期） → **浮蝶**（成長期） → [幻蝶](/kibo/huandie/)（成熟期） → [森彩靈蝶](/kibo/sencailingdie/)（超限體） |
+| 進化鏈 | [小浮蝶](/kibo/xiaofudie/)（幼年期） → **浮蝶**（成長期） → [幻蝶](/kibo/huandie/)（成熟期） → [森彩靈蝶](/kibo/sencailingdie/)（完全體） |
 | 進化自 | [小浮蝶](/kibo/xiaofudie/)（等級 30） |
 | 進化為 | [幻蝶](/kibo/huandie/)（等級 45 起） |
 

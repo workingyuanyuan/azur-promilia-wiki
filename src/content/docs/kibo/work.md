@@ -139,10 +139,10 @@ sources:
 | [林蓬蓬](/kibo/linpengpeng/) | 木 | 成長期 | 45–65 | 手工 |
 | [木兜兜](/kibo/mudoudou/) | 木 | 幼年期 | 45–65 | 手工 |
 | [森浮浮](/kibo/senfufu/) | 木 | 成熟期 | 45–65 | 手工 |
-| [阿瑪爾蒂亞](/kibo/amaerdiya/) | 水、光 | 超限體 | 40–60 | 澆水 |
+| [阿瑪爾蒂亞](/kibo/amaerdiya/) | 水、光 | 完全體 | 40–60 | 澆水 |
 | [啵啵丁](/kibo/boboding/) | 風、木 | 幼年期 | 40–60 | — |
 | [絨絨雲](/kibo/rongrongyun/) | 風、木 | 成熟期 | 40–60 | — |
-| [柯瑞夏](/kibo/keruixia/) | 木、光 | 超限體 | 40–60 | 手工 |
+| [柯瑞夏](/kibo/keruixia/) | 木、光 | 完全體 | 40–60 | 手工 |
 | [粒粒大王](/kibo/lilidawang/) | 木、地 | 成熟期 | 40–60 | — |
 | [粒粒蜥](/kibo/lilixi/) | 木、地 | 幼年期 | 40–60 | — |
 | [粒扎德](/kibo/lizhade/) | 木、地 | 成長期 | 40–60 | — |
@@ -163,7 +163,7 @@ sources:
 | [跳跳稻草人](/kibo/tiaotiaodaocaoren/) | 地 | 幼年期 | 25–45 | 手工、鍛造 |
 | [諾諾的豬](/kibo/gonggong/) | 雷、地 | 幼年期 | 40–40 | — |
 | [萊朵斯](/kibo/latiya/) | 木 | 成熟期 | 40–40 | — |
-| [鐵鬃霸主](/kibo/tiezongbazhu/) | 雷、地 | 超限體 | 25–40 | — |
+| [鐵鬃霸主](/kibo/tiezongbazhu/) | 雷、地 | 完全體 | 25–40 | — |
 | [蒜鳥](/kibo/suanniao/) | 木 | 成熟期 | 25–40 | — |
 | [蒜絨](/kibo/suanrong/) | 木 | 幼年期 | 25–40 | — |
 | [晶晶螢](/kibo/jingjingying/) | 光 | 成熟期 | 25–40 | — |
@@ -203,14 +203,14 @@ sources:
 | [林蓬蓬](/kibo/linpengpeng/) | 木 | 成長期 | 45–65 | 耕作 |
 | [木兜兜](/kibo/mudoudou/) | 木 | 幼年期 | 45–65 | 耕作 |
 | [森浮浮](/kibo/senfufu/) | 木 | 成熟期 | 45–65 | 耕作 |
-| [柯瑞夏](/kibo/keruixia/) | 木、光 | 超限體 | 40–60 | 耕作 |
+| [柯瑞夏](/kibo/keruixia/) | 木、光 | 完全體 | 40–60 | 耕作 |
 | [黑白無安](/kibo/heibaiwuan/) | 暗 | 成熟期 | 40–60 | 元素 |
 | [小黑小白](/kibo/xiaoheixiaobai/) | 暗 | 幼年期 | 40–60 | 元素 |
 | [風靈苞](/kibo/fenglingbao/) | 風 | 幼年期 | 35–55 | 照料 |
 | [風靈朵](/kibo/fenglingduo/) | 風 | 成長期 | 35–55 | 照料 |
 | [嵐音花](/kibo/lanyinhua/) | 風 | 成熟期 | 35–55 | 照料 |
 | [絨心布里尼](/kibo/rongxinbulini/) | 光、火 | 成熟期 | 35–55 | 鍛造 |
-| [怯影之翼](/kibo/qieyingzhiyi/) | 暗、風 | 超限體 | 30–45 | 鍛造 |
+| [怯影之翼](/kibo/qieyingzhiyi/) | 暗、風 | 完全體 | 30–45 | 鍛造 |
 | [秋日守望者](/kibo/qiurishouwangzhe/) | 地 | 成熟期 | 25–45 | 鍛造、耕作 |
 | [跳跳稻草人](/kibo/tiaotiaodaocaoren/) | 地 | 幼年期 | 25–45 | 鍛造、耕作 |
 | [暗夜守望者](/kibo/anyeshouwangzhe/) | 暗、地 | 成熟期 | 25–45 | 鍛造、元素 |
@@ -239,7 +239,7 @@ sources:
 
 | 奇波 | 屬性 | 階段 | 初始評分 | 其他工作 |
 | --- | --- | --- | --- | --- |
-| [炎鬃霸主](/kibo/yanzongbazhu/) | 火、地 | 超限體 | 50–75 | — |
+| [炎鬃霸主](/kibo/yanzongbazhu/) | 火、地 | 完全體 | 50–75 | — |
 | [烈豹](/kibo/liebao/) | 火 | 成熟期 | 50–70 | — |
 | [燃燒喵](/kibo/ranmiao/) | 火 | 幼年期 | 50–70 | — |
 | [炎豹](/kibo/yanbao/) | 火 | 成長期 | 50–70 | — |
@@ -288,7 +288,7 @@ sources:
 | [碧空幼龍](/kibo/bikongyoulong/) | 水、木 | 成長期 | 10–70 | 耕作 |
 | [碧羽靈龍](/kibo/biyulinglong/) | 水、木 | 成熟期 | 10–70 | 耕作 |
 | [玉鱗玄龍](/kibo/yulinxuanlong/) | 冰 | 成熟期 | 10–70 | 元素 |
-| [阿瑪爾蒂亞](/kibo/amaerdiya/) | 水、光 | 超限體 | 40–60 | 耕作 |
+| [阿瑪爾蒂亞](/kibo/amaerdiya/) | 水、光 | 完全體 | 40–60 | 耕作 |
 | [爆爆鯊](/kibo/baobaosha/) | 水、火 | 幼年期 | 40–60 | 燃火 |
 | [波河狸](/kibo/boheli/) | 水 | 成長期 | 40–60 | — |
 | [布魯達](/kibo/buluda/) | 水 | 幼年期 | 40–60 | — |
@@ -327,8 +327,8 @@ sources:
 | [庫庫爾](/kibo/kukuer/) | 風、水 | 成長期 | 40–60 | — |
 | [庫庫爾克](/kibo/kukuerke/) | 風、水 | 成熟期 | 40–60 | — |
 | [絨心布里尼](/kibo/rongxinbulini/) | 光、火 | 成熟期 | 35–55 | 手工 |
-| [森彩靈蝶](/kibo/sencailingdie/) | 風、光 | 超限體 | 35–50 | — |
-| [怯影之翼](/kibo/qieyingzhiyi/) | 暗、風 | 超限體 | 30–45 | 手工 |
+| [森彩靈蝶](/kibo/sencailingdie/) | 風、光 | 完全體 | 35–50 | — |
+| [怯影之翼](/kibo/qieyingzhiyi/) | 暗、風 | 完全體 | 30–45 | 手工 |
 | [小夜蝠](/kibo/xiaoyefu/) | 暗、風 | 幼年期 | 30–45 | — |
 | [夜蝠](/kibo/yefu/) | 暗、風 | 成長期 | 30–45 | — |
 | [影蝠](/kibo/yingfu/) | 暗、風 | 成熟期 | 30–45 | — |
@@ -349,7 +349,7 @@ sources:
 | [燎焰熾龍](/kibo/liaoyanchilong/) | 火 | 成熟期 | 10–70 | 鍛造 |
 | [霆羽獸](/kibo/tingyushou/) | 雷 | 成熟期 | 10–70 | 元素 |
 | [幼雷爪翼](/kibo/youleizhaoyi/) | 雷 | 幼年期 | 10–70 | 元素 |
-| [雷冠犛](/kibo/leiguanmao/) | 雷、地 | 超限體 | 45–65 | 伐木 |
+| [雷冠犛](/kibo/leiguanmao/) | 雷、地 | 完全體 | 45–65 | 伐木 |
 | [藍寶刺](/kibo/lanbaoci/) | 冰、地 | 幼年期 | 45–65 | — |
 | [藍角刺](/kibo/lanjiaoci/) | 冰、地 | 成長期 | 45–65 | — |
 | [藍晶刺](/kibo/lanjingci/) | 冰、地 | 成熟期 | 45–65 | — |
@@ -359,7 +359,7 @@ sources:
 | [鑽山蜥](/kibo/zuanshanxi/) | 地 | 成熟期 | 35–50 | — |
 | [炎晶甲](/kibo/yanjingjia/) | 火、地 | 成熟期 | 30–45 | 燃火 |
 | [星雲伊歐](/kibo/xingyunyiou/) | 暗、雷 | 成熟期 | 20–45 | 元素、鍛造 |
-| [角鬥蜥](/kibo/juedouxi/) | 地 | 超限體 | 25–40 | 伐木 |
+| [角鬥蜥](/kibo/juedouxi/) | 地 | 完全體 | 25–40 | 伐木 |
 | [哈加](/kibo/hajia/) | 風 | 成熟期 | 20–35 | — |
 | [三角蜥](/kibo/sanjiaoxi/) | 地 | 成長期 | 20–35 | 伐木 |
 | [鐵球蜥](/kibo/tieqiuxi/) | 地 | 幼年期 | 20–35 | 伐木 |
@@ -404,7 +404,7 @@ sources:
 | --- | --- | --- | --- | --- |
 | [導電螳](/kibo/daodiantang/) | 雷、光 | 幼年期 | 10–70 | 元素 |
 | [電鋸螳](/kibo/dianjutang/) | 雷、光 | 成熟期 | 10–70 | 元素 |
-| [雷冠犛](/kibo/leiguanmao/) | 雷、地 | 超限體 | 45–65 | 採礦 |
+| [雷冠犛](/kibo/leiguanmao/) | 雷、地 | 完全體 | 45–65 | 採礦 |
 | [雷咚咚](/kibo/leidongdong/) | 雷、地 | 幼年期 | 40–60 | 採礦 |
 | [冰速狼](/kibo/bingsulang/) | 冰 | 成長期 | 40–60 | — |
 | [霜刃狼](/kibo/shuangrenlang/) | 冰 | 成熟期 | 40–60 | — |
@@ -415,7 +415,7 @@ sources:
 | [松野鹿](/kibo/songyelu/) | 木 | 成長期 | 30–45 | — |
 | [棕木鹿](/kibo/zongmulu/) | 木 | 幼年期 | 30–45 | — |
 | [烏爾·狼神降臨](/kibo/wuer-langshenjianglin/) | 冰 | 成熟期 | 40–40 | — |
-| [角鬥蜥](/kibo/juedouxi/) | 地 | 超限體 | 25–40 | 採礦 |
+| [角鬥蜥](/kibo/juedouxi/) | 地 | 完全體 | 25–40 | 採礦 |
 | [伶牙狼](/kibo/lingyalang/) | 風 | 幼年期 | 20–35 | — |
 | [迅狼](/kibo/xunlang/) | 風 | 成熟期 | 20–35 | — |
 | [葉冠駝](/kibo/yeguantuo/) | 木 | 成熟期 | 20–35 | — |

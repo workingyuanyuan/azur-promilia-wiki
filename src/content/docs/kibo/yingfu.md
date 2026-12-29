@@ -49,7 +49,7 @@ sources:
 
 | 項目 | 內容 |
 | --- | --- |
-| 進化鏈 | [小夜蝠](/kibo/xiaoyefu/)（幼年期） → [夜蝠](/kibo/yefu/)（成長期） → **影蝠**（成熟期） → [怯影之翼](/kibo/qieyingzhiyi/)（超限體） |
+| 進化鏈 | [小夜蝠](/kibo/xiaoyefu/)（幼年期） → [夜蝠](/kibo/yefu/)（成長期） → **影蝠**（成熟期） → [怯影之翼](/kibo/qieyingzhiyi/)（完全體） |
 | 進化自 | [夜蝠](/kibo/yefu/)（等級 45） |
 | 進化為 | [怯影之翼](/kibo/qieyingzhiyi/)（等級 60 起，道具：血月霧華 ×1） |
 
