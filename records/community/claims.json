@@ -20917,6 +20917,583 @@
    "topic": "隊伍",
    "text": "後期抽到璐璐卡、蘭香子或米砂後換上，提高隊伍上限",
    "at": 217
+  },
+  {
+   "source": "achen-2026-12-12-lanxiangzi",
+   "kind": "team",
+   "subject": "morwyn-halkon",
+   "second": [
+    "mitty"
+   ],
+   "third": [
+    "lan-xiangzi"
+   ],
+   "label": "",
+   "at": 374
+  },
+  {
+   "source": "achen-2026-12-12-lanxiangzi",
+   "kind": "play",
+   "subject": "lan-xiangzi",
+   "topic": "操作",
+   "text": "有星決技時先放星鳴技召喚木棺，再放星決技：作者說這樣木棺連升兩級，隊伍拿到 2 枚暗印記和持續 24 秒的通用增傷",
+   "at": 77
+  },
+  {
+   "source": "achen-2026-12-12-lanxiangzi",
+   "kind": "play",
+   "subject": "lan-xiangzi",
+   "topic": "操作",
+   "text": "星決技的特寫結束後別急著切人，等木棺真的出現再切；作者說切太快可能把木棺切沒，後台傷害與專屬靈子的疊層都會受影響",
+   "at": 93
+  },
+  {
+   "source": "achen-2026-12-12-lanxiangzi",
+   "kind": "play",
+   "subject": "lan-xiangzi",
+   "topic": "操作",
+   "text": "培養時先開天賦，再升星決技，因為星決技轉不起來，她最值錢的增益就接不上",
+   "at": 111
+  },
+  {
+   "source": "achen-2026-12-12-lanxiangzi",
+   "kind": "play",
+   "subject": "lan-xiangzi",
+   "topic": "循環",
+   "text": "第二輪星決技還沒好時，先出場放木棺就走，但這一輪會少星決技給的 2 枚暗印記",
+   "at": 104
+  },
+  {
+   "source": "achen-2026-12-12-lanxiangzi",
+   "kind": "play",
+   "subject": "lan-xiangzi",
+   "topic": "抽取",
+   "text": "常駐自選的順序是：沒有主 C 就選主 C；有了主 C，就優先選那位主 C 需要的破壞或輔助角色；真的沒有要選的，再選蘭香子",
+   "reply": 326977895280
+  },
+  {
+   "source": "achen-2026-12-12-lanxiangzi",
+   "kind": "play",
+   "subject": "lan-xiangzi",
+   "topic": "抽取",
+   "text": "已經抽到她、又有合適的隊伍，就直接養起來用，0 定弦也有不錯的用處，不必等暗屬性主 C",
+   "at": 429
+  },
+  {
+   "source": "achen-2026-12-12-lanxiangzi",
+   "kind": "play",
+   "subject": "lan-xiangzi",
+   "topic": "靈子",
+   "text": "主 C 的靈子已經有得用時，換一夢千約給她；作者說抽卡商店用 240 就能換，星之旅錄 300 積分的五星靈子自選也可以選它",
+   "at": 437
+  },
+  {
+   "source": "achen-2026-12-12-lanxiangzi",
+   "kind": "play",
+   "subject": "lan-xiangzi",
+   "topic": "靈子",
+   "text": "帶一夢千約，因為木棺留在後台就能疊層，幾乎不用操作，只要 10 多秒啟動；作者以初始階計，疊滿給全隊 22% 攻擊力",
+   "at": 257
+  },
+  {
+   "source": "achen-2026-12-12-lanxiangzi",
+   "kind": "play",
+   "subject": "lan-xiangzi",
+   "topic": "裝備",
+   "text": "依主 C 的需要選行旅磨鋒或陷陣勇志；詞條先找加輸出與回能的，作者說等源千代上線再依情況換",
+   "at": 119
+  },
+  {
+   "source": "achen-2026-12-12-lanxiangzi",
+   "kind": "play",
+   "subject": "lan-xiangzi",
+   "topic": "隊伍",
+   "text": "放進不太需要消耗印記的主 C 隊伍，例如大部分直傷主 C 與耗印記少的超限主 C；作者說她的增傷不挑屬性，但她給的是冰印記與暗印記，不是每隊都適合",
+   "at": 350
+  },
+  {
+   "source": "achen-2026-12-12-lanxiangzi",
+   "kind": "play",
+   "subject": "lan-xiangzi",
+   "topic": "隊伍",
+   "text": "別把算例當成常駐提升：作者算塗山小玉的同一套連招，加上蘭香子的星決技、兩層木棺與一夢千約，理論傷害從 44.6 萬升到 64.8 萬；作者說這只供參考，不代表推薦這樣帶，超限主 C 還要考慮印記的供應",
+   "team_of": "tushan-xiaoyu",
+   "at": 317
+  },
+  {
+   "source": "achen-2026-12-12-lanxiangzi",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "隊伍",
+   "text": "配米蒂與蘭香子：米蒂先解決雷印記，第三個位置才有空間補增傷；蘭香子放好木棺、放完星決技就退場",
+   "at": 381
+  },
+  {
+   "source": "achen-2026-12-12-lanxiangzi",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "隊伍",
+   "text": "可以配蘭香子，因為紅寶石雖然要消耗印記，但需求量很少",
+   "at": 390
+  },
+  {
+   "source": "xiaokun-2026-12-22-chiyo",
+   "kind": "team",
+   "subject": "minamoto-chiyo",
+   "second": [
+    "cathbelle"
+   ],
+   "third": [
+    "lan-xiangzi"
+   ],
+   "label": "1 定弦以上或有斬盡妖影",
+   "at": 102
+  },
+  {
+   "source": "xiaokun-2026-12-22-chiyo",
+   "kind": "team",
+   "subject": "minamoto-chiyo",
+   "second": [
+    "cathbelle"
+   ],
+   "third": [
+    "luruka"
+   ],
+   "label": "0+0、暴擊率不夠",
+   "at": 225
+  },
+  {
+   "source": "xiaokun-2026-12-22-chiyo",
+   "kind": "gear",
+   "subject": "minamoto-chiyo",
+   "stage": "推薦",
+   "set": "藏鋒破勢",
+   "pieces": {
+    "武器": "暗華繚亂"
+   },
+   "at": 402
+  },
+  {
+   "source": "xiaokun-2026-12-22-chiyo",
+   "kind": "gear_order",
+   "subject": "minamoto-chiyo",
+   "order": [
+    [
+     "戒指"
+    ],
+    [
+     "耳環"
+    ],
+    [
+     "武器"
+    ],
+    [
+     "上裝",
+     "下裝"
+    ]
+   ],
+   "words": {
+    "上裝": "衣服",
+    "下裝": "鞋子"
+   },
+   "at": 424
+  },
+  {
+   "source": "xiaokun-2026-12-22-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "操作",
+   "text": "清小怪與打單體都用同一套：先用重擊、星鳴技、星決技與星攜技積攢業火，再用普攻消耗業火打爆發",
+   "at": 270
+  },
+  {
+   "source": "xiaokun-2026-12-22-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "操作",
+   "text": "敵人還沒進入硬直時照樣閃避或反擊，作者說這不會打斷業火的消耗，可以無縫接著輸出",
+   "at": 344
+  },
+  {
+   "source": "xiaokun-2026-12-22-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "循環",
+   "text": "配姬瑟貝露與蘭香子的第一輪：姬瑟貝露星鳴技、重擊；蘭香子星鳴技、星決技、奇波技能；姬瑟貝露入場不等星攜技打完就放星決技，接奇波技能，再以重擊、星鳴技、重擊破韌，能合擊就用奇波合擊，不能就重複重擊與星鳴技；敵人硬直後切源千代，打完星攜技，放奇波技能與星決技，普攻耗業火，再放星鳴技、重擊，普攻耗業火",
+   "at": 108
+  },
+  {
+   "source": "xiaokun-2026-12-22-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "循環",
+   "text": "配姬瑟貝露與蘭香子的第二輪，星決技還在冷卻時：蘭香子星鳴技、奇波技能；姬瑟貝露重擊、星鳴技、重擊；源千代先用普攻耗掉星攜技積攢的業火，再放星鳴技、重擊，普攻耗業火",
+   "at": 179
+  },
+  {
+   "source": "xiaokun-2026-12-22-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "循環",
+   "text": "配姬瑟貝露與璐璐卡時：璐璐卡放奇波技能，再把星鳴技接重擊循環兩次；姬瑟貝露打和蘭香子隊相同的流程；切回璐璐卡放星決技，最後切源千代",
+   "at": 238
+  },
+  {
+   "source": "xiaokun-2026-12-22-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "抽取",
+   "text": "為了補她最缺的暴擊率，可以點 1 定弦或抽一張專屬靈子；作者說前者加 30% 暴擊率，後者補 20%",
+   "at": 74
+  },
+  {
+   "source": "xiaokun-2026-12-22-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "靈子",
+   "text": "首選專屬的斬盡妖影，因為它補上她最缺的暴擊率；沒有時，大月卡玩家用碧水激浪，一般玩家用四星的庭有時雨，但都只當過渡",
+   "at": 366
+  },
+  {
+   "source": "xiaokun-2026-12-22-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "裝備",
+   "text": "副詞條優先雙暴，其次攻擊力百分比；追求畢業就先把暴擊率堆滿，再堆暴擊傷害與攻擊力百分比",
+   "at": 408
+  },
+  {
+   "source": "xiaokun-2026-12-22-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "奇波",
+   "text": "在怯影之翼與星雲伊歐之間選：怯影之翼加暴擊率，已經有的可以直接帶著過渡；裝備與靈子能讓暴擊率滿時，星雲伊歐的上限更高，但作者說這需要斬盡妖影、1 定弦與刷好的裝備詞條，星雲伊歐也更難取得",
+   "at": 432
+  },
+  {
+   "source": "xiaokun-2026-12-22-chiyo",
+   "kind": "play",
+   "subject": "minamoto-chiyo",
+   "topic": "隊伍",
+   "text": "日常玩法沒有合適的隊友時，帶一位破壞角色或星臨者過渡，自己盡量用裝備與奇波補暴擊",
+   "at": 468
+  },
+  {
+   "source": "xiaokun-2026-12-22-chiyo",
+   "kind": "play",
+   "subject": "luruka",
+   "topic": "奇波",
+   "text": "帶蘿冠靈狐，給隊伍補暴擊率",
+   "team_of": "minamoto-chiyo",
+   "at": 228
+  },
+  {
+   "source": "laoer-2026-12-05-xiaoyu",
+   "kind": "team",
+   "subject": "tushan-xiaoyu",
+   "second": [
+    "maple"
+   ],
+   "third": [
+    "metsa"
+   ],
+   "label": "作者較常用",
+   "member_kibo": [
+    [
+     "sencailingdie"
+    ],
+    [
+     "yinbawa"
+    ],
+    [
+     "yinbawa"
+    ]
+   ],
+   "at": 1134
+  },
+  {
+   "source": "laoer-2026-12-05-xiaoyu",
+   "kind": "team",
+   "subject": "tushan-xiaoyu",
+   "second": [
+    "starborn"
+   ],
+   "third": [
+    "metsa"
+   ],
+   "label": "沒有楓糖時",
+   "member_kibo": [
+    [
+     "sencailingdie"
+    ],
+    [
+     "rongxinbulini"
+    ],
+    [
+     "yinbawa"
+    ]
+   ],
+   "at": 1172
+  },
+  {
+   "source": "laoer-2026-12-05-xiaoyu",
+   "kind": "team",
+   "subject": "tushan-xiaoyu",
+   "second": [
+    "maple"
+   ],
+   "third": [
+    "lily"
+   ],
+   "label": "沒有米砂時",
+   "member_kibo": [
+    [
+     "sencailingdie"
+    ],
+    [
+     "yinbawa"
+    ],
+    [
+     "yinbawa"
+    ]
+   ],
+   "at": 1190
+  },
+  {
+   "source": "laoer-2026-12-05-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "操作",
+   "text": "強化狀態下按住普攻鍵不放，她會自動打一個強化重擊，再接三段普攻與強化特殊重擊，然後重複後兩步",
+   "at": 172
+  },
+  {
+   "source": "laoer-2026-12-05-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "操作",
+   "text": "強化狀態只有 10 秒，但趕在結束前打出普攻連段，就能把三段普攻與強化特殊重擊完整打完",
+   "at": 206
+  },
+  {
+   "source": "laoer-2026-12-05-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "操作",
+   "text": "遇到會打斷重擊的大型敵人，別一直放重擊，改用反制接反擊、閃避接反擊補滿緣結值；最後一下若不是重擊，要再按住普攻才會進入強化狀態",
+   "at": 330
+  },
+  {
+   "source": "laoer-2026-12-05-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "循環",
+   "text": "爆發期先放星決技直接進入強化狀態，點普攻接強化特殊重擊；再放星鳴技，升空時按住普攻不放，落地後會依序打出強化特殊重擊、三段普攻、強化特殊重擊；之後那套普攻連段看隊友的增益時間，可打可不打",
+   "at": 430
+  },
+  {
+   "source": "laoer-2026-12-05-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "循環",
+   "text": "配楓糖與米砂的第一輪：米砂星決技、奇波技能、星鳴技、重擊聚怪；楓糖奇波技能、重擊、兩次星鳴技、星決技；塗山小玉入場放奇波技能，打兩次重擊把攻擊力加成疊到三層，放星決技疊滿四層，再接爆發",
+   "at": 696
+  },
+  {
+   "source": "laoer-2026-12-05-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "循環",
+   "text": "配楓糖與米砂、星決技還沒好的那一輪：米砂星鳴技、奇波技能、重擊；楓糖奇波技能、重擊、兩次星鳴技；塗山小玉入場放奇波技能，連打三次重擊進入強化狀態，放星鳴技後按住普攻不放",
+   "at": 782
+  },
+  {
+   "source": "laoer-2026-12-05-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "循環",
+   "text": "有 2 定弦時，入場的星攜技打完就直接放星決技：作者說這時四層攻擊力加成已經疊滿，不必先打兩次重擊",
+   "at": 1025
+  },
+  {
+   "source": "laoer-2026-12-05-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "靈子",
+   "text": "首選專武，其次專武池陪跑的四星靈子，也可以帶今日風平浪靜，但要先放星鳴技再放星決技才吃滿它的效果；其他靈子就找加攻擊力、風屬性傷害或超限強度的",
+   "at": 918
+  },
+  {
+   "source": "laoer-2026-12-05-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "裝備",
+   "text": "前期不必糾結，也不用去刷，按一鍵裝備，配上什麼就穿什麼",
+   "at": 957
+  },
+  {
+   "source": "laoer-2026-12-05-xiaoyu",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "隊伍",
+   "text": "選隊友時考慮三點：隊伍的生存能力、給塗山小玉的增傷，以及她需要的印記",
+   "at": 1202
+  },
+  {
+   "source": "laoer-2026-12-05-xiaoyu",
+   "kind": "play",
+   "subject": "maple",
+   "topic": "操作",
+   "text": "就算星決技好了也先放重擊，再放兩次星鳴技疊天賦的增傷，最後才放星決技，讓星決技吃到增傷",
+   "team_of": "tushan-xiaoyu",
+   "reply": 322259968449
+  },
+  {
+   "source": "dujiaoshou-2026-12-07-gear",
+   "kind": "gear",
+   "subject": "tushan-xiaoyu",
+   "stage": "畢業",
+   "set": "長空協奏",
+   "pieces": {
+    "武器": "雲嘯風吟",
+    "上裝": "星雲同聲",
+    "下裝": "心之迴響",
+    "耳環": "翠華響",
+    "戒指": "琉璃捲雲"
+   },
+   "at": 110
+  },
+  {
+   "source": "dujiaoshou-2026-12-07-gear",
+   "kind": "gear",
+   "subject": "morwyn-halkon",
+   "stage": "想省事時",
+   "set": "星月齊音",
+   "pieces": {
+    "武器": "雷殛",
+    "上裝": "巡星之風",
+    "下裝": "齊律之履",
+    "耳環": "逐霆獵響",
+    "戒指": "雷羽疾歌"
+   },
+   "at": 190
+  },
+  {
+   "source": "dujiaoshou-2026-12-07-gear",
+   "kind": "gear",
+   "subject": "ruby",
+   "stage": "畢業",
+   "set": "藏鋒破勢",
+   "pieces": {
+    "武器": "曠野烈陽",
+    "上裝": "勇者的銳意",
+    "下裝": "勇者的篇章",
+    "耳環": "耀陽的征途",
+    "戒指": "灼熱的長路"
+   },
+   "at": 206
+  },
+  {
+   "source": "dujiaoshou-2026-12-07-gear",
+   "kind": "gear",
+   "subject": "shalle",
+   "stage": "畢業",
+   "set": "藏鋒破勢",
+   "pieces": {
+    "武器": "破曉之光",
+    "上裝": "勇者的銳意",
+    "下裝": "勇者的篇章",
+    "耳環": "曙光墜臨",
+    "戒指": "晨星將升"
+   },
+   "at": 214
+  },
+  {
+   "source": "dujiaoshou-2026-12-07-gear",
+   "kind": "gear",
+   "subject": "pei-pei",
+   "stage": "畢業",
+   "set": "昂揚巡禮",
+   "pieces": {
+    "武器": "峰折川斷",
+    "上裝": "揚戈之意",
+    "下裝": "凱行之聲",
+    "耳環": "石心",
+    "戒指": "山骨"
+   },
+   "at": 221
+  },
+  {
+   "source": "dujiaoshou-2026-12-07-gear",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "裝備",
+   "text": "星識 50 級後要追高品階或升星再正式刷：體力刷厚巖之盾Ⅴ的上裝與烈炎之佑Ⅴ的下裝，長風之護Ⅴ的武器最後補；危機討伐難度 6 刷「別怪我沒攔著」的耳環與「……本來想撿海草」的戒指，「拿蝶練手」也出武器",
+   "at": 158
+  },
+  {
+   "source": "dujiaoshou-2026-12-07-gear",
+   "kind": "play",
+   "subject": "tushan-xiaoyu",
+   "topic": "裝備",
+   "text": "別用星月齊音代替長空協奏，因為會少攻擊力主詞條，傷害差一截",
+   "reply": 326335873488
+  },
+  {
+   "source": "dujiaoshou-2026-12-07-gear",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "裝備",
+   "text": "穿 2+1+1 散件：雷殛、巡星之風、戰意徵痕、逐霆獵響、驚霆的判罰；作者引用片雲的實測，說單輪傷害比 4 件星月齊音高 25% 到 30%",
+   "at": 164
+  },
+  {
+   "source": "dujiaoshou-2026-12-07-gear",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "裝備",
+   "text": "刷 2+1+1 散件時，體力優先刷蒼雷之衛Ⅴ的武器、湍流之守Ⅴ的上裝與急熾之御Ⅴ的下裝；耳環與戒指留給危機討伐難度 6 的「白費了陽光」與「順便採點草」，「外圍清掃」也出武器；下裝戰意徵痕也可以在家園的閃亮奇珍換一件",
+   "at": 166
+  },
+  {
+   "source": "dujiaoshou-2026-12-07-gear",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "裝備",
+   "text": "嫌 2+1+1 要刷五個副本太散，就直接刷星月齊音 4 件，五件裝備集中在湍流之守、嚴寒之屏與蒼雷之衛的難度Ⅴ，但單輪傷害低一些",
+   "at": 189
+  },
+  {
+   "source": "dujiaoshou-2026-12-07-gear",
+   "kind": "play",
+   "subject": "morwyn-halkon",
+   "topic": "裝備",
+   "text": "前期裝備還是 0 星時，若順手刷出星月齊音 4 件，直接拿來過渡也可以：作者說 0 星時 2+1+1 仍較高，但差距比滿星小",
+   "reply": 326334939024
+  },
+  {
+   "source": "dujiaoshou-2026-12-07-gear",
+   "kind": "play",
+   "subject": "ruby",
+   "topic": "裝備",
+   "text": "星識 50 級後集中刷兩個副本：蒼雷之衛Ⅴ出上裝、武器與戒指，常青之庇Ⅴ出下裝與耳環；危機討伐難度 6 用「外圍清掃」補戒指與武器、「順便採點草」補耳環",
+   "at": 207
+  },
+  {
+   "source": "dujiaoshou-2026-12-07-gear",
+   "kind": "play",
+   "subject": "shalle",
+   "topic": "裝備",
+   "text": "星識 50 級後用體力刷蒼雷之衛Ⅴ的上裝、常青之庇Ⅴ的下裝與急熾之御Ⅴ的武器；危機討伐難度 6 用「順便採點草」補耳環、「外圍清掃」補戒指，「捲土重來」也出武器；上裝與下裝和紅寶石共用，可以一起刷",
+   "at": 214
+  },
+  {
+   "source": "dujiaoshou-2026-12-07-gear",
+   "kind": "play",
+   "subject": "pei-pei",
+   "topic": "裝備",
+   "text": "星識 50 級後用體力刷長風之護Ⅴ的上裝、日月之捍Ⅴ的下裝與湍流之守Ⅴ的武器；危機討伐難度 6 用「太燙了，但我想吃」補耳環、「拿蝶練手」補戒指，「暗焰獸太壞了」也出武器",
+   "at": 221
   }
  ]
 }

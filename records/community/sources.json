@@ -1045,6 +1045,62 @@
    "scale": [],
    "focus": "1.0 的主流隊伍",
    "server": "陸服"
+  },
+  {
+   "id": "achen-2026-12-12-lanxiangzi",
+   "creator": "阿塵雜貨鋪",
+   "platform": "Bilibili",
+   "title": "【蓝色星原】兰香子真的很强吗？30%通用增伤的含金量 专武收益 配队解析 源千代前瞻",
+   "url": "https://www.bilibili.com/video/BV1WnywzkEou/",
+   "published": "2026-12-12",
+   "read": "2026-12-30",
+   "version": "公測 1.0",
+   "conditions": "源千代上線前的蘭香子攻略；傷害算例是 0 定弦、技能 11 級的塗山小玉配楓糖，長空協奏 4 件提前疊滿，打沒有破韌的敵人",
+   "scale": [],
+   "focus": "蘭香子的增傷與配隊",
+   "server": "陸服"
+  },
+  {
+   "id": "xiaokun-2026-12-22-chiyo",
+   "creator": "小琨愛小蠱",
+   "platform": "Bilibili",
+   "title": "【蓝色星原】源千代 实战攻略：保姆级手法+养成教学+深渊实战！",
+   "url": "https://www.bilibili.com/video/BV1dpUrzEErQ/",
+   "published": "2026-12-22",
+   "read": "2026-12-30",
+   "version": "公測 1.0",
+   "conditions": "低定弦源千代打深淵的教學，依定弦與有沒有專屬靈子分兩種隊伍；較高的定弦不在討論內",
+   "scale": [],
+   "focus": "低定弦源千代的深淵實戰",
+   "server": "陸服"
+  },
+  {
+   "id": "laoer-2026-12-05-xiaoyu",
+   "creator": "打遊戲的老二",
+   "platform": "Bilibili",
+   "title": "【蓝色星原1.0】涂山小玉详细攻略",
+   "url": "https://www.bilibili.com/video/BV1VckhzwEYJ/",
+   "published": "2026-12-05",
+   "read": "2026-12-30",
+   "version": "公測 1.0",
+   "conditions": "實戰用帶專武的 0 定弦塗山小玉，楓糖與米砂也都是 0 定弦；靈子只依效果文字推薦，沒有實測；作者說手法以操作簡單、少切人為先，會損失一些傷害，2026-12-11 又在置頂留言說這套手法仍可用",
+   "scale": [],
+   "focus": "塗山小玉的操作與輪切循環",
+   "server": "陸服"
+  },
+  {
+   "id": "dujiaoshou-2026-12-07-gear",
+   "creator": "獨角獸2型",
+   "platform": "Bilibili",
+   "title": "【蓝色星原】装备刷取最优解！避坑指南+五位主C毕业副本一图流（评论区存高清图）",
+   "url": "https://www.bilibili.com/video/BV1CVCGzPENu/",
+   "published": "2026-12-07",
+   "read": "2026-12-30",
+   "version": "公測 1.0",
+   "conditions": "五位主 C 的裝備與刷取副本；作者的原則是星識 50 級開放難度Ⅴ後才集中刷金裝，在那之前強化紫裝過渡，體力優先刷上裝與下裝，危機討伐刷耳環與戒指",
+   "scale": [],
+   "focus": "五位主 C 的裝備刷取",
+   "server": "陸服"
   }
  ]
 }
