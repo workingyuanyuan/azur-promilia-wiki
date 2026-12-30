@@ -173,7 +173,7 @@ sources:
 | [红宝石](/zh-cn/characters/ruby/) | [法兰塔](/zh-cn/characters/faridah/)、[璐璐卡](/zh-cn/characters/luruka/) | 黑礼服え、居居汪、蓝哲秽土转生版 |
 | [红宝石](/zh-cn/characters/ruby/) | [法兰塔](/zh-cn/characters/faridah/)、[米蒂](/zh-cn/characters/mitty/) | 叫我棉被、春风满马、带侠虎、阿酷Cool、橡果栗攻略队 |
 | [红宝石](/zh-cn/characters/ruby/) | [法兰塔](/zh-cn/characters/faridah/)、[兰香子](/zh-cn/characters/lan-xiangzi/) | 黑礼服え、居居汪 |
-| [红宝石](/zh-cn/characters/ruby/) | [兰香子](/zh-cn/characters/lan-xiangzi/)、[璐璐卡](/zh-cn/characters/luruka/) | [橡果栗攻略队](https://www.bilibili.com/video/BV1gkCvzCECP/?t=240)、泷泷泷ii、午觉已到 |
+| [红宝石](/zh-cn/characters/ruby/) | [兰香子](/zh-cn/characters/lan-xiangzi/)、[璐璐卡](/zh-cn/characters/luruka/) | [橡果栗攻略队](https://www.bilibili.com/video/BV1gkCvzCECP/?t=240)、泷泷泷ii |
 | [红宝石](/zh-cn/characters/ruby/) | [阿比](/zh-cn/characters/abyy/)、[璐璐卡](/zh-cn/characters/luruka/) | 叫我棉被、黑礼服え、居居汪、蓝哲秽土转生版、未来可惜r |
 | [红宝石](/zh-cn/characters/ruby/) | [阿比](/zh-cn/characters/abyy/)、[兰香子](/zh-cn/characters/lan-xiangzi/) | 黑礼服え、居居汪 |
 | [忒拉拉](/zh-cn/characters/terara/) | [寒悠悠](/zh-cn/characters/han-youyou/)、[星临者](/zh-cn/characters/starborn/) | 春风满马、泷泷泷ii、打游戏的老二、带侠虎、龙煞_在蓝色星原养老、花舞组Official |
@@ -327,7 +327,7 @@ sources:
 | 花舞组Official（没有常驻五星辅助时的低配） | [枫糖](/zh-cn/characters/maple/) | [莉莉](/zh-cn/characters/lily/) | — |
 | 花舞组Official | [米砂](/zh-cn/characters/metsa/) | [兰香子](/zh-cn/characters/lan-xiangzi/)、[枫糖](/zh-cn/characters/maple/) | — |
 | [绝不是dd](https://www.bilibili.com/video/BV1REm9z1E1m/?t=90)（深渊群怪） | [枫糖](/zh-cn/characters/maple/) | [莉莉](/zh-cn/characters/lily/) | — |
-| [午觉已到](https://www.bilibili.com/video/BV1YiUez4E4n/?t=97)（抽到米砂前） | [莉莉](/zh-cn/characters/lily/) | [枫糖](/zh-cn/characters/maple/) | [森彩灵蝶](/zh-cn/kibo/sencailingdie/)；[音霸蛙](/zh-cn/kibo/yinbawa/)；[音霸蛙](/zh-cn/kibo/yinbawa/) |
+| [午觉已到](https://www.bilibili.com/video/BV1YiUez4E4n/?t=97)（抽到米砂前） | [莉莉](/zh-cn/characters/lily/) | [枫糖](/zh-cn/characters/maple/) | — |
 | [打游戏的老二](https://www.bilibili.com/video/BV1VckhzwEYJ/)（作者较常用） | [枫糖](/zh-cn/characters/maple/) | [米砂](/zh-cn/characters/metsa/) | [森彩灵蝶](/zh-cn/kibo/sencailingdie/)；[音霸蛙](/zh-cn/kibo/yinbawa/)；[音霸蛙](/zh-cn/kibo/yinbawa/) |
 | 打游戏的老二（没有枫糖时） | [星临者](/zh-cn/characters/starborn/) | [米砂](/zh-cn/characters/metsa/) | [森彩灵蝶](/zh-cn/kibo/sencailingdie/)；[绒心布里尼](/zh-cn/kibo/rongxinbulini/)；[音霸蛙](/zh-cn/kibo/yinbawa/) |
 | 打游戏的老二（没有米砂时） | [枫糖](/zh-cn/characters/maple/) | [莉莉](/zh-cn/characters/lily/) | [森彩灵蝶](/zh-cn/kibo/sencailingdie/)；[音霸蛙](/zh-cn/kibo/yinbawa/)；[音霸蛙](/zh-cn/kibo/yinbawa/) |
@@ -450,8 +450,7 @@ sources:
 | [牢林丶](https://www.bilibili.com/video/BV19bSPzkEGW/?t=126)（深渊其中一队，另一队用源千代） | [法兰塔](/zh-cn/characters/faridah/) | [星临者](/zh-cn/characters/starborn/) | — |
 | [未来可惜r](https://www.bilibili.com/video/BV1XNUQz6Eya/?t=39)（阿比用森境鹿控制首领） | [阿比](/zh-cn/characters/abyy/) | [璐璐卡](/zh-cn/characters/luruka/) | [燎焰炽龙](/zh-cn/kibo/liaoyanchilong/)；[森境鹿](/zh-cn/kibo/senjinglu/)；[霆羽兽](/zh-cn/kibo/tingyushou/) |
 | [带侠虎](https://www.bilibili.com/video/BV16fCgzREcu/?t=238)（打 BOSS，12 月 6 日的推荐） | [法兰塔](/zh-cn/characters/faridah/) | [米蒂](/zh-cn/characters/mitty/) | [燎焰炽龙](/zh-cn/kibo/liaoyanchilong/)；[梦华九尾](/zh-cn/kibo/menghuajiuwei/)；[黑白无安](/zh-cn/kibo/heibaiwuan/) |
-| [午觉已到](https://www.bilibili.com/video/BV1YiUez4E4n/)（双辅助） | [兰香子](/zh-cn/characters/lan-xiangzi/) | [璐璐卡](/zh-cn/characters/luruka/) | — |
-| 午觉已到（四星队友） | [星临者](/zh-cn/characters/starborn/) | [米蒂](/zh-cn/characters/mitty/) | — |
+| [午觉已到](https://www.bilibili.com/video/BV1YiUez4E4n/?t=184)（四星队友） | [星临者](/zh-cn/characters/starborn/) | [米蒂](/zh-cn/characters/mitty/) | — |
 
 ## 阿比
 
@@ -546,4 +545,4 @@ sources:
 | [午觉已到](https://www.bilibili.com/video/BV1YiUez4E4n/) | 陆服；1.0 版本主流队伍的汇总，从平民开荒到深渊；作者说自己只特别培养了主 C，其他位置都没怎么培养 |
 | [阿尘杂货铺](https://www.bilibili.com/video/BV1WnywzkEou/) | 陆服；源千代上线前的兰香子攻略；伤害算例是 0 定弦、技能 11 级的涂山小玉配枫糖，长空协奏 4 件提前叠满，打没有破韧的敌人 |
 | [小琨爱小蛊](https://www.bilibili.com/video/BV1dpUrzEErQ/) | 陆服；低定弦源千代打深渊的教学，依定弦与有没有专属灵子分两种队伍；较高的定弦不在讨论内 |
-| [打游戏的老二](https://www.bilibili.com/video/BV1VckhzwEYJ/) | 陆服；实战用带专武的 0 定弦涂山小玉，枫糖与米砂也都是 0 定弦；灵子只依效果文字推荐，没有实测；作者说手法以操作简单、少切人为先，会损失一些伤害，2026-12-11 又在置顶留言说这套手法仍可用 |
+| [打游戏的老二](https://www.bilibili.com/video/BV1VckhzwEYJ/) | 陆服；实战用带专武的 0 定弦涂山小玉，枫糖与米砂也都是 0 定弦；灵子只依效果文字推荐，没有实测；作者说手法以操作简单、少切人为先，会损失一些伤害 |

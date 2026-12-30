@@ -173,7 +173,7 @@ sources:
 | [紅寶石](/characters/ruby/) | [法蘭塔](/characters/faridah/)、[璐璐卡](/characters/luruka/) | 黑禮服え、居居汪、藍哲穢土轉生版 |
 | [紅寶石](/characters/ruby/) | [法蘭塔](/characters/faridah/)、[米蒂](/characters/mitty/) | 叫我棉被、春風滿馬、帶俠虎、阿酷Cool、橡果栗攻略隊 |
 | [紅寶石](/characters/ruby/) | [法蘭塔](/characters/faridah/)、[蘭香子](/characters/lan-xiangzi/) | 黑禮服え、居居汪 |
-| [紅寶石](/characters/ruby/) | [蘭香子](/characters/lan-xiangzi/)、[璐璐卡](/characters/luruka/) | [橡果栗攻略隊](https://www.bilibili.com/video/BV1gkCvzCECP/?t=240)、瀧瀧瀧ii、午覺已到 |
+| [紅寶石](/characters/ruby/) | [蘭香子](/characters/lan-xiangzi/)、[璐璐卡](/characters/luruka/) | [橡果栗攻略隊](https://www.bilibili.com/video/BV1gkCvzCECP/?t=240)、瀧瀧瀧ii |
 | [紅寶石](/characters/ruby/) | [阿比](/characters/abyy/)、[璐璐卡](/characters/luruka/) | 叫我棉被、黑禮服え、居居汪、藍哲穢土轉生版、未來可惜r |
 | [紅寶石](/characters/ruby/) | [阿比](/characters/abyy/)、[蘭香子](/characters/lan-xiangzi/) | 黑禮服え、居居汪 |
 | [忒拉拉](/characters/terara/) | [寒悠悠](/characters/han-youyou/)、[星臨者](/characters/starborn/) | 春風滿馬、瀧瀧瀧ii、打遊戲的老二、帶俠虎、龍煞_在藍色星原養老、花舞組Official |
@@ -327,7 +327,7 @@ sources:
 | 花舞組Official（沒有常駐五星輔助時的低配） | [楓糖](/characters/maple/) | [莉莉](/characters/lily/) | — |
 | 花舞組Official | [米砂](/characters/metsa/) | [蘭香子](/characters/lan-xiangzi/)、[楓糖](/characters/maple/) | — |
 | [絕不是dd](https://www.bilibili.com/video/BV1REm9z1E1m/?t=90)（深淵群怪） | [楓糖](/characters/maple/) | [莉莉](/characters/lily/) | — |
-| [午覺已到](https://www.bilibili.com/video/BV1YiUez4E4n/?t=97)（抽到米砂前） | [莉莉](/characters/lily/) | [楓糖](/characters/maple/) | [森彩靈蝶](/kibo/sencailingdie/)；[音霸蛙](/kibo/yinbawa/)；[音霸蛙](/kibo/yinbawa/) |
+| [午覺已到](https://www.bilibili.com/video/BV1YiUez4E4n/?t=97)（抽到米砂前） | [莉莉](/characters/lily/) | [楓糖](/characters/maple/) | — |
 | [打遊戲的老二](https://www.bilibili.com/video/BV1VckhzwEYJ/)（作者較常用） | [楓糖](/characters/maple/) | [米砂](/characters/metsa/) | [森彩靈蝶](/kibo/sencailingdie/)；[音霸蛙](/kibo/yinbawa/)；[音霸蛙](/kibo/yinbawa/) |
 | 打遊戲的老二（沒有楓糖時） | [星臨者](/characters/starborn/) | [米砂](/characters/metsa/) | [森彩靈蝶](/kibo/sencailingdie/)；[絨心布里尼](/kibo/rongxinbulini/)；[音霸蛙](/kibo/yinbawa/) |
 | 打遊戲的老二（沒有米砂時） | [楓糖](/characters/maple/) | [莉莉](/characters/lily/) | [森彩靈蝶](/kibo/sencailingdie/)；[音霸蛙](/kibo/yinbawa/)；[音霸蛙](/kibo/yinbawa/) |
@@ -450,8 +450,7 @@ sources:
 | [牢林丶](https://www.bilibili.com/video/BV19bSPzkEGW/?t=126)（深淵其中一隊，另一隊用源千代） | [法蘭塔](/characters/faridah/) | [星臨者](/characters/starborn/) | — |
 | [未來可惜r](https://www.bilibili.com/video/BV1XNUQz6Eya/?t=39)（阿比用森境鹿控制首領） | [阿比](/characters/abyy/) | [璐璐卡](/characters/luruka/) | [燎焰熾龍](/kibo/liaoyanchilong/)；[森境鹿](/kibo/senjinglu/)；[霆羽獸](/kibo/tingyushou/) |
 | [帶俠虎](https://www.bilibili.com/video/BV16fCgzREcu/?t=238)（打 BOSS，12 月 6 日的推薦） | [法蘭塔](/characters/faridah/) | [米蒂](/characters/mitty/) | [燎焰熾龍](/kibo/liaoyanchilong/)；[夢華九尾](/kibo/menghuajiuwei/)；[黑白無安](/kibo/heibaiwuan/) |
-| [午覺已到](https://www.bilibili.com/video/BV1YiUez4E4n/)（雙輔助） | [蘭香子](/characters/lan-xiangzi/) | [璐璐卡](/characters/luruka/) | — |
-| 午覺已到（四星隊友） | [星臨者](/characters/starborn/) | [米蒂](/characters/mitty/) | — |
+| [午覺已到](https://www.bilibili.com/video/BV1YiUez4E4n/?t=184)（四星隊友） | [星臨者](/characters/starborn/) | [米蒂](/characters/mitty/) | — |
 
 ## 阿比
 
@@ -546,4 +545,4 @@ sources:
 | [午覺已到](https://www.bilibili.com/video/BV1YiUez4E4n/) | 陸服；1.0 版本主流隊伍的彙總，從平民開荒到深淵；作者說自己只特別培養了主 C，其他位置都沒怎麼培養 |
 | [阿塵雜貨鋪](https://www.bilibili.com/video/BV1WnywzkEou/) | 陸服；源千代上線前的蘭香子攻略；傷害算例是 0 定弦、技能 11 級的塗山小玉配楓糖，長空協奏 4 件提前疊滿，打沒有破韌的敵人 |
 | [小琨愛小蠱](https://www.bilibili.com/video/BV1dpUrzEErQ/) | 陸服；低定弦源千代打深淵的教學，依定弦與有沒有專屬靈子分兩種隊伍；較高的定弦不在討論內 |
-| [打遊戲的老二](https://www.bilibili.com/video/BV1VckhzwEYJ/) | 陸服；實戰用帶專武的 0 定弦塗山小玉，楓糖與米砂也都是 0 定弦；靈子只依效果文字推薦，沒有實測；作者說手法以操作簡單、少切人為先，會損失一些傷害，2026-12-11 又在置頂留言說這套手法仍可用 |
+| [打遊戲的老二](https://www.bilibili.com/video/BV1VckhzwEYJ/) | 陸服；實戰用帶專武的 0 定弦塗山小玉，楓糖與米砂也都是 0 定弦；靈子只依效果文字推薦，沒有實測；作者說手法以操作簡單、少切人為先，會損失一些傷害 |
