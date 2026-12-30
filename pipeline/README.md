@@ -7,7 +7,7 @@ python3 -I pipeline/fetch_bwiki.py 角色 奇波 鞍具 灵子   # refill cache/
 uv run --with opencc-python-reimplemented --with pypinyin python3 -I pipeline/build_records.py   # cache/bwiki -> records/characters.json, records/kibo.json
 uv run -q --with opencc-python-reimplemented --with pypinyin python3 -I pipeline/gametext.py     # cache/bwiki -> records/gametext.json
 python3 -I pipeline/fetch_promilia.py                                                           # refill cache/promilia/ (launch build, 星原檔案室)
-uv run -q --with opencc-python-reimplemented python3 -I pipeline/build_launch.py                 # cache/promilia -> records/launch.json (stops on an unexpected shape)
+uv run -q --with opencc-python-reimplemented --with pypinyin python3 -I pipeline/build_launch.py  # cache/promilia -> records/launch.json (stops on an unexpected shape)
 python3 -I pipeline/fetch_azurdata.py                                                          # cache/azurdata/ at the commit pinned there (AzurPromiliaData, ~550 MB)
 uv run -q --with opencc-python-reimplemented python3 -I pipeline/build_azurdata.py               # cache/azurdata -> records/azurdata.json (stops on an unexpected table)
 uv run -q --with opencc-python-reimplemented python3 -I pipeline/build_azurdata.py --only lingzi_levels   # one key alone, without cache/promilia
@@ -27,6 +27,20 @@ uv run --with opencc-python-reimplemented python3 -I scripts/to-zh-cn.py        
 | `cache/` | Copies of sources, not committed: `bwiki/`, `promilia/`, `azurdata/`, `art-tw/`, `baha/`, `wikiru/` |
 
 The page `community/builds` opens with the default keys (`key_section` in `build_community.py`), so that one page is enough to go from an order of skills to the keys; they repeat `systems/controls`, which holds the sources. Change both together. `checkCommunity` takes that section as game facts because it links the controls page.
+
+## Kibo stages while the character hotfix is pending
+
+For the catalog reviewed in #34, use this sequence in place of the full launch build.
+
+```
+python3 -I pipeline/fetch_promilia.py --kibo-stages --refresh
+uv run -q --with opencc-python-reimplemented --with pypinyin python3 -I pipeline/build_launch.py --only kibo-stages
+uv run -q --with opencc-python-reimplemented --with pypinyin python3 -I pipeline/build_pages.py
+uv run -q --with opencc-python-reimplemented python3 -I scripts/to-zh-cn.py
+uv run -q --with opencc-python-reimplemented --with pypinyin python3 -I tests/test_kibo_stages.py
+```
+
+This uses `facets.阶段` by id for the existing Kibo and updates only the pet fingerprint. It requires the reviewed catalog, its matching Taiwan manifest and unchanged packages. A different fingerprint needs another source comparison. The item catalog and missing Taiwan text still need the full build.
 
 ## Game text
 

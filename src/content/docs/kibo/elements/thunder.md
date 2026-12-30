@@ -30,7 +30,7 @@ sources:
 | [呼姆猴](/kibo/humuhou/) | 雷 | 幼年期 | 輸出 | 手工 | — |
 | [拉加野豬](/kibo/lajiayezhu/) | 雷、地 | 成熟期 | 輔助 | 耕作 | 可 |
 | [雷咚咚](/kibo/leidongdong/) | 雷、地 | 幼年期 | 輸出 | 伐木、採礦 | — |
-| [雷冠犛](/kibo/leiguanmao/) | 雷、地 | 超限體 | 輸出 | 採礦、伐木 | 可 |
+| [雷冠犛](/kibo/leiguanmao/) | 雷、地 | 完全體 | 輸出 | 採礦、伐木 | 可 |
 | [雷雷雲](/kibo/leileiyun/) | 雷 | 成熟期 | 輔助 | 澆水、元素 | 可 |
 | [雷靈苞](/kibo/leilingbao/) | 雷 | 幼年期 | 輔助 | 手工、元素 | — |
 | [雷靈朵](/kibo/leilingduo/) | 雷 | 成長期 | 輔助 | 手工、元素 | — |
@@ -41,7 +41,7 @@ sources:
 | [球飛鼠](/kibo/qiufeishu/) | 雷 | 成長期 | 輸出 | 手工 | — |
 | [茸茸鼠](/kibo/rongrongshu/) | 雷 | 幼年期 | 輸出 | 手工 | — |
 | [絨翼鼠](/kibo/rongyishu/) | 雷 | 成熟期 | 輸出 | 手工 | — |
-| [鐵鬃霸主](/kibo/tiezongbazhu/) | 雷、地 | 超限體 | 輔助 | 耕作 | 可 |
+| [鐵鬃霸主](/kibo/tiezongbazhu/) | 雷、地 | 完全體 | 輔助 | 耕作 | 可 |
 | [霆羽獸](/kibo/tingyushou/) | 雷 | 成熟期 | 輔助 | 元素、採礦 | 可 |
 | [幼雷爪翼](/kibo/youleizhaoyi/) | 雷 | 幼年期 | 輔助 | 元素、採礦 | — |
 | [豬古力](/kibo/zhuguli/) | 雷、地 | 幼年期 | 輔助 | 耕作 | — |

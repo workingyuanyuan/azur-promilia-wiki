@@ -48,7 +48,7 @@ sources:
 
 | 项目 | 内容 |
 | --- | --- |
-| 进化链 | [铁球蜥](/zh-cn/kibo/tieqiuxi/)（幼年期） → **三角蜥**（成长期） → [角斗蜥](/zh-cn/kibo/juedouxi/)（超限体） |
+| 进化链 | [铁球蜥](/zh-cn/kibo/tieqiuxi/)（幼年期） → **三角蜥**（成长期） → [角斗蜥](/zh-cn/kibo/juedouxi/)（完全体） |
 | 进化自 | [铁球蜥](/zh-cn/kibo/tieqiuxi/)（等级 40） |
 | 进化为 | [角斗蜥](/zh-cn/kibo/juedouxi/)（等级 60 起，道具：无畏荣章 ×1） |
 

@@ -57,7 +57,7 @@ sources:
 
 | 项目 | 内容 |
 | --- | --- |
-| 进化链 | **铁球蜥**（幼年期） → [三角蜥](/zh-cn/kibo/sanjiaoxi/)（成长期） → [角斗蜥](/zh-cn/kibo/juedouxi/)（超限体） |
+| 进化链 | **铁球蜥**（幼年期） → [三角蜥](/zh-cn/kibo/sanjiaoxi/)（成长期） → [角斗蜥](/zh-cn/kibo/juedouxi/)（完全体） |
 | 进化为 | [三角蜥](/zh-cn/kibo/sanjiaoxi/)（等级 40 起） |
 
 ## 家园工作

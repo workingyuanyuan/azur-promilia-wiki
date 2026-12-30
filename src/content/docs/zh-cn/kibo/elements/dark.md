@@ -23,7 +23,7 @@ sources:
 | [菇噜噜](/zh-cn/kibo/gululu/) | 暗 | 成熟期 | 辅助 | 手工、锻造 | — |
 | [黑白无安](/zh-cn/kibo/heibaiwuan/) | 暗 | 成熟期 | 辅助 | 手工、元素 | — |
 | [流光烬灭星喵](/zh-cn/kibo/liuguangjinmiexingmiao/) | 暗、火 | 成熟期 | 辅助 | 燃火 | — |
-| [怯影之翼](/zh-cn/kibo/qieyingzhiyi/) | 暗、风 | 超限体 | 输出 | 手工、锻造 | 可 |
+| [怯影之翼](/zh-cn/kibo/qieyingzhiyi/) | 暗、风 | 完全体 | 输出 | 手工、锻造 | 可 |
 | [竖耳蝠](/zh-cn/kibo/shuerfu/) | 暗 | 幼年期 | 辅助 | 手工、锻造 | — |
 | [雾球蛙](/zh-cn/kibo/wuqiuwa/) | 暗 | 成熟期 | 辅助 | 元素 | 可 |
 | [雾粘蛙](/zh-cn/kibo/wuzhanwa/) | 暗 | 幼年期 | 辅助 | 元素 | — |

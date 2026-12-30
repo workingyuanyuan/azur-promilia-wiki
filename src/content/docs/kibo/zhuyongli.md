@@ -57,7 +57,7 @@ sources:
 
 | 項目 | 內容 |
 | --- | --- |
-| 進化鏈 | **豬勇力**（幼年期） → [灼加野豬](/kibo/zhuojiayezhu/)（成熟期） → [炎鬃霸主](/kibo/yanzongbazhu/)（超限體） |
+| 進化鏈 | **豬勇力**（幼年期） → [灼加野豬](/kibo/zhuojiayezhu/)（成熟期） → [炎鬃霸主](/kibo/yanzongbazhu/)（完全體） |
 | 進化為 | [灼加野豬](/kibo/zhuojiayezhu/)（等級 40 起） |
 
 ## 家園工作

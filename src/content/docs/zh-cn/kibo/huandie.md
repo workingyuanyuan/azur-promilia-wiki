@@ -48,7 +48,7 @@ sources:
 
 | 项目 | 内容 |
 | --- | --- |
-| 进化链 | [小浮蝶](/zh-cn/kibo/xiaofudie/)（幼年期） → [浮蝶](/zh-cn/kibo/fudie/)（成长期） → **幻蝶**（成熟期） → [森彩灵蝶](/zh-cn/kibo/sencailingdie/)（超限体） |
+| 进化链 | [小浮蝶](/zh-cn/kibo/xiaofudie/)（幼年期） → [浮蝶](/zh-cn/kibo/fudie/)（成长期） → **幻蝶**（成熟期） → [森彩灵蝶](/zh-cn/kibo/sencailingdie/)（完全体） |
 | 进化自 | [浮蝶](/zh-cn/kibo/fudie/)（等级 45） |
 | 进化为 | [森彩灵蝶](/zh-cn/kibo/sencailingdie/)（等级 60 起，道具：蝶变映镜 ×1） |
 

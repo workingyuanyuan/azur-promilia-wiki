@@ -56,7 +56,7 @@ sources:
 
 | 项目 | 内容 |
 | --- | --- |
-| 进化链 | **小夜蝠**（幼年期） → [夜蝠](/zh-cn/kibo/yefu/)（成长期） → [影蝠](/zh-cn/kibo/yingfu/)（成熟期） → [怯影之翼](/zh-cn/kibo/qieyingzhiyi/)（超限体） |
+| 进化链 | **小夜蝠**（幼年期） → [夜蝠](/zh-cn/kibo/yefu/)（成长期） → [影蝠](/zh-cn/kibo/yingfu/)（成熟期） → [怯影之翼](/zh-cn/kibo/qieyingzhiyi/)（完全体） |
 | 进化为 | [夜蝠](/zh-cn/kibo/yefu/)（等级 30 起） |
 
 ## 家园工作
