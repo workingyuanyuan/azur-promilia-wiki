@@ -57,7 +57,7 @@ sources:
 
 | 項目 | 內容 |
 | --- | --- |
-| 進化鏈 | **鐵球蜥**（幼年期） → [三角蜥](/kibo/sanjiaoxi/)（成長期） → [角鬥蜥](/kibo/juedouxi/)（超限體） |
+| 進化鏈 | **鐵球蜥**（幼年期） → [三角蜥](/kibo/sanjiaoxi/)（成長期） → [角鬥蜥](/kibo/juedouxi/)（完全體） |
 | 進化為 | [三角蜥](/kibo/sanjiaoxi/)（等級 40 起） |
 
 ## 家園工作

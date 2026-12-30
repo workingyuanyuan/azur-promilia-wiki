@@ -49,7 +49,7 @@ sources:
 
 | 项目 | 内容 |
 | --- | --- |
-| 进化链 | [小夜蝠](/zh-cn/kibo/xiaoyefu/)（幼年期） → **夜蝠**（成长期） → [影蝠](/zh-cn/kibo/yingfu/)（成熟期） → [怯影之翼](/zh-cn/kibo/qieyingzhiyi/)（超限体） |
+| 进化链 | [小夜蝠](/zh-cn/kibo/xiaoyefu/)（幼年期） → **夜蝠**（成长期） → [影蝠](/zh-cn/kibo/yingfu/)（成熟期） → [怯影之翼](/zh-cn/kibo/qieyingzhiyi/)（完全体） |
 | 进化自 | [小夜蝠](/zh-cn/kibo/xiaoyefu/)（等级 30） |
 | 进化为 | [影蝠](/zh-cn/kibo/yingfu/)（等级 45 起） |
 

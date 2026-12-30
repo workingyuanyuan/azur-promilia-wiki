@@ -51,7 +51,7 @@ sources:
 
 | 項目 | 內容 |
 | --- | --- |
-| 進化鏈 | [豬古力](/kibo/zhuguli/)（幼年期） → **拉加野豬**（成熟期） → [鐵鬃霸主](/kibo/tiezongbazhu/)（超限體） |
+| 進化鏈 | [豬古力](/kibo/zhuguli/)（幼年期） → **拉加野豬**（成熟期） → [鐵鬃霸主](/kibo/tiezongbazhu/)（完全體） |
 | 進化自 | [豬古力](/kibo/zhuguli/)（等級 40） |
 | 進化為 | [鐵鬃霸主](/kibo/tiezongbazhu/)（等級 60 起，道具：驚雷銳冠 ×1） |
 

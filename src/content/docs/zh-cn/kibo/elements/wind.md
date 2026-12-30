@@ -41,7 +41,7 @@ sources:
 | [摩空球](/zh-cn/kibo/mokongqiu/) | 风 | 成熟期 | 辅助 | 照料 | — |
 | [绒绒云](/zh-cn/kibo/rongrongyun/) | 风、木 | 成熟期 | 恢复 | 耕作 | 可 |
 | [柔风鹰](/zh-cn/kibo/roufengying/) | 风 | 幼年期 | 击破 | 照料 | — |
-| [森彩灵蝶](/zh-cn/kibo/sencailingdie/) | 风、光 | 超限体 | 输出 | 锻造 | 可 |
+| [森彩灵蝶](/zh-cn/kibo/sencailingdie/) | 风、光 | 完全体 | 输出 | 锻造 | 可 |
 | [小浮蝶](/zh-cn/kibo/xiaofudie/) | 风、光 | 幼年期 | 输出 | 手工、照料 | — |
 | [小狮鹫](/zh-cn/kibo/xiaoshijiu/) | 风、光 | 成长期 | 输出 | 照料 | — |
 | [小音浮](/zh-cn/kibo/xiaoyinfu/) | 风、雷 | 幼年期 | 辅助 | 手工 | — |
@@ -51,7 +51,7 @@ sources:
 | [音霸蛙](/zh-cn/kibo/yinbawa/) | 风、雷 | 成熟期 | 辅助 | 手工 | 可 |
 | [鹰嘴兽](/zh-cn/kibo/yingzuishou/) | 风、光 | 幼年期 | 输出 | 照料 | — |
 | [帕莫拉](/zh-cn/kibo/pamola/) | 雷、风 | 成熟期 | 击破 | 元素 | 可 |
-| [怯影之翼](/zh-cn/kibo/qieyingzhiyi/) | 暗、风 | 超限体 | 输出 | 手工、锻造 | 可 |
+| [怯影之翼](/zh-cn/kibo/qieyingzhiyi/) | 暗、风 | 完全体 | 输出 | 手工、锻造 | 可 |
 | [小夜蝠](/zh-cn/kibo/xiaoyefu/) | 暗、风 | 幼年期 | 输出 | 锻造 | — |
 | [夜蝠](/zh-cn/kibo/yefu/) | 暗、风 | 成长期 | 输出 | 锻造 | — |
 | [影蝠](/zh-cn/kibo/yingfu/) | 暗、风 | 成熟期 | 输出 | 锻造 | — |

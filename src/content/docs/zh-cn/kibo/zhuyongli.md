@@ -57,7 +57,7 @@ sources:
 
 | 项目 | 内容 |
 | --- | --- |
-| 进化链 | **猪勇力**（幼年期） → [灼加野猪](/zh-cn/kibo/zhuojiayezhu/)（成熟期） → [炎鬃霸主](/zh-cn/kibo/yanzongbazhu/)（超限体） |
+| 进化链 | **猪勇力**（幼年期） → [灼加野猪](/zh-cn/kibo/zhuojiayezhu/)（成熟期） → [炎鬃霸主](/zh-cn/kibo/yanzongbazhu/)（完全体） |
 | 进化为 | [灼加野猪](/zh-cn/kibo/zhuojiayezhu/)（等级 40 起） |
 
 ## 家园工作

@@ -57,7 +57,7 @@ sources:
 
 | 項目 | 內容 |
 | --- | --- |
-| 進化鏈 | **豬古力**（幼年期） → [拉加野豬](/kibo/lajiayezhu/)（成熟期） → [鐵鬃霸主](/kibo/tiezongbazhu/)（超限體） |
+| 進化鏈 | **豬古力**（幼年期） → [拉加野豬](/kibo/lajiayezhu/)（成熟期） → [鐵鬃霸主](/kibo/tiezongbazhu/)（完全體） |
 | 進化為 | [拉加野豬](/kibo/lajiayezhu/)（等級 40 起） |
 
 ## 家園工作

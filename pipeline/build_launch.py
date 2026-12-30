@@ -39,6 +39,7 @@ Unnamed entries (`被动技能N`) are internal copies of the talent and are left
 The Taiwan text and the mainland text of one string must carry the same numbers; a string where
 they differ stops the script, because the two languages of a page must state the same facts.
 """
+import hashlib
 import json
 import re
 import sys
@@ -198,6 +199,39 @@ def lingzi():
 
 KIBO_KIND = {'特技': '固定技能', '技能': '技能', '合击': '合擊技能'}
 KIBO_ATTRS = {'元素', '种族', '阶段', '标签', '身高', '体型', '家园工种', '掉落素材', '异色', '图鉴编号'}
+
+
+# Only this catalog has been checked for a stage-only refresh (#34). A later catalog may
+# change other facts too: don't acknowledge its fingerprint without a fresh comparison.
+PREVIOUS_PET_CATALOG = '9449532b3244c98f0cf8f1a6808ed90266e129e64b05e17a4522f1f335c31f8c'
+PET_CATALOG = '57224e61d285ef36a52c4de6ad79474e0da37f39c795d500eb2dad5c79fad199'
+
+
+def kibo_stages(out, catalog, signature):
+    """Refresh existing Kibo by id while the character hotfix still blocks a full build."""
+    old = out['signature']
+    if any(old[key] != signature[key] for key in ('cn_package', 'tw_package')):
+        sys.exit('Kibo stages: package changed, run a full build')
+    if old['cn/catalog_pet'] not in (PREVIOUS_PET_CATALOG, PET_CATALOG):
+        sys.exit('Kibo stages: unexpected starting catalog')
+    if signature['cn/catalog_pet'] != PET_CATALOG or hashlib.sha256(catalog).hexdigest() != PET_CATALOG:
+        sys.exit('Kibo stages: expected the reviewed pet catalog and matching manifest')
+    items = json.loads(catalog)['items']
+    by_id = {c['id']: c for c in items}
+    ids = {k['id'] for k in out['kibo'].values()}
+    # 薄金鬼 is still awaiting Taiwan text (upstream/held.json).
+    if len(items) != len(by_id) or len(ids) != len(out['kibo']) or set(by_id) - {'500639'} != ids:
+        sys.exit('Kibo stages: unexpected or duplicate ids')
+    for k in out['kibo'].values():
+        c = by_id[k['id']]
+        if c['title'] != k['name_cn'].removesuffix('（特殊）') or c['facets']['特殊'] != ['是' if k['special'] else '否']:
+            sys.exit(f"Kibo {k['id']}: catalog name or story copy changed")
+        [stage] = c['facets']['阶段']
+        value = s2tw.convert(stage)
+        if value != k['stage'] and (k['stage'], value) != ('超限體', '完全體'):
+            sys.exit(f"Kibo {k['id']}: unexpected stage change to {value}")
+        k['stage'] = value
+    old['cn/catalog_pet'] = PET_CATALOG
 
 
 def kibo():
@@ -583,7 +617,20 @@ def gear():
             'quality': [{'name': s2tw.convert(nm), 'multiplier': m} for nm, m in quality]}
 
 
+def write(out):
+    (RECORDS / 'launch.json').write_text(json.dumps(out, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+
+
 def main():
+    if sys.argv[1:] == ['--only', 'kibo-stages']:
+        out = load(RECORDS / 'launch.json')
+        catalog = (CACHE / 'catalogs' / 'pet.json').read_bytes()
+        kibo_stages(out, catalog, launch_signature(load(TW / 'manifest.json')))
+        write(out)
+        print('Kibo stages', len(out['kibo']), '| pet catalog', PET_CATALOG[:12])
+        return
+    if sys.argv[1:]:
+        sys.exit('usage: build_launch.py [--only kibo-stages]')
     m = load(CACHE / 'manifest.json')['source']
     tw = load(TW / 'manifest.json')['targetSource']
     out = {
@@ -609,7 +656,7 @@ def main():
     for k in by_id.values():
         if k['exclusive'] and k['exclusive']['hero'] in heroes and k['id'] not in {c['kibo'] for c in out['characters'].values()}:
             sys.exit(f"Kibo {k['id']}: its character does not name it")
-    (RECORDS / 'launch.json').write_text(json.dumps(out, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    write(out)
     conv = sum(s['status'] != 'official' for c in out['characters'].values() for s in c['skills'] + c['grades'])
     kconv = sum(s['status'] != 'official' for k in out['kibo'].values() for s in k['skills'] + k['traits'])
     kall = sum(len(k['skills']) + len(k['traits']) for k in out['kibo'].values())

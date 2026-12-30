@@ -56,7 +56,7 @@ sources:
 
 | 项目 | 内容 |
 | --- | --- |
-| 进化链 | **小浮蝶**（幼年期） → [浮蝶](/zh-cn/kibo/fudie/)（成长期） → [幻蝶](/zh-cn/kibo/huandie/)（成熟期） → [森彩灵蝶](/zh-cn/kibo/sencailingdie/)（超限体） |
+| 进化链 | **小浮蝶**（幼年期） → [浮蝶](/zh-cn/kibo/fudie/)（成长期） → [幻蝶](/zh-cn/kibo/huandie/)（成熟期） → [森彩灵蝶](/zh-cn/kibo/sencailingdie/)（完全体） |
 | 进化为 | [浮蝶](/zh-cn/kibo/fudie/)（等级 30 起） |
 
 ## 家园工作

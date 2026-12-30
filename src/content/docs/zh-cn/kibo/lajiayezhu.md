@@ -51,7 +51,7 @@ sources:
 
 | 项目 | 内容 |
 | --- | --- |
-| 进化链 | [猪古力](/zh-cn/kibo/zhuguli/)（幼年期） → **拉加野猪**（成熟期） → [铁鬃霸主](/zh-cn/kibo/tiezongbazhu/)（超限体） |
+| 进化链 | [猪古力](/zh-cn/kibo/zhuguli/)（幼年期） → **拉加野猪**（成熟期） → [铁鬃霸主](/zh-cn/kibo/tiezongbazhu/)（完全体） |
 | 进化自 | [猪古力](/zh-cn/kibo/zhuguli/)（等级 40） |
 | 进化为 | [铁鬃霸主](/zh-cn/kibo/tiezongbazhu/)（等级 60 起，道具：惊雷锐冠 ×1） |
 

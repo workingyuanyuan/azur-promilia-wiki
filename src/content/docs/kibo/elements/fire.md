@@ -50,7 +50,7 @@ sources:
 | [焰牛牛](/kibo/yanniuniu/) | 火 | 成長期 | 輸出 | 燃火 | — |
 | [焰羊羊](/kibo/yanyangyang/) | 火 | 幼年期 | 輸出 | 燃火 | — |
 | [炎灼角羊](/kibo/yanzhuojiaoyang/) | 火 | 成熟期 | 輸出 | 燃火 | 可 |
-| [炎鬃霸主](/kibo/yanzongbazhu/) | 火、地 | 超限體 | 擊破 | 燃火 | — |
+| [炎鬃霸主](/kibo/yanzongbazhu/) | 火、地 | 完全體 | 擊破 | 燃火 | — |
 | [灼加野豬](/kibo/zhuojiayezhu/) | 火、地 | 成熟期 | 擊破 | 燃火 | — |
 | [豬勇力](/kibo/zhuyongli/) | 火、地 | 幼年期 | 擊破 | 燃火 | — |
 | [爆爆鯊](/kibo/baobaosha/) | 水、火 | 幼年期 | 輸出 | 澆水、燃火 | — |

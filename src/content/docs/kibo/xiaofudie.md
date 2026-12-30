@@ -56,7 +56,7 @@ sources:
 
 | 項目 | 內容 |
 | --- | --- |
-| 進化鏈 | **小浮蝶**（幼年期） → [浮蝶](/kibo/fudie/)（成長期） → [幻蝶](/kibo/huandie/)（成熟期） → [森彩靈蝶](/kibo/sencailingdie/)（超限體） |
+| 進化鏈 | **小浮蝶**（幼年期） → [浮蝶](/kibo/fudie/)（成長期） → [幻蝶](/kibo/huandie/)（成熟期） → [森彩靈蝶](/kibo/sencailingdie/)（完全體） |
 | 進化為 | [浮蝶](/kibo/fudie/)（等級 30 起） |
 
 ## 家園工作

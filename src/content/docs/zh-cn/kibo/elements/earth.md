@@ -22,14 +22,14 @@ sources:
 | [红宝虫](/zh-cn/kibo/hongbaochong/) | 火、地 | 幼年期 | 辅助 | 采矿、燃火 | — |
 | [熔岩犰](/zh-cn/kibo/rongyanqiu/) | 火、地 | 成熟期 | 辅助 | 燃火 | 可 |
 | [炎晶甲](/zh-cn/kibo/yanjingjia/) | 火、地 | 成熟期 | 辅助 | 采矿、燃火 | — |
-| [炎鬃霸主](/zh-cn/kibo/yanzongbazhu/) | 火、地 | 超限体 | 击破 | 燃火 | — |
+| [炎鬃霸主](/zh-cn/kibo/yanzongbazhu/) | 火、地 | 完全体 | 击破 | 燃火 | — |
 | [灼加野猪](/zh-cn/kibo/zhuojiayezhu/) | 火、地 | 成熟期 | 击破 | 燃火 | — |
 | [猪勇力](/zh-cn/kibo/zhuyongli/) | 火、地 | 幼年期 | 击破 | 燃火 | — |
 | [拱拱](/zh-cn/kibo/gonggong/) | 雷、地 | 幼年期 | 辅助 | 耕作 | — |
 | [拉加野猪](/zh-cn/kibo/lajiayezhu/) | 雷、地 | 成熟期 | 辅助 | 耕作 | 可 |
 | [雷咚咚](/zh-cn/kibo/leidongdong/) | 雷、地 | 幼年期 | 输出 | 伐木、采矿 | — |
-| [雷冠牦](/zh-cn/kibo/leiguanmao/) | 雷、地 | 超限体 | 输出 | 采矿、伐木 | 可 |
-| [铁鬃霸主](/zh-cn/kibo/tiezongbazhu/) | 雷、地 | 超限体 | 辅助 | 耕作 | 可 |
+| [雷冠牦](/zh-cn/kibo/leiguanmao/) | 雷、地 | 完全体 | 输出 | 采矿、伐木 | 可 |
+| [铁鬃霸主](/zh-cn/kibo/tiezongbazhu/) | 雷、地 | 完全体 | 辅助 | 耕作 | 可 |
 | [猪古力](/zh-cn/kibo/zhuguli/) | 雷、地 | 幼年期 | 辅助 | 耕作 | — |
 | [蓝宝刺](/zh-cn/kibo/lanbaoci/) | 冰、地 | 幼年期 | 辅助 | 采矿 | — |
 | [蓝角刺](/zh-cn/kibo/lanjiaoci/) | 冰、地 | 成长期 | 辅助 | 采矿 | — |
@@ -41,7 +41,7 @@ sources:
 | [嘟噜](/zh-cn/kibo/dulu/) | 地 | 成熟期 | 输出 | 照料 | — |
 | [加杜](/zh-cn/kibo/jiadu/) | 地 | 成熟期 | 辅助 | 伐木、采矿 | 可 |
 | [加多利](/zh-cn/kibo/jiaduoli/) | 地 | 幼年期 | 辅助 | 伐木、采矿 | — |
-| [角斗蜥](/zh-cn/kibo/juedouxi/) | 地 | 超限体 | 输出 | 采矿、伐木 | 可 |
+| [角斗蜥](/zh-cn/kibo/juedouxi/) | 地 | 完全体 | 输出 | 采矿、伐木 | 可 |
 | [咩嗷仔](/zh-cn/kibo/mieaozai/) | 地 | 幼年期 | 输出 | 耕作 | — |
 | [咩呜狼](/zh-cn/kibo/miewulang/) | 地 | 成长期 | 输出 | 耕作 | — |
 | [木钉](/zh-cn/kibo/muding/) | 地 | 幼年期 | 恢复 | 伐木、采矿 | — |
