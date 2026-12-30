@@ -1101,6 +1101,68 @@
    "scale": [],
    "focus": "五位主 C 的裝備刷取",
    "server": "陸服"
+  },
+  {
+   "id": "youyu-2026-12-28-tier",
+   "creator": "次元魷魚",
+   "platform": "Bilibili",
+   "title": "【蓝色星原】1.0版本全五星角色强度排行：实际上手综合实战手感排名 新人入坑直接照着抽或自选！",
+   "url": "https://www.bilibili.com/video/BV1V72Fz9EK8/",
+   "published": "2026-12-28",
+   "read": "2026-12-31",
+   "version": "公測 1.0",
+   "conditions": "標明為個人觀點，只排五星角色的 0 定弦，綜合實戰強度、操作手感與泛用性；大部分角色由作者自己培養。四星沒有排名，因為作者沒有練；作者看過一遍後，認為只有星臨者能到 T1、T2 左右，並把他放進榜上的 T1 一列，其他四星在 T3 往後；榜上每一級都附說明：T0 為強無敵，T1 為非常好用，T2 為實力不錯，T3 為比較拉胯，T4 為一般",
+   "scale": [
+    "T0",
+    "T1",
+    "T2",
+    "T3",
+    "T4"
+   ],
+   "focus": "五星 0 定弦的實戰與手感",
+   "server": "陸服"
+  },
+  {
+   "id": "achen-2026-11-27-starborn",
+   "creator": "阿塵雜貨鋪",
+   "platform": "Bilibili",
+   "title": "【蓝色星原】平民玩家开荒必备 史上最泛用主角攻略 使用指南 强度如何 怎么培养？「攻略铺」",
+   "url": "https://www.bilibili.com/video/BV1ix1szhEy5/",
+   "published": "2026-11-27",
+   "read": "2026-12-31",
+   "version": "公測 1.0",
+   "conditions": "開服初期的星臨者攻略，影片把星臨者叫作主角，以 0 定弦的星臨者說明；增益的算例是 30 級主 C、基礎攻擊力 1,000、穿裝備後 1,500，打 650 防禦、0 抗性的敵人",
+   "scale": [],
+   "focus": "開荒期的星臨者",
+   "server": "陸服"
+  },
+  {
+   "id": "wenhao-2026-12-27-chiyo-axis",
+   "creator": "問號七月三",
+   "platform": "Bilibili",
+   "title": "【蓝色星原】源千代 姬瑟贝露 兰香子 稳定破韧 稳定11段鬼手进阶轴循环手法教学",
+   "url": "https://www.bilibili.com/video/BV1ng2LzyE1r/",
+   "published": "2026-12-27",
+   "read": "2026-12-31",
+   "version": "公測 1.0",
+   "conditions": "在汐變圜影Ⅶ第 2 間對 100 級森彩靈蝶示範，奇波都是野外抓來直接用、沒有練過；手法以 0 定弦為準，作者的姬瑟貝露有 1 定弦",
+   "scale": [],
+   "focus": "源千代、姬瑟貝露與蘭香子的循環",
+   "server": "陸服"
+  },
+  {
+   "id": "weilai-2026-11-30-peipei",
+   "creator": "未來可惜r",
+   "platform": "Bilibili",
+   "title": "[蓝色星原]光地直伤输出，佩佩配队攻略，虽然免费，但是输出不错",
+   "url": "https://www.bilibili.com/video/BV1TV1QzsEMY/",
+   "published": "2026-11-30",
+   "read": "2026-12-31",
+   "version": "公測 1.0",
+   "conditions": "佩佩是遊戲贈送的 0 定弦加專屬靈子（0+1）；實戰示範的佩佩 26 級、靈子 1 級、沒有套裝，打 60 級的敵人",
+   "scale": [],
+   "focus": "佩佩的直傷隊與操作",
+   "server": "陸服"
   }
  ]
 }

@@ -1,9 +1,9 @@
 ---
 title: "配隊"
 description: "《藍色星原：旅謠》公測 1.0 的玩家配隊：26 位創作者為 9 名主力排的三人隊伍。"
-appliesTo: "公測 1.0；56 部 Bilibili 影片（2026-11-26 至 2026-12-27 發布，2026-11-27、2026-11-28、2026-12-01、2026-12-02、2026-12-09、2026-12-10、2026-12-12、2026-12-14、2026-12-16、2026-12-17、2026-12-18、2026-12-21、2026-12-22、2026-12-23、2026-12-24、2026-12-25、2026-12-26、2026-12-27、2026-12-29、2026-12-30 讀取）"
+appliesTo: "公測 1.0；59 部 Bilibili 影片（2026-11-26 至 2026-12-27 發布，2026-11-27、2026-11-28、2026-12-01、2026-12-02、2026-12-09、2026-12-10、2026-12-12、2026-12-14、2026-12-16、2026-12-17、2026-12-18、2026-12-21、2026-12-22、2026-12-23、2026-12-24、2026-12-25、2026-12-26、2026-12-27、2026-12-29、2026-12-30、2026-12-31 讀取）"
 caveat: "一列的 3 號隊友是擇一，不是同時上場；各創作者的評估條件不同，從新手開荒到畢業練度都有。"
-lastVerified: 2026-12-30
+lastVerified: 2026-12-31
 aliases:
   - "配队"
   - "隊伍搭配"
@@ -123,6 +123,12 @@ sources:
     url: https://www.bilibili.com/video/BV1dpUrzEErQ/
   - title: "【蓝色星原1.0】涂山小玉详细攻略（Bilibili，打遊戲的老二，2026-12-05）"
     url: https://www.bilibili.com/video/BV1VckhzwEYJ/
+  - title: "【蓝色星原】平民玩家开荒必备 史上最泛用主角攻略 使用指南 强度如何 怎么培养？「攻略铺」（Bilibili，阿塵雜貨鋪，2026-11-27）"
+    url: https://www.bilibili.com/video/BV1ix1szhEy5/
+  - title: "【蓝色星原】源千代 姬瑟贝露 兰香子 稳定破韧 稳定11段鬼手进阶轴循环手法教学（Bilibili，問號七月三，2026-12-27）"
+    url: https://www.bilibili.com/video/BV1ng2LzyE1r/
+  - title: "[蓝色星原]光地直伤输出，佩佩配队攻略，虽然免费，但是输出不错（Bilibili，未來可惜r，2026-11-30）"
+    url: https://www.bilibili.com/video/BV1TV1QzsEMY/
 ---
 
 ## 兩份以上都列出的隊伍
@@ -176,7 +182,7 @@ sources:
 | [紅寶石](/characters/ruby/) | [蘭香子](/characters/lan-xiangzi/)、[璐璐卡](/characters/luruka/) | [橡果栗攻略隊](https://www.bilibili.com/video/BV1gkCvzCECP/?t=240)、瀧瀧瀧ii |
 | [紅寶石](/characters/ruby/) | [阿比](/characters/abyy/)、[璐璐卡](/characters/luruka/) | 叫我棉被、黑禮服え、居居汪、藍哲穢土轉生版、未來可惜r |
 | [紅寶石](/characters/ruby/) | [阿比](/characters/abyy/)、[蘭香子](/characters/lan-xiangzi/) | 黑禮服え、居居汪 |
-| [忒拉拉](/characters/terara/) | [寒悠悠](/characters/han-youyou/)、[星臨者](/characters/starborn/) | 春風滿馬、瀧瀧瀧ii、打遊戲的老二、帶俠虎、龍煞_在藍色星原養老、花舞組Official |
+| [忒拉拉](/characters/terara/) | [寒悠悠](/characters/han-youyou/)、[星臨者](/characters/starborn/) | 春風滿馬、瀧瀧瀧ii、打遊戲的老二、帶俠虎、龍煞_在藍色星原養老、花舞組Official、[阿塵雜貨鋪](https://www.bilibili.com/video/BV1ix1szhEy5/?t=184) |
 | [忒拉拉](/characters/terara/) | [寒悠悠](/characters/han-youyou/)、[米砂](/characters/metsa/) | 叫我棉被、花舞組Official |
 | [忒拉拉](/characters/terara/) | [寒悠悠](/characters/han-youyou/)、[艾妮絲](/characters/anais/) | 叫我棉被、春風滿馬、橡果栗攻略隊 |
 | [忒拉拉](/characters/terara/) | [寒悠悠](/characters/han-youyou/)、[蘭香子](/characters/lan-xiangzi/) | 叫我棉被、花舞組Official |
@@ -246,6 +252,7 @@ sources:
 | [午覺已到](https://www.bilibili.com/video/BV1YiUez4E4n/?t=245) | [姬瑟貝露](/characters/cathbelle/) | [蘭香子](/characters/lan-xiangzi/)、[璐璐卡](/characters/luruka/) | — |
 | [小琨愛小蠱](https://www.bilibili.com/video/BV1dpUrzEErQ/)（1 定弦以上或有斬盡妖影） | [姬瑟貝露](/characters/cathbelle/) | [蘭香子](/characters/lan-xiangzi/) | — |
 | 小琨愛小蠱（0+0、暴擊率不夠） | [姬瑟貝露](/characters/cathbelle/) | [璐璐卡](/characters/luruka/) | — |
+| [問號七月三](https://www.bilibili.com/video/BV1ng2LzyE1r/?t=30)（穩定破韌的循環） | [姬瑟貝露](/characters/cathbelle/) | [蘭香子](/characters/lan-xiangzi/) | [星雲伊歐](/kibo/xingyunyiou/)；[笑面蝠](/kibo/xiaomianfu/)；[黑白無安](/kibo/heibaiwuan/) |
 
 ## 佩佩
 
@@ -281,6 +288,8 @@ sources:
 | 橡果栗攻略隊 | [阿比](/characters/abyy/) | [璐璐卡](/characters/luruka/) | — |
 | 橡果栗攻略隊 | [姬瑟貝露](/characters/cathbelle/) | [蘭香子](/characters/lan-xiangzi/) | — |
 | [午覺已到](https://www.bilibili.com/video/BV1YiUez4E4n/?t=200)（全員軟萌角色的隊伍，打起來較辛苦） | [諾諾](/characters/nono/) | [芃芃](/characters/pengpeng/) | — |
+| [未來可惜r](https://www.bilibili.com/video/BV1TV1QzsEMY/#reply325587656560)（雙輔助，平時） | [璐璐卡](/characters/luruka/) | [艾妮絲](/characters/anais/) | [黃羽阿爾比](/kibo/huangyuaerbi/)；[蘿冠靈狐](/kibo/luoguanlinghu/)；[絨心布里尼](/kibo/rongxinbulini/) |
+| 未來可惜r（打深淵） | [璐璐卡](/characters/luruka/) | [阿比](/characters/abyy/) | — |
 
 ## 塗山小玉
 
@@ -472,6 +481,7 @@ sources:
 | [龍煞_在藍色星原養老](https://www.bilibili.com/video/BV1qtmUzNEhf/?t=94) | [寒悠悠](/characters/han-youyou/) | [星臨者](/characters/starborn/) | [森彩靈蝶](/kibo/sencailingdie/)；[夢華九尾](/kibo/menghuajiuwei/)；[音霸蛙](/kibo/yinbawa/) |
 | [花舞組Official](https://www.bilibili.com/video/BV1j1kqzxEmd/?t=269) | [寒悠悠](/characters/han-youyou/) | [米砂](/characters/metsa/)、[星臨者](/characters/starborn/)、[莉莉](/characters/lily/) | — |
 | 花舞組Official（部分快速爆發軸） | [寒悠悠](/characters/han-youyou/) | [蘭香子](/characters/lan-xiangzi/) | — |
+| [阿塵雜貨鋪](https://www.bilibili.com/video/BV1ix1szhEy5/?t=184)（開荒，沒抽到五星主 C 時） | [星臨者](/characters/starborn/) | [艾妮絲](/characters/anais/)、[寒悠悠](/characters/han-youyou/) | — |
 
 ## 西芙莉雅
 
@@ -546,3 +556,6 @@ sources:
 | [阿塵雜貨鋪](https://www.bilibili.com/video/BV1WnywzkEou/) | 陸服；源千代上線前的蘭香子攻略；傷害算例是 0 定弦、技能 11 級的塗山小玉配楓糖，長空協奏 4 件提前疊滿，打沒有破韌的敵人 |
 | [小琨愛小蠱](https://www.bilibili.com/video/BV1dpUrzEErQ/) | 陸服；低定弦源千代打深淵的教學，依定弦與有沒有專屬靈子分兩種隊伍；較高的定弦不在討論內 |
 | [打遊戲的老二](https://www.bilibili.com/video/BV1VckhzwEYJ/) | 陸服；實戰用帶專武的 0 定弦塗山小玉，楓糖與米砂也都是 0 定弦；靈子只依效果文字推薦，沒有實測；作者說手法以操作簡單、少切人為先，會損失一些傷害 |
+| [阿塵雜貨鋪](https://www.bilibili.com/video/BV1ix1szhEy5/) | 陸服；開服初期的星臨者攻略，影片把星臨者叫作主角，以 0 定弦的星臨者說明；增益的算例是 30 級主 C、基礎攻擊力 1,000、穿裝備後 1,500，打 650 防禦、0 抗性的敵人 |
+| [問號七月三](https://www.bilibili.com/video/BV1ng2LzyE1r/) | 陸服；在汐變圜影Ⅶ第 2 間對 100 級森彩靈蝶示範，奇波都是野外抓來直接用、沒有練過；手法以 0 定弦為準，作者的姬瑟貝露有 1 定弦 |
+| [未來可惜r](https://www.bilibili.com/video/BV1TV1QzsEMY/) | 陸服；佩佩是遊戲贈送的 0 定弦加專屬靈子（0+1）；實戰示範的佩佩 26 級、靈子 1 級、沒有套裝，打 60 級的敵人 |
