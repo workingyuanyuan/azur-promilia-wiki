@@ -26,6 +26,14 @@
    "reason": "不是攻略：公測前的 Bilibili 預熱活動"
   },
   {
+   "id": "BV1utsr6aE2z",
+   "published": "2026-11-17",
+   "decided": "2026-12-31 04:51",
+   "creator": "阿尘杂货铺",
+   "title": "什么叫村子里发金条了？蓝色星原公测预约活动 养成材料 周边 金卡 PS5",
+   "reason": "不是攻略：公測前的消息、前瞻整理或氪金內容"
+  },
+  {
    "id": "BV1Nbs26TEtj",
    "published": "2026-11-18",
    "decided": "2026-12-02 11:11",
@@ -152,6 +160,14 @@
    "creator": "代肝Old-天鹅",
    "title": "专业蓝色星原代肝眼里的开荒",
    "reason": "公測（2026-11-26）前發布，依測試服與公測前的消息做成；社群攻略收公測 1.0 的攻略，公測後已有同類攻略"
+  },
+  {
+   "id": "BV1Rhy8zzELk",
+   "published": "2026-11-21",
+   "decided": "2026-12-31 04:51",
+   "creator": "阿尘杂货铺",
+   "title": "【蓝色星原】510抽大清算！包含哪些票？免费送什么角色？公测前瞻卡池 家园 优化改动汇总 开服前注意事项「新游铺」",
+   "reason": "不是攻略：公測前的消息、前瞻整理或氪金內容"
   },
   {
    "id": "BV1Utyhz8EJ6",
@@ -654,6 +670,15 @@
    "creator": "你的影月月",
    "title": "蓝色星原一条龙全收集 夏露露村",
    "reason": "不是玩法攻略：地圖收集、跟跑路線"
+  },
+  {
+   "id": "BV1WCy2zvEwU",
+   "published": "2026-11-26",
+   "decided": "2026-12-31 04:51",
+   "creator": "阿尘杂货铺",
+   "title": "【蓝色星原】公测首日开荒攻略 避坑指南｜推荐玩到哪里？开图抓宠、家园开工、体力怎么花「攻略谱」",
+   "reason": "新手開荒流程、資源規劃與問答：社群攻略沒有開荒流程的頁面，要先在 pipeline/build_community.py 加頁",
+   "held": true
   },
   {
    "id": "BV1WkyyztEsD",
@@ -1555,6 +1580,15 @@
    "held": true
   },
   {
+   "id": "BV1Lfkaz3EgY",
+   "published": "2026-12-05",
+   "decided": "2026-12-31 04:51",
+   "creator": "阿尘杂货铺",
+   "title": "【蓝色星原】从零养出一只接近毕业的奇波｜浮蝶闪光刷取路线、潜能训练、养成注意事项「攻略铺」",
+   "reason": "奇波的抓取、選蛋與養成攻略：社群攻略沒有奇波的頁面，要先在 pipeline/build_community.py 加頁",
+   "held": true
+  },
+  {
    "id": "BV1Q7CwzDEHA",
    "published": "2026-12-05",
    "decided": "2026-12-09 05:09",
@@ -1835,6 +1869,15 @@
    "reason": "裝備刷取的機制是 systems/gear 的線索，不是社群攻略的內容；另半部是源千代上線前的畢業推測，社群攻略收作者實際玩過的攻略"
   },
   {
+   "id": "BV1jLC7zMEzh",
+   "published": "2026-12-10",
+   "decided": "2026-12-31 04:51",
+   "creator": "阿尘杂货铺",
+   "title": "【蓝色星原】第一颗恒光蛋最低配置推荐｜11只稀有奇波获取渠道/选择思路＋第二颗养成路线「攻略铺」",
+   "reason": "奇波的抓取、選蛋與養成攻略：社群攻略沒有奇波的頁面，要先在 pipeline/build_community.py 加頁",
+   "held": true
+  },
+  {
    "id": "BV1nUC7z1Eju",
    "published": "2026-12-10",
    "decided": "2026-12-14 04:02",
@@ -1865,6 +1908,15 @@
    "decided": "2026-12-14 04:02",
    "creator": "",
    "title": "",
+   "reason": "抽取與自選的規劃：社群攻略沒有抽取規劃的頁面，要先在 pipeline/build_community.py 加頁",
+   "held": true
+  },
+  {
+   "id": "BV128CozcELB",
+   "published": "2026-12-11",
+   "decided": "2026-12-31 04:51",
+   "creator": "老袜不是老袜",
+   "title": "【蓝色星原】蓝色星原白送五星自选！怎么选比较好？内含定弦推荐！",
    "reason": "抽取與自選的規劃：社群攻略沒有抽取規劃的頁面，要先在 pipeline/build_community.py 加頁",
    "held": true
   },
@@ -2103,6 +2155,14 @@
    "reason": "不是攻略：韓服源千代 30 秒的角色演示"
   },
   {
+   "id": "BV1hbUTzjEUF",
+   "published": "2026-12-15",
+   "decided": "2026-12-31 04:51",
+   "creator": "独角兽2型",
+   "title": "【蓝色星原】挑战5分钟讲明白装备系统！金装满星要多久？技能等级+升星继承避坑全解析",
+   "reason": "講裝備系統的規則（技能等級、升星、繼承）：遊戲機制是 systems/gear 的線索，不是社群攻略的內容"
+  },
+  {
    "id": "nga:48107715",
    "published": "2026-12-15",
    "decided": "2026-12-17 04:18",
@@ -2161,6 +2221,14 @@
    "title": "",
    "reason": "奇波對決（PVE）的隊伍攻略：社群攻略沒有奇波對決的頁面，要先在 pipeline/build_community.py 加頁",
    "held": true
+  },
+  {
+   "id": "BV1njmUzkE2m",
+   "published": "2026-12-16",
+   "decided": "2026-12-31 04:51",
+   "creator": "独角兽2型",
+   "title": "【蓝色星原】星识60级必看热知识！抓家园奇波效率翻倍，刷家园奇波必看！",
+   "reason": "奇波工種評分與世界等級的規則：遊戲機制是 systems/housing 與 systems/world-difficulty 的線索，不是社群攻略的內容"
   },
   {
    "id": "BV1xgmUz2EcJ",
@@ -2433,6 +2501,14 @@
    "held": true
   },
   {
+   "id": "BV1TwSPzwEs4",
+   "published": "2026-12-22",
+   "decided": "2026-12-31 04:51",
+   "creator": "摸鱼喵MoYu",
+   "title": "【蓝色星原】涂山小玉无伤单通利牙虎.新一期汐变圜影VII",
+   "reason": "通關演示短片，沒有講解配隊、配裝或手法；不是攻略"
+  },
+  {
    "id": "BV1ZWSKz9EvK",
    "published": "2026-12-22",
    "decided": "2026-12-27 05:01",
@@ -2639,6 +2715,22 @@
    "held": true
   },
   {
+   "id": "BV1PQS7zPEzk",
+   "published": "2026-12-26",
+   "decided": "2026-12-31 04:51",
+   "creator": "未来可惜r",
+   "title": "[蓝色星原]是一款深入游玩也无法避免踩坑的游戏……宠物，源脉果树，能量回复又中招了",
+   "reason": "笑面蝠、果樹經驗與能量回復取整的實測：遊戲機制是事實頁的線索，不是社群攻略的內容；見報告"
+  },
+  {
+   "id": "BV1oxSLz5EKD",
+   "published": "2026-12-26",
+   "decided": "2026-12-31 04:51",
+   "creator": "摸鱼喵MoYu",
+   "title": "【蓝色星原】开服爽号佩佩打深渊，好爽啊",
+   "reason": "不是攻略：替觀眾代打深淵的直播片段，沒有講解配隊、配裝或手法"
+  },
+  {
    "id": "BV17F2jz3EiN",
    "published": "2026-12-27",
    "decided": "2026-12-29 06:19",
@@ -2742,6 +2834,104 @@
    "title": "[攻略心得]2期深渊无源千代红宝石，小玉佩佩配队和粗轴参考",
    "reason": "NGA 論壇貼文：claims.json 的定位只有影片秒數（at）與 Bilibili／YouTube 留言（reply），要先在 pipeline/build_community.py 加上論壇樓層的定位與連結",
    "held": true
+  },
+  {
+   "id": "BV1EW2MzQENS",
+   "published": "2026-12-29",
+   "decided": "2026-12-31 04:51",
+   "creator": "摸鱼喵MoYu",
+   "title": "【蓝色星原】又送五星角色自选！闪光保底也定了？！蓝色快报第01期",
+   "reason": "不是攻略：官方來信與優化預告的消息整理"
+  },
+  {
+   "id": "BV1Ff2MzfEGz",
+   "published": "2026-12-29",
+   "decided": "2026-12-31 04:51",
+   "creator": "橡果栗攻略队",
+   "title": "【蓝色星原】官方超视距来辣！千米外锁头星彩奇波！",
+   "reason": "不是攻略：官方預告擴大奇波探測範圍的消息"
+  },
+  {
+   "id": "BV1GG2Tz3EtJ",
+   "published": "2026-12-29",
+   "decided": "2026-12-31 04:51",
+   "creator": "摸鱼喵MoYu",
+   "title": "【蓝色星原】「官方外挂」来了！抓特殊奇波的有福了，林社长发力，一千米就能看到特殊奇波标！以后不用跑全图了？",
+   "reason": "不是攻略：官方預告擴大奇波探測範圍的消息"
+  },
+  {
+   "id": "BV1Mq2KzNEZi",
+   "published": "2026-12-29",
+   "decided": "2026-12-31 04:51",
+   "creator": "未来可惜r",
+   "title": "[蓝色星原]一个月了，地图奇波搜寻范围终于扩大了……",
+   "reason": "不是攻略：官方預告擴大奇波探測範圍的消息"
+  },
+  {
+   "id": "BV1T12MzqEKj",
+   "published": "2026-12-29",
+   "decided": "2026-12-31 04:51",
+   "creator": "龙煞_在蓝色星原养老",
+   "title": "1.1版本项目组来信，鸡哥再送一个自选【蓝色星原旅谣】",
+   "reason": "不是攻略：官方來信與優化預告的消息整理"
+  },
+  {
+   "id": "BV1Wg2MzhERy",
+   "published": "2026-12-29",
+   "decided": "2026-12-31 04:51",
+   "creator": "次元鱿鱼",
+   "title": "又发五星自选了！1.1版本大量优化，奇波养成不卡脖子了！项目组来信【蓝色星原】",
+   "reason": "不是攻略：官方來信與優化預告的消息整理"
+  },
+  {
+   "id": "BV1aQ2TzCEtP",
+   "published": "2026-12-29",
+   "decided": "2026-12-31 04:51",
+   "creator": "未来可惜r",
+   "title": "[蓝色星原]再次补偿常驻自选，后续优化方向，常驻自选推荐",
+   "reason": "抽取與自選的規劃：社群攻略沒有抽取規劃的頁面，要先在 pipeline/build_community.py 加頁",
+   "held": true
+  },
+  {
+   "id": "nga:48192047",
+   "published": "2026-12-29",
+   "decided": "2026-12-31 04:51",
+   "creator": "lambdapress",
+   "title": "[攻略心得] 璐璐卡攻略",
+   "reason": "NGA 論壇貼文：claims.json 的定位只有影片秒數（at）與 Bilibili／YouTube 留言（reply），要先在 pipeline/build_community.py 加上論壇樓層的定位與連結",
+   "held": true
+  },
+  {
+   "id": "nga:48192074",
+   "published": "2026-12-29",
+   "decided": "2026-12-31 04:51",
+   "creator": "鲸跃于曦",
+   "title": "[破事氵]璐璐卡的毕业奇波是谁?",
+   "reason": "不是攻略：璐璐卡奇波的提問帖"
+  },
+  {
+   "id": "nga:48192988",
+   "published": "2026-12-29",
+   "decided": "2026-12-31 04:51",
+   "creator": "foxxray2025",
+   "title": "[攻略心得] 被舆论吓到赶星识70，但实际打也还好?",
+   "reason": "不是攻略：打當期汐變圜影的心得與提問，沒有講解配隊、配裝或手法"
+  },
+  {
+   "id": "nga:48193922",
+   "published": "2026-12-29",
+   "decided": "2026-12-31 04:51",
+   "creator": "zjlyfwt",
+   "title": "[攻略心得] 原来奇波捉了之后可以看见当时用的什么星结卡",
+   "reason": "不是攻略：發現介面顯示抓捕用卡的閒聊帖"
+  },
+  {
+   "id": "nga:48194427",
+   "published": "2026-12-29",
+   "decided": "2026-12-31 04:51",
+   "creator": "Rum杯面",
+   "title": "[攻略心得] 关于奇波冰冻机制的小研究，可能超越森境鹿的控制手",
+   "reason": "奇波凍結時長的實測：遊戲機制是事實頁的線索，不是社群攻略的內容；見報告"
   }
  ]
 }
