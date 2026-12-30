@@ -16,18 +16,18 @@ sources:
 
 | 奇波 | 属性 | 阶段 | 定位 | 家园工作 | 骑乘 |
 | --- | --- | --- | --- | --- | --- |
-| [阿玛尔蒂亚](/zh-cn/kibo/amaerdiya/) | 水、光 | 超限体 | 辅助 | 浇水、耕作 | — |
+| [阿玛尔蒂亚](/zh-cn/kibo/amaerdiya/) | 水、光 | 完全体 | 辅助 | 浇水、耕作 | — |
 | [风翼狮鹫](/zh-cn/kibo/fengyishijiu/) | 风、光 | 成熟期 | 输出 | 照料 | 可 |
 | [浮蝶](/zh-cn/kibo/fudie/) | 风、光 | 成长期 | 输出 | 手工、照料 | — |
 | [幻蝶](/zh-cn/kibo/huandie/) | 风、光 | 成熟期 | 输出 | 手工、照料 | — |
-| [森彩灵蝶](/zh-cn/kibo/sencailingdie/) | 风、光 | 超限体 | 输出 | 锻造 | 可 |
+| [森彩灵蝶](/zh-cn/kibo/sencailingdie/) | 风、光 | 完全体 | 输出 | 锻造 | 可 |
 | [小浮蝶](/zh-cn/kibo/xiaofudie/) | 风、光 | 幼年期 | 输出 | 手工、照料 | — |
 | [小狮鹫](/zh-cn/kibo/xiaoshijiu/) | 风、光 | 成长期 | 输出 | 照料 | — |
 | [雪绒花](/zh-cn/kibo/xueronghua/) | 风、光 | 幼年期 | 辅助 | 照料 | — |
 | [鹰嘴兽](/zh-cn/kibo/yingzuishou/) | 风、光 | 幼年期 | 输出 | 照料 | — |
 | [导电螳](/zh-cn/kibo/daodiantang/) | 雷、光 | 幼年期 | 输出 | 元素、伐木 | — |
 | [电锯螳](/zh-cn/kibo/dianjutang/) | 雷、光 | 成熟期 | 输出 | 元素、伐木 | — |
-| [柯瑞夏](/zh-cn/kibo/keruixia/) | 木、光 | 超限体 | 恢复 | 手工、耕作 | — |
+| [柯瑞夏](/zh-cn/kibo/keruixia/) | 木、光 | 完全体 | 恢复 | 手工、耕作 | — |
 | [黄羽阿尔比](/zh-cn/kibo/huangyuaerbi/) | 光 | 成熟期 | 辅助 | 手工、元素、浇水 | — |
 | [晶晶萤](/zh-cn/kibo/jingjingying/) | 光 | 成熟期 | 恢复 | 耕作 | — |
 | [落星猫](/zh-cn/kibo/luoxingmao/) | 光 | 成熟期 | 输出 | 照料 | — |

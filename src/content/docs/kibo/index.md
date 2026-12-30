@@ -51,10 +51,10 @@ sources:
 | [焰牛牛](/kibo/yanniuniu/) | 火 | 成長期 | 輸出 | 燃火 | — |
 | [焰羊羊](/kibo/yanyangyang/) | 火 | 幼年期 | 輸出 | 燃火 | 有 |
 | [炎灼角羊](/kibo/yanzhuojiaoyang/) | 火 | 成熟期 | 輸出 | 燃火 | 有 |
-| [炎鬃霸主](/kibo/yanzongbazhu/) | 火、地 | 超限體 | 擊破 | 燃火 | — |
+| [炎鬃霸主](/kibo/yanzongbazhu/) | 火、地 | 完全體 | 擊破 | 燃火 | — |
 | [灼加野豬](/kibo/zhuojiayezhu/) | 火、地 | 成熟期 | 擊破 | 燃火 | — |
 | [豬勇力](/kibo/zhuyongli/) | 火、地 | 幼年期 | 擊破 | 燃火 | — |
-| [阿瑪爾蒂亞](/kibo/amaerdiya/) | 水、光 | 超限體 | 輔助 | 澆水、耕作 | — |
+| [阿瑪爾蒂亞](/kibo/amaerdiya/) | 水、光 | 完全體 | 輔助 | 澆水、耕作 | — |
 | [爆爆鯊](/kibo/baobaosha/) | 水、火 | 幼年期 | 輸出 | 澆水、燃火 | — |
 | [寶藍雛龍](/kibo/baolanchulong/) | 水、木 | 幼年期 | 擊破 | 澆水、耕作 | — |
 | [碧空幼龍](/kibo/bikongyoulong/) | 水、木 | 成長期 | 擊破 | 澆水、耕作 | — |
@@ -98,7 +98,7 @@ sources:
 | [摩空球](/kibo/mokongqiu/) | 風 | 成熟期 | 輔助 | 照料 | — |
 | [絨絨雲](/kibo/rongrongyun/) | 風、木 | 成熟期 | 恢復 | 耕作 | — |
 | [柔風鷹](/kibo/roufengying/) | 風 | 幼年期 | 擊破 | 照料 | — |
-| [森彩靈蝶](/kibo/sencailingdie/) | 風、光 | 超限體 | 輸出 | 鍛造 | 有 |
+| [森彩靈蝶](/kibo/sencailingdie/) | 風、光 | 完全體 | 輸出 | 鍛造 | 有 |
 | [小浮蝶](/kibo/xiaofudie/) | 風、光 | 幼年期 | 輸出 | 手工、照料 | 有 |
 | [小獅鷲](/kibo/xiaoshijiu/) | 風、光 | 成長期 | 輸出 | 照料 | — |
 | [小音浮](/kibo/xiaoyinfu/) | 風、雷 | 幼年期 | 輔助 | 手工 | — |
@@ -118,7 +118,7 @@ sources:
 | [呼姆猴](/kibo/humuhou/) | 雷 | 幼年期 | 輸出 | 手工 | — |
 | [拉加野豬](/kibo/lajiayezhu/) | 雷、地 | 成熟期 | 輔助 | 耕作 | 有 |
 | [雷咚咚](/kibo/leidongdong/) | 雷、地 | 幼年期 | 輸出 | 伐木、採礦 | — |
-| [雷冠犛](/kibo/leiguanmao/) | 雷、地 | 超限體 | 輸出 | 採礦、伐木 | — |
+| [雷冠犛](/kibo/leiguanmao/) | 雷、地 | 完全體 | 輸出 | 採礦、伐木 | — |
 | [雷雷雲](/kibo/leileiyun/) | 雷 | 成熟期 | 輔助 | 澆水、元素 | — |
 | [雷靈苞](/kibo/leilingbao/) | 雷 | 幼年期 | 輔助 | 手工、元素 | — |
 | [雷靈朵](/kibo/leilingduo/) | 雷 | 成長期 | 輔助 | 手工、元素 | — |
@@ -129,7 +129,7 @@ sources:
 | [球飛鼠](/kibo/qiufeishu/) | 雷 | 成長期 | 輸出 | 手工 | — |
 | [茸茸鼠](/kibo/rongrongshu/) | 雷 | 幼年期 | 輸出 | 手工 | — |
 | [絨翼鼠](/kibo/rongyishu/) | 雷 | 成熟期 | 輸出 | 手工 | — |
-| [鐵鬃霸主](/kibo/tiezongbazhu/) | 雷、地 | 超限體 | 輔助 | 耕作 | 有 |
+| [鐵鬃霸主](/kibo/tiezongbazhu/) | 雷、地 | 完全體 | 輔助 | 耕作 | 有 |
 | [霆羽獸](/kibo/tingyushou/) | 雷 | 成熟期 | 輔助 | 元素、採礦 | — |
 | [幼雷爪翼](/kibo/youleizhaoyi/) | 雷 | 幼年期 | 輔助 | 元素、採礦 | — |
 | [豬古力](/kibo/zhuguli/) | 雷、地 | 幼年期 | 輔助 | 耕作 | 有 |
@@ -153,7 +153,7 @@ sources:
 | [稚牙虎](/kibo/zhiyahu/) | 冰 | 幼年期 | 輸出 | 元素 | — |
 | [菜雞](/kibo/caiji/) | 木 | 成熟期 | 輸出 | 耕作、照料 | 有 |
 | [菜雞（特殊）](/kibo/caiji-special/) | 木 | 成熟期 | 輸出 | 耕作 | — |
-| [柯瑞夏](/kibo/keruixia/) | 木、光 | 超限體 | 恢復 | 手工、耕作 | — |
+| [柯瑞夏](/kibo/keruixia/) | 木、光 | 完全體 | 恢復 | 手工、耕作 | — |
 | [萊朵斯](/kibo/latiya/) | 木 | 成熟期 | 輔助 | 耕作 | — |
 | [粒粒大王](/kibo/lilidawang/) | 木、地 | 成熟期 | 恢復 | 耕作 | — |
 | [粒粒蜥](/kibo/lilixi/) | 木、地 | 幼年期 | 恢復 | 耕作 | — |
@@ -182,7 +182,7 @@ sources:
 | [嘟嚕](/kibo/dulu/) | 地 | 成熟期 | 輸出 | 照料 | 有 |
 | [加杜](/kibo/jiadu/) | 地 | 成熟期 | 輔助 | 伐木、採礦 | 有 |
 | [加多利](/kibo/jiaduoli/) | 地 | 幼年期 | 輔助 | 伐木、採礦 | 有 |
-| [角鬥蜥](/kibo/juedouxi/) | 地 | 超限體 | 輸出 | 採礦、伐木 | 有 |
+| [角鬥蜥](/kibo/juedouxi/) | 地 | 完全體 | 輸出 | 採礦、伐木 | 有 |
 | [咩嗷仔](/kibo/mieaozai/) | 地 | 幼年期 | 輸出 | 耕作 | — |
 | [咩嗚狼](/kibo/miewulang/) | 地 | 成長期 | 輸出 | 耕作 | — |
 | [木釘](/kibo/muding/) | 地 | 幼年期 | 恢復 | 伐木、採礦 | — |
@@ -216,7 +216,7 @@ sources:
 | [菇嚕嚕](/kibo/gululu/) | 暗 | 成熟期 | 輔助 | 手工、鍛造 | 有 |
 | [黑白無安](/kibo/heibaiwuan/) | 暗 | 成熟期 | 輔助 | 手工、元素 | — |
 | [流光燼滅星喵](/kibo/liuguangjinmiexingmiao/) | 暗、火 | 成熟期 | 輔助 | 燃火 | — |
-| [怯影之翼](/kibo/qieyingzhiyi/) | 暗、風 | 超限體 | 輸出 | 手工、鍛造 | 有 |
+| [怯影之翼](/kibo/qieyingzhiyi/) | 暗、風 | 完全體 | 輸出 | 手工、鍛造 | 有 |
 | [豎耳蝠](/kibo/shuerfu/) | 暗 | 幼年期 | 輔助 | 手工、鍛造 | — |
 | [霧球蛙](/kibo/wuqiuwa/) | 暗 | 成熟期 | 輔助 | 元素 | — |
 | [霧黏蛙](/kibo/wuzhanwa/) | 暗 | 幼年期 | 輔助 | 元素 | — |

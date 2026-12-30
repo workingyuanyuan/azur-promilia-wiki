@@ -23,7 +23,7 @@ sources:
 | [绒绒云](/zh-cn/kibo/rongrongyun/) | 风、木 | 成熟期 | 恢复 | 耕作 | 可 |
 | [菜鸡](/zh-cn/kibo/caiji/) | 木 | 成熟期 | 输出 | 耕作、照料 | 可 |
 | [菜鸡（特殊）](/zh-cn/kibo/caiji-special/) | 木 | 成熟期 | 输出 | 耕作 | 可 |
-| [柯瑞夏](/zh-cn/kibo/keruixia/) | 木、光 | 超限体 | 恢复 | 手工、耕作 | — |
+| [柯瑞夏](/zh-cn/kibo/keruixia/) | 木、光 | 完全体 | 恢复 | 手工、耕作 | — |
 | [莱朵斯](/zh-cn/kibo/latiya/) | 木 | 成熟期 | 辅助 | 耕作 | — |
 | [粒粒大王](/zh-cn/kibo/lilidawang/) | 木、地 | 成熟期 | 恢复 | 耕作 | — |
 | [粒粒蜥](/zh-cn/kibo/lilixi/) | 木、地 | 幼年期 | 恢复 | 耕作 | — |

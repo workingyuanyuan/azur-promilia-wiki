@@ -49,7 +49,7 @@ sources:
 
 | 項目 | 內容 |
 | --- | --- |
-| 進化鏈 | [豬勇力](/kibo/zhuyongli/)（幼年期） → **灼加野豬**（成熟期） → [炎鬃霸主](/kibo/yanzongbazhu/)（超限體） |
+| 進化鏈 | [豬勇力](/kibo/zhuyongli/)（幼年期） → **灼加野豬**（成熟期） → [炎鬃霸主](/kibo/yanzongbazhu/)（完全體） |
 | 進化自 | [豬勇力](/kibo/zhuyongli/)（等級 40） |
 | 進化為 | [炎鬃霸主](/kibo/yanzongbazhu/)（等級 60 起，道具：驚雷銳冠 ×1） |
 

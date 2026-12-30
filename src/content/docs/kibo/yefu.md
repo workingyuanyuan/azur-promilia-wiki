@@ -49,7 +49,7 @@ sources:
 
 | 項目 | 內容 |
 | --- | --- |
-| 進化鏈 | [小夜蝠](/kibo/xiaoyefu/)（幼年期） → **夜蝠**（成長期） → [影蝠](/kibo/yingfu/)（成熟期） → [怯影之翼](/kibo/qieyingzhiyi/)（超限體） |
+| 進化鏈 | [小夜蝠](/kibo/xiaoyefu/)（幼年期） → **夜蝠**（成長期） → [影蝠](/kibo/yingfu/)（成熟期） → [怯影之翼](/kibo/qieyingzhiyi/)（完全體） |
 | 進化自 | [小夜蝠](/kibo/xiaoyefu/)（等級 30） |
 | 進化為 | [影蝠](/kibo/yingfu/)（等級 45 起） |
 

@@ -49,7 +49,7 @@ sources:
 
 | 项目 | 内容 |
 | --- | --- |
-| 进化链 | [猪勇力](/zh-cn/kibo/zhuyongli/)（幼年期） → **灼加野猪**（成熟期） → [炎鬃霸主](/zh-cn/kibo/yanzongbazhu/)（超限体） |
+| 进化链 | [猪勇力](/zh-cn/kibo/zhuyongli/)（幼年期） → **灼加野猪**（成熟期） → [炎鬃霸主](/zh-cn/kibo/yanzongbazhu/)（完全体） |
 | 进化自 | [猪勇力](/zh-cn/kibo/zhuyongli/)（等级 40） |
 | 进化为 | [炎鬃霸主](/zh-cn/kibo/yanzongbazhu/)（等级 60 起，道具：惊雷锐冠 ×1） |
 
