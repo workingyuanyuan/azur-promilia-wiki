@@ -23,6 +23,10 @@ sources:
     url: https://azurpromilia.jimi-global.com/home/news/detail/901594357415677952
   - title: 《藍色星原：旅謠》公測常見問題說明（台港澳官網公告，2026-11-24）
     url: https://azurpromilia.jimi-global.com/home/news/detail/912424101560324096
+  - title: 《藍色星原：旅謠》1.1版本更新維護公告（台港澳官方網站，2026-12-31）
+    url: https://azurpromilia.jimi-global.com/home/news/detail/926908404398690304
+  - title: 《藍色星原：旅謠》1.1版本預先下載公告（台港澳官方網站，2027-01-01）
+    url: https://azurpromilia.jimi-global.com/home/news/detail/926982499190575104
   - title: 【情報】1.0 限定卡池（巴哈姆特哈啦板，轉載官方開服時間）
     url: https://forum.gamer.com.tw/C.php?bsn=79865&snA=531
   - title: Azur Promilia releases on November 26 in Japan and Asia（Final Weapon，2026-10-23）
@@ -48,6 +52,7 @@ sources:
 | --- | --- |
 | 開發 | 積咪網路 |
 | 公測 | 2026-11-26 10:00（UTC+8），中國大陸、台港澳、日本、韓國同日 |
+| 1.1 版本更新 | 台港澳服預定 2027-01-05 08:00 至 14:00（UTC+8）停機維護，更新客戶端後才能登入；新增五星角色「丁香」、主線第三章「蒼瀾尋墨影」，以及終刻風壘、壬陽關、嘉木涇三個區域；要下載的資源較大，更新完成並刪除舊資源後，遊戲佔用的儲存空間小於 1.0 版本 |
 | 公測平台 | PC、iOS、Android |
 | 跨平台 | 三個平台資料互通，同一帳號可在各平台登入 |
 | PlayStation 5 | 開發中，沒有日期 |
